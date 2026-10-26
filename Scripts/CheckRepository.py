@@ -1,5 +1,6 @@
 """Portable repository checks; inspect staged/committed content, not UE caches."""
 import json
+import configparser
 from pathlib import PurePosixPath
 import re
 import subprocess
@@ -24,14 +25,21 @@ for path in filter(None, paths):
         if not re.fullmatch(rb"version https://git-lfs.github.com/spec/v1\noid sha256:[0-9a-f]{64}\nsize [0-9]+\n", pointer):
             errors.append("UE asset is not a canonical LFS pointer: " + path)
         attributes = git("check-attr", "--cached", "filter", "lockable", "--", path).decode("utf-8")
-        if ": filter: lfs" not in attributes or ": lockable: set" not in attributes:
-            errors.append("Missing LFS/lockable attributes: " + path)
+        if ": filter: lfs" not in attributes or ": lockable: unset" not in attributes:
+            errors.append("Expected LFS storage with LFS locking disabled for Anchorpoint: " + path)
 
 project = json.loads(git("show", ":JamGame.uproject"))
 if project.get("EngineAssociation") != "5.7":
     errors.append("Unexpected engine association")
+plugins = {p['Name']: p.get('Enabled') for p in project.get('Plugins', [])}
+if plugins.get('Anchorpoint') is not True or plugins.get('GitSourceControl') is not False:
+    errors.append('Expected Anchorpoint enabled and legacy Git provider disabled')
+policy = configparser.ConfigParser()
+policy.read_string(git('show', ':.ap/config.ini').decode('utf-8'))
+if 'task/*' not in [part.strip() for part in policy.get('git', 'no_unlock_branches', fallback='').split(',')]:
+    errors.append('Expected Anchorpoint task branches to retain locks after push')
 if asset_count == 0:
     errors.append("No UE assets tracked")
 if errors:
     raise SystemExit("\n".join(errors))
-print(f"Repository checks passed: {asset_count} UE files stored as lockable LFS pointers.")
+print(f"Repository checks passed: {asset_count} UE files use LFS storage; Anchorpoint owns locking.")

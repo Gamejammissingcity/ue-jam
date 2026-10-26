@@ -26,6 +26,9 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+# Anchorpoint local metadata/cache; share only the reviewed project Git policy.
+/.ap/*
+!/.ap/config.ini
 *.pfx
 *.p12
 *.key

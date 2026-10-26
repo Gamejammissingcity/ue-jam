@@ -7,6 +7,8 @@
     { "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"] },
     { "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"] },
     { "Name": "EnhancedInput", "Enabled": true },
-    { "Name": "AndroidFileServer", "Enabled": false }
+    { "Name": "AndroidFileServer", "Enabled": false },
+    { "Name": "GitSourceControl", "Enabled": false },
+    { "Name": "Anchorpoint", "Enabled": true, "TargetAllowList": ["Editor"] }
   ]
 }
