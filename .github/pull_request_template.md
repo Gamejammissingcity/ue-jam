@@ -12,4 +12,4 @@
 
 合并负责人：
 
-合并后由提交人释放资产锁。
+合并且 main 验证通过后由提交人释放资产锁。使用 Project Borealis Git 插件时，不通过会自动解锁的 Submit 提交；改用 Desktop 或命令行 commit / push。
