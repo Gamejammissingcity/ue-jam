@@ -1,0 +1,6 @@
+资产编号,资产路径,负责人角色,锁状态,锁持有人,关联任务,开始时间,预计释放时间,备注
+A-01,Content/Jam/Maps/L_Main.umap,主策副程1,待验证,,,,,示例路径；创建后替换为真实路径
+A-02,Content/Jam/Gameplay/BP_Player.uasset,主程序1（蓝图引擎）,待验证,,,,,示例路径；取得远程锁后才编辑
+A-03,Content/Jam/Rendering/M_Master.uasset,主程序2（管线渲染）,待验证,,,,,示例路径；公共母材质单人维护
+A-04,SourceArt/Characters/Robot.blend,美术1,待验证,,,,,示例路径；按实际资产替换
+A-05,Content/Jam/Data/DT_Dialogue.uasset,主策副程1,待验证,,,,,文案由文案副策提供后主策导入

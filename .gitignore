@@ -1,0 +1,31 @@
+# Generated UE directories (also inside source plugins)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+# Keep Build/: icons and platform packaging settings may be required.
+# Binary-only third-party plugins need explicit exceptions, reviewed by pipeline owner.
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.sln.docstates
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
+Thumbs.db
+/Releases/
+/Artifacts/
+/Backups/
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
