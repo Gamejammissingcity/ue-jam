@@ -12,7 +12,7 @@
 powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Build -EngineRoot "D:\UE\UE_5.8"
 powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open -EngineRoot "D:\UE\UE_5.8"
 ```
-工程入口是 `我的项目.uproject`。默认打开 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`。点击 Play，再按 Enter 或点击“开始游戏”。鼠标转向，WASD 移动，E 交互，Space 跳跃，J 查看线索，Esc 暂停。
+工程入口是 `MissingWaterCity.uproject`。默认打开 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`。点击 Play，再按 Enter 或点击“开始游戏”。鼠标转向，WASD 移动，E 交互，Space 跳跃，J 查看线索，Esc 暂停。
 
 ## 当前 L1 路线
 
