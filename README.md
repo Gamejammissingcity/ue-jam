@@ -6,6 +6,8 @@
 
 版本控制采用 **Anchorpoint + 现有 GitHub 仓库 + Git LFS 存储**；文件锁统一由 Anchorpoint 管理。接入与双人验收见 [Anchorpoint 工作流](Docs/Anchorpoint工作流.md)。本机已将现有仓库接入 Anchorpoint 的 `gamejam` 项目，状态查询与单人加锁/解锁通过；双人锁和任务分支 push 后保锁仍待验收。
 
+仓库：https://github.com/Gamejammissingcity/ue-jam
+
 ## 从这里开始
 
 大家统一使用 main，不再创建个人或任务分支，不要求 Issue/PR 审批。任务使用飞书追踪。
