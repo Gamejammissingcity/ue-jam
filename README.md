@@ -12,6 +12,8 @@ UE 5.8.4 蓝图工程，已具备统一 E 交互、水镜、区域镜头、任�
 
 ## 从这里开始
 
+当前 L1 可玩白盒的独立工程与启动方法见 [L1 白盒工程](Docs/L1白盒工程.md)，位于 `Prototypes/WaterMirrorTown_L1/`；不替换下述主工程。
+
 大家统一使用 main，不再创建个人或任务分支，不要求 Issue/PR 审批。任务使用飞书追踪。
 
 日常：**Pull → Lock → 编辑、自测 → Commit + Push → 确认成功 → Unlock**。

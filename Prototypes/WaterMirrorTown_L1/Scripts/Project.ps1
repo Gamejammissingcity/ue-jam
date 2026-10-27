@@ -1,0 +1,29 @@
+param(
+    [ValidateSet('Build','Open','TestL1')][string]$Action='Open',
+    [Parameter(Mandatory=$true)][string]$EngineRoot
+)
+$ErrorActionPreference='Stop'
+$projectRoot=Split-Path $PSScriptRoot -Parent
+$projectFile=(Get-ChildItem -LiteralPath $projectRoot -Filter '*.uproject' | Select-Object -First 1).FullName
+$versionFile=Join-Path $EngineRoot 'Engine/Build/Build.version'
+$version=Get-Content -LiteralPath $versionFile -Raw | ConvertFrom-Json
+if("$($version.MajorVersion).$($version.MinorVersion).$($version.PatchVersion)" -ne '5.8.4'){throw 'This snapshot requires UE 5.8.4.'}
+if($Action -eq 'Build'){
+    & (Join-Path $EngineRoot 'Engine/Build/BatchFiles/Build.bat') WaterMirrorTownEditor Win64 Development "-Project=$projectFile" -WaitMutex -NoHotReloadFromIDE
+    exit $LASTEXITCODE
+}
+if($Action -eq 'Open'){
+    & (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge'
+    exit $LASTEXITCODE
+}
+$testOutput=Join-Path $projectRoot 'Saved/WaterMirrorBuild'
+New-Item -ItemType Directory -Path $testOutput -Force | Out-Null
+$resultFile=Join-Path $testOutput 'runtime-tests.txt'
+if(Test-Path -LiteralPath $resultFile){Copy-Item -LiteralPath $resultFile -Destination (Join-Path $testOutput ('previous-tests-'+(Get-Date -Format 'yyyyMMdd-HHmmss')+'.txt'))}
+Set-Content -LiteralPath $resultFile -Value ''
+& (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge' -game -WMTestL1 -RenderOffscreen -ResX=1280 -ResY=720 -windowed -nosound -unattended -NoLiveCoding '-ExecCmds=t.MaxFPS 60' "-abslog=$testOutput/l1-runtime.log"
+$engineExitCode=$LASTEXITCODE
+if($engineExitCode -ne 0){exit $engineExitCode}
+$results=Get-Content -LiteralPath $resultFile -Raw
+if($results -match '(?m)^FAIL' -or $results -notmatch 'L1_STANDALONE_COMPLETE'){throw 'L1 runtime verification did not finish successfully. See Saved/WaterMirrorBuild.'}
+Write-Host 'L1 runtime verification passed.'
