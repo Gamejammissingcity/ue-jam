@@ -1,13 +1,13 @@
 """Create new Blueprint-only prototypes using the optional JamAuthoring editor tool.
 
-Run only in UE 5.7.4 with JamAuthoring enabled. Never overwrite existing assets.
+Run only in UE 5.8.4 with JamAuthoring enabled. Never overwrite existing assets.
 """
 import json
 from pathlib import Path
 import unreal
 
-if not unreal.SystemLibrary.get_engine_version().startswith('5.7.4-'):
-    raise RuntimeError('Author prototype assets only with UE 5.7.4')
+if not unreal.SystemLibrary.get_engine_version().startswith('5.8.4-'):
+    raise RuntimeError('Author prototype assets only with UE 5.8.4')
 
 ROOT = '/Game/Jam/Prototype'
 ACTOR = '/Script/Engine.Actor'

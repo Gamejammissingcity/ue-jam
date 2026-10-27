@@ -1,8 +1,8 @@
-param([string]$EngineRoot = 'D:\UE\UE_5.7')
+param([string]$EngineRoot = 'D:\UE\UE_5.8')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $version = Get-Content (Join-Path $EngineRoot 'Engine\Build\Build.version') -Raw | ConvertFrom-Json
-if ("$($version.MajorVersion).$($version.MinorVersion).$($version.PatchVersion)" -ne '5.7.4') { throw 'UE 5.7.4 required.' }
+if ("$($version.MajorVersion).$($version.MinorVersion).$($version.PatchVersion)" -ne '5.8.4') { throw 'UE 5.8.4 required.' }
 $editor = Join-Path $EngineRoot 'Engine\Binaries\Win64\UnrealEditor-Cmd.exe'
 $project = Join-Path $root 'JamGame.uproject'
 $env:UE_LocalDataCachePath = Join-Path $root 'DerivedDataCache'

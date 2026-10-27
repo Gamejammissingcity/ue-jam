@@ -29,7 +29,7 @@ for path in filter(None, paths):
             errors.append("Expected LFS storage with LFS locking disabled for Anchorpoint: " + path)
 
 project = json.loads(git("show", ":JamGame.uproject"))
-if project.get("EngineAssociation") != "5.7":
+if project.get("EngineAssociation") != "5.8":
     errors.append("Unexpected engine association")
 plugins = {p['Name']: p.get('Enabled') for p in project.get('Plugins', [])}
 if plugins.get('Anchorpoint') is not True or plugins.get('GitSourceControl') is not False:

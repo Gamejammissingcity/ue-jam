@@ -34,7 +34,7 @@ namespace JamGraph
 {
 using J = TSharedPtr<FJsonObject>;
 static FString S(J O, const TCHAR* K, FString Default = TEXT("")) { FString V; return O->TryGetStringField(K,V) ? V : Default; }
-static UClass* Class(const FString& P) { return LoadObject<UClass>(nullptr,*P); }
+static UClass* Class(const FString& P) { return P.IsEmpty() ? nullptr : LoadObject<UClass>(nullptr,*P); }
 static FEdGraphPinType Type(J O)
 {
     FEdGraphPinType T; T.PinCategory=FName(*S(O,TEXT("type"),TEXT("bool")));
@@ -132,7 +132,8 @@ FString UJamBlueprintAuthoring::ApplySpec(const FString& Json)
             const J* Defaults;
             if(D->TryGetObjectField(TEXT("defaults"),Defaults)) for(auto Pair:(*Defaults)->Values)
             {
-                auto* P=Pin(N,Pair.Key,EGPD_Input); if(!P) return TEXT("ERROR default pin ")+Id+TEXT(".")+Pair.Key;
+                const FString Key(*Pair.Key);
+                auto* P=Pin(N,Key,EGPD_Input); if(!P) return TEXT("ERROR default pin ")+Id+TEXT(".")+Key;
                 Schema->TrySetDefaultValue(*P,Pair.Value->AsString());
             }
         }

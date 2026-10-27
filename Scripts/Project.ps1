@@ -1,14 +1,14 @@
 param(
     [ValidateSet('Open', 'Bootstrap', 'Validate', 'Package')]
     [string]$Action = 'Open',
-    [string]$EngineRoot = 'D:\UE\UE_5.7'
+    [string]$EngineRoot = 'D:\UE\UE_5.8'
 )
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
 $projectFile = Join-Path $projectRoot 'JamGame.uproject'
 $version = Get-Content (Join-Path $EngineRoot 'Engine\Build\Build.version') -Raw | ConvertFrom-Json
-if ("$($version.MajorVersion).$($version.MinorVersion).$($version.PatchVersion)" -ne '5.7.4') {
-    throw 'This project requires UE 5.7.4. Pass -EngineRoot with the correct installation.'
+if ("$($version.MajorVersion).$($version.MinorVersion).$($version.PatchVersion)" -ne '5.8.4') {
+    throw 'This project requires UE 5.8.4. Pass -EngineRoot with the correct installation.'
 }
 # Large local caches follow the project disk. These process variables do not change other projects.
 $env:UE_LocalDataCachePath = Join-Path $projectRoot 'DerivedDataCache'

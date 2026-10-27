@@ -1,8 +1,8 @@
 {
   "FileVersion": 3,
-  "EngineAssociation": "5.7",
+  "EngineAssociation": "5.8",
   "Category": "Games",
-  "Description": "The Drowned Reflection - UE 5.7.4 Blueprint foundation",
+  "Description": "The Drowned Reflection - UE 5.8.4 Blueprint foundation",
   "Plugins": [
     { "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"] },
     { "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"] },
