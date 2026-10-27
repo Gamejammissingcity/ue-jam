@@ -42,13 +42,13 @@ def body(obj, scale):
 
 
 def target(label, pos, yaw=0):
-    obj = actors.spawn_actor_from_class(unreal.TargetPoint, unreal.Vector(*pos), unreal.Rotator(0, yaw, 0))
+    obj = actors.spawn_actor_from_class(unreal.TargetPoint, unreal.Vector(*pos), unreal.Rotator(pitch=0, yaw=yaw, roll=0))
     obj.set_actor_label(label)
     return obj
 
 
 def sign(text, pos):
-    obj = actors.spawn_actor_from_class(unreal.TextRenderActor, unreal.Vector(*pos), unreal.Rotator(0, 180, 0))
+    obj = actors.spawn_actor_from_class(unreal.TextRenderActor, unreal.Vector(*pos), unreal.Rotator(pitch=0, yaw=180, roll=0))
     obj.text_render.set_text(text)
     obj.text_render.set_world_size(25)
     obj.set_actor_label('临时引导_' + text)
@@ -89,7 +89,7 @@ sign('1. Mirror -> 2. Gate -> 3. Boat -> 4. Far bank', (3750, 150, 280))
 sign('Return through the mirror, then walk to the exit', (4500, 200, 280))
 sign('Reality exit: complete chapter 1', (600, 400, 260))
 light = actors.spawn_actor_from_class(unreal.DirectionalLight, unreal.Vector(0, 0, 600))
-light.set_actor_rotation(unreal.Rotator(-50, -30, 0), False)
+light.set_actor_rotation(unreal.Rotator(pitch=-50, yaw=-30, roll=0), False)
 actors.spawn_actor_from_class(unreal.SkyLight, unreal.Vector(0, 0, 500))
 world = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 world.get_world_settings().set_editor_property('default_game_mode', unreal.load_class(None, cls('BP_GameplayMode')))

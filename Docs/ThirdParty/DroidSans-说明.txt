@@ -1,0 +1,5 @@
+中文 HUD 字体及提示牌文字使用 Unreal Engine 随附的 Droid Sans Fallback。
+来源：Engine/Content/Slate/Fonts/DroidSansFallback.ttf。
+项目导入了字体数据，队友不需要单独安装字体。
+许可与版权说明见同目录 DroidSans-License.txt（从引擎第三方许可目录原样复制）。
+提示牌布局与图形由本项目生成，生成源为 Scripts/GenerateReadabilityArt.py。
