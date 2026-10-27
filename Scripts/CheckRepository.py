@@ -36,8 +36,8 @@ if plugins.get('Anchorpoint') is not True or plugins.get('GitSourceControl') is 
     errors.append('Expected Anchorpoint enabled and legacy Git provider disabled')
 policy = configparser.ConfigParser()
 policy.read_string(git('show', ':.ap/config.ini').decode('utf-8'))
-if 'task/*' not in [part.strip() for part in policy.get('git', 'no_unlock_branches', fallback='').split(',')]:
-    errors.append('Expected Anchorpoint task branches to retain locks after push')
+if 'main' not in [part.strip() for part in policy.get('git', 'no_unlock_branches', fallback='').split(',')]:
+    errors.append('Expected Anchorpoint main branch to retain locks after push')
 if asset_count == 0:
     errors.append("No UE assets tracked")
 if errors:
