@@ -1,6 +1,6 @@
 # UE Jam 五人协作仓库
 
-UE 5.8.4 蓝图工程，已加入可玩的公共功能测试图：E 键交互、NPC 文本、一次性拉杆、水镜往返、第一／第三人称区域切换。初版策划允许变更；前三天任务范围、接入方法与验收边界见 [接口与验收](Docs/前三天接口与验收.md)。
+UE 5.8.4 蓝图工程，已具备统一 E 交互、水镜、区域镜头、任务条件、章节事件及存档接口。默认地图演示第一关的“水镜 → 拉杆 → 船到位 → 远岸 → 返回现实 → 出口”，仍是程序联调场景。前三天任务范围、技美接入方法与验收边界见 [接口与验收](Docs/前三天接口与验收.md)。
 
 5.8.4 的插件版本、验证结果与旧版恢复点见 [迁移记录](Docs/UE584迁移记录.md)。本机原 UE 5.7.4 独立保留。
 
@@ -24,7 +24,7 @@ UE 5.8.4 蓝图工程，已加入可玩的公共功能测试图：E 键交互、
 |---|---|
 |UE 精确版本|5.8.4 / CL 58902052，禁止自动升级|
 |工程文件|`JamGame.uproject`，蓝图优先|
-|启动地图|`/Game/Jam/Prototype/L_CorePlayground`；个人测试图 `/Game/Jam/Sandbox/Programmer/L_Programmer`|
+|启动地图|`/Game/Jam/Gameplay/L_IntegrationLab`；个人测试图 `/Game/Jam/Sandbox/Programmer/L_Programmer`|
 |插件版本与安装说明|本机 Anchorpoint 1.38.0 + Fab UE 插件 v0.68；工程声明启用，队友需自行安装同版本插件。旧 GitSourceControl 禁用，Borealis 停用。其余内置插件随 UE 5.8.4|
 |目标平台与打包步骤|暂定 Win64 Development；`Scripts/Project.ps1 -Action Package`，输出至忽略的 `Releases/`|
 |最新可玩包与提交 SHA|首次打包后填写|

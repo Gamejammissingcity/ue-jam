@@ -20,6 +20,7 @@ Saved/
 *.xcworkspace/
 .DS_Store
 Thumbs.db
+__pycache__/
 /Releases/
 /Artifacts/
 /Backups/

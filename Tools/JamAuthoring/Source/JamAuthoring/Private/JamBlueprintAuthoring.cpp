@@ -11,6 +11,10 @@
 #include "Kismet2/BlueprintEditorUtils.h"
 #include "Kismet2/CompilerResultsLog.h"
 #include "K2Node_CallFunction.h"
+#include "K2Node_CallArrayFunction.h"
+#include "K2Node_CallDelegate.h"
+#include "K2Node_AddDelegate.h"
+#include "K2Node_CreateDelegate.h"
 #include "K2Node_Message.h"
 #include "K2Node_Event.h"
 #include "K2Node_CustomEvent.h"
@@ -41,6 +45,7 @@ static FEdGraphPinType Type(J O)
     FString C=S(O,TEXT("class")); if(!C.IsEmpty()) T.PinSubCategoryObject=Class(C);
     FString Struct=S(O,TEXT("struct")); if(!Struct.IsEmpty()) T.PinSubCategoryObject=LoadObject<UScriptStruct>(nullptr,*Struct);
     if(T.PinCategory==TEXT("real")) T.PinSubCategory=TEXT("double");
+    if(O->HasField(TEXT("array")) && O->GetBoolField(TEXT("array"))) T.ContainerType=EPinContainerType::Array;
     return T;
 }
 template<class T> T* Node(UEdGraph* G) { T* N=NewObject<T>(G); G->AddNode(N,true,false); N->CreateNewGuid(); return N; }
@@ -70,6 +75,10 @@ FString UJamBlueprintAuthoring::ApplySpec(const FString& Json)
         if(!FBlueprintEditorUtils::AddMemberVariable(BP,Name,Type(O),S(O,TEXT("default")))) return TEXT("ERROR variable ")+Name.ToString();
         FBlueprintEditorUtils::SetBlueprintOnlyEditableFlag(BP,Name,false);
         FBlueprintEditorUtils::SetBlueprintVariableCategory(BP,Name,nullptr,FText::FromString(TEXT("Jam")));
+        if(O->HasField(TEXT("private")) && O->GetBoolField(TEXT("private")))
+            FBlueprintEditorUtils::SetBlueprintVariableMetaData(BP,Name,nullptr,TEXT("BlueprintPrivate"),TEXT("true"));
+        if(O->HasField(TEXT("tooltip")))
+            FBlueprintEditorUtils::SetBlueprintVariableMetaData(BP,Name,nullptr,TEXT("ToolTip"),S(O,TEXT("tooltip")));
     }
     if(Spec->TryGetArrayField(TEXT("interfaces"),Items)) for(auto V:*Items)
         if(!FBlueprintEditorUtils::ImplementNewInterface(BP,FTopLevelAssetPath(V->AsString()))) return TEXT("ERROR interface ")+V->AsString();
@@ -80,6 +89,26 @@ FString UJamBlueprintAuthoring::ApplySpec(const FString& Json)
     }
     FKismetEditorUtilities::CompileBlueprint(BP);
     TArray<UEdGraph*> NewGraphs;
+    // 用编辑器自身的创建流程生成标准事件分发器，运行时不依赖本工具。
+    if(Spec->TryGetArrayField(TEXT("dispatchers"),Items)) for(auto V:*Items)
+    {
+        J O=V->AsObject(); const FName Name(*S(O,TEXT("name")));
+        FEdGraphPinType DelegateType; DelegateType.PinCategory=UEdGraphSchema_K2::PC_MCDelegate;
+        if(!FBlueprintEditorUtils::AddMemberVariable(BP,Name,DelegateType)) return TEXT("ERROR dispatcher ")+Name.ToString();
+        auto* G=FBlueprintEditorUtils::CreateNewGraph(BP,Name,UEdGraph::StaticClass(),UEdGraphSchema_K2::StaticClass());
+        G->bEditable=false;
+        const auto* K2=GetDefault<UEdGraphSchema_K2>();
+        K2->CreateDefaultNodesForGraph(*G); K2->CreateFunctionGraphTerminators(*G,static_cast<UClass*>(nullptr));
+        K2->AddExtraFunctionFlags(G,FUNC_BlueprintCallable|FUNC_BlueprintEvent|FUNC_Public);
+        K2->MarkFunctionEntryAsEditable(G,true);
+        for(UEdGraphNode* N:G->Nodes) if(auto* Entry=Cast<UK2Node_FunctionEntry>(N))
+        {
+            const TArray<TSharedPtr<FJsonValue>>* Params;
+            if(O->TryGetArrayField(TEXT("inputs"),Params)) for(auto P:*Params)
+                Entry->CreateUserDefinedPin(FName(*S(P->AsObject(),TEXT("name"))),Type(P->AsObject()),EGPD_Output);
+        }
+        BP->DelegateSignatureGraphs.Add(G);
+    }
     if(Spec->TryGetArrayField(TEXT("functions"),Items)) for(auto V:*Items)
     {
         J O=V->AsObject(); UEdGraph* G=FBlueprintEditorUtils::CreateNewGraph(BP,FName(*S(O,TEXT("name"))),UEdGraph::StaticClass(),UEdGraphSchema_K2::StaticClass());
@@ -109,11 +138,19 @@ FString UJamBlueprintAuthoring::ApplySpec(const FString& Json)
             J D=NV->AsObject(); FString Kind=S(D,TEXT("kind")), Id=S(D,TEXT("id")); UEdGraphNode* N=nullptr;
             UClass* Owner=Class(S(D,TEXT("owner"))); if(!Owner) Owner=BP->GeneratedClass;
             FName Member(*S(D,TEXT("member")));
-            if(Kind==TEXT("call") || Kind==TEXT("message"))
+            if(Kind==TEXT("call") || Kind==TEXT("message") || Kind==TEXT("array_call"))
             {
                 UFunction* F=Owner->FindFunctionByName(Member); if(!F) return TEXT("ERROR function ")+Owner->GetName()+TEXT(".")+Member.ToString();
-                UK2Node_CallFunction* C=Kind==TEXT("message")?Node<UK2Node_Message>(G):Node<UK2Node_CallFunction>(G); C->SetFromFunction(F); N=C;
+                UK2Node_CallFunction* C=Kind==TEXT("message")?Node<UK2Node_Message>(G):Kind==TEXT("array_call")?static_cast<UK2Node_CallFunction*>(Node<UK2Node_CallArrayFunction>(G)):Node<UK2Node_CallFunction>(G); C->SetFromFunction(F); N=C;
             }
+            else if(Kind==TEXT("broadcast") || Kind==TEXT("bind"))
+            {
+                UK2Node_BaseMCDelegate* C=Kind==TEXT("broadcast")?static_cast<UK2Node_BaseMCDelegate*>(Node<UK2Node_CallDelegate>(G)):Node<UK2Node_AddDelegate>(G);
+                if(S(D,TEXT("owner")).IsEmpty()) C->DelegateReference.SetSelfMember(Member); else C->DelegateReference.SetExternalMember(Member,Owner);
+                N=C;
+            }
+            else if(Kind==TEXT("delegate")) {auto* C=Node<UK2Node_CreateDelegate>(G); C->SetFunction(Member); N=C;}
+            else if(Kind==TEXT("result")) N=Node<UK2Node_FunctionResult>(G);
             else if(Kind==TEXT("get") || Kind==TEXT("set"))
             {
                 UK2Node_Variable* C=Kind==TEXT("get")?static_cast<UK2Node_Variable*>(Node<UK2Node_VariableGet>(G)):static_cast<UK2Node_Variable*>(Node<UK2Node_VariableSet>(G));
@@ -129,6 +166,15 @@ FString UJamBlueprintAuthoring::ApplySpec(const FString& Json)
             if(!N) return TEXT("ERROR unknown node: ")+Kind;
             N->NodePosX=D->HasField(TEXT("x"))?D->GetIntegerField(TEXT("x")):Nodes.Num()*280; N->NodePosY=D->HasField(TEXT("y"))?D->GetIntegerField(TEXT("y")):0;
             N->AllocateDefaultPins(); Nodes.Add(Id,N);
+            // 多个返回节点让失败路径明确返回 false，避免共享临时变量被事件回调覆盖。
+            if(Kind==TEXT("result"))
+            {
+                auto* R=CastChecked<UK2Node_FunctionResult>(N);
+                if(!Nodes.Contains(TEXT("result"))) return TEXT("ERROR missing result signature");
+                for(auto* P:Nodes[TEXT("result")]->Pins) if(P->Direction==EGPD_Input && P->PinType.PinCategory!=UEdGraphSchema_K2::PC_Exec)
+                    R->CreateUserDefinedPin(P->PinName,P->PinType,EGPD_Input,false);
+            }
+            if(D->HasField(TEXT("comment"))) {N->NodeComment=S(D,TEXT("comment")); N->bCommentBubbleVisible=true;}
             const J* Defaults;
             if(D->TryGetObjectField(TEXT("defaults"),Defaults)) for(auto Pair:(*Defaults)->Values)
             {
@@ -147,6 +193,16 @@ FString UJamBlueprintAuthoring::ApplySpec(const FString& Json)
             {
                 FString Detail; for(auto* NP:Nodes[To]->Pins) Detail+=NP->PinName.ToString()+TEXT(",");
                 return TEXT("ERROR link ")+From+TEXT(".")+A[1]->AsString()+TEXT(" -> ")+To+TEXT(".")+A[3]->AsString()+TEXT(" target pins: ")+Detail;
+            }
+        }
+        // 连接对象引脚时引擎会清空尚未连接签名的回调；全部连线后再确认函数。
+        if(O->TryGetArrayField(TEXT("nodes"),Definitions)) for(auto NV:*Definitions)
+        {
+            J D=NV->AsObject();
+            if(S(D,TEXT("kind"))==TEXT("delegate"))
+            {
+                auto* C=CastChecked<UK2Node_CreateDelegate>(Nodes[S(D,TEXT("id"))]);
+                C->SetFunction(FName(*S(D,TEXT("member")))); C->HandleAnyChangeWithoutNotifying();
             }
         }
     }
