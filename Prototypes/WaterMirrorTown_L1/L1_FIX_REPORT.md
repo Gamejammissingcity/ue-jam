@@ -4,7 +4,7 @@
 
 ## 原因与修改
 
-- 实际读取发现 PlayerStart 的 Pitch 为 -90、Yaw 为 0。生成脚本误用了 Python Rotator 的位置参数。改为显式 `pitch=0, yaw=-90, roll=0`，并已保存 L1 地图。
+- 实际读取发现 PlayerStart 的 Pitch 为 -90、Yaw 为 0。改为显式 `pitch=0, yaw=-90, roll=0`，并已保存 L1 地图。
 - 角色被控制及开始游戏时重置俯仰/翻滚为 0，防止继承错误的出生角度。
 - MouseX / MouseY 改用 Enhanced Input 动作绑定，移除旧的低灵敏度鼠标轮询。
 - 关闭菜单后明确切回 GameOnly 输入、恢复视口焦点并清除忽略视角/移动标记；HUD 根容器不再参与自身鼠标命中测试。
