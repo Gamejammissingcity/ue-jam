@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{ED40940C-4119-F0AB-D508-23AC6A332AF5}",
+	"EngineAssociation": "5.8",
 	"Category": "Games",
 	"Description": "The Drowned Reflection - UE 5.8.4 Blueprint foundation",
 	"Plugins": [
