@@ -1,14 +1,53 @@
 {
-  "FileVersion": 3,
-  "EngineAssociation": "5.7",
-  "Category": "Games",
-  "Description": "The Drowned Reflection - UE 5.7.4 Blueprint foundation",
-  "Plugins": [
-    { "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"] },
-    { "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"] },
-    { "Name": "EnhancedInput", "Enabled": true },
-    { "Name": "AndroidFileServer", "Enabled": false },
-    { "Name": "GitSourceControl", "Enabled": false },
-    { "Name": "Anchorpoint", "Enabled": true, "TargetAllowList": ["Editor"] }
-  ]
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "Games",
+	"Description": "The Drowned Reflection - UE 5.8.4 Blueprint foundation",
+	"Plugins": [
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		},
+		{
+			"Name": "AndroidFileServer",
+			"Enabled": false
+		},
+		{
+			"Name": "GitSourceControl",
+			"Enabled": false
+		},
+		{
+			"Name": "Anchorpoint",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "ModelContextProtocol",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorToolset",
+			"Enabled": true
+		},
+		{
+			"Name": "Terminal",
+			"Enabled": true
+		}
+	]
 }
