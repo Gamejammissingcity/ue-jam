@@ -1,10 +1,10 @@
 # UE Jam 五人协作仓库
 
-这是团队的协作起点。本地初始化分支已加入 UE 5.8.4 蓝图基础工程、启动测试图与程序沙盒；具体玩法尚未实现，初版策划允许变更。工程验收状态与下一批任务见 [框架与开工计划](Docs/框架与开工计划.md)。
+UE 5.7.4 蓝图工程，已加入可玩的公共功能测试图：E 键交互、NPC 文本、一次性拉杆、水镜往返、第一／第三人称区域切换。初版策划允许变更；前三天任务范围、接入方法与验收边界见 [接口与验收](Docs/前三天接口与验收.md)。
 
-打开工程：`powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open`。入口为 `JamGame.uproject`，默认引擎路径 `C:\Program Files\Epic Games\UE_5.8`，可用 `-EngineRoot` 覆盖。脚本检查精确补丁版本，并把大型缓存放在项目盘。
+打开工程：`powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open`。入口为 `JamGame.uproject`，默认引擎路径 `D:\UE\UE_5.7`，可用 `-EngineRoot` 覆盖。脚本检查精确补丁版本，并把大型缓存放在项目盘。
 
-版本控制采用 **Anchorpoint + 现有 GitHub 仓库 + Git LFS 存储**；文件锁统一由 Anchorpoint 管理。接入与双人验收见 [Anchorpoint 工作流](Docs/Anchorpoint工作流.md)。本机已将现有仓库接入 Anchorpoint 的 `gamejam` 项目，状态查询与单人加锁/解锁通过；双人锁和任务分支 push 后保锁仍待验收。
+版本控制采用 **Anchorpoint + 现有 GitHub 仓库 + Git LFS 存储**；文件锁统一由 Anchorpoint 管理。接入与双人验收见 [Anchorpoint 工作流](Docs/Anchorpoint工作流.md)。本机已将现有仓库接入 Anchorpoint 的 `gamejam` 项目，状态查询与单人加锁/解锁通过；双人锁与 main 推送后保锁仍待队友共同验收。
 
 仓库：https://github.com/Gamejammissingcity/ue-jam
 
@@ -16,14 +16,14 @@
 
 旧分支上的改动先提交留底，整合后再切 main。共享地图和蓝图一次一人编辑，禁止强推、覆盖他人工作或强制解锁。详见 [快速开始](Docs/新手协作教程.md) 和 [Anchorpoint 工作流](Docs/Anchorpoint工作流.md)。
 
-## 环境登记（加入工程的 PR 必须填写）
+## 工程环境
 
 |项目|值|
 |---|---|
-|UE 精确版本|5.8.4 / CL 58902052，禁止自动升级|
+|UE 精确版本|5.7.4 / CL 51494982，禁止自动升级|
 |工程文件|`JamGame.uproject`，蓝图优先|
-|启动地图|`/Game/Jam/Maps/L_Bootstrap`；个人测试图 `/Game/Jam/Sandbox/Programmer/L_Programmer`|
-|插件版本与安装说明|本机 Anchorpoint 1.38.0 + Fab UE 插件 v0.68；工程声明启用，队友需自行安装同版本插件。旧 GitSourceControl 禁用，Borealis 停用。其余内置插件随 UE 5.8.4|
+|启动地图|`/Game/Jam/Prototype/L_CorePlayground`；个人测试图 `/Game/Jam/Sandbox/Programmer/L_Programmer`|
+|插件版本与安装说明|本机 Anchorpoint 1.38.0 + Fab UE 插件 v0.68；工程声明启用，队友需自行安装同版本插件。旧 GitSourceControl 禁用，Borealis 停用。其余内置插件随 UE 5.7.4|
 |目标平台与打包步骤|暂定 Win64 Development；`Scripts/Project.ps1 -Action Package`，输出至忽略的 `Releases/`|
 |最新可玩包与提交 SHA|首次打包后填写|
 

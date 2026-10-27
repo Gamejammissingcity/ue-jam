@@ -1,4 +1,4 @@
-"""Run once with UE 5.8.4 PythonScript commandlet; never replace existing assets."""
+"""Run once with UE 5.7.4 PythonScript commandlet; never replace existing assets."""
 import unreal
 
 ASSETS = unreal.get_editor_subsystem(unreal.EditorAssetSubsystem)
