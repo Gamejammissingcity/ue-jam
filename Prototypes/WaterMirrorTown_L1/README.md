@@ -12,13 +12,11 @@
 powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Build -EngineRoot "D:\UE\UE_5.8"
 powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open -EngineRoot "D:\UE\UE_5.8"
 ```
-
 工程入口是 `我的项目.uproject`。默认打开 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`。点击 Play，再按 Enter 或点击“开始游戏”。鼠标转向，WASD 移动，E 交互，Space 跳跃，J 查看线索，Esc 暂停。
 
 ## 当前 L1 路线
 
 进入记忆 → 到桥头发现完整桥与堵路小船 → M1 回现实 → 现实开闸放船 → M1 再入记忆 → 过桥 → M2 回现实 → E 收集远岸线索 → 紫色出口完成。
-
 已修复出生镜头向地面的问题。水闸只能在现实操作，小船移动结果跨世界保留，未取线索不能完成。L1 已启用独立预览，通关后不进入 L2。
 
 ## 目录与验收边界
@@ -31,7 +29,7 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open -Eng
 - `L1_FIX_REPORT.md`：先前视角修复记录；其中旧开闸顺序以最新玩法说明为准。
 - `Docs/Validation/`：本次 L1 自动运行测试记录和完成界面截图，不包含个人机器的原始日志。
 
-L1 已执行实际引擎运行测试：角色沿路线移动、操作机关、跨世界切换、收集线索并显示完成界面；包含鼠标轴输入和防跳步验证。不是纯静态地图，也不是 Windows 独立可执行包。仍需团队真人体验、美术替换与异机验证。
+L1 已执行实际引擎运行测试：角色沿路线移动、操作机关、跨世界切换、收集线索并显示完成界面；包含鼠标轴输入和防跳步验证。
 
 重跑自动测试（会在独立游戏进程中自动走 L1，结束后退出）：
 
@@ -43,6 +41,5 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action TestL1 -E
 
 ## 上传整理
 
-保留 Content、Source、必要 Config 与工程描述，不上传 Binaries、Intermediate、Saved、DerivedDataCache、Backups 或本机编辑器偏好。分享副本移除了 Android 文件服务器访问令牌，并关闭 Android 文件服务器及 Python 远程执行；不影响离线游戏玩法。本地原工程不受这些分享清理影响。
-
+保留 Content、Source、必要 Config 与工程描述
 所有 UE 二进制继承仓库的 Git LFS 规则。后续在此工程编辑已有二进制仍遵循仓库 Anchorpoint 锁约定。将玩法合入根目录主工程属于后续整合工作，需保留双方系统并单独验收。
