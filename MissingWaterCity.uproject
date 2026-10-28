@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "5.8.4",
 	"Category": "Games",
 	"Description": "Unified WaterMirrorTown with A graybox and B public gameplay",
 	"Plugins": [
