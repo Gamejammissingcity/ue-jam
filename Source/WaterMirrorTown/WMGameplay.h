@@ -176,6 +176,7 @@ public:
  FString Objective() const;
  FString Prompt() const;
  UFUNCTION(BlueprintCallable) void Interact();
+ UFUNCTION(BlueprintCallable,Category="B Public") void CloseDialogue(bool Confirmed=true);
  UFUNCTION(BlueprintCallable) void UseNode(AWMNode* Node);
  UFUNCTION(BlueprintCallable) void StartGame();
  UFUNCTION(BlueprintCallable) void Escape();
@@ -195,10 +196,12 @@ public:
  bool RestoreSavedScene();
  FString ProgressSlot() const;
  UPROPERTY() AWMNode* DialogueNode=nullptr;
+ bool bPendingDoctorCompletion=false;
  bool bNeedsRestore=false;
  bool bHasContinueSave=false;
  bool bRecoveryTestDone=false;
  bool bWaterMechanismTestDone=false;
+ bool bL2CompletionTestDone=false;
  void ApplyWorld();
  bool SafeTeleport(FVector Target);
  void Respawn();
@@ -222,6 +225,7 @@ public:
  FVector ControlProbePosition;
  void TestTick(float Delta);
  void RunPublicSafetyTests();
+ void RunL2CompletionTests();
  void RunMirrorPrefabTests();
  void TestCheck(bool Condition,const FString& Name);
 };

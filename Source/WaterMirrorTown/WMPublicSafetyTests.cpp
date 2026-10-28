@@ -2,6 +2,34 @@
 #include "Engine/StaticMeshActor.h"
 #include "Components/StaticMeshComponent.h"
 
+void AWMDirector::RunL2CompletionTests() {
+ auto* S=State();auto* P=Player();if(!S||!P){TestCheck(false,TEXT("L2 completion prerequisites"));return;}
+ const auto Original=S->Flags;const auto OriginalEvidence=S->Evidence;const auto OriginalClues=S->Clues;
+ const EWMWorld OriginalWorld=World;
+ for(FName Key:{FName("bL2ClueCollected"),FName("bL2Returned"),FName("bL2DoctorFinished")}){
+  S->Flags.Remove(Key);
+  TestCheck(!CanCompleteLevel()&&!TryCompleteLevel()&&!Has("bL2Completed"),TEXT("L2 exit rejects missing ")+Key.ToString());
+  S->Flags=Original;
+ }
+ World=EWMWorld::Memory;
+ TestCheck(!TryCompleteLevel(),TEXT("L2 exit rejects memory world with all flags"));
+ auto* Node=GetWorld()->SpawnActor<AWMNode>(P->GetActorLocation(),FRotator::ZeroRotator);
+ Node->Kind=EWMKind::Clue;Node->Id="__EmptyEvidence";S->Flags.Remove("bL2ClueCollected");
+ UseNode(Node);
+ TestCheck(!Has("bL2ClueCollected")&&S->Evidence.Num()==OriginalEvidence.Num(),TEXT("L2 empty evidence cannot unlock return or mark collection"));
+ CloseDialogue(false);S->Flags=Original;World=EWMWorld::Reality;S->Flags.Remove("bL2DoctorFinished");
+ Node->Kind=EWMKind::NPC;Node->Id="__OtherNPC";UseNode(Node);CloseDialogue();
+ TestCheck(!Has("bL2DoctorFinished"),TEXT("L2 unrelated NPC cannot finish doctor conversation"));
+ Node->Id="Doctor";UseNode(Node);
+ TestCheck(!Has("bL2DoctorFinished")&&!CanCompleteLevel(),TEXT("L2 opening doctor dialogue does not open exit"));
+ Escape();TestCheck(!Has("bL2DoctorFinished"),TEXT("L2 cancelling doctor dialogue keeps exit closed"));
+ UseNode(Node);Interact();
+ TestCheck(Has("bL2DoctorFinished")&&CanCompleteLevel(),TEXT("L2 confirming doctor dialogue opens exit"));
+ const int32 Before=S->Revision;CloseDialogue();
+ TestCheck(S->Revision==Before,TEXT("L2 repeated dialogue close does not broadcast again"));
+ Node->Destroy();S->Flags=Original;S->Evidence=OriginalEvidence;S->Clues=OriginalClues;World=OriginalWorld;CloseDialogue(false);Notice.Empty();NoticeTime=0;
+}
+
 // 仅 WMCoreSafety 自动测试创建临时运行时对象；不保存或修改 A 的地图。
 void AWMDirector::RunPublicSafetyTests() {
  auto* P=Player();auto* S=State();if(!P||!S){TestCheck(false,TEXT("B safety prerequisites"));return;}

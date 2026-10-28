@@ -82,7 +82,7 @@ bool AWMDirector::RestoreSavedScene() {
  bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))Third=true;
  P->CameraMode(Third);S->InMemory=World==EWMWorld::Memory;
  bMainMenu=false;bPaused=false;bWon=(bStandalonePreview&&Has("bL1Completed"))||(Chapter==3&&Has("bL3Completed"));
- Dialogue.Empty();DialogueNode=nullptr;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
+ Dialogue.Empty();DialogueNode=nullptr;bPendingDoctorCompletion=false;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
  Notice=Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留");NoticeTime=6;
  if(bTesting){
   TestIndex=Save->ValidationRouteIndex;bControlProbeDone=true;TestWarmup=1;
@@ -121,4 +121,14 @@ TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
 }
 void AWMDirector::SelectTopic(FName Id) {
  for(const auto& Topic:AvailableTopics())if(Topic.Id==Id){Dialogue=Topic.Text;return;}
+}
+void AWMDirector::CloseDialogue(bool Confirmed) {
+ const bool FinishDoctor=Confirmed&&!Dialogue.IsEmpty()&&bPendingDoctorCompletion&&
+  Chapter==2&&IsValid(DialogueNode)&&DialogueNode->Id=="Doctor"&&
+  World==EWMWorld::Reality&&Has("bL2ClueCollected")&&Has("bL2Returned");
+ bPendingDoctorCompletion=false;Dialogue.Empty();DialogueNode=nullptr;EvidenceTitle.Empty();
+ if(FinishDoctor){
+  Flag("bL2DoctorFinished");Notice=TEXT("医生对话已完成，旧街出口已开放");NoticeTime=5;
+  if(bTesting)TestCheck(Has("bL2DoctorFinished")&&CanCompleteLevel(),TEXT("L2 doctor confirmation unlocks exit after dialogue closes"));
+ }
 }
