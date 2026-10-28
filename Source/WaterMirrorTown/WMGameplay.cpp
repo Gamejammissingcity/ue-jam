@@ -169,6 +169,8 @@ void AWMDirector::UseNode(AWMNode* N){
  }
 }
 void AWMDirector::ApplyWorld(){
+ // L1 小船在两世界共用；到位后移除阻挡，切世界和读档不能重新启用。
+ if(Chapter==1)for(TActorIterator<AActor> I(GetWorld());I;++I)if(I->ActorHasTag("Boat"))I->SetActorEnableCollision(!Has("bL1BoatMoved")&&!I->ActorHasTag("NoCollision"));
  for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("NoCollision"))I->SetActorEnableCollision(false);bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");if(!R&&!M)continue;bool On=((R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory))&&(!I->ActorHasTag("Flow")||Has("bL1GateOpened"));I->SetActorHiddenInGame(!On);I->SetActorEnableCollision(On&&!I->ActorHasTag("NoCollision"));}
  if(bTesting){bool OK=true;for(TActorIterator<AActor>I(GetWorld());I;++I){bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");if(!R&&!M)continue;bool On=((R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory))&&(!I->ActorHasTag("Flow")||Has("bL1GateOpened"));OK&=(I->IsHidden()!=On)&&I->GetActorEnableCollision()==(On&&!I->ActorHasTag("NoCollision"));}TestCheck(OK,TEXT("World visibility and collision synchronized"));}
  for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I)if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent()))Light->SetIntensity(World==EWMWorld::Memory?100000.f:65000.f);
@@ -242,7 +244,7 @@ void AWMDirector::Tick(float Dt){
  if(MechanismTime>=0){
   MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/3.f,0.f,1.f);
   for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,70*A));}
-  if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");}else if(Chapter==2)Flag("bL2MirrorActive");else Flag("bL3Mirror1Active");MechanismTime=-1;}
+  if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2)Flag("bL2MirrorActive");else Flag("bL3Mirror1Active");MechanismTime=-1;}
  }
  if(Has("bL1GateOpened")&&Chapter==1){for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("Wheel"))I->AddActorLocalRotation(FRotator(0,0,Dt*45));if(I->ActorHasTag("Flow")){I->SetActorHiddenInGame(World!=EWMWorld::Reality);}}}
  Focus=nullptr;float Best=310;bool JumpArea=false;FVector Pos=P->GetActorLocation();
@@ -306,7 +308,7 @@ void AWMDirector::TestTick(float Dt){
  if(S.Action==TEXT("negative_exit")){TestCheck(!TryCompleteLevel(),TEXT("B05 public completion API rejects missing conditions"));TestCheck(!Has("bL1Completed")&&!Has("bL2Completed")&&!Has("bL3Completed"),TEXT("Premature exit rejected"));}
  if(S.Action==TEXT("reject_gate")){Focus=Find("GateL1");Interact();TestCheck(!Has("bL1GateOpened"),TEXT("Gate rejected before observation or while in memory"));}
  if(S.Action==TEXT("check_reality_gate"))TestCheck(World==EWMWorld::Reality&&Has("bL1GateOpened")&&Has("bL1ReturnedForGate"),TEXT("Gate opened in reality after memory observation"));
- if(S.Action==TEXT("check_boat")){bool OK=true;for(auto& Pair:InitialLocations)if(auto* A=Pair.Key.Get())if(A->ActorHasTag("Boat"))OK&=A->GetActorLocation().Equals(Pair.Value+FVector(0,-1700,0),1.f);TestCheck(OK&&Has("bL1BoatMoved"),TEXT("Boat final position persists across world switches and repeated lever use"));}
+ if(S.Action==TEXT("check_boat")){bool OK=true;for(auto& Pair:InitialLocations)if(auto* A=Pair.Key.Get())if(A->ActorHasTag("Boat"))OK&=A->GetActorLocation().Equals(Pair.Value+FVector(0,-1700,0),1.f)&&!A->GetActorEnableCollision();TestCheck(OK&&Has("bL1BoatMoved"),TEXT("Boat final position persists across world switches and repeated lever use"));}
  if(S.Action==TEXT("l1_clue_repeat")){int32 Count=State()->Clues.Num();Dialogue.Empty();Focus=Find("ClueL1");Interact();TestCheck(Has("bL1ClueCollected")&&State()->Clues.Num()==Count&&Count==1,TEXT("L1 reality clue collected exactly once"));}
  if(S.Action==TEXT("fall")){const auto Clues=State()->Clues;P->SetActorLocation(FVector(0,0,-500));Respawn();TestCheck(FVector::Dist(P->GetActorLocation(),Checkpoint)<5&&State()->Clues==Clues&&P->bThird,TEXT("B authored jump checkpoint restores third person and preserves evidence"));}
  if(S.Action==TEXT("clue_repeat")){int32 Count=State()->Clues.Num();Dialogue.Empty();Focus=Find("Clue");Interact();TestCheck(State()->Clues.Num()==Count&&Count==2&&State()->Evidence.Contains("L2.Clue"),TEXT("Clue is idempotent across chapters"));}
