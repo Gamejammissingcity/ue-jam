@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "CP1",
+    "kind": "CHECKPOINT",
+    "position": [
+      4000,
+      -1400,
+      2170
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "DoubleJumpLesson",
+    "kind": "PLATFORM",
+    "position": [
+      4500,
+      -1400,
+      2410
+    ],
+    "size": [
+      500,
+      500,
+      60
+    ]
+  },
+  {
+    "id": "GlideLesson",
+    "kind": "PLATFORM",
+    "position": [
+      5200,
+      -1400,
+      2410
+    ],
+    "size": [
+      600,
+      600,
+      60
+    ]
+  },
+  {
+    "id": "DashLanding_7500",
+    "kind": "PLATFORM",
+    "position": [
+      7500,
+      -1400,
+      2410
+    ],
+    "size": [
+      500,
+      500,
+      60
+    ]
+  },
+  {
+    "id": "DashLanding_9800",
+    "kind": "PLATFORM",
+    "position": [
+      9800,
+      -1400,
+      2410
+    ],
+    "size": [
+      500,
+      500,
+      60
+    ]
+  },
+  {
+    "id": "DashRecoveryCloud",
+    "kind": "TIMED",
+    "position": [
+      10345,
+      -1285,
+      2410
+    ],
+    "size": [
+      500,
+      500,
+      60
+    ]
+  },
+  {
+    "id": "ClearDashSeal",
+    "kind": "TARGET",
+    "position": [
+      5250,
+      -1150,
+      2620
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "DashSeal",
+    "kind": "BARRIER",
+    "position": [
+      5570,
+      -1400,
+      2650
+    ],
+    "size": [
+      80,
+      650,
+      500
+    ]
+  },
+  {
+    "id": "CP2",
+    "kind": "CHECKPOINT",
+    "position": [
+      11000,
+      -1400,
+      2410
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "TimerA",
+    "kind": "TARGET",
+    "position": [
+      11100,
+      -1120,
+      2620
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "TimedA1",
+    "kind": "TIMED",
+    "position": [
+      10945,
+      -765,
+      2410
+    ],
+    "size": [
+      420,
+      420,
+      60
+    ]
+  },
+  {
+    "id": "TimedA2",
+    "kind": "TIMED",
+    "position": [
+      11055,
+      -235,
+      2410
+    ],
+    "size": [
+      420,
+      420,
+      60
+    ]
+  },
+  {
+    "id": "TimedA3",
+    "kind": "TIMED",
+    "position": [
+      10945,
+      365,
+      2410
+    ],
+    "size": [
+      420,
+      420,
+      60
+    ]
+  },
+  {
+    "id": "TimedA4",
+    "kind": "TIMED",
+    "position": [
+      11000,
+      1035,
+      2410
+    ],
+    "size": [
+      420,
+      420,
+      60
+    ]
+  },
+  {
+    "id": "CP3",
+    "kind": "CHECKPOINT",
+    "position": [
+      11000,
+      1600,
+      2410
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "GlideRest",
+    "kind": "PLATFORM",
+    "position": [
+      13400,
+      1600,
+      2210
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "Charge1",
+    "kind": "RECHARGE",
+    "position": [
+      11800,
+      1600,
+      2590
+    ],
+    "size": [
+      450,
+      800,
+      950
+    ]
+  },
+  {
+    "id": "Charge2",
+    "kind": "RECHARGE",
+    "position": [
+      12600,
+      1600,
+      2500
+    ],
+    "size": [
+      450,
+      800,
+      950
+    ]
+  },
+  {
+    "id": "Charge3",
+    "kind": "RECHARGE",
+    "position": [
+      14200,
+      1600,
+      2390
+    ],
+    "size": [
+      450,
+      800,
+      950
+    ]
+  },
+  {
+    "id": "Charge4",
+    "kind": "RECHARGE",
+    "position": [
+      15000,
+      1600,
+      2300
+    ],
+    "size": [
+      450,
+      800,
+      950
+    ]
+  },
+  {
+    "id": "CP4",
+    "kind": "CHECKPOINT",
+    "position": [
+      15800,
+      1600,
+      2010
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "Spring1",
+    "kind": "SPRING",
+    "position": [
+      15845,
+      1900,
+      2010
+    ],
+    "size": [
+      360,
+      360,
+      60
+    ]
+  },
+  {
+    "id": "SpringBinding1",
+    "kind": "BARRIER",
+    "position": [
+      15800,
+      1900,
+      2115
+    ],
+    "size": [
+      370,
+      35,
+      150
+    ]
+  },
+  {
+    "id": "SpringTarget1",
+    "kind": "TARGET",
+    "position": [
+      16000,
+      1700,
+      2220
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "SpringLanding1",
+    "kind": "TIMED",
+    "position": [
+      15800,
+      2435,
+      2360
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "Spring2",
+    "kind": "SPRING",
+    "position": [
+      15755,
+      2700,
+      2360
+    ],
+    "size": [
+      360,
+      360,
+      60
+    ]
+  },
+  {
+    "id": "SpringBinding2",
+    "kind": "BARRIER",
+    "position": [
+      15800,
+      2700,
+      2465
+    ],
+    "size": [
+      370,
+      35,
+      150
+    ]
+  },
+  {
+    "id": "SpringTarget2",
+    "kind": "TARGET",
+    "position": [
+      16000,
+      2500,
+      2570
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "SpringLanding2",
+    "kind": "TIMED",
+    "position": [
+      15800,
+      3200,
+      2710
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "Spring3",
+    "kind": "SPRING",
+    "position": [
+      15755,
+      3500,
+      2710
+    ],
+    "size": [
+      360,
+      360,
+      60
+    ]
+  },
+  {
+    "id": "SpringBinding3",
+    "kind": "BARRIER",
+    "position": [
+      15800,
+      3500,
+      2815
+    ],
+    "size": [
+      370,
+      35,
+      150
+    ]
+  },
+  {
+    "id": "SpringTarget3",
+    "kind": "TARGET",
+    "position": [
+      16000,
+      3300,
+      2920
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "SpringLanding3",
+    "kind": "PLATFORM",
+    "position": [
+      15800,
+      4000,
+      3060
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "Spring4",
+    "kind": "SPRING",
+    "position": [
+      15755,
+      4300,
+      3060
+    ],
+    "size": [
+      360,
+      360,
+      60
+    ]
+  },
+  {
+    "id": "SpringBinding4",
+    "kind": "BARRIER",
+    "position": [
+      15800,
+      4300,
+      3165
+    ],
+    "size": [
+      370,
+      35,
+      150
+    ]
+  },
+  {
+    "id": "SpringTarget4",
+    "kind": "TARGET",
+    "position": [
+      16000,
+      4100,
+      3270
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "SpringLanding4",
+    "kind": "PLATFORM",
+    "position": [
+      15800,
+      4800,
+      3410
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "CP5",
+    "kind": "CHECKPOINT",
+    "position": [
+      15800,
+      5200,
+      3410
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "Rune1",
+    "kind": "TARGET",
+    "position": [
+      15450,
+      5620,
+      3650
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "Rune2",
+    "kind": "TARGET",
+    "position": [
+      15800,
+      5620,
+      3650
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "Rune3",
+    "kind": "TARGET",
+    "position": [
+      16150,
+      5620,
+      3650
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "PuzzleBarrier",
+    "kind": "BARRIER",
+    "position": [
+      15800,
+      5750,
+      3650
+    ],
+    "size": [
+      1100,
+      100,
+      500
+    ]
+  },
+  {
+    "id": "RuneBridge",
+    "kind": "PLATFORM",
+    "position": [
+      15800,
+      5800,
+      3410
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "CP6",
+    "kind": "CHECKPOINT",
+    "position": [
+      3000,
+      750,
+      1570
+    ],
+    "size": [
+      650,
+      650,
+      60
+    ]
+  },
+  {
+    "id": "TimerB",
+    "kind": "TARGET",
+    "position": [
+      3000,
+      1000,
+      1780
+    ],
+    "size": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "TimedB1",
+    "kind": "TIMED",
+    "position": [
+      2445,
+      750,
+      1370
+    ],
+    "size": [
+      400,
+      400,
+      60
+    ]
+  },
+  {
+    "id": "TimedB2",
+    "kind": "TIMED",
+    "position": [
+      2000,
+      750,
+      1170
+    ],
+    "size": [
+      400,
+      400,
+      60
+    ]
+  },
+  {
+    "id": "TimedB3",
+    "kind": "TIMED",
+    "position": [
+      1555,
+      785,
+      970
+    ],
+    "size": [
+      400,
+      400,
+      60
+    ]
+  },
+  {
+    "id": "TimedB4",
+    "kind": "TIMED",
+    "position": [
+      1000,
+      785,
+      770
+    ],
+    "size": [
+      400,
+      400,
+      60
+    ]
+  },
+  {
+    "id": "DistantCloud0",
+    "kind": "DECORATION",
+    "position": [
+      3500,
+      -3300,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud1",
+    "kind": "DECORATION",
+    "position": [
+      5400,
+      -3300,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud2",
+    "kind": "DECORATION",
+    "position": [
+      7300,
+      -3300,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud3",
+    "kind": "DECORATION",
+    "position": [
+      9200,
+      -3300,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud4",
+    "kind": "DECORATION",
+    "position": [
+      11100,
+      -3300,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud5",
+    "kind": "DECORATION",
+    "position": [
+      13000,
+      -3300,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud6",
+    "kind": "DECORATION",
+    "position": [
+      14900,
+      -3300,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud7",
+    "kind": "DECORATION",
+    "position": [
+      3500,
+      -300,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud8",
+    "kind": "DECORATION",
+    "position": [
+      5400,
+      -300,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud9",
+    "kind": "DECORATION",
+    "position": [
+      7300,
+      -300,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud10",
+    "kind": "DECORATION",
+    "position": [
+      9200,
+      -300,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud11",
+    "kind": "DECORATION",
+    "position": [
+      11100,
+      -300,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud12",
+    "kind": "DECORATION",
+    "position": [
+      13000,
+      -300,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud13",
+    "kind": "DECORATION",
+    "position": [
+      14900,
+      -300,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud14",
+    "kind": "DECORATION",
+    "position": [
+      3500,
+      2700,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud15",
+    "kind": "DECORATION",
+    "position": [
+      5400,
+      2700,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud16",
+    "kind": "DECORATION",
+    "position": [
+      7300,
+      2700,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud17",
+    "kind": "DECORATION",
+    "position": [
+      9200,
+      2700,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud18",
+    "kind": "DECORATION",
+    "position": [
+      11100,
+      2700,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud19",
+    "kind": "DECORATION",
+    "position": [
+      13000,
+      2700,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud20",
+    "kind": "DECORATION",
+    "position": [
+      14900,
+      2700,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud21",
+    "kind": "DECORATION",
+    "position": [
+      3500,
+      5700,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud22",
+    "kind": "DECORATION",
+    "position": [
+      5400,
+      5700,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud23",
+    "kind": "DECORATION",
+    "position": [
+      7300,
+      5700,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud24",
+    "kind": "DECORATION",
+    "position": [
+      9200,
+      5700,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud25",
+    "kind": "DECORATION",
+    "position": [
+      11100,
+      5700,
+      1200
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud26",
+    "kind": "DECORATION",
+    "position": [
+      13000,
+      5700,
+      1300
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantCloud27",
+    "kind": "DECORATION",
+    "position": [
+      14900,
+      5700,
+      1100
+    ],
+    "size": [
+      1400,
+      1000,
+      180
+    ]
+  },
+  {
+    "id": "DistantEcho0",
+    "kind": "DECORATION",
+    "position": [
+      3000,
+      8500,
+      2470
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho1",
+    "kind": "DECORATION",
+    "position": [
+      4400,
+      9200,
+      2630
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho2",
+    "kind": "DECORATION",
+    "position": [
+      5800,
+      9900,
+      2790
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho3",
+    "kind": "DECORATION",
+    "position": [
+      7200,
+      8500,
+      2950
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho4",
+    "kind": "DECORATION",
+    "position": [
+      8600,
+      9200,
+      2470
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho5",
+    "kind": "DECORATION",
+    "position": [
+      10000,
+      9900,
+      2630
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho6",
+    "kind": "DECORATION",
+    "position": [
+      11400,
+      8500,
+      2790
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho7",
+    "kind": "DECORATION",
+    "position": [
+      12800,
+      9200,
+      2950
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho8",
+    "kind": "DECORATION",
+    "position": [
+      14200,
+      9900,
+      2470
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho9",
+    "kind": "DECORATION",
+    "position": [
+      15600,
+      8500,
+      2630
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho10",
+    "kind": "DECORATION",
+    "position": [
+      17000,
+      9200,
+      2790
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  },
+  {
+    "id": "DistantEcho11",
+    "kind": "DECORATION",
+    "position": [
+      18400,
+      9900,
+      2950
+    ],
+    "size": [
+      260,
+      260,
+      60
+    ]
+  }
+]

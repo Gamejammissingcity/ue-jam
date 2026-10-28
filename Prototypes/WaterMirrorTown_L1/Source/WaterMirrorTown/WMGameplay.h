@@ -128,6 +128,7 @@ public:
  void FinishLevel();
  AWMNode* Find(FName Id) const;
  FVector Checkpoint;
+ EWMWorld CheckpointWorld=EWMWorld::Reality;
  bool bCheckpointThird=false;
  bool bSwitched=false;
  float MechanismTime=-1;
@@ -139,6 +140,9 @@ public:
  bool bJumpSent=false;
  float TestWarmup=0;
  bool bFinalShot=false;
+ float TestAimTime=0;
+ int32 RespawnCount=0;
+ int32 TestFallStart=-1;
  float ControlProbeTime=0;
  bool bControlProbeDone=false;
  FRotator ControlProbeRotation;

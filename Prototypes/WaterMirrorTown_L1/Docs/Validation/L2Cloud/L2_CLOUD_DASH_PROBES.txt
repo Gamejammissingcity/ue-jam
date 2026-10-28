@@ -1,0 +1,8 @@
+
+PASS | L2 | No-dash probe safe setup
+PASS | L2 | Third airborne jump rejected
+PASS | L2 | Gap 1: double jump + full glide without dash falls short (x 6688 < 7250)
+PASS | L2 | No-dash probe safe setup
+PASS | L2 | Third airborne jump rejected
+PASS | L2 | Gap 2: double jump + full glide without dash falls short (x 8988 < 9550)
+PASS | L2 | L2_DASH_REQUIRED_PROBES_COMPLETE
