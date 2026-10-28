@@ -9,6 +9,23 @@ void AWMDirector::RunPublicSafetyTests() {
  const bool OriginalThird=P->bThird,OriginalCheckpointThird=bCheckpointThird;
  const auto OriginalFlags=S->Flags;const auto OriginalClues=S->Clues;
  const FRotator OriginalView=P->GetController()->GetControlRotation();
+ // 只在已完成 L1 的隔离回归中逐项移除条件；不触发成功切关，不保存临时状态。
+ if(Chapter==1){
+  const EWMWorld SavedWorld=World;
+  S->Flags.Remove("bL1Completed");World=EWMWorld::Reality;
+  const int32 BeforeRevision=S->Revision;
+  TestCheck(CanCompleteLevel(),TEXT("L1 exit query accepts the completed authored route before completion flag"));
+  const FName Required[]={"bL1BridgeObserved","bL1ReturnedForGate","bL1GateOpened","bL1BoatMoved","bL1BridgePathOpen","bL1ReenteredMemory","bL1ReachedFarBank","bL1Returned","bL1ClueCollected"};
+  for(FName Key:Required){
+   const bool Previous=S->Has(Key);S->Flags.Remove(Key);
+   TestCheck(!CanCompleteLevel()&&!TryCompleteLevel()&&!S->Has("bL1Completed"),TEXT("L1 exit rejects missing ")+Key.ToString());
+   S->Flags.Add(Key,Previous);
+  }
+  World=EWMWorld::Memory;
+  TestCheck(!CanCompleteLevel()&&!TryCompleteLevel(),TEXT("L1 exit rejects memory world even with all flags"));
+  TestCheck(S->Revision==BeforeRevision,TEXT("L1 exit query and rejected attempts do not broadcast state changes"));
+  S->Flags=OriginalFlags;World=SavedWorld;Notice.Empty();NoticeTime=0;
+ }
  bWon=false;
  P->SetActorLocation(Checkpoint-FVector(0,0,600));Respawn();
  TestCheck(P->GetActorLocation().Equals(Checkpoint,2)&&S->Clues==OriginalClues,TEXT("B fall retains clues and returns to checkpoint"));

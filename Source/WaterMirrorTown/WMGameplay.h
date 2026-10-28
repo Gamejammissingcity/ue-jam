@@ -184,6 +184,8 @@ public:
  UFUNCTION(BlueprintCallable,Category="B Public") bool SaveGame();
  UFUNCTION(BlueprintCallable,Category="B Public") bool ContinueGame();
  UFUNCTION(BlueprintCallable,Category="B Public") bool TryCompleteLevel();
+ // 供出口外观查询；不写状态、不切关，和实际通关共用条件。
+ UFUNCTION(BlueprintPure,Category="B Public") bool CanCompleteLevel() const;
  UFUNCTION(BlueprintPure,Category="B Public") static FName LevelMap(int32 Level);
  UFUNCTION(BlueprintPure,Category="B Public") TArray<FWMDialogueTopic> AvailableTopics() const;
  UFUNCTION(BlueprintCallable,Category="B Public") void SelectTopic(FName Id);

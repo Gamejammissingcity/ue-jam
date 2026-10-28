@@ -197,14 +197,18 @@ void AWMDirector::Respawn(){
  if(OK){bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(Player()->GetActorLocation()))Third=true;Player()->CameraMode(Third);if(State()){State()->InMemory=World==EWMWorld::Memory;State()->SetState("bL2InJumpArea",Chapter==2&&Third);}Notice=TEXT("已返回安全点，任务与线索进度保留");NoticeTime=3;UE_LOG(LogTemp,Display,TEXT("WM_RESPAWN %s"),*Player()->GetActorLocation().ToString());}
  else{Notice=TEXT("安全落点不可用，请暂停并重新开始");NoticeTime=8;}
 }
-void AWMDirector::FinishLevel(){
- if(World!=EWMWorld::Reality||!State())return;
+bool AWMDirector::CanCompleteLevel() const {
+ if(World!=EWMWorld::Reality||!State())return false;
  const FName Completed(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
- if(Has(Completed))return;
+ if(Has(Completed))return false;
  const bool Ready=Chapter==1?(Has("bL1BridgeObserved")&&Has("bL1ReturnedForGate")&&Has("bL1GateOpened")&&Has("bL1BoatMoved")&&Has("bL1BridgePathOpen")&&Has("bL1ReenteredMemory")&&Has("bL1ReachedFarBank")&&Has("bL1Returned")&&Has("bL1ClueCollected")):
   Chapter==2?(Has("bL2ClueCollected")&&Has("bL2Returned")&&Has("bL2DoctorFinished")):
   Chapter==3&&(Has("bL3EnteredMemory")&&Has("bL3RouteFound")&&Has("bL3JumpCompleted")&&Has("bL3ReturnedToReality"));
- if(!Ready)return;
+ return Ready;
+}
+void AWMDirector::FinishLevel(){
+ if(!CanCompleteLevel())return;
+ const FName Completed(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
  if(Chapter<3&&!bStandalonePreview&&!FPackageName::DoesPackageExist(LevelMap(Chapter+1).ToString())){Notice=TEXT("下一章地图未安装，当前进度保留");NoticeTime=8;return;}
  Flag(Completed);
  if(bTesting&&Chapter==1&&!bStandalonePreview&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety")))RunMirrorPrefabTests();
