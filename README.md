@@ -1,10 +1,10 @@
 # UE Jam 五人协作仓库
 
-UE 5.8.4 蓝图工程，已具备统一 E 交互、水镜、区域镜头、任务条件、章节事件及存档接口。默认地图演示第一关的“水镜 → 拉杆 → 船到位 → 远岸 → 返回现实 → 出口”，仍是程序联调场景。前三天任务范围、技美接入方法与验收边界见 [接口与验收](Docs/前三天接口与验收.md)。
+UE 5.8.4 协作仓库。当前以 A 交付的 `MissingWaterCity` C++ 灰盒工程为关卡接入基础，B 在其现有运行时接入公共接口，保留 A 的地图、路线和碰撞。当前接口见 [技美接入说明](Docs/技美接入一页纸.md)。根目录 `JamGame` 蓝图工程只保留为早期程序测试环境，历史范围见 [接口与验收](Docs/前三天接口与验收.md)。
 
 5.8.4 的插件版本、验证结果与旧版恢复点见 [迁移记录](Docs/UE584迁移记录.md)。本机原 UE 5.7.4 独立保留。
 
-打开工程：`powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open`。入口为 `JamGame.uproject`，默认引擎路径 `D:\UE\UE_5.8`，可用 `-EngineRoot` 覆盖。脚本检查精确补丁版本，并把大型缓存放在项目盘。
+正式接入目标：`Prototypes/WaterMirrorTown_L1/MissingWaterCity.uproject`。先在仓库根目录执行 `powershell -ExecutionPolicy Bypass -File .\Prototypes\WaterMirrorTown_L1\Scripts\Project.ps1 -Action Build -EngineRoot D:\UE\UE_5.8`，再用相同脚本执行 `-Action Open`。原 `Scripts/Project.ps1` 只用于根目录旧测试工程。不会修改 Windows 文件关联或其他项目的启动方式。
 
 版本控制采用 **Anchorpoint + 现有 GitHub 仓库 + Git LFS 存储**；文件锁统一由 Anchorpoint 管理。接入与双人验收见 [Anchorpoint 工作流](Docs/Anchorpoint工作流.md)。本机已将现有仓库接入 Anchorpoint 的 `gamejam` 项目，状态查询与单人加锁/解锁通过；双人锁与 main 推送后保锁仍待队友共同验收。
 
@@ -12,7 +12,9 @@ UE 5.8.4 蓝图工程，已具备统一 E 交互、水镜、区域镜头、任�
 
 ## 从这里开始
 
-当前 L1 可玩白盒的独立工程与启动方法见 [L1 白盒工程](Docs/L1白盒工程.md)，位于 `Prototypes/WaterMirrorTown_L1/`；不替换下述主工程。
+按飞书分工：A 维护正式关卡的路径、平台与碰撞布局；B 只维护公共交互、水镜、角色/相机、状态、检查点及系统集成；C 维护机关、触发器和演出。正式接入目标为用户确认的 Wangqinyang 交付：`Prototypes/WaterMirrorTown_L1/MissingWaterCity.uproject`，L1 地图为 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`。
+
+从 [A 的 L1 灰盒工程](Docs/L1白盒工程.md) 开始试玩。B 沿用该工程的角色、GameMode 和交互入口扩展公共接口，不导入根工程的第二套角色/任务系统。根目录 `JamGame.uproject` 和 `L_IntegrationLab` 保留为早期程序测试环境，不作为正式关卡入口。
 
 大家统一使用 main，不再创建个人或任务分支，不要求 Issue/PR 审批。任务使用飞书追踪。
 
@@ -20,7 +22,7 @@ UE 5.8.4 蓝图工程，已具备统一 E 交互、水镜、区域镜头、任�
 
 旧分支上的改动先提交留底，整合后再切 main。共享地图和蓝图一次一人编辑，禁止强推、覆盖他人工作或强制解锁。详见 [快速开始](Docs/新手协作教程.md) 和 [Anchorpoint 工作流](Docs/Anchorpoint工作流.md)。
 
-## 工程环境
+## 根目录旧测试工程环境
 
 |项目|值|
 |---|---|

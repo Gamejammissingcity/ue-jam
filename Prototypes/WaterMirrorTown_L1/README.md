@@ -2,7 +2,15 @@
 
 这是 L1 当前可玩版本的独立 UE 5.8.4 C++ 工程快照。仓库根目录的 `JamGame.uproject`、公共蓝图、地图和配置保持原样。本目录可独立打开，不能仅把地图复制到主工程：地图依赖 `WaterMirrorTown` C++ 模块。
 
+## B 公共功能接入
+
+用户已确认本目录为 Wangqinyang / A 的灰盒交付，后续以此地图为接入基础。B 沿用现有角色、输入、水镜与 Director，不导入第二套 GameMode，不重新生成地图。现有 `WMGameInstance` 已接入统一状态查询、变化/通关通知、检查点数据与磁盘存档接口，详见仓库 [当前接口说明](../../Docs/技美接入一页纸.md)。地图资产、路线、碰撞与开闸顺序保持原样。
+
+当前实现的“现实开闸 + 远岸取证”与飞书仍有差异，交由 A 确认并同步，B 不擅改。`SaveProgress/LoadProgress` 是数据接口，尚未实现从磁盘继续游戏的完整场景恢复；现有菜单和 L1 独立试玩行为不变。
+
 ## 获取与运行
+
+本机已编译后可双击 `OpenProject.cmd`，明确使用 `D:\UE\UE_5.8` 打开本工程；不修改 Windows 文件关联或其他项目的启动方式。其他安装位置通过第一个参数传入，或使用下述 PowerShell 命令。
 
 1. 在仓库根目录运行 `git lfs install` 和 `git lfs pull`，取得真实的 `.uasset` / `.umap` 文件。
 2. 安装 **UE 5.8.4（CL 58902052）**、Visual Studio 的 C++ 游戏开发组件和 Windows SDK。

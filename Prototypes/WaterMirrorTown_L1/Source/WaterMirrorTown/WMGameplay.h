@@ -1,6 +1,7 @@
 #pragma once
 #include "CoreMinimal.h"
 #include "Engine/GameInstance.h"
+#include "GameFramework/SaveGame.h"
 #include "GameFramework/Actor.h"
 #include "GameFramework/Character.h"
 #include "GameFramework/PlayerController.h"
@@ -13,6 +14,22 @@ class UCameraComponent; class USpringArmComponent; class UStaticMeshComponent; c
 UENUM(BlueprintType) enum class EWMWorld : uint8 { Reality, Memory };
 UENUM(BlueprintType) enum class EWMKind : uint8 { Mirror, Lever, NPC, Readable, Clue, Return, Checkpoint, JumpZone, Route, FinishJump, FarBank, Exit, Fall };
 
+// B 的公共进度数据；不保存关卡 Actor，不生成或替换地图。
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FWMStateChanged, FName, StateName, bool, Value, int32, Revision);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FWMLevelCompleted, int32, CompletedLevel, int32, NextLevel);
+UCLASS() class WATERMIRRORTOWN_API UWMProgressSave : public USaveGame {
+ GENERATED_BODY()
+public:
+ UPROPERTY() int32 SchemaVersion=1;
+ UPROPERTY() TMap<FName,bool> Flags;
+ UPROPERTY() TArray<FString> Clues;
+ UPROPERTY() int32 CurrentLevel=1;
+ UPROPERTY() bool InMemory=false;
+ UPROPERTY() bool HasCheckpoint=false;
+ UPROPERTY() FTransform CheckpointTransform;
+ UPROPERTY() bool CheckpointThirdPerson=false;
+};
+
 UCLASS() class WATERMIRRORTOWN_API UWMGameInstance : public UGameInstance {
  GENERATED_BODY()
 public:
@@ -20,8 +37,24 @@ public:
  UPROPERTY(BlueprintReadOnly) TArray<FString> Clues;
  UPROPERTY(BlueprintReadOnly) bool bGameStarted=false;
  UFUNCTION(BlueprintPure) bool Has(FName Key) const { const bool* V=Flags.Find(Key); return V && *V; }
- UFUNCTION(BlueprintCallable) void Set(FName Key) { Flags.Add(Key,true); }
- UFUNCTION(BlueprintCallable) void ResetRun() { Flags.Empty();Clues.Empty();bGameStarted=true; }
+ UFUNCTION(BlueprintCallable) void Set(FName Key);
+ UFUNCTION(BlueprintCallable) void ResetRun();
+ // 统一查询兼容旧 B 接口的别名，存储仍只使用 A 工程原有的状态。
+ UFUNCTION(BlueprintPure,Category="B Public") bool HasState(FName StateName) const;
+ UFUNCTION(BlueprintCallable,Category="B Public") void SetState(FName StateName,bool Value);
+ UFUNCTION(BlueprintCallable,Category="B Public") void RecordCheckpoint(const FTransform& Transform,bool ThirdPerson);
+ UFUNCTION(BlueprintCallable,Category="B Public") bool SaveProgress(const FString& SlotName=TEXT("MissingWaterCityProgress"));
+ // 只恢复数据；存在运行中的 Director 时拒绝加载，避免状态与场景不同步。
+ UFUNCTION(BlueprintCallable,Category="B Public") bool LoadProgress(const FString& SlotName=TEXT("MissingWaterCityProgress"));
+ UPROPERTY(BlueprintAssignable,Category="B Public") FWMStateChanged OnStateChanged;
+ UPROPERTY(BlueprintAssignable,Category="B Public") FWMLevelCompleted OnLevelCompleted;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") int32 Revision=0;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") int32 CurrentLevel=1;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") bool InMemory=false;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") bool HasCheckpoint=false;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") FTransform CheckpointTransform;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") bool CheckpointThirdPerson=false;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") bool LastSaveSucceeded=false;
 };
 
 /** One reusable configured interaction/trigger. Extent is in world centimetres. */

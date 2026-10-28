@@ -1,0 +1,59 @@
+#include "WMGameplay.h"
+#include "Kismet/GameplayStatics.h"
+#include "EngineUtils.h"
+
+namespace {
+FName CanonicalState(FName Name) {
+ const TPair<FName,FName> Aliases[] = {
+  {"bEnteredMemory","bL1EnteredMemory"},{"bGateOpened","bL1GateOpened"},
+  {"bBoatMoved","bL1BoatMoved"},{"bBridgePathOpen","bL1BridgePathOpen"},
+  {"bReachedFarBank","bL1ReachedFarBank"},{"bDoctorTalkFinished","bL2DoctorFinished"}
+ };
+ for(const auto& Pair:Aliases)if(Name==Pair.Key)return Pair.Value;
+ return Name;
+}
+}
+
+bool UWMGameInstance::HasState(FName Name) const {return Has(CanonicalState(Name));}
+void UWMGameInstance::Set(FName Name) {SetState(Name,true);}
+void UWMGameInstance::SetState(FName Name,bool Value) {
+ Name=CanonicalState(Name);
+ if(Name.IsNone()||Has(Name)==Value)return;
+ Flags.Add(Name,Value);
+ OnStateChanged.Broadcast(Name,Value,++Revision);
+}
+void UWMGameInstance::ResetRun() {
+ Flags.Empty();Clues.Empty();bGameStarted=true;CurrentLevel=1;InMemory=false;
+ HasCheckpoint=false;CheckpointTransform=FTransform::Identity;CheckpointThirdPerson=false;LastSaveSucceeded=false;
+ OnStateChanged.Broadcast("ProgressReset",false,++Revision);
+}
+void UWMGameInstance::RecordCheckpoint(const FTransform& Transform,bool ThirdPerson) {
+ if(Transform.ContainsNaN())return;
+ if(HasCheckpoint&&CheckpointTransform.Equals(Transform)&&CheckpointThirdPerson==ThirdPerson)return;
+ HasCheckpoint=true;CheckpointTransform=Transform;CheckpointThirdPerson=ThirdPerson;
+ OnStateChanged.Broadcast("CheckpointRecorded",true,++Revision);
+}
+bool UWMGameInstance::SaveProgress(const FString& Slot) {
+ LastSaveSucceeded=false;
+ if(Slot.IsEmpty())return false;
+ auto* Save=Cast<UWMProgressSave>(UGameplayStatics::CreateSaveGameObject(UWMProgressSave::StaticClass()));
+ if(!Save)return false;
+ Save->Flags=Flags;Save->Flags.Remove("bL2InJumpArea");Save->Clues=Clues;
+ Save->CurrentLevel=CurrentLevel;Save->InMemory=InMemory;
+ Save->HasCheckpoint=HasCheckpoint;Save->CheckpointTransform=CheckpointTransform;Save->CheckpointThirdPerson=CheckpointThirdPerson;
+ LastSaveSucceeded=UGameplayStatics::SaveGameToSlot(Save,Slot,0);
+ return LastSaveSucceeded;
+}
+bool UWMGameInstance::LoadProgress(const FString& Slot) {
+ // 场景恢复属于后续续关接入，不能只改标记却留下旧碰撞/机关位置。
+ if(UWorld* W=GetWorld())for(TActorIterator<AWMDirector> It(W);It;++It)return false;
+ if(Slot.IsEmpty()||!UGameplayStatics::DoesSaveGameExist(Slot,0))return false;
+ auto* Save=Cast<UWMProgressSave>(UGameplayStatics::LoadGameFromSlot(Slot,0));
+ if(!Save||Save->SchemaVersion!=1||Save->CurrentLevel<1||Save->CurrentLevel>3||Save->CheckpointTransform.ContainsNaN())return false;
+ Flags=Save->Flags;Flags.Remove("bL2InJumpArea");Clues=Save->Clues;
+ CurrentLevel=Save->CurrentLevel;InMemory=Save->InMemory;HasCheckpoint=Save->HasCheckpoint;
+ CheckpointTransform=Save->CheckpointTransform;CheckpointThirdPerson=Save->CheckpointThirdPerson;
+ bGameStarted=true;
+ OnStateChanged.Broadcast("ProgressLoaded",true,++Revision);
+ return true;
+}

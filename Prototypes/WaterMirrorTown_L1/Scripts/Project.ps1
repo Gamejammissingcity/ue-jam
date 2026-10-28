@@ -1,10 +1,14 @@
-param(
-    [ValidateSet('Build','Open','TestL1')][string]$Action='Open',
+﻿param(
+    [ValidateSet('Build','Open','TestL1','TestPublic')][string]$Action='Open',
     [Parameter(Mandatory=$true)][string]$EngineRoot
 )
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path $PSScriptRoot -Parent
 $projectFile=(Get-ChildItem -LiteralPath $projectRoot -Filter '*.uproject' | Select-Object -First 1).FullName
+# Process-only cache settings keep large files on the project disk.
+$env:UE_LocalDataCachePath=Join-Path $projectRoot 'DerivedDataCache'
+[Environment]::SetEnvironmentVariable('UE-LocalDataCachePath',$env:UE_LocalDataCachePath,'Process')
+[Environment]::SetEnvironmentVariable('UE-ZenDataPath',(Join-Path $projectRoot 'DerivedDataCache/Zen'),'Process')
 $versionFile=Join-Path $EngineRoot 'Engine/Build/Build.version'
 $version=Get-Content -LiteralPath $versionFile -Raw | ConvertFrom-Json
 if("$($version.MajorVersion).$($version.MinorVersion).$($version.PatchVersion)" -ne '5.8.4'){throw 'This snapshot requires UE 5.8.4.'}
@@ -18,6 +22,16 @@ if($Action -eq 'Open'){
 }
 $testOutput=Join-Path $projectRoot 'Saved/WaterMirrorBuild'
 New-Item -ItemType Directory -Path $testOutput -Force | Out-Null
+if($Action -eq 'TestPublic'){
+    $report=Join-Path $testOutput ('BPublic-'+[guid]::NewGuid().ToString('N'))
+    & (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile -unattended -NullRHI -nosound -NoLiveCoding '-ExecCmds=Automation RunTests WaterMirror.B.PublicProgress' '-TestExit=Automation Test Queue Empty' "-ReportExportPath=$report" "-abslog=$testOutput/b-public.log"
+    if($LASTEXITCODE -ne 0){throw 'Public API automation process failed.'}
+    $summary=Get-Content (Join-Path $report 'index.json') -Raw | ConvertFrom-Json
+    $result=@($summary.tests | Where-Object {$_.fullTestPath -eq 'WaterMirror.B.PublicProgress'})
+    if($result.Count -ne 1 -or $result[0].state -ne 'Success'){throw 'Public API test did not pass.'}
+    Write-Host 'B public progress API verified.'
+    exit 0
+}
 $resultFile=Join-Path $testOutput 'runtime-tests.txt'
 if(Test-Path -LiteralPath $resultFile){Copy-Item -LiteralPath $resultFile -Destination (Join-Path $testOutput ('previous-tests-'+(Get-Date -Format 'yyyyMMdd-HHmmss')+'.txt'))}
 Set-Content -LiteralPath $resultFile -Value ''

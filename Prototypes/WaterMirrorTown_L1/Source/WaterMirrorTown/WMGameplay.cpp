@@ -92,12 +92,13 @@ AWMDirector::AWMDirector(){PrimaryActorTick.bCanEverTick=true;}
 UWMGameInstance* AWMDirector::State()const{return Cast<UWMGameInstance>(GetGameInstance());}
 AWMCharacter* AWMDirector::Player()const{return Cast<AWMCharacter>(UGameplayStatics::GetPlayerCharacter(this,0));}
 bool AWMDirector::Has(FName F)const{return State()&&State()->Has(F);}
-void AWMDirector::Flag(FName F){if(!F.IsNone()&&State()){State()->Set(F);UE_LOG(LogTemp,Display,TEXT("WM_STATE %s"),*F.ToString());}}
+void AWMDirector::Flag(FName F){if(!F.IsNone()&&State()){bool Changed=!State()->Has(F);State()->Set(F);UE_LOG(LogTemp,Display,TEXT("WM_STATE %s"),*F.ToString());if(Changed&&(F=="bL1Completed"||F=="bL2Completed"||F=="bL3Completed")){if(!bTesting)State()->SaveProgress();State()->OnLevelCompleted.Broadcast(Chapter,Chapter<3?Chapter+1:0);}}}
 bool AWMDirector::Modal()const{return bMainMenu||bPaused||bWon||bJournal||!Dialogue.IsEmpty();}
 bool AWMDirector::Locked()const{return Modal()||Transition>=0;}
 AWMNode* AWMDirector::Find(FName Id)const{for(auto* N:Nodes)if(N->Id==Id)return N;return nullptr;}
 void AWMDirector::BeginPlay(){
  Super::BeginPlay();for(TActorIterator<AWMNode>I(GetWorld());I;++I)Nodes.Add(*I);
+ if(State()){State()->CurrentLevel=Chapter;State()->InMemory=false;State()->HasCheckpoint=false;}
  Checkpoint=SpawnPoint;bMainMenu=Chapter==1 && State()&&!State()->bGameStarted;
  if(Chapter==1)Flag("bL1Started");if(Chapter==3)Flag("bL3Started");
  for(TActorIterator<AActor>I(GetWorld());I;++I)if(I->ActorHasTag("Boat")||I->ActorHasTag("WaterLevel")||I->ActorHasTag("Gate"))InitialLocations.Add(*I,I->GetActorLocation());
@@ -185,6 +186,7 @@ void AWMDirector::Tick(float Dt){
    if(!SafeTeleport(PendingMirror->SafePoint)){World=Old;ApplyWorld();Notice=TEXT("目标落点受阻，本次切换已取消");NoticeTime=4;}
    else{
     P->CameraMode(false);Checkpoint=PendingMirror->SafePoint;bCheckpointThird=false;
+    if(State()){State()->InMemory=World==EWMWorld::Memory;State()->RecordCheckpoint(P->GetActorTransform(),false);}
     if(Chapter==1&&World==EWMWorld::Memory)Flag("bL1EnteredMemory");
     if(Chapter==1&&PendingMirror->Id=="M1"&&World==EWMWorld::Reality&&Has("bL1BridgeObserved"))Flag("bL1ReturnedForGate");
     if(Chapter==1&&PendingMirror->Id=="M1"&&World==EWMWorld::Memory&&Has("bL1BoatMoved"))Flag("bL1ReenteredMemory");
@@ -209,13 +211,13 @@ void AWMDirector::Tick(float Dt){
   if(N->Kind==EWMKind::JumpZone){JumpArea=true;}
   else if(N->Kind==EWMKind::Fall){Respawn();break;}
   else if(!P->GetCharacterMovement()->IsFalling()){
-   if(N->Kind==EWMKind::Checkpoint){Checkpoint=N->SafePoint;bCheckpointThird=true;if(!Has(N->SetsFlag)){Flag(N->SetsFlag);Notice=TEXT("检查点已记录");NoticeTime=3;}}
+   if(N->Kind==EWMKind::Checkpoint){Checkpoint=N->SafePoint;bCheckpointThird=true;if(State())State()->RecordCheckpoint(FTransform(P->GetActorRotation(),Checkpoint),true);if(!Has(N->SetsFlag)){Flag(N->SetsFlag);Notice=TEXT("检查点已记录");NoticeTime=3;}}
    else if(N->Kind==EWMKind::FarBank||N->Kind==EWMKind::Route||N->Kind==EWMKind::FinishJump){if(!Has(N->SetsFlag))Flag(N->SetsFlag);}
    else if(N->Kind==EWMKind::Exit)FinishLevel();
   }
  }
  if(P->bThird!=JumpArea)P->CameraMode(JumpArea);
- if(State()&&Chapter==2)State()->Flags.Add("bL2InJumpArea",JumpArea);
+ if(State()){State()->InMemory=World==EWMWorld::Memory;if(Chapter==2)State()->SetState("bL2InJumpArea",JumpArea);}
  if(Pos.Z<-350)Respawn();
 }
 
@@ -227,7 +229,7 @@ void AWMDirector::TestCheck(bool OK,const FString& Name){
 }
 void AWMDirector::TestTick(float Dt){
  TestWarmup+=Dt;if(TestWarmup<1){if(bMainMenu&&TestWarmup-Dt<.4f&&TestWarmup>=.4f)FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/TEXT("WaterMirrorBuild/MainMenu.png"),true,false);return;}
- if(bWon){if(!bFinalShot){bFinalShot=true;StepTime=0;FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/TEXT("WaterMirrorBuild/FinalScreen.png"),true,false);}if(StepTime<2){StepTime+=Dt;return;}if(bStandalonePreview)TestCheck(Has("bL1Completed"),TEXT("L1_STANDALONE_COMPLETE"));else TestCheck(Has("bL1Completed")&&Has("bL2Completed")&&Has("bL3Completed"),TEXT("MAIN_MENU_TO_END_COMPLETE"));FPlatformMisc::RequestExitWithStatus(false,0);return;}
+ if(bWon){if(!bFinalShot){bFinalShot=true;StepTime=0;FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/TEXT("WaterMirrorBuild/FinalScreen.png"),true,false);}if(StepTime<2){StepTime+=Dt;return;}if(bStandalonePreview){TestCheck(State()&&State()->HasState("bGateOpened")&&State()->HasState("bReachedFarBank")&&State()->HasCheckpoint&&!State()->InMemory&&State()->CurrentLevel==1,TEXT("B public API observes A route and mirror checkpoint"));TestCheck(Has("bL1Completed"),TEXT("L1_STANDALONE_COMPLETE"));}else TestCheck(Has("bL1Completed")&&Has("bL2Completed")&&Has("bL3Completed"),TEXT("MAIN_MENU_TO_END_COMPLETE"));FPlatformMisc::RequestExitWithStatus(false,0);return;}
  if(bMainMenu){TestCheck(true,TEXT("Main menu visible"));StartGame();return;}
  if(Chapter==1&&!bControlProbeDone){
   auto* PC=Cast<AWMController>(Player()->GetController());if(!PC)return;

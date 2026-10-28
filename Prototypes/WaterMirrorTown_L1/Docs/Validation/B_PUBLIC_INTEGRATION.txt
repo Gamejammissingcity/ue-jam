@@ -1,0 +1,11 @@
+B 公共功能接入 A 灰盒：2026-10-28
+目标：Wangqinyang 交付的 MissingWaterCity 工程，L1_BrokenBridge。
+UE 5.8.4；WaterMirrorTownEditor 编译成功。
+WaterMirror.B.PublicProgress：通过，17 条断言；使用唯一临时槽验证真实磁盘存档并清理该槽。
+原 L1 路线回归：70 项 PASS，0 FAIL；含新增 B 状态/检查点接入断言。
+未新增、修改或删除地图及其他 .uasset；未改变 A 的路线、碰撞、落点和机关条件。
+保留 A 的角色、GameMode、交互、Director 和单一 GameInstance，不导入旧蓝图的重复系统。
+运行：Scripts/Project.ps1 -Action Build / TestPublic / TestL1 -EngineRoot <UE5.8路径>。
+边界：SaveProgress/LoadProgress 只提供数据持久化；继续游戏与完整场景恢复尚未接入。
+本轮没有验证 L2/L3 关卡或打包；没有将 A/C 的任务标为完成。
+注意：既有 ToolsetRegistry 的 PythonTestRunner 日志问题不在本轮修复范围，未阻断此次测试。
