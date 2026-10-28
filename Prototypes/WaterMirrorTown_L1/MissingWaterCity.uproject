@@ -17,15 +17,24 @@
     },
     {
       "Name": "ModelContextProtocol",
-      "Enabled": true
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
     },
     {
       "Name": "Terminal",
-      "Enabled": true
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
     },
     {
       "Name": "EditorToolset",
-      "Enabled": true
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
     },
     {
       "Enabled": true,
@@ -33,6 +42,10 @@
         "Editor"
       ],
       "Name": "PythonScriptPlugin"
+    },
+    {
+      "Name": "AndroidFileServer",
+      "Enabled": false
     }
   ],
   "Modules": [

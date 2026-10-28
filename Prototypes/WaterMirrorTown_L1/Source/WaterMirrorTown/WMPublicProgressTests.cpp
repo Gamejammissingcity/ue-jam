@@ -14,7 +14,8 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestEqual(TEXT("Repeated event is idempotent"),State->Revision,Revision);
  TestEqual(TEXT("Alias does not create second state"),State->Flags.Num(),1);
  State->SetState("bL2InJumpArea",true);
- State->Clues.Add(TEXT("A 的线索"));
+ TestTrue(TEXT("Evidence accepted once"),State->AddEvidence("L1.Test",TEXT("A 的线索")));
+ TestFalse(TEXT("Repeated evidence ID rejected"),State->AddEvidence("L1.Test",TEXT("修改后的文本")));
  State->CurrentLevel=2;State->InMemory=true;
  const FTransform Checkpoint(FRotator(0,90,0),FVector(100,200,300));
  State->RecordCheckpoint(Checkpoint,true);
@@ -24,6 +25,7 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestTrue(TEXT("Load into independent state instance"),Restored->LoadProgress(Slot));
  TestTrue(TEXT("Native state and B alias retained"),Restored->Has("bL1GateOpened")&&Restored->HasState("bGateOpened"));
  TestTrue(TEXT("Clues retained"),Restored->Clues==State->Clues);
+ TestTrue(TEXT("Evidence IDs retained"),Restored->Evidence.Contains("L1.Test")&&Restored->Evidence.Num()==1);
  TestEqual(TEXT("Chapter retained"),Restored->CurrentLevel,2);
  TestTrue(TEXT("World and checkpoint retained"),Restored->InMemory&&Restored->HasCheckpoint&&Restored->CheckpointTransform.Equals(Checkpoint)&&Restored->CheckpointThirdPerson);
  TestFalse(TEXT("Transient jump area cleared"),Restored->HasState("bL2InJumpArea"));
@@ -35,7 +37,7 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestTrue(TEXT("Delete only our unique test slot"),UGameplayStatics::DeleteGameInSlot(Slot,0));
  TestFalse(TEXT("Missing save is rejected"),Restored->LoadProgress(Slot));
  Restored->ResetRun();
- TestTrue(TEXT("Reset clears run data"),Restored->Flags.IsEmpty()&&Restored->Clues.IsEmpty()&&!Restored->HasCheckpoint&&Restored->CurrentLevel==1&&!Restored->InMemory);
+ TestTrue(TEXT("Reset clears run data"),Restored->Flags.IsEmpty()&&Restored->Clues.IsEmpty()&&Restored->Evidence.IsEmpty()&&!Restored->HasCheckpoint&&Restored->CurrentLevel==1&&!Restored->InMemory);
  return true;
 }
 #endif

@@ -67,5 +67,20 @@ PASS | L1 | bL1ClueCollected
 PASS | L1 | physical route step 30 assert
 PASS | L1 | L1 reality clue collected exactly once
 PASS | L1 | physical route step 31 l1_clue_repeat
+PASS | L1 | B fall retains clues and returns to checkpoint
+PASS | L1 | B overlapping jump areas use third person
+PASS | L1 | B one destroyed area retains other area's camera
+PASS | L1 | B final destroyed area restores first person
+PASS | L1 | B blocked destination rejected without moving player
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | B blocked checkpoint falls back safely without losing clues
+PASS | L1 | B destroyed in-flight mirror cancels safely
+PASS | L1 | B offline NPC dialogue and gated topics
+PASS | L1 | B topic selection displays configured text
+PASS | L1 | B unavailable topic is rejected
+PASS | L1 | B evidence is not awarded twice
+PASS | L1 | B recovery does not erase quest flags or clues
+PASS | L1 | B completion notification is not repeated
 PASS | L1 | B public API observes A route and mirror checkpoint
 PASS | L1 | L1_STANDALONE_COMPLETE

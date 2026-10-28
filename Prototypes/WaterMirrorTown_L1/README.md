@@ -6,7 +6,9 @@
 
 用户已确认本目录为 Wangqinyang / A 的灰盒交付，后续以此地图为接入基础。B 沿用现有角色、输入、水镜与 Director，不导入第二套 GameMode，不重新生成地图。现有 `WMGameInstance` 已接入统一状态查询、变化/通关通知、检查点数据与磁盘存档接口，详见仓库 [当前接口说明](../../Docs/技美接入一页纸.md)。地图资产、路线、碰撞与开闸顺序保持原样。
 
-当前实现的“现实开闸 + 远岸取证”与飞书仍有差异，交由 A 确认并同步，B 不擅改。`SaveProgress/LoadProgress` 是数据接口，尚未实现从磁盘继续游戏的完整场景恢复；现有菜单和 L1 独立试玩行为不变。
+当前实现的“现实开闸 + 远岸取证”与飞书仍有差异，交由 A 确认并同步，B 不擅改。暂停菜单可保存进度，主菜单/暂停菜单可继续游戏，恢复 L1 的位置、世界、机关、视角与证据。下落或水镜切换期间不允许保存；旧版数据存档不兼容时保留原文件并提示重新开始。L1 通关后仍停在完成界面。
+
+`Content/WaterMirrorTown/Core/` 新增六个可复用节点预设，供后续接入使用；没有改动 A 的任何地图。L2/L3 保持搁置，本轮只验证 B 公共功能和 L1。
 
 ## 获取与运行
 
@@ -47,7 +49,11 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action TestL1 -E
 
 结果写入忽略的 `Saved/WaterMirrorBuild/`。测试不启动 L2/L3。`-game` 使用编辑器程序运行时，现有 ToolsetRegistry 插件可能报告 PythonTestRunner 缺失；此前未阻断玩法测试。没有声称该插件日志错误已修复。
 
+同一脚本还支持 `TestPublic`（状态及证据去重、磁盘存档）、`TestResume`（两个独立进程保存/恢复）、`PackageL1`（Windows Development 包，仅烘焙 L1）。打包输出在 `Releases/L1-Windows/Windows/WaterMirrorTown.exe`，整个 Windows 文件夹一起交付；运行不需要安装 UE。输出和缓存不提交 Git。独立队友电脑验收仍需队友实际执行。
+
+打包后执行 `powershell -ExecutionPolicy Bypass -File .\Scripts\TestPackagedL1.ps1 -Resume`，会直接运行成品程序，验证退出重启后的恢复、L1 通关和 B 异常恢复。每次使用独立的 `Saved/PackageValidation/` 目录，不触碰玩家存档；去掉 `-Resume` 则从头跑完整路线。
+
 ## 上传整理
 
 保留 Content、Source、必要 Config 与工程描述
-所有 UE 二进制继承仓库的 Git LFS 规则。后续在此工程编辑已有二进制仍遵循仓库 Anchorpoint 锁约定。将玩法合入根目录主工程属于后续整合工作，需保留双方系统并单独验收。
+所有 UE 二进制继承仓库的 Git LFS 规则。后续在此工程编辑已有二进制仍遵循仓库 Anchorpoint 锁约定。当前正式接入目标就是本工程，根目录 JamGame 是历史测试工程，不需要再复制一套关卡或迁回旧 GameMode。

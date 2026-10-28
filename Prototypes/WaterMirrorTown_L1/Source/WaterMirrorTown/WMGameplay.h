@@ -20,7 +20,7 @@ DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FWMLevelCompleted, int32, Completed
 UCLASS() class WATERMIRRORTOWN_API UWMProgressSave : public USaveGame {
  GENERATED_BODY()
 public:
- UPROPERTY() int32 SchemaVersion=1;
+ UPROPERTY() int32 SchemaVersion=2;
  UPROPERTY() TMap<FName,bool> Flags;
  UPROPERTY() TArray<FString> Clues;
  UPROPERTY() int32 CurrentLevel=1;
@@ -28,6 +28,13 @@ public:
  UPROPERTY() bool HasCheckpoint=false;
  UPROPERTY() FTransform CheckpointTransform;
  UPROPERTY() bool CheckpointThirdPerson=false;
+ UPROPERTY() TMap<FName,FString> Evidence;
+ UPROPERTY() bool HasSceneSnapshot=false;
+ UPROPERTY() FTransform PlayerTransform;
+ UPROPERTY() FRotator ViewRotation;
+ UPROPERTY() TMap<FName,FTransform> MechanismTransforms;
+ UPROPERTY() float MechanismTime=-1;
+ UPROPERTY() int32 ValidationRouteIndex=0;
 };
 
 UCLASS() class WATERMIRRORTOWN_API UWMGameInstance : public UGameInstance {
@@ -44,8 +51,13 @@ public:
  UFUNCTION(BlueprintCallable,Category="B Public") void SetState(FName StateName,bool Value);
  UFUNCTION(BlueprintCallable,Category="B Public") void RecordCheckpoint(const FTransform& Transform,bool ThirdPerson);
  UFUNCTION(BlueprintCallable,Category="B Public") bool SaveProgress(const FString& SlotName=TEXT("MissingWaterCityProgress"));
- // 只恢复数据；存在运行中的 Director 时拒绝加载，避免状态与场景不同步。
+ // 数据接口不直接改变活动场景；续玩通过 Director 的 ContinueGame 重新加载并恢复。
  UFUNCTION(BlueprintCallable,Category="B Public") bool LoadProgress(const FString& SlotName=TEXT("MissingWaterCityProgress"));
+ UFUNCTION(BlueprintCallable,Category="B Public") bool AddEvidence(FName Id,const FString& Text);
+ void ApplySave(const UWMProgressSave* Save);
+ UPROPERTY(BlueprintReadOnly,Category="B Public") TMap<FName,FString> Evidence;
+ UPROPERTY() UWMProgressSave* PendingRestore=nullptr;
+ bool bResumeCommandHandled=false;
  UPROPERTY(BlueprintAssignable,Category="B Public") FWMStateChanged OnStateChanged;
  UPROPERTY(BlueprintAssignable,Category="B Public") FWMLevelCompleted OnLevelCompleted;
  UPROPERTY(BlueprintReadOnly,Category="B Public") int32 Revision=0;
@@ -55,6 +67,14 @@ public:
  UPROPERTY(BlueprintReadOnly,Category="B Public") FTransform CheckpointTransform;
  UPROPERTY(BlueprintReadOnly,Category="B Public") bool CheckpointThirdPerson=false;
  UPROPERTY(BlueprintReadOnly,Category="B Public") bool LastSaveSucceeded=false;
+};
+
+USTRUCT(BlueprintType) struct FWMDialogueTopic {
+ GENERATED_BODY()
+ UPROPERTY(EditAnywhere,BlueprintReadWrite) FName Id;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite) FString Label;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,meta=(MultiLine=true)) FString Text;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite) FName RequiredFlag;
 };
 
 /** One reusable configured interaction/trigger. Extent is in world centimetres. */
@@ -72,6 +92,9 @@ public:
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FName RequiresFlag;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FName SetsFlag;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bThirdPerson=false;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") TArray<FWMDialogueTopic> Topics;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bUseDestinationRotation=false;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FRotator DestinationRotation;
  bool Active(const AWMDirector* D) const;
  bool Contains(FVector P) const;
 };
@@ -155,6 +178,18 @@ public:
  UFUNCTION(BlueprintCallable) void Escape();
  UFUNCTION(BlueprintCallable) void Restart();
  UFUNCTION(BlueprintCallable) void Journal();
+ UFUNCTION(BlueprintCallable,Category="B Public") bool SaveGame();
+ UFUNCTION(BlueprintCallable,Category="B Public") bool ContinueGame();
+ UFUNCTION(BlueprintCallable,Category="B Public") bool TryCompleteLevel();
+ UFUNCTION(BlueprintPure,Category="B Public") TArray<FWMDialogueTopic> AvailableTopics() const;
+ UFUNCTION(BlueprintCallable,Category="B Public") void SelectTopic(FName Id);
+ bool CaptureSave(UWMProgressSave* Save) const;
+ bool RestoreSavedScene();
+ FString ProgressSlot() const;
+ UPROPERTY() AWMNode* DialogueNode=nullptr;
+ bool bNeedsRestore=false;
+ bool bHasContinueSave=false;
+ bool bRecoveryTestDone=false;
  void ApplyWorld();
  bool SafeTeleport(FVector Target);
  void Respawn();
@@ -177,6 +212,7 @@ public:
  FRotator ControlProbeRotation;
  FVector ControlProbePosition;
  void TestTick(float Delta);
+ void RunPublicSafetyTests();
  void TestCheck(bool Condition,const FString& Name);
 };
 

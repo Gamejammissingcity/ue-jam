@@ -1,0 +1,101 @@
+#include "WMGameplay.h"
+#include "GameFramework/CharacterMovementComponent.h"
+#include "Kismet/GameplayStatics.h"
+#include "EngineUtils.h"
+#include "Misc/CommandLine.h"
+#include "Misc/PackageName.h"
+
+FString AWMDirector::ProgressSlot() const {
+ FString Slot=TEXT("MissingWaterCityProgress");
+ if(bTesting) {
+  Slot=TEXT("__WMRuntimeTest");
+  FParse::Value(FCommandLine::Get(),TEXT("WMSaveSlot="),Slot);
+ }
+ return Slot;
+}
+bool AWMDirector::CaptureSave(UWMProgressSave* Save) const {
+ const auto* P=Player();
+ if(!P||Transition>=0||P->GetCharacterMovement()->IsFalling())return false;
+ Save->HasSceneSnapshot=true;Save->PlayerTransform=P->GetActorTransform();
+ Save->ViewRotation=P->GetController()?P->GetController()->GetControlRotation():P->GetActorRotation();
+ Save->MechanismTime=MechanismTime;Save->ValidationRouteIndex=bTesting?TestIndex:0;
+ for(TActorIterator<AActor> It(GetWorld());It;++It)
+  if(It->ActorHasTag("Boat")||It->ActorHasTag("Gate")||It->ActorHasTag("WaterLevel")||It->ActorHasTag("Wheel"))
+   Save->MechanismTransforms.Add(It->GetFName(),It->GetActorTransform());
+ return true;
+}
+bool AWMDirector::SaveGame() {
+ const bool OK=State()&&!bMainMenu&&State()->SaveProgress(ProgressSlot());
+ bHasContinueSave=OK||UGameplayStatics::DoesSaveGameExist(ProgressSlot(),0);
+ Notice=OK?TEXT("进度已保存"):TEXT("保存失败：请站稳，并等待水镜切换结束后重试");NoticeTime=5;
+ return OK;
+}
+bool AWMDirector::ContinueGame() {
+ auto* S=State();if(!S||Transition>=0)return false;
+ auto* Save=Cast<UWMProgressSave>(UGameplayStatics::LoadGameFromSlot(ProgressSlot(),0));
+ // 本轮只允许恢复当前已获准的 L1；不会借续关打开搁置中的 L2/L3。
+ if(!Save||Save->SchemaVersion!=2||Save->CurrentLevel!=1||!Save->HasSceneSnapshot||
+    Save->PlayerTransform.ContainsNaN()||Save->ViewRotation.ContainsNaN()||
+    Save->CheckpointTransform.ContainsNaN()||!FMath::IsFinite(Save->MechanismTime)||
+    Save->MechanismTime < -1.f||Save->MechanismTime>3.5f) {
+  Notice=TEXT("存档不存在、不兼容或不是当前开放的 L1；原存档未删除");NoticeTime=8;return false;
+ }
+ for(const auto& Pair:Save->MechanismTransforms)if(Pair.Value.ContainsNaN())return false;
+ const FName Map(TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"));
+ if(!FPackageName::DoesPackageExist(Map.ToString()))return false;
+ S->PendingRestore=Save;
+ UGameplayStatics::SetGamePaused(this,false);
+ UGameplayStatics::OpenLevel(this,Map);
+ return true;
+}
+bool AWMDirector::RestoreSavedScene() {
+ auto* S=State();auto* P=Player();auto* Save=S?S->PendingRestore:nullptr;
+ if(!Save||!P)return false;
+ TMap<FName,AActor*> Live;
+ for(TActorIterator<AActor> It(GetWorld());It;++It)
+  if(It->ActorHasTag("Boat")||It->ActorHasTag("Gate")||It->ActorHasTag("WaterLevel")||It->ActorHasTag("Wheel"))Live.Add(It->GetFName(),*It);
+ // 灰盒升级导致机关变更时拒绝静默丢失状态。
+ if(Live.Num()!=Save->MechanismTransforms.Num())return false;
+ for(const auto& Pair:Save->MechanismTransforms)if(!Live.Contains(Pair.Key))return false;
+ for(const auto& Pair:Save->MechanismTransforms)Live[Pair.Key]->SetActorTransform(Pair.Value);
+ MechanismTime=Save->MechanismTime;World=Save->InMemory?EWMWorld::Memory:EWMWorld::Reality;
+ ApplyWorld();
+ Checkpoint=Save->HasCheckpoint?Save->CheckpointTransform.GetLocation():SpawnPoint;
+ bCheckpointThird=Save->CheckpointThirdPerson;
+ bool Placed=SafeTeleport(Save->PlayerTransform.GetLocation());
+ bool Exact=Placed;
+ if(!Placed)Placed=SafeTeleport(Checkpoint);
+ if(!Placed){World=EWMWorld::Reality;ApplyWorld();Placed=SafeTeleport(SpawnPoint);}
+ if(!Placed)return false;
+ if(auto* PC=Cast<AWMController>(P->GetController())){
+  FRotator Rotation=Exact?Save->ViewRotation:Save->CheckpointTransform.Rotator();Rotation.Roll=0;
+  PC->SetControlRotation(Rotation);PC->bInputModeInitialized=false;
+ }
+ bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))Third=true;
+ P->CameraMode(Third);S->InMemory=World==EWMWorld::Memory;
+ bMainMenu=false;bPaused=false;bWon=bStandalonePreview&&Has("bL1Completed");
+ Dialogue.Empty();DialogueNode=nullptr;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
+ Notice=Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留");NoticeTime=6;
+ if(bTesting){
+  TestIndex=Save->ValidationRouteIndex;bControlProbeDone=true;TestWarmup=1;
+  bool TransformsMatch=true;for(const auto& Pair:Save->MechanismTransforms)TransformsMatch&=Live[Pair.Key]->GetActorTransform().Equals(Pair.Value,.01f);
+  TestCheck(Exact&&TransformsMatch&&S->InMemory==Save->InMemory&&P->GetActorLocation().Equals(Save->PlayerTransform.GetLocation(),1),TEXT("B_RESUME_WORLD_PLAYER_MECHANISMS"));
+ }
+ S->PendingRestore=nullptr;
+ return true;
+}
+bool AWMDirector::TryCompleteLevel() {
+ const FName Key(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
+ if(Has(Key))return false;
+ FinishLevel();return Has(Key);
+}
+TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
+ TArray<FWMDialogueTopic> Result;
+ if(!IsValid(DialogueNode)||Dialogue.IsEmpty())return Result;
+ for(const auto& Topic:DialogueNode->Topics)
+  if(!Topic.Id.IsNone()&&!Topic.Label.IsEmpty()&&(Topic.RequiredFlag.IsNone()||Has(Topic.RequiredFlag)))Result.Add(Topic);
+ return Result;
+}
+void AWMDirector::SelectTopic(FName Id) {
+ for(const auto& Topic:AvailableTopics())if(Topic.Id==Id){Dialogue=Topic.Text;return;}
+}
