@@ -1,0 +1,28 @@
+单工程迁移验收 2026-10-28
+唯一入口：仓库根目录 JamGame.uproject；OpenProject.cmd 明确选择 UE 5.8.4。
+默认地图：/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge。
+原 MissingWaterCity 工程的 Content、Source 和运行配置合入根目录，WaterMirrorTown 模块名及 /Game 资源路径保持不变。
+根目录已有 196 个资源文件逐字节保留；A 原工程 5 张地图逐字节保留；403 个迁入文件与迁移清单哈希一致。
+相同资源去重；不同的 IMC_Default 分别保留：原根目录路径不变，A 第一人称模板输入移至 /Game/WaterMirrorTown/TemplateInput/IMC_Default，并重编译其唯一引用者 BP_FirstPersonPlayerController。引用检查通过。
+没有新建关卡，没有改动 L1/L2/L3 布局、碰撞、落点、规则；L2/L3 继续搁置。
+
+验证：
+- UE 5.8.4 编辑器目标与 Windows 游戏目标编译成功。
+- 统一工程的资源依赖和 B 公共预设加载检查通过。
+- WaterMirror.B.PublicProgress 自动测试通过。
+- 统一工程 L1 运行：85 PASS、0 FAIL。
+- 统一工程打包后的两个独立进程：94 PASS、0 FAIL；保存退出后恢复玩家、世界、机关，并完成 L1。
+- 仓库检查：455 个 UE 资产均为 LFS 存储，Anchorpoint 管理锁；只允许一个 .uproject。
+这些是迁移回归证据，不计为新增 B 功能或 L2/L3 任务完成。
+
+本机恢复点：D:/gamejam/Backups/before-single-project-20261028-114952
+workspace.zip 是迁移前文件快照，含未提交的本机 EngineAssociation 配置；HEAD.txt 记录原提交。
+Previous-L1-Project 保留原独立工程及其本地存档、缓存、旧运行包；Root-Saved/Intermediate（若存在）保存原根目录本地数据。
+恢复时先把 workspace.zip 解压到另一个 D 盘目录核对，不直接覆盖迁移后新增的团队工作。
+原 A 工程 SaveGames 已复制到统一工程 Saved/SaveGames。
+未修改注册表、Windows 文件关联、其他项目或 UE 5.7 安装。
+
+团队后续只拉取并打开根目录 JamGame；第一次拉取执行 Scripts/Project.ps1 -Action Build。
+最新包：Releases/L1-Windows/Windows/WaterMirrorTown.exe；整个 Windows 文件夹一起交付。
+复现：Scripts/Project.ps1 -Action Validate/TestPublic/TestL1/PackageL1；打包后 Scripts/TestPackagedL1.ps1 -Resume。
+旧脚本和流程记录保留作历史资料，不自动运行地图重建脚本。
