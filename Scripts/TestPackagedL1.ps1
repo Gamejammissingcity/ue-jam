@@ -1,7 +1,7 @@
 ﻿param([switch]$Resume)
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path $PSScriptRoot -Parent
-$exe=Join-Path $projectRoot 'Releases/L1-Windows/Windows/JamGame/Binaries/Win64/WaterMirrorTown.exe'
+$exe=Join-Path $projectRoot 'Releases/L1-Windows/Windows/MissingWaterCity/Binaries/Win64/WaterMirrorTown.exe'
 if(!(Test-Path -LiteralPath $exe)){throw 'Run Project.ps1 -Action PackageL1 first.'}
 # Every run has isolated saves and logs on the project disk; real player saves are untouched.
 $output=Join-Path $projectRoot ('Saved/PackageValidation/'+[guid]::NewGuid().ToString('N'))

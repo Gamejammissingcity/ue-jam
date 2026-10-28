@@ -1,6 +1,6 @@
 # 水镜遗城 · 统一 UE 工程
 
-**唯一工程入口：仓库根目录 `JamGame.uproject`。本机双击 `OpenProject.cmd`，使用 UE 5.8.4 打开同一个工程。**
+**唯一工程入口：仓库根目录 `MissingWaterCity.uproject`。本机双击 `OpenProject.cmd`，使用 UE 5.8.4 打开同一个工程。**
 
 队友 Wangqinyang 的灰盒与 B 公共功能已合并到本工程。默认打开 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`，内容浏览器路径为“内容 → WaterMirrorTown → Levels → L1”。点击 Play 开始；WASD 移动、鼠标视角、E 交互、Space 跳跃、J 线索、Esc 暂停。暂停可保存，主菜单/暂停可读取继续。
 

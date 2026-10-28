@@ -28,9 +28,9 @@ for path in filter(None, paths):
         if ": filter: lfs" not in attributes or ": lockable: unset" not in attributes:
             errors.append("Expected LFS storage with LFS locking disabled for Anchorpoint: " + path)
 
-project = json.loads(git("show", ":JamGame.uproject"))
-if sorted(p for p in paths if p.endswith('.uproject')) != ['JamGame.uproject']:
-    errors.append('Expected exactly one project entry: JamGame.uproject')
+project = json.loads(git("show", ":MissingWaterCity.uproject"))
+if sorted(p for p in paths if p.endswith('.uproject')) != ['MissingWaterCity.uproject']:
+    errors.append('Expected exactly one project entry: MissingWaterCity.uproject')
 if not any(m.get('Name') == 'WaterMirrorTown' for m in project.get('Modules', [])):
     errors.append('Unified project must retain the WaterMirrorTown runtime module')
 engine_config = git('show', ':Config/DefaultEngine.ini').decode('utf-8-sig')

@@ -4,7 +4,7 @@
 )
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path $PSScriptRoot -Parent
-$projectFile=Join-Path $projectRoot 'JamGame.uproject'
+$projectFile=Join-Path $projectRoot 'MissingWaterCity.uproject'
 # Process-only cache settings keep large files on the project disk.
 $env:UE_LocalDataCachePath=Join-Path $projectRoot 'DerivedDataCache'
 [Environment]::SetEnvironmentVariable('UE-LocalDataCachePath',$env:UE_LocalDataCachePath,'Process')

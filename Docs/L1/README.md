@@ -2,7 +2,7 @@
 
 # 水镜小镇 · L1 可玩白盒工程
 
-这是队友交付的 L1 灰盒说明，使用 UE 5.8.4。工程和源码现已合入根目录 JamGame.uproject，原有公共蓝图和测试地图同时保留，WaterMirrorTown C++ 模块名保持不变。
+这是队友交付的 L1 灰盒说明，使用 UE 5.8.4。工程和源码现已合入根目录 MissingWaterCity.uproject，原有公共蓝图和测试地图同时保留，WaterMirrorTown C++ 模块名保持不变。
 
 ## B 公共功能接入
 
@@ -24,7 +24,7 @@
 powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Build -EngineRoot "D:\UE\UE_5.8"
 powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open -EngineRoot "D:\UE\UE_5.8"
 ```
-工程入口是 `JamGame.uproject`。默认打开 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`。点击 Play，再按 Enter 或点击“开始游戏”。鼠标转向，WASD 移动，E 交互，Space 跳跃，J 查看线索，Esc 暂停。
+工程入口是 `MissingWaterCity.uproject`。默认打开 `/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge`。点击 Play，再按 Enter 或点击“开始游戏”。鼠标转向，WASD 移动，E 交互，Space 跳跃，J 查看线索，Esc 暂停。
 
 ## 当前 L1 路线
 
@@ -58,4 +58,4 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action TestL1 -E
 ## 上传整理
 
 保留 Content、Source、必要 Config 与工程描述
-所有 UE 二进制继承仓库的 Git LFS 规则。后续在此工程编辑已有二进制仍遵循仓库 Anchorpoint 锁约定。当前正式接入目标就是本工程，当前根目录 JamGame 已统一接入，旧测试资产仅作历史参考。
+所有 UE 二进制继承仓库的 Git LFS 规则。后续在此工程编辑已有二进制仍遵循仓库 Anchorpoint 锁约定。当前正式接入目标就是本工程，当前根目录 MissingWaterCity 已统一接入，旧测试资产仅作历史参考。

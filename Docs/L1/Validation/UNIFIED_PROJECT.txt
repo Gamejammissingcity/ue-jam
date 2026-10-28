@@ -1,3 +1,5 @@
+命名更正：统一入口现为根目录 MissingWaterCity.uproject，沿用 Wangqinyang 的 f065767 命名；以下为此前合并验收的历史记录。
+
 单工程迁移验收 2026-10-28
 唯一入口：仓库根目录 JamGame.uproject；OpenProject.cmd 明确选择 UE 5.8.4。
 默认地图：/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge。
