@@ -246,6 +246,17 @@ void AWMDirector::Tick(float Dt){
   if(Transition>=1.2f){Transition=-1;PendingMirror=nullptr;}return;
  }
  if(MechanismTime>=0){
+  if(bTesting&&Chapter==2&&!bWaterMechanismTestDone&&MechanismTime>.5f){
+   bWaterMechanismTestDone=true;
+   auto* Mirror=Find("M3");auto* Lever=Find("GateL2");
+   TestCheck(Mirror&&!Mirror->Active(this)&&!Has("bL2MirrorActive"),TEXT("L2 rising water keeps mirror disabled"));
+   const float Before=MechanismTime;const int32 BeforeRevision=State()->Revision;
+   UseNode(Lever);
+   TestCheck(MechanismTime==Before&&State()->Revision==BeforeRevision,TEXT("L2 repeated lever does not restart water or broadcast again"));
+   TestCheck(GetMechanismProgress()>0&&GetMechanismProgress()<1,TEXT("L2 visual progress follows running water mechanism"));
+   auto* Snapshot=NewObject<UWMProgressSave>();
+   TestCheck(CaptureSave(Snapshot)&&FMath::IsNearlyEqual(Snapshot->MechanismTime,Before),TEXT("L2 mid-animation snapshot retains mechanism time"));
+  }
   MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/3.f,0.f,1.f);
   for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,70*A));}
   if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2)Flag("bL2MirrorActive");else Flag("bL3Mirror1Active");MechanismTime=-1;}
@@ -308,6 +319,15 @@ void AWMDirector::TestTick(float Dt){
  if(FMath::Abs(Delta.Z)>65){TestCheck(false,TEXT("Platform landing height mismatch"));return;}
  if(S.Action==TEXT("use")){auto* N=Find(S.Node);if(!N){TestCheck(false,TEXT("Missing interaction node"));return;}P->GetController()->SetControlRotation((N->GetActorLocation()-P->Camera->GetComponentLocation()).Rotation());Focus=N;Interact();if(N->Kind==EWMKind::NPC){TestCheck(!Dialogue.IsEmpty()&&!AvailableTopics().IsEmpty(),TEXT("B07 authored NPC has offline dialogue and recommended topics"));if(!AvailableTopics().IsEmpty())SelectTopic(AvailableTopics()[0].Id);TestCheck(!Dialogue.IsEmpty(),TEXT("B07 authored NPC topic can be selected"));}if(N->Kind==EWMKind::Clue)TestCheck(!EvidenceTitle.IsEmpty()&&!Dialogue.IsEmpty(),TEXT("B07 authored clue displays an evidence card"));if(Transition>=0){float Before=Transition;Interact();TestCheck(Transition==Before,TEXT("Repeated mirror input locked"));}}
  if(S.Action==TEXT("wait")&&!Has(S.ExpectedFlag))return;
+ if(Chapter==2&&S.Action==TEXT("wait")&&S.ExpectedFlag=="bL2MirrorActive"){
+  auto* Mirror=Find("M3");bool WaterFound=false,WaterCorrect=true;
+  for(const auto& Pair:InitialLocations)if(auto* Actor=Pair.Key.Get())if(Actor->ActorHasTag("WaterLevel")){
+   WaterFound=true;WaterCorrect&=Actor->GetActorLocation().Equals(Pair.Value+FVector(0,0,70),.1f)&&!Actor->GetActorEnableCollision();
+  }
+  TestCheck(WaterFound&&WaterCorrect&&Mirror&&Mirror->Active(this)&&GetMechanismProgress()==1,TEXT("L2 final water height unlocks mirror without adding collision"));
+  const int32 BeforeRevision=State()->Revision;UseNode(Find("GateL2"));
+  TestCheck(MechanismTime<0&&State()->Revision==BeforeRevision,TEXT("L2 completed lever remains single use"));
+ }
  if(S.Action==TEXT("assert"))TestCheck(Has(S.ExpectedFlag),S.ExpectedFlag.ToString());
  if(S.Action==TEXT("negative_exit")){TestCheck(!TryCompleteLevel(),TEXT("B05 public completion API rejects missing conditions"));TestCheck(!Has("bL1Completed")&&!Has("bL2Completed")&&!Has("bL3Completed"),TEXT("Premature exit rejected"));}
  if(S.Action==TEXT("reject_gate")){Focus=Find("GateL1");Interact();TestCheck(!Has("bL1GateOpened"),TEXT("Gate rejected before observation or while in memory"));}

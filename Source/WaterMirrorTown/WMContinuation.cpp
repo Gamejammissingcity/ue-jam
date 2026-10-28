@@ -92,6 +92,11 @@ bool AWMDirector::RestoreSavedScene() {
  S->PendingRestore=nullptr;
  return true;
 }
+float AWMDirector::GetMechanismProgress() const {
+ if(MechanismTime>=0)return FMath::Clamp(MechanismTime/3.f,0.f,1.f);
+ const FName Complete=Chapter==1?FName("bL1BoatMoved"):Chapter==2?FName("bL2MirrorActive"):Chapter==3?FName("bL3Mirror1Active"):NAME_None;
+ return Has(Complete)?1.f:0.f;
+}
 bool AWMDirector::TryCompleteLevel() {
  const FName Key(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
  if(Has(Key))return false;

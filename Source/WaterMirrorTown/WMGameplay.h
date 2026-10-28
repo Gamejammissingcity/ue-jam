@@ -97,7 +97,7 @@ public:
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") TArray<FWMDialogueTopic> Topics;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bUseDestinationRotation=false;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FRotator DestinationRotation;
- bool Active(const AWMDirector* D) const;
+ UFUNCTION(BlueprintPure,Category="Water Mirror") bool Active(const AWMDirector* D) const;
  bool Contains(FVector P) const;
 };
 
@@ -186,6 +186,8 @@ public:
  UFUNCTION(BlueprintCallable,Category="B Public") bool TryCompleteLevel();
  // 供出口外观查询；不写状态、不切关，和实际通关共用条件。
  UFUNCTION(BlueprintPure,Category="B Public") bool CanCompleteLevel() const;
+ // 同一机关时间轴的归一化进度，供水面/镜面表现查询，不另维护动画时钟。
+ UFUNCTION(BlueprintPure,Category="B Public") float GetMechanismProgress() const;
  UFUNCTION(BlueprintPure,Category="B Public") static FName LevelMap(int32 Level);
  UFUNCTION(BlueprintPure,Category="B Public") TArray<FWMDialogueTopic> AvailableTopics() const;
  UFUNCTION(BlueprintCallable,Category="B Public") void SelectTopic(FName Id);
@@ -196,6 +198,7 @@ public:
  bool bNeedsRestore=false;
  bool bHasContinueSave=false;
  bool bRecoveryTestDone=false;
+ bool bWaterMechanismTestDone=false;
  void ApplyWorld();
  bool SafeTeleport(FVector Target);
  void Respawn();
