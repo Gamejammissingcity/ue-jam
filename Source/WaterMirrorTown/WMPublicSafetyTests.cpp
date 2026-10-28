@@ -25,8 +25,9 @@ void AWMDirector::RunPublicSafetyTests() {
  Block->GetStaticMeshComponent()->SetCollisionProfileName(TEXT("BlockAll"));Block->SetActorScale3D(FVector(4));
  const FVector BeforeBlocked=P->GetActorLocation();
  TestCheck(!SafeTeleport(Checkpoint)&&P->GetActorLocation().Equals(BeforeBlocked),TEXT("B blocked destination rejected without moving player"));
- Respawn();TestCheck(P->GetActorLocation().Equals(SpawnPoint,2)&&S->Clues==OriginalClues,TEXT("B blocked checkpoint falls back safely without losing clues"));
- Block->Destroy();Checkpoint=OriginalCheckpoint;bCheckpointThird=OriginalCheckpointThird;
+ // 人工障碍会遮住 L3 原通路探针；先验收重生，销毁障碍后再检查原地图碰撞。
+ bTesting=false;Respawn();bTesting=true;TestCheck(P->GetActorLocation().Equals(SpawnPoint,2)&&S->Clues==OriginalClues,TEXT("B blocked checkpoint falls back safely without losing clues"));
+ Block->Destroy();ApplyWorld();Checkpoint=OriginalCheckpoint;bCheckpointThird=OriginalCheckpointThird;
  auto* Mirror=GetWorld()->SpawnActor<AWMNode>();
  PendingMirror=Mirror;Transition=0;Mirror->Destroy();
  bTesting=false;Tick(.016f);bTesting=true;

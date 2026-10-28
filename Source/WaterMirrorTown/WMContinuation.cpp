@@ -5,6 +5,11 @@
 #include "Misc/CommandLine.h"
 #include "Misc/PackageName.h"
 
+FName AWMDirector::LevelMap(int32 Level) {
+ static const FName Maps[]={TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"),TEXT("/Game/WaterMirrorTown/Levels/L2/L2_Apothecary"),TEXT("/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze")};
+ return Level>=1&&Level<=3?Maps[Level-1]:NAME_None;
+}
+
 FString AWMDirector::ProgressSlot() const {
  FString Slot=TEXT("MissingWaterCityProgress");
  if(bTesting) {
@@ -33,15 +38,18 @@ bool AWMDirector::SaveGame() {
 bool AWMDirector::ContinueGame() {
  auto* S=State();if(!S||Transition>=0)return false;
  auto* Save=Cast<UWMProgressSave>(UGameplayStatics::LoadGameFromSlot(ProgressSlot(),0));
- // 本轮只允许恢复当前已获准的 L1；不会借续关打开搁置中的 L2/L3。
- if(!Save||Save->SchemaVersion!=2||Save->CurrentLevel!=1||!Save->HasSceneSnapshot||
+ if(!Save||Save->SchemaVersion!=2||LevelMap(Save->CurrentLevel).IsNone()||!Save->HasSceneSnapshot||
     Save->PlayerTransform.ContainsNaN()||Save->ViewRotation.ContainsNaN()||
     Save->CheckpointTransform.ContainsNaN()||!FMath::IsFinite(Save->MechanismTime)||
     Save->MechanismTime < -1.f||Save->MechanismTime>3.5f) {
-  Notice=TEXT("存档不存在、不兼容或不是当前开放的 L1；原存档未删除");NoticeTime=8;return false;
+  Notice=TEXT("存档不存在或不兼容；原存档未删除");NoticeTime=8;return false;
  }
  for(const auto& Pair:Save->MechanismTransforms)if(Pair.Value.ContainsNaN())return false;
- const FName Map(TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"));
+ // 兼容旧版在已完成章节出口保存的记录，继续时进入下一章，避免卡在已完成出口。
+ if(!bStandalonePreview&&Save->CurrentLevel<3&&Save->Flags.FindRef(FName(*FString::Printf(TEXT("bL%dCompleted"),Save->CurrentLevel)))) {
+  ++Save->CurrentLevel;Save->InMemory=false;Save->HasCheckpoint=false;Save->HasSceneSnapshot=false;
+ }
+ const FName Map=LevelMap(Save->CurrentLevel);
  if(!FPackageName::DoesPackageExist(Map.ToString()))return false;
  S->PendingRestore=Save;
  UGameplayStatics::SetGamePaused(this,false);
@@ -73,7 +81,7 @@ bool AWMDirector::RestoreSavedScene() {
  }
  bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))Third=true;
  P->CameraMode(Third);S->InMemory=World==EWMWorld::Memory;
- bMainMenu=false;bPaused=false;bWon=bStandalonePreview&&Has("bL1Completed");
+ bMainMenu=false;bPaused=false;bWon=(bStandalonePreview&&Has("bL1Completed"))||(Chapter==3&&Has("bL3Completed"));
  Dialogue.Empty();DialogueNode=nullptr;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
  Notice=Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留");NoticeTime=6;
  if(bTesting){
@@ -94,6 +102,11 @@ TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
  if(!IsValid(DialogueNode)||Dialogue.IsEmpty())return Result;
  for(const auto& Topic:DialogueNode->Topics)
   if(!Topic.Id.IsNone()&&!Topic.Label.IsEmpty()&&(Topic.RequiredFlag.IsNone()||Has(Topic.RequiredFlag)))Result.Add(Topic);
+ // 没有正式配置时展示现有任务与线索，不另写剧情；E/D 交付后由节点 Topics 替换。
+ if(DialogueNode->Topics.IsEmpty()) {
+  FWMDialogueTopic ObjectiveTopic;ObjectiveTopic.Id="CurrentObjective";ObjectiveTopic.Label=TEXT("查看当前目标");ObjectiveTopic.Text=Objective();Result.Add(ObjectiveTopic);
+  if(State()&&!State()->Clues.IsEmpty()){FWMDialogueTopic CluesTopic;CluesTopic.Id="CollectedEvidence";CluesTopic.Label=TEXT("查看已获得线索");CluesTopic.Text=FString::Join(State()->Clues,TEXT("\n\n"));Result.Add(CluesTopic);}
+ }
  return Result;
 }
 void AWMDirector::SelectTopic(FName Id) {

@@ -23,7 +23,7 @@ void UWMGameInstance::SetState(FName Name,bool Value) {
  OnStateChanged.Broadcast(Name,Value,++Revision);
 }
 void UWMGameInstance::ResetRun() {
- Flags.Empty();Clues.Empty();Evidence.Empty();PendingRestore=nullptr;bGameStarted=true;CurrentLevel=1;InMemory=false;
+ Flags.Empty();Clues.Empty();Evidence.Empty();PendingRestore=nullptr;bSaveOnChapterArrival=false;bGameStarted=true;CurrentLevel=1;InMemory=false;
  HasCheckpoint=false;CheckpointTransform=FTransform::Identity;CheckpointThirdPerson=false;LastSaveSucceeded=false;
  OnStateChanged.Broadcast("ProgressReset",false,++Revision);
 }
@@ -47,7 +47,7 @@ bool UWMGameInstance::SaveProgress(const FString& Slot) {
  return LastSaveSucceeded;
 }
 bool UWMGameInstance::LoadProgress(const FString& Slot) {
- // 场景恢复属于后续续关接入，不能只改标记却留下旧碰撞/机关位置。
+ // 活动场景使用 Director.ContinueGame，不能只改标记却留下旧碰撞/机关位置。
  if(UWorld* W=GetWorld())for(TActorIterator<AWMDirector> It(W);It;++It)return false;
  if(Slot.IsEmpty()||!UGameplayStatics::DoesSaveGameExist(Slot,0))return false;
  auto* Save=Cast<UWMProgressSave>(UGameplayStatics::LoadGameFromSlot(Slot,0));

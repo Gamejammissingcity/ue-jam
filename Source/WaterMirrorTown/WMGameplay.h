@@ -58,6 +58,7 @@ public:
  UPROPERTY(BlueprintReadOnly,Category="B Public") TMap<FName,FString> Evidence;
  UPROPERTY() UWMProgressSave* PendingRestore=nullptr;
  bool bResumeCommandHandled=false;
+ bool bSaveOnChapterArrival=false;
  UPROPERTY(BlueprintAssignable,Category="B Public") FWMStateChanged OnStateChanged;
  UPROPERTY(BlueprintAssignable,Category="B Public") FWMLevelCompleted OnLevelCompleted;
  UPROPERTY(BlueprintReadOnly,Category="B Public") int32 Revision=0;
@@ -91,6 +92,7 @@ public:
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FVector SafePoint;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FName RequiresFlag;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FName SetsFlag;
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bEnabled=true;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bThirdPerson=false;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") TArray<FWMDialogueTopic> Topics;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bUseDestinationRotation=false;
@@ -158,6 +160,7 @@ public:
  UPROPERTY(BlueprintReadOnly) bool bPaused=false;
  UPROPERTY(BlueprintReadOnly) bool bWon=false;
  UPROPERTY(BlueprintReadOnly) FString Dialogue;
+ UPROPERTY(BlueprintReadOnly) FString EvidenceTitle;
  UPROPERTY(BlueprintReadOnly) FString Notice;
  UPROPERTY(BlueprintReadOnly) bool bJournal=false;
  UPROPERTY(BlueprintReadOnly) float Transition=-1;
@@ -181,6 +184,7 @@ public:
  UFUNCTION(BlueprintCallable,Category="B Public") bool SaveGame();
  UFUNCTION(BlueprintCallable,Category="B Public") bool ContinueGame();
  UFUNCTION(BlueprintCallable,Category="B Public") bool TryCompleteLevel();
+ UFUNCTION(BlueprintPure,Category="B Public") static FName LevelMap(int32 Level);
  UFUNCTION(BlueprintPure,Category="B Public") TArray<FWMDialogueTopic> AvailableTopics() const;
  UFUNCTION(BlueprintCallable,Category="B Public") void SelectTopic(FName Id);
  bool CaptureSave(UWMProgressSave* Save) const;
@@ -213,6 +217,7 @@ public:
  FVector ControlProbePosition;
  void TestTick(float Delta);
  void RunPublicSafetyTests();
+ void RunMirrorPrefabTests();
  void TestCheck(bool Condition,const FString& Name);
 };
 

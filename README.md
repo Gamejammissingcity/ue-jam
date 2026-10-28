@@ -20,19 +20,21 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Build -En
 
 ## 内容和分工
 
-- `Content/WaterMirrorTown/`：A 的关卡及 B 公共节点。L1 是当前工作地图，L2/L3 原样保留并继续搁置。
+- `Content/WaterMirrorTown/`：A 的关卡及 B 公共节点。正常新游戏按 `L1_BrokenBridge → L2_Apothecary → L3_MemoryMaze` 推进；三张地图的名称、布局和路线保持原样。
 - `Source/WaterMirrorTown/`：已接入的角色、交互、水镜、状态、相机、检查点、对话及续玩功能；C++ 模块名保持不变，避免破坏资产引用。
 - `Content/Jam/`：早期公共蓝图与程序测试图，保留在同一工程中，非默认正式关卡。
 - `Content/FirstPerson/`、`Characters/`、`Input/` 等：依赖和模板资产。冲突的第一人称模板输入已移至 `WaterMirrorTown/TemplateInput/`，两份输入均保留。
 - `Docs/L1/`：队友原有流程说明、修复报告和验收记录；接口见 [技美接入一页纸](Docs/技美接入一页纸.md)。
 
-A 维护布局、平台、碰撞与路线；B 维护公共功能；C 维护机关和触发器。单工程合并不等于三关串联完成，不新增或改造 A 的关卡。
+A 维护布局、平台、碰撞与路线；B 维护公共功能；C 维护机关和触发器。用户已解除 L2/L3 搁置，B 将公共系统接入现有三关；这不代表 A 的原型设计、C 的正式机关和 D/E 的内容已最终验收。当前进度见 [B 任务对照](Docs/前三天接口与验收.md)。
+
+正常探索使用第一人称，L2/L3 跳跃区自动切第三人称，复用已有模板角色和动画。抵达新章节时自动保存；暂停菜单可手动保存，重新启动后可继续 L1/L2/L3。老板和医生使用已有离线台词；未配置正式话题时提供“查看当前目标/已获得线索”。取得线索会显示证据卡并加入 J 线索日志。
 
 ## 测试与打包
 
-`Scripts/Project.ps1` 支持 `Build / Open / TestPublic / TestL1 / TestResume / PackageL1`。打包仅包含 L1，输出 `Releases/L1-Windows/Windows/WaterMirrorTown.exe`。向队友交付整个 Windows 文件夹。
+`Scripts/Project.ps1` 支持 `Build / Open / TestPublic / TestL1 / TestResume / TestCampaign / TestCampaignResume / PackageL1 / PackageCampaign`。`Package` 默认等同于 `PackageCampaign`。三关完整包输出 `Releases/Campaign-Windows/Windows/WaterMirrorTown.exe`；向队友交付整个 Windows 文件夹或对应压缩包，运行无需安装 UE。
 
-打包后执行 `Scripts/TestPackagedL1.ps1 -Resume` 验证成品存档恢复及 L1 路线。测试记录、缓存和构建输出留在 D 盘，不提交 Git。
+打包后执行 `Scripts/TestPackagedCampaign.ps1` 从新游戏连续走到 L3 结尾；增加 `-Resume -ResumeChapter 3` 验证两个独立进程的续玩。编辑器运行时可用 `TestCampaignResume -ResumeChapter 2` 验证 L2 续玩。`TestL1/TestResume/PackageL1` 保留为 L1 局部测试入口。测试使用隔离存档，记录、缓存和构建输出留在项目所在磁盘，不提交 Git。另一台电脑的兼容性和人工手感仍需队友实际验收。
 
 ## 协作
 

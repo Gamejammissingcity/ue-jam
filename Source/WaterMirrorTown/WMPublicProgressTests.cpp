@@ -13,6 +13,7 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  State->SetState("bGateOpened",true);
  TestEqual(TEXT("Repeated event is idempotent"),State->Revision,Revision);
  TestEqual(TEXT("Alias does not create second state"),State->Flags.Num(),1);
+ State->Set("bL2ClueCollected");State->Set("bL3RouteFound");
  State->SetState("bL2InJumpArea",true);
  TestTrue(TEXT("Evidence accepted once"),State->AddEvidence("L1.Test",TEXT("A 的线索")));
  TestFalse(TEXT("Repeated evidence ID rejected"),State->AddEvidence("L1.Test",TEXT("修改后的文本")));
@@ -26,6 +27,7 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestTrue(TEXT("Native state and B alias retained"),Restored->Has("bL1GateOpened")&&Restored->HasState("bGateOpened"));
  TestTrue(TEXT("Clues retained"),Restored->Clues==State->Clues);
  TestTrue(TEXT("Evidence IDs retained"),Restored->Evidence.Contains("L1.Test")&&Restored->Evidence.Num()==1);
+ TestTrue(TEXT("L1 L2 L3 flags survive the same save"),Restored->HasState("bL1GateOpened")&&Restored->HasState("bL2ClueCollected")&&Restored->HasState("bL3RouteFound"));
  TestEqual(TEXT("Chapter retained"),Restored->CurrentLevel,2);
  TestTrue(TEXT("World and checkpoint retained"),Restored->InMemory&&Restored->HasCheckpoint&&Restored->CheckpointTransform.Equals(Checkpoint)&&Restored->CheckpointThirdPerson);
  TestFalse(TEXT("Transient jump area cleared"),Restored->HasState("bL2InJumpArea"));
@@ -36,6 +38,9 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestEqual(TEXT("Failed load does not mutate live state"),Restored->Revision,Before);
  TestTrue(TEXT("Delete only our unique test slot"),UGameplayStatics::DeleteGameInSlot(Slot,0));
  TestFalse(TEXT("Missing save is rejected"),Restored->LoadProgress(Slot));
+ for(int32 Level=1;Level<=3;++Level){State->CurrentLevel=Level;TestTrue(TEXT("Valid chapter has a map"),!AWMDirector::LevelMap(Level).IsNone());TestTrue(TEXT("Save each chapter"),State->SaveProgress(Slot));TestTrue(TEXT("Load each chapter"),Restored->LoadProgress(Slot));TestEqual(TEXT("Chapter identity round trips"),Restored->CurrentLevel,Level);}
+ TestTrue(TEXT("Remove chapter test slot"),UGameplayStatics::DeleteGameInSlot(Slot,0));
+ TestTrue(TEXT("Invalid chapter has no map"),AWMDirector::LevelMap(0).IsNone()&&AWMDirector::LevelMap(4).IsNone());
  Restored->ResetRun();
  TestTrue(TEXT("Reset clears run data"),Restored->Flags.IsEmpty()&&Restored->Clues.IsEmpty()&&Restored->Evidence.IsEmpty()&&!Restored->HasCheckpoint&&Restored->CurrentLevel==1&&!Restored->InMemory);
  return true;

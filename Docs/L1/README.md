@@ -8,9 +8,9 @@
 
 用户已确认这些关卡来自 Wangqinyang / A 的灰盒交付，后续以此地图为接入基础。B 沿用现有角色、输入、水镜与 Director，不导入第二套 GameMode，不重新生成地图。现有 `WMGameInstance` 已接入统一状态查询、变化/通关通知、检查点数据与磁盘存档接口，详见仓库 [当前接口说明](../技美接入一页纸.md)。地图资产、路线、碰撞与开闸顺序保持原样。
 
-当前实现的“现实开闸 + 远岸取证”与飞书仍有差异，交由 A 确认并同步，B 不擅改。暂停菜单可保存进度，主菜单/暂停菜单可继续游戏，恢复 L1 的位置、世界、机关、视角与证据。下落或水镜切换期间不允许保存；旧版数据存档不兼容时保留原文件并提示重新开始。L1 通关后仍停在完成界面。
+当前实现的“现实开闸 + 远岸取证”与飞书仍有差异，交由 A 确认并同步，B 不擅改。暂停菜单可保存进度，主菜单/暂停菜单可继续游戏，恢复 L1/L2/L3 的位置、世界、机关、视角与证据。下落或水镜切换期间不允许保存；旧版数据存档不兼容时保留原文件并提示重新开始。正常游戏 L1 通关后进入 L2，再进入 L3。
 
-`Content/WaterMirrorTown/Core/` 新增六个可复用节点预设，供后续接入使用；没有改动 A 的任何地图。L2/L3 保持搁置，本轮只验证 B 公共功能和 L1。
+`Content/WaterMirrorTown/Core/` 保留六个可复用节点预设；没有改动 A 的任何地图。2026-10-28 用户解除 L2/L3 搁置，B 公共功能已接入原有三关。下文 L1 路线及旧测试记录仍作为局部维护参考。
 
 ## 获取与运行
 
@@ -29,13 +29,13 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action Open -Eng
 ## 当前 L1 路线
 
 进入记忆 → 到桥头发现完整桥与堵路小船 → M1 回现实 → 现实开闸放船 → M1 再入记忆 → 过桥 → M2 回现实 → E 收集远岸线索 → 紫色出口完成。
-已修复出生镜头向地面的问题。水闸只能在现实操作，小船移动结果跨世界保留，未取线索不能完成。L1 已启用独立预览，通关后不进入 L2。
+已修复出生镜头向地面的问题。水闸只能在现实操作，小船移动结果跨世界保留，未取线索不能完成。仅 `TestL1` 的专用独立测试在 L1 结束；正常游戏继续进入 L2。
 
 ## 目录与验收边界
 
 - `Source/WaterMirrorTown/`：角色、输入、相机、交互、水镜、状态管理及 UI。
 - `Content/WaterMirrorTown/Levels/L1/`：当前工作关卡。
-- `Content/WaterMirrorTown/Levels/L2/`、`L3/`：先前创建的原型，现已搁置；包含在工程快照中不代表当前交付验收。
+- `Content/WaterMirrorTown/Levels/L2/`、`L3/`：A 的现有原型，用户已允许 B 接入并串联；布局和路线仍由 A 维护确认。
 - `Content/Preserved/`：开发前未命名场景的保存副本。
 - `L1_GAMEPLAY_FLOW.md`：最新玩法、状态与维护说明。
 - `L1_FIX_REPORT.md`：先前视角修复记录；其中旧开闸顺序以最新玩法说明为准。
@@ -52,6 +52,8 @@ powershell -ExecutionPolicy Bypass -File .\Scripts\Project.ps1 -Action TestL1 -E
 结果写入忽略的 `Saved/WaterMirrorBuild/`。测试不启动 L2/L3。`-game` 使用编辑器程序运行时，现有 ToolsetRegistry 插件可能报告 PythonTestRunner 缺失；此前未阻断玩法测试。没有声称该插件日志错误已修复。
 
 同一脚本还支持 `TestPublic`（状态及证据去重、磁盘存档）、`TestResume`（两个独立进程保存/恢复）、`PackageL1`（Windows Development 包，仅烘焙 L1）。打包输出在 `Releases/L1-Windows/Windows/WaterMirrorTown.exe`，整个 Windows 文件夹一起交付；运行不需要安装 UE。输出和缓存不提交 Git。独立队友电脑验收仍需队友实际执行。
+
+三关整体使用 `TestCampaign / TestCampaignResume / PackageCampaign`；后者输出 `Releases/Campaign-Windows/Windows/WaterMirrorTown.exe`。`Scripts/TestPackagedCampaign.ps1` 验证成品连续通关，增加 `-Resume -ResumeChapter 3` 验证退出程序后的 L3 续玩。
 
 打包后执行 `powershell -ExecutionPolicy Bypass -File .\Scripts\TestPackagedL1.ps1 -Resume`，会直接运行成品程序，验证退出重启后的恢复、L1 通关和 B 异常恢复。每次使用独立的 `Saved/PackageValidation/` 目录，不触碰玩家存档；去掉 `-Resume` 则从头跑完整路线。
 
