@@ -1,0 +1,44 @@
+B 公共功能及三关接入验收 / 2026-10-28
+工程：根目录 MissingWaterCity.uproject；引擎 UE 5.8.4 / CL 58902052。
+授权范围：用户解除 L2/L3 搁置，接入 A 现有地图，保留名称、布局、平台和路线。
+未使用 computer use，未修改飞书；本轮未写入任何既有 .umap/.uasset。
+
+本轮新增：三关切换、跨章存档续玩、抵达新章自动保存、Enabled 开关、模板角色和动画、目标/线索话题及证据卡。
+此前已有的 E 交互、水镜、状态接口、检查点不重复记作新增功能。
+
+验证结果
+1. Editor Development 编译成功，Windows BuildCookRun 成功。
+2. WaterMirror.B.PublicProgress 通过：状态查询/别名、通知、证据去重、三章保存查询及地图编号校验。
+3. 最终 Windows 成品从主菜单新游戏实际走完 L1→L2→L3，MAIN_MENU_TO_END_COMPLETE。
+4. 编辑器游戏进程在 L2 写存档、退出、另一进程恢复后完成 L3；最终成品同样在 L3 写入/退出/恢复并通关。
+5. 同一 BP_WaterMirror 两个临时实例完成独立位置/朝向传送，禁用后拒绝交互；测试实例未写入地图。
+6. L2/L3 实际跳跃、模板角色/动画、跌落检查点、视角恢复及已有线索保留通过。
+7. 老板、医生离线文本/话题选择及 L1/L2 证据卡通过；已查看运行截图，中文可读。
+8. 受阻落点、无效/销毁水镜、重叠/销毁跳跃区、重复证据和重复完成测试通过。
+9. 最终成品 Route / Write / Read 三份日志没有 Error、Fatal、Assertion、Ensure、Accessed None 匹配项。
+10. 顶层 WaterMirrorTown.exe 启动入口用 NullRHI/quit 单独检查：加载默认 L1 并正常退出。
+
+保留证明
+所有 455 个原有 UE 资产与动手前 SHA-256 相同，包括下列三张地图：
+Content/WaterMirrorTown/Levels/L1/L1_BrokenBridge.umap 62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6
+Content/WaterMirrorTown/Levels/L2/L2_Apothecary.umap 716f7aeab9481e726ab83aa600e3f0bb9203461d8d07c243a1b32fb63ceff913
+Content/WaterMirrorTown/Levels/L3/L3_MemoryMaze.umap 59687d47b2969a1fb3502bf64cd9b882cd5c5bac51d99ea461ddb5bf3864b19e
+
+运行备份
+D:\gamejam\Releases\MissingWaterCity-Windows-20261028-1409.zip
+SHA-256: 532bdc8538d37c73a5a461355077675fc52e3837ca8cb523b6d36bacdeb28b9b
+大小：335245646 字节；56 个运行文件；ZIP CRC 检查通过。
+保留全部运行依赖、中文说明和 x64 VC 运行库。PDB 调试符号留在本机原始打包目录，不放入试玩压缩包。
+修改前工程备份：Backups/before-b-campaign-20261028-134740/workspace.zip。
+
+验收边界
+本机成品运行不等于另一台电脑验收；B09 仍需队友实际启动、通关、续玩。
+A/C 的最终关卡设计/机关，D05/E03 的正式 UI/台词与 E06 全员试玩仍待相应负责人交付。
+本轮仅保证现有三关原型和 B 公共系统；不替其他岗位标记完成。
+B10 本轮发现的问题已处理，后续真实试玩新报问题仍需继续修复。
+飞书 B01 为已完成，B02–B10 仍是未开始；上面的实际实现结果未写回只读任务表。
+
+详细断言日志（验证次数不是功能进度）：
+B_CAMPAIGN_ROUTE.txt: Counter({'L1': 81, 'L3': 65, 'L2': 50})
+B_CAMPAIGN_RESUME_L2.txt: Counter({'L1': 84, 'L3': 61, 'L2': 49})
+B_CAMPAIGN_RESUME_L3.txt: Counter({'L1': 84, 'L3': 74, 'L2': 50})
