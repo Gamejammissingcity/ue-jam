@@ -1,3 +1,9 @@
+# L3 独立交付分支
+
+当前关卡与打开方式见 [L3_DELIVERY.md](L3_DELIVERY.md)。工程入口为 `Prototypes/WaterMirrorTown_L1/MissingWaterCity.uproject`。本分支保存当前本地 L3 快照，尚未合并最新 main 公共系统。
+
+---
+
 > 当前 L2 云端白盒请先阅读 [L2_DELIVERY.md](L2_DELIVERY.md)。本分支为独立快照，尚未合入统一工程 main。
 
 # UE Jam 五人协作仓库

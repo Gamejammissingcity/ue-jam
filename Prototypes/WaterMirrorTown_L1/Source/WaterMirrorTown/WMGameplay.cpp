@@ -75,6 +75,7 @@ AWMDirector* AWMController::Director() const {for(TActorIterator<AWMDirector> I(
 AWMController::AWMController(){bShouldPerformFullTickWhenPaused=true;PrimaryActorTick.bTickEvenWhenPaused=true;}
 void AWMController::OnPossess(APawn* P){Super::OnPossess(P);if(P)SetControlRotation(FRotator(0,P->GetActorRotation().Yaw,0));ResetIgnoreLookInput();ResetIgnoreMoveInput();bInputModeInitialized=false;}
 void AWMController::RefreshInputMode(){auto* D=Director();if(!D)return;bool UI=D->Modal();if(bInputModeInitialized&&UI==bShowMouseCursor)return;bInputModeInitialized=true;bShowMouseCursor=UI;if(UI){FInputModeGameAndUI Mode;Mode.SetHideCursorDuringCapture(false);SetInputMode(Mode);}else{FInputModeGameOnly Mode;Mode.SetConsumeCaptureMouseDown(false);SetInputMode(Mode);ResetIgnoreLookInput();ResetIgnoreMoveInput();UWidgetBlueprintLibrary::SetFocusToGameViewport();}}
+// Dispatch to the active level's movement driver (L2 or its L3 subclass).
 void AWMController::PlayerTick(float D){
  Super::PlayerTick(D);auto* M=Director();if(!M)return;
  RefreshInputMode();
@@ -151,6 +152,7 @@ void AWMDirector::UseNode(AWMNode* N){
  default:break;
  }
 }
+// Ability subclasses synchronize their own world-dependent geometry here.
 void AWMDirector::ApplyWorld(){
  if(auto* Cloud=AWML2CloudDirector::Get(this))Cloud->RefreshPieces();
  for(TActorIterator<AActor>I(GetWorld());I;++I){if(Chapter==2&&I->ActorHasTag("L2Mirror"))I->SetActorHiddenInGame(!Has("bL2MirrorActive"));if(I->ActorHasTag("NoCollision"))I->SetActorEnableCollision(false);bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");if(!R&&!M)continue;bool On=((R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory))&&(!I->ActorHasTag("Flow")||Has("bL1GateOpened"));I->SetActorHiddenInGame(!On);I->SetActorEnableCollision(On&&!I->ActorHasTag("NoCollision"));}
@@ -173,7 +175,7 @@ bool AWMDirector::SafeTeleport(FVector Target){
  FHitResult Ground;if(!GetWorld()->LineTraceSingleByChannel(Ground,Target,Target-FVector(0,0,200),ECC_Visibility,Params))return false;
  P->GetCharacterMovement()->StopMovementImmediately();bool OK=P->TeleportTo(Target,P->GetActorRotation(),false,false);if(OK){P->GetCharacterMovement()->SetMovementMode(MOVE_Walking);if(auto* C=P->GetController()){FRotator R=C->GetControlRotation();R.Roll=0;C->SetControlRotation(R);}}return OK;
 }
-void AWMDirector::Respawn(){if(Chapter==2&&World!=CheckpointWorld){World=CheckpointWorld;ApplyWorld();}if(SafeTeleport(Checkpoint)){++RespawnCount;Player()->CameraMode(bCheckpointThird);Notice=TEXT("已返回最近检查点，任务进度保留");NoticeTime=3;UE_LOG(LogTemp,Display,TEXT("WM_RESPAWN %s"),*Checkpoint.ToString());}}
+void AWMDirector::Respawn(){if((Chapter==2||Chapter==3)&&World!=CheckpointWorld){World=CheckpointWorld;ApplyWorld();}if(SafeTeleport(Checkpoint)){++RespawnCount;Player()->CameraMode(bCheckpointThird);Notice=TEXT("已返回最近检查点，任务进度保留");NoticeTime=3;UE_LOG(LogTemp,Display,TEXT("WM_RESPAWN %s"),*Checkpoint.ToString());}}
 void AWMDirector::FinishLevel(){
  if(World!=EWMWorld::Reality)return;
  if(Chapter==1&&Has("bL1BridgeObserved")&&Has("bL1ReturnedForGate")&&Has("bL1GateOpened")&&Has("bL1BoatMoved")&&Has("bL1BridgePathOpen")&&Has("bL1ReenteredMemory")&&Has("bL1ReachedFarBank")&&Has("bL1Returned")&&Has("bL1ClueCollected")){Flag("bL1Completed");if(bStandalonePreview)bWon=true;else UGameplayStatics::OpenLevel(this,TEXT("/Game/WaterMirrorTown/Levels/L2/L2_Apothecary"));}
@@ -225,7 +227,7 @@ void AWMDirector::Tick(float Dt){
  }
  // Re-evaluate using the current position: a fall may have teleported us during the trigger loop.
  if(Chapter==2){JumpArea=false;for(auto* N:Nodes)if(N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))JumpArea=true;}
- if(P->bThird!=JumpArea)P->CameraMode(JumpArea);
+ if(auto* Abilities=AWML2CloudDirector::Get(this);!Abilities||!Abilities->bMovementOnly){if(P->bThird!=JumpArea)P->CameraMode(JumpArea);}
  if(State()&&Chapter==2)State()->Flags.Add("bL2InJumpArea",JumpArea);
  if(Pos.Z<-350)Respawn();
 }

@@ -22,6 +22,7 @@ void AWML2CloudDirector::BeginPlay(){Super::BeginPlay();for(TActorIterator<AWMDi
 void AWML2CloudDirector::ResetAbilities(){GlideEnergy=GlideCapacity;bDashReady=true;DashLeft=0;bGliding=false;bHoldGlide=false;JumpHeldTime=0;if(Quest&&Quest->Player()){auto* P=Quest->Player();P->ResetJumpState();P->GetCharacterMovement()->GravityScale=1.3f;}}
 void AWML2CloudDirector::JumpPressed(){if(!Quest||Quest->Locked())return;auto* P=Quest->Player();if(!P)return;bool Air=P->GetCharacterMovement()->IsFalling();if(P->CanJump()){P->StopJumping();P->Jump();if(Air){++DoubleCount;Set("bL2DoubleJumpUsed");}}JumpHeldTime=0;}
 void AWML2CloudDirector::Dash(){if(!Quest||Quest->Locked())return;auto* P=Quest->Player();if(!P||!P->GetCharacterMovement()->IsFalling()||!bDashReady)return;DashDirection=P->GetLastMovementInputVector().GetSafeNormal2D();if(DashDirection.IsNearlyZero())DashDirection=FRotator(0,P->GetController()->GetControlRotation().Yaw,0).Vector();DashLeft=DashDuration;bDashReady=false;++DashCount;Set("bL2DashUsed");P->LaunchCharacter(DashDirection*DashSpeed,true,true);}
+// Virtual input permits an L3 automated driver without physical keyboard overrides.
 void AWML2CloudDirector::Input(float Dt){if(!Quest||Quest->Locked()||bTest)return;auto* PC=Cast<APlayerController>(Quest->Player()->GetController());if(PC->WasInputKeyJustPressed(EKeys::SpaceBar))JumpPressed();if(PC->WasInputKeyJustReleased(EKeys::SpaceBar))Quest->Player()->StopJumping();bHoldGlide=PC->IsInputKeyDown(EKeys::SpaceBar);if(PC->WasInputKeyJustPressed(EKeys::LeftShift))Dash();if(PC->WasInputKeyJustPressed(EKeys::Q)||PC->WasInputKeyJustPressed(EKeys::LeftMouseButton))Pulse();}
 void AWML2CloudDirector::Pulse(){
  if(!Quest||Quest->Locked()||PulseCooldown>0)return;auto* P=Quest->Player();PulseCooldown=.3f;
@@ -39,6 +40,7 @@ void AWML2CloudDirector::Pulse(){
  }else{Set(T->SetsFlag);Activated.Add(T->SetsFlag,Clock);Quest->Notice=TEXT("命中！记忆束缚已解除 / 平台已激活");}
  Quest->NoticeTime=3;Set("bL2EchoUsed");RefreshPieces();
 }
+// Virtual so L3 can synchronize its authored geometry during world restoration.
 void AWML2CloudDirector::RefreshPieces(){
  if(!Quest)return;for(auto* A:Pieces){bool On=A->WorldFilter<0||A->WorldFilter==(int32)Quest->World;bool Flag=A->RequiresFlag.IsNone()||Has(A->RequiresFlag);
  if(A->Kind==EL2CloudKind::Barrier)Flag=!Has(A->RequiresFlag);
@@ -98,12 +100,21 @@ FString AWML2CloudDirector::AbilityText()const{return FString::Printf(TEXT("滑�
 void AWML2CloudDirector::Tick(float Dt){
  Super::Tick(Dt);if(!Quest||!Quest->Player())return;auto* P=Quest->Player();auto* M=P->GetCharacterMovement();
  if(!bInitialised){bInitialised=true;P->JumpMaxCount=2;M->MaxWalkSpeed=WalkSpeed;M->MaxFlySpeed=WalkSpeed;M->AirControl=.8f;ResetAbilities();}
+ // Explicit test-only L2 end-state fixture: exercise the existing exit/OpenLevel path.
+ if(Quest->Chapter==2&&FParse::Param(FCommandLine::Get(),TEXT("WMTestL3Chain"))&&!Has("L3_ChainFixture")){
+  Quest->StartGame();Quest->bStandalonePreview=false;Quest->World=EWMWorld::Reality;
+  Set("bL2ClueCollected");Set("bL2Returned");Set("bL2DoctorFinished");Set("L3_ChainFixture");
+  if(auto* Clue=Quest->Find("Clue"))Quest->State()->Clues.AddUnique(Clue->Text);
+  Quest->ApplyWorld();if(auto* Exit=Quest->Find("ExitL2")){
+   bool Safe=Quest->SafeTeleport(Exit->GetActorLocation());Quest->TestCheck(Safe,TEXT("L2 end-state fixture placed at real exit"));
+  }
+ }
  if(Quest->bPaused||Quest->bMainMenu||Quest->bWon){if(bTest)TestTick(Dt);return;}
  Clock+=Dt;RunSeconds+=Dt;PulseCooldown=FMath::Max(0.f,PulseCooldown-Dt);
  if(LastRespawn!=Quest->RespawnCount){LastRespawn=Quest->RespawnCount;ResetAbilities();Activated.Remove("CloudTimerA");Activated.Remove("CloudTimerB");}
  if(Quest->World!=LastWorld){LastWorld=Quest->World;RefreshPieces();}
  const FVector Pos=P->GetActorLocation();bool InCloud=(Pos.Z>900||Pos.X>2600)&&Quest->World==EWMWorld::Memory;
- P->CameraMode(InCloud);if(Quest->State())Quest->State()->Flags.Add("bL2InJumpArea",InCloud);
+ if(!bMovementOnly){P->CameraMode(InCloud);if(Quest->State())Quest->State()->Flags.Add("bL2InJumpArea",InCloud);}
  if(Quest->Locked()){M->GravityScale=1.3f;bGliding=false;if(bTest)TestTick(Dt);return;}
  if(!M->IsFalling()){GlideEnergy=GlideCapacity;bDashReady=true;bGliding=false;DashLeft=0;M->GravityScale=1.3f;}
  else if(DashLeft>0){DashLeft-=Dt;M->GravityScale=0;M->Velocity=DashDirection*(DashLeft>0?DashSpeed:WalkSpeed);bGliding=false;}
@@ -126,7 +137,7 @@ void AWML2CloudDirector::Tick(float Dt){
    if(Charged){A->LastTouch=Clock;P->LaunchCharacter(FVector(0,0,A->Boost),false,true);++SpringCount;Set(A->SetsFlag);Quest->Notice=TEXT("记忆弹簧已释放！空中调整方向抵达上层");Quest->NoticeTime=2;}
   }
  }
- if(Quest->World==EWMWorld::Memory&&Has("bL2CloudSectionEntered")&&Pos.X>2600&&Pos.Z<Quest->Checkpoint.Z-850){UE_LOG(LogTemp,Display,TEXT("CLOUD_FALL step=%d pos=%s doubles=%d dashes=%d glide=%.2f"),TestIndex,*Pos.ToString(),DoubleCount,DashCount,GlideSeconds);Quest->Respawn();}
+ if(!bMovementOnly&&Quest->World==EWMWorld::Memory&&Has("bL2CloudSectionEntered")&&Pos.X>2600&&Pos.Z<Quest->Checkpoint.Z-850){UE_LOG(LogTemp,Display,TEXT("CLOUD_FALL step=%d pos=%s doubles=%d dashes=%d glide=%.2f"),TestIndex,*Pos.ToString(),DoubleCount,DashCount,GlideSeconds);Quest->Respawn();}
  if(bTest)TestTick(Dt);
 }
 

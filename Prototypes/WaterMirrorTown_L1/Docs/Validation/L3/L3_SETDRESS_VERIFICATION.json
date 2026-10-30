@@ -1,0 +1,13 @@
+{
+  "map_sha256": "742c66bc24fe6b099473bff357b4cc6f442a4696e453f42088fabbab59dff16a",
+  "delivery_map_identical": true,
+  "protected_asset_count": 11,
+  "protected_assets_unchanged": true,
+  "parts": 1069,
+  "building_count": 50,
+  "covered_unique_interaction_ids": 47,
+  "full_route_pass": 150,
+  "full_route_fail": 0,
+  "audit_pass": 133,
+  "audit_fail": 0
+}

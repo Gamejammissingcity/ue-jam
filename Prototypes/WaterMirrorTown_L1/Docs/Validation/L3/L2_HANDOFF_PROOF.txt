@@ -1,0 +1,5 @@
+[2026.10.29-08.46.17:391][  1]LogTemp: Display: WM_TEST PASS | L2 | L2 end-state fixture placed at real exit
+[2026.10.29-08.46.17:405][  2]LogTemp: Display: WM_STATE bL2Completed
+[2026.10.29-08.46.17:609][  3]LogTemp: Display: WM_LEVEL_READY L3 nodes=36
+[2026.10.29-08.46.17:609][  3]LogTemp: Display: WM_STATE L3_Evidence_L2
+[2026.10.29-08.49.01:664][837]LogTemp: Display: WM_TEST PASS | L3 | L3_FULL_ROUTE_COMPLETE
