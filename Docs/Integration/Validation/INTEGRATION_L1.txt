@@ -1,0 +1,25 @@
+
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Integration pawn-blocking floor accepts safe landing
+PASS | L1 | Integration visible non-supporting floor rejects landing without moving player
+PASS | L1 | Integration stale focus and direct interaction reject a wall close to target
+PASS | L1 | Integration direct interaction cannot bypass obstruction
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Integration decorative no-collision geometry does not block interaction
+PASS | L1 | Integration opposite-world node rejects interaction
+PASS | L1 | Integration modal UI blocks interaction and exit without state changes
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Integration visible decoration remains non-colliding
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Boat physically blocks bridge approach
+PASS | L1 | Integration opposite-world decoration hides without collision
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Integration completed boat cannot regain blocking from world tags
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | LEVEL_INTEGRATION_AUDIT_COMPLETE

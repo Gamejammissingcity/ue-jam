@@ -210,6 +210,9 @@ public:
  UFUNCTION(BlueprintCallable) void Interact();
  UFUNCTION(BlueprintCallable,Category="B Public") void CloseDialogue(bool Confirmed=true);
  UFUNCTION(BlueprintCallable) void UseNode(AWMNode* Node);
+ bool HasInteractionLineOfSight(const AWMNode* Node) const;
+ void RunLevelIntegrationTests();
+ bool bIntegrationTestDone=false;
  UFUNCTION(BlueprintCallable) void StartGame();
  UFUNCTION(BlueprintCallable) void Escape();
  UFUNCTION(BlueprintCallable) void Restart();

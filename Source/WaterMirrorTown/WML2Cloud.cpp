@@ -45,7 +45,7 @@ void AWML2CloudDirector::RefreshPieces(){
  if(A->Kind==EL2CloudKind::Timed){const float* Start=Activated.Find(A->RequiresFlag);float Age=Start?Clock-*Start:-1;Flag=Start&&Age>=A->Delay&&Age<A->Delay+A->Duration;}
  // Springs remain visible while bound, but only launch after a successful pulse.
  if(A->Kind==EL2CloudKind::Spring)Flag=true;
- On&=Flag;A->bEnabled=On;A->SetActorHiddenInGame(!On);bool Collide=On&&A->Kind!=EL2CloudKind::Recharge&&A->Kind!=EL2CloudKind::Decoration;A->SetActorEnableCollision(Collide);if(A->Kind==EL2CloudKind::Target)A->Mesh->SetCollisionResponseToChannel(ECC_Pawn,ECR_Ignore);
+ On&=Flag;A->bEnabled=On;A->SetActorHiddenInGame(!On);bool Collide=On&&!A->ActorHasTag("NoCollision")&&A->Kind!=EL2CloudKind::Recharge&&A->Kind!=EL2CloudKind::Decoration;A->SetActorEnableCollision(Collide);if(A->Kind==EL2CloudKind::Target)A->Mesh->SetCollisionResponseToChannel(ECC_Pawn,ECR_Ignore);
  }
 }
 bool AWML2CloudDirector::Interact(AWMNode* N){

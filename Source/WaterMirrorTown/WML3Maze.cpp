@@ -38,7 +38,7 @@ void AWML3MazeDirector::Refresh(){
   if(B->StairGroup)On&=B->Orientation==(B->StairGroup==1?StairAOrientation:StairBOrientation);
   if(B->bTimed&&B->Expiry>=0&&Clock>B->Expiry)On=false;
   B->Mesh->SetCollisionResponseToChannel(ECC_Pawn,B->bTarget?ECR_Ignore:ECR_Block);
-  B->bEnabled=On;B->SetActorHiddenInGame(!On);B->SetActorEnableCollision(On);
+  B->bEnabled=On;B->SetActorHiddenInGame(!On);B->SetActorEnableCollision(On&&!B->ActorHasTag("NoCollision"));
  }
  ApplyFountainVisual();
 }
@@ -137,7 +137,7 @@ void AWML3MazeDirector::Tick(float Dt){
  const FVector Pos=P->GetActorLocation();bool Cloud=Pos.X>CloudStartX&&Quest->World==EWMWorld::Memory;
  bool Roof=Quest->World==EWMWorld::Memory&&Pos.X<18500&&Pos.Z>250;
  P->CameraMode(Cloud||Roof);Quest->State()->SetState("L3_InJumpArea",Cloud||Roof);
- for(auto* N:Points)if(N->CPIndex>0&&N->Kind==EWMKind::Checkpoint&&N->Active(Quest)&&N->Contains(Pos)&&!M->IsFalling())SaveCheckpoint(N);
+ for(auto* N:Points)if(N->CPIndex>0&&N->Kind==EWMKind::Checkpoint&&N->Active(Quest)&&N->Contains(Pos)&&!Quest->Locked()&&!M->IsFalling())SaveCheckpoint(N);
  for(auto* B:Blocks)if(B->bTimed&&B->bEnabled){FVector O,E;B->GetActorBounds(true,O,E);if(FMath::Abs(Pos.X-O.X)<E.X&&FMath::Abs(Pos.Y-O.Y)<E.Y&&FMath::Abs(Pos.Z-88-O.Z-E.Z)<20&&B->Expiry<0)B->Expiry=Clock+B->Lifetime;}
  if(MazeRespawns!=Quest->RespawnCount){MazeRespawns=Quest->RespawnCount;for(auto* B:Blocks)if(B->bTimed)B->Expiry=-1;ResetAbilities();}
  if(Cloud&&Pos.Z<Quest->Checkpoint.Z-850)Quest->Respawn();

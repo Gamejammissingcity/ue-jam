@@ -1,0 +1,21 @@
+
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Integration pawn-blocking floor accepts safe landing
+PASS | L2 | Integration visible non-supporting floor rejects landing without moving player
+PASS | L2 | Integration stale focus and direct interaction reject a wall close to target
+PASS | L2 | Integration direct interaction cannot bypass obstruction
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Integration decorative no-collision geometry does not block interaction
+PASS | L2 | Integration opposite-world node rejects interaction
+PASS | L2 | Integration modal UI blocks interaction and exit without state changes
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Integration visible decoration remains non-colliding
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Integration opposite-world decoration hides without collision
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Integration locked mirror cannot regain visibility or collision from world tags
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Integration cloud mechanism owns its state over generic world tags
+PASS | L2 | Integration cloud refresh preserves explicit no-collision rendering
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | LEVEL_INTEGRATION_AUDIT_COMPLETE

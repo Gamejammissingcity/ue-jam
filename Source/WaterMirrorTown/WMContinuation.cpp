@@ -108,7 +108,7 @@ float AWMDirector::GetMechanismProgress() const {
 }
 bool AWMDirector::TryCompleteLevel() {
  const FName Key(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
- if(Has(Key))return false;
+ if(Has(Key)||Locked())return false;
  if(!CanCompleteLevel()){
   Notice=World==EWMWorld::Memory?TEXT("出口未开放：请先通过水镜返回现实"):TEXT("出口未开放：")+Objective();
   NoticeTime=3;
