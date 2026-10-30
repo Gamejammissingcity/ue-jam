@@ -221,6 +221,8 @@ public:
  UFUNCTION(BlueprintPure,Category="B Public") bool CanCompleteLevel() const;
  // 同一机关时间轴的归一化进度，供水面/镜面表现查询，不另维护动画时钟。
  UFUNCTION(BlueprintPure,Category="B Public") float GetMechanismProgress() const;
+ static constexpr float WaterRiseDuration=3.f;
+ static constexpr float WaterRiseHeight=70.f;
  UFUNCTION(BlueprintPure,Category="B Public") static FName LevelMap(int32 Level);
  UFUNCTION(BlueprintPure,Category="B Public") TArray<FWMDialogueTopic> AvailableTopics() const;
  UFUNCTION(BlueprintCallable,Category="B Public") void SelectTopic(FName Id);

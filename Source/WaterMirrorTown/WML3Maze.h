@@ -55,6 +55,14 @@ public:
  AWML3Block* Block(FName Id) const;
  UFUNCTION(BlueprintCallable,Category="L3|State") void Refresh();
  bool Transfer(AWML3Point* Point);
+ UFUNCTION(BlueprintCallable,Category="L3|Mechanisms") bool StartFountain();
+ UFUNCTION(BlueprintPure,Category="L3|Mechanisms") float GetFountainProgress() const;
+ UFUNCTION(BlueprintPure,Category="L3|State") bool CanEnterExit() const;
+ static const TArray<FName>& ExitRequirements();
+ void AdvanceFountain(float Dt);
+ void ApplyFountainVisual();
+ void MechanismAudit();
+ FVector FountainHighPoint=FVector::ZeroVector;
  UFUNCTION(BlueprintCallable,Category="L3|Mechanisms") bool ToggleStair(int32 Group);
  UFUNCTION(BlueprintPure,Category="L3|State") bool IsExitReady() const;
  UFUNCTION(BlueprintPure,Category="L3|State") bool IsMirrorAvailable(FName Id) const;

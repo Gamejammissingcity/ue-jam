@@ -24,6 +24,7 @@ void AWML3MazeDirector::BeginPlay(){
  bAudit=FParse::Param(FCommandLine::Get(),TEXT("WML3Audit"));
  if(Quest&&Quest->State()&&(bMazeTest||bAudit))Quest->State()->OnLevelCompleted.AddDynamic(this,&AWML3MazeDirector::ObserveCompletion);
  if(!Quest||!Quest->State()||!Quest->State()->PendingRestore){Set("L3_Started");if(Has("bL1ClueCollected"))Set("L3_Evidence_L1");if(Has("bL2ClueCollected"))Set("L3_Evidence_L2");}
+ if(auto* Water=Block("FountainWater"))FountainHighPoint=Water->GetActorLocation();
  StairAOrientation=Has("L3_StairANorth")?1:0;StairBOrientation=Has("L3_StairBAcross")?1:0;
  Refresh();
 }
@@ -39,6 +40,7 @@ void AWML3MazeDirector::Refresh(){
   B->Mesh->SetCollisionResponseToChannel(ECC_Pawn,B->bTarget?ECR_Ignore:ECR_Block);
   B->bEnabled=On;B->SetActorHiddenInGame(!On);B->SetActorEnableCollision(On);
  }
+ ApplyFountainVisual();
 }
 void AWML3MazeDirector::SaveCheckpoint(AWML3Point* N){
  CPIndex=N->CPIndex;CurrentCP=CPIndex;Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=Quest->World;Quest->bCheckpointThird=N->bArrivalThird;
@@ -61,7 +63,7 @@ bool AWML3MazeDirector::Interact(AWMNode* Base){
  auto* N=Cast<AWML3Point>(Base);if(!N)return false;
  const FName Id=N->Id;
  auto Reject=[&](const TCHAR* T){Quest->Notice=T;Quest->NoticeTime=4;};
- if(Id=="FountainLever"){Set("L3_M5Active");Reject(TEXT("喷泉注水完成，M5 可双向通行。"));return true;}
+ if(Id=="FountainLever"){StartFountain();return true;}
  if(Id=="RouteIntel"){Set("L3_RouteIntelKnown");Quest->Dialogue=N->Text;return true;}
  if(Id=="EvidenceL1"||Id=="EvidenceL2"||Id=="ArchiveMap"){
   if(N->Text.IsEmpty()){Quest->Notice=TEXT("证据内容不可用，尚未记录");Quest->NoticeTime=3;return true;}
@@ -116,7 +118,7 @@ void AWML3MazeDirector::Pulse(){
  else{Quest->Notice=TEXT("瞄准紫色晶体 [Q / 左键]；靠近或寻找合适高度。");Quest->NoticeTime=2;}
 }
 FString AWML3MazeDirector::Objective()const{
- if(!Has("L3_M5Active"))return TEXT("L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5");
+ if(!Has("L3_M5Active"))return Has("L3_FountainStarted")?FString::Printf(TEXT("喷泉正在注水 [%d%%]，水位到顶后开启 M5"),FMath::RoundToInt(GetFountainProgress()*100)):TEXT("L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5");
  if(!Has("L3_RouteIntelKnown"))return TEXT("M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌");
  if(!Has("L3_M6Reached"))return TEXT("沿橙色屋顶：二段跳 + 滑翔 + 冲刺，抵达 M6");
  if(!Has("L3_M7Unlocked"))return FString::Printf(TEXT("现实水渠：Q 解除 N1 地面 / N2 高台 / N3 露台封印 [%d/3]"),SealCount);
@@ -131,7 +133,7 @@ void AWML3MazeDirector::Tick(float Dt){
  if(Quest&&Quest->bNeedsRestore)return;
  Super::Tick(Dt);if(!Quest||!Quest->Player())return;auto* P=Quest->Player();auto* M=P->GetCharacterMovement();
  if(!bMazeReady){bMazeReady=true;Quest->bMainMenu=false;Quest->StartGame();if(bAudit){SafetyAudit();return;}}
- if(Quest->bPaused||Quest->bWon){if(bMazeTest)MazeTest(Dt);return;}MirrorCooldown=FMath::Max(0.f,MirrorCooldown-Dt);MazeTime+=Dt;
+ if(Quest->bPaused||Quest->bWon){if(bMazeTest)MazeTest(Dt);return;}MirrorCooldown=FMath::Max(0.f,MirrorCooldown-Dt);MazeTime+=Dt;AdvanceFountain(Dt);
  const FVector Pos=P->GetActorLocation();bool Cloud=Pos.X>CloudStartX&&Quest->World==EWMWorld::Memory;
  bool Roof=Quest->World==EWMWorld::Memory&&Pos.X<18500&&Pos.Z>250;
  P->CameraMode(Cloud||Roof);Quest->State()->SetState("L3_InJumpArea",Cloud||Roof);
@@ -144,6 +146,7 @@ void AWML3MazeDirector::Tick(float Dt){
 }
 void AWML3MazeDirector::Verify(bool OK,const FString& Name){Quest->TestCheck(OK,Name);if(!OK){bMazeFailed=true;FPlatformMisc::RequestExitWithStatus(false,1);}}
 void AWML3MazeDirector::SafetyAudit(){
+ MechanismAudit();
  auto* P=Quest->Player();
  auto Setup=[&](FVector At,int W){Quest->World=W==0?EWMWorld::Reality:EWMWorld::Memory;Quest->ApplyWorld();Refresh();Verify(Quest->SafeTeleport(At),TEXT("Audit fixture capsule and floor clearance"));MirrorCooldown=0;};
  Verify(!Has("L3_Evidence_L1")&&!Has("L3_Evidence_L2"),TEXT("Standalone starts without assumed L1/L2 evidence"));
@@ -168,7 +171,7 @@ void AWML3MazeDirector::SafetyAudit(){
  Interact(Quest->Find("ChoiceEast"));Interact(Quest->Find("ChoiceMarket"));Verify(!Has("L3_MapPuzzleSolved"),TEXT("Both wrong spatial choices remain retryable"));Interact(Quest->Find("ChoiceWest"));Verify(Has("L3_MapPuzzleSolved")&&!Has("L3_M9Active"),TEXT("Correct route selection alone does not open M9"));HitTarget(Block("FinalWest"));Verify(Has("L3_M9Active"),TEXT("Correct route plus corresponding echo anchor opens M9"));Quest->Checkpoint=FVector(22000,4200,2290);Quest->CheckpointWorld=EWMWorld::Memory;Quest->Respawn();Verify(Has("L3_M9Active")&&Has("L3_AnchorBActive"),TEXT("Archive respawn retains puzzle and permanent shortcut"));
  for(auto* B:Blocks)if(B->bTimed){B->Expiry=0;Clock=FMath::Max(Clock,.1f);Refresh();Verify(!B->GetActorEnableCollision()&&B->IsHidden(),TEXT("Expired timed cloud disables visibility and collision"));B->Expiry=-1;Refresh();Verify(B->GetActorEnableCollision(),TEXT("Timed cloud can reset for another attempt"));}
  const auto OriginalFlags=Quest->State()->Flags;const EWMWorld OriginalWorld=Quest->World;
- const FName Required[]={"L3_RouteIntelKnown","L3_M6Reached","L3_M7Unlocked","L3_CloudEntered","L3_AnchorAActive","L3_AnchorBActive","L3_Evidence_L1","L3_Evidence_L2","L3_MapRead","L3_MapPuzzleSolved","L3_M9Active","L3_ReturnedToReality"};
+ const auto& Required=ExitRequirements();
  Quest->World=EWMWorld::Reality;for(FName Key:Required)Set(Key);
  Verify(IsExitReady()&&Quest->CanCompleteLevel(),TEXT("L3 unified exit query accepts complete authored conditions"));
  for(FName Key:Required){Quest->State()->Flags.Remove(Key);Verify(!Quest->TryCompleteLevel()&&!Has("bL3Completed"),TEXT("L3 exit rejects missing ")+Key.ToString());Quest->State()->Flags.Add(Key,true);}
@@ -180,8 +183,11 @@ void AWML3MazeDirector::SafetyAudit(){
 void AWML3MazeDirector::MazeTest(float Dt){
  if(bMazeFailed)return;auto* P=Quest->Player();auto* M=P->GetCharacterMovement();auto* PC=Cast<APlayerController>(P->GetController());
  if(Quest->bWon){if(MazePhase!=99){Verify(CompletionNotifications==1&&CompletionNext==0,TEXT("L3 completion delegate broadcasts once with final next level zero"));const int32 Before=Quest->State()->Revision;Verify(!Quest->TryCompleteLevel()&&Before==Quest->State()->Revision,TEXT("L3 repeated completion is rejected without state broadcast"));Verify(Has("L3_Completed")&&Has("L3_M9Active")&&SealCount==3&&Has("L3_AnchorAActive")&&Has("L3_AnchorBActive"),TEXT("L3_FULL_ROUTE_COMPLETE"));Verify(DoubleCount>0&&DashCount>0&&GlideSeconds>0&&RechargeCount>0,TEXT("L3 all movement abilities and moving recharge used"));if(Has("bL1Completed")&&Has("bL2Completed")&&Has("bL3Completed"))Verify(true,TEXT("MAIN_MENU_TO_END_COMPLETE"));for(int i=1;i<=8;++i)Verify(Has(FName(*FString::Printf(TEXT("L3_CP%d"),i))),FString::Printf(TEXT("CP%d visited"),i));FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/TEXT("WaterMirrorBuild/L3_Complete.png"),true,false);MazePhase=99;MazeStepTime=0;}MazeStepTime+=Dt;if(MazeStepTime>2)FPlatformMisc::RequestExitWithStatus(false,0);return;}
+ if(FParse::Param(FCommandLine::Get(),TEXT("WML3FountainResume"))&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeWrite"))&&Quest->MechanismTime>.8f&&Quest->MechanismTime<2.f&&!M->IsFalling()){
+  Verify(Quest->State()->SaveProgress(Quest->ProgressSlot()),TEXT("L3_FOUNTAIN_SNAPSHOT_WRITTEN"));FPlatformMisc::RequestExitWithStatus(false,0);return;
+ }
  int32 ResumeChapter=2;FParse::Value(FCommandLine::Get(),TEXT("WMResumeChapter="),ResumeChapter);
- if(ResumeChapter==3&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeWrite"))&&Has("L3_AnchorAActive")&&StairBOrientation==1&&!Has("L3_AnchorBActive")&&MazePhase==0&&!Quest->Locked()&&!M->IsFalling()){Verify(Quest->State()->SaveProgress(Quest->ProgressSlot()),TEXT("B_RESUME_SNAPSHOT_WRITTEN"));FPlatformMisc::RequestExitWithStatus(false,0);return;}
+ if(!FParse::Param(FCommandLine::Get(),TEXT("WML3FountainResume"))&&ResumeChapter==3&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeWrite"))&&Has("L3_AnchorAActive")&&StairBOrientation==1&&!Has("L3_AnchorBActive")&&MazePhase==0&&!Quest->Locked()&&!M->IsFalling()){Verify(Quest->State()->SaveProgress(Quest->ProgressSlot()),TEXT("B_RESUME_SNAPSHOT_WRITTEN"));FPlatformMisc::RequestExitWithStatus(false,0);return;}
  if(MazeStep>=Route.Num()){Verify(false,TEXT("Route ended without R5 completion"));return;}
  if(Quest->Locked()){if(!Quest->Dialogue.IsEmpty())Quest->Interact();return;}
  MazeStepTime+=Dt;if(MazeStepTime>60){Verify(false,FString::Printf(TEXT("L3 step %d timeout at %s target %s action %s"),MazeStep,*P->GetActorLocation().ToString(),*Route[MazeStep].Position.ToString(),*Route[MazeStep].Action));return;}
@@ -202,6 +208,7 @@ void AWML3MazeDirector::MazeTest(float Dt){
  if(S.Action==TEXT("use")||S.Action==TEXT("reject")){
   auto* N=Cast<AWML3Point>(Quest->Find(S.Target));if(!N){Verify(false,TEXT("Missing L3 interaction"));return;}
   PC->SetControlRotation((N->GetActorLocation()-P->Camera->GetComponentLocation()).Rotation());if(MazePhase++<15||MirrorCooldown>0)return;
+  if((N->Id=="M5"||N->Id=="M5Return")&&Has("L3_FountainStarted")&&!Has("L3_M5Active"))return;
   Verify(Quest->Focus==N,TEXT("Interaction focus: ")+S.Target.ToString());FVector Before=P->GetActorLocation();Quest->Interact();
   if(S.Action==TEXT("reject"))Verify(Before.Equals(P->GetActorLocation(),1)&&!Has("L3_M9Active"),TEXT("Premature mirror or wrong choice safely rejected"));
   else if(N->Kind==EWMKind::Mirror)Verify(P->GetActorLocation().Equals(N->SafePoint,10)&&int(Quest->World)==N->DestinationWorld,TEXT("Mirror arrival/world safe: ")+S.Target.ToString());
@@ -215,4 +222,4 @@ void AWML3MazeDirector::MazeTest(float Dt){
  Next();
 }
 
-void AWML3MazeDirector::ObserveCompletion(int32 CompletedLevel,int32 NextLevel){if(CompletedLevel==3){++CompletionNotifications;CompletionNext=NextLevel;}}
+void AWML3MazeDirector::ObserveCompletion(int32 CompletedLevel,int32 NextLevel){if(CompletedLevel==3){++CompletionNotifications;CompletionNext=NextLevel;Verify(!Has("L3_ExitReady")&&!IsExitReady(),TEXT("L3 completion callback observes final exit readiness cleared"));}}

@@ -225,7 +225,7 @@ void AWMDirector::FinishLevel(){
  const FName Completed(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
  if(Chapter<3&&!bStandalonePreview&&!FPackageName::DoesPackageExist(LevelMap(Chapter+1).ToString())){Notice=TEXT("下一章地图未安装，当前进度保留");NoticeTime=8;return;}
  if(bTesting&&Chapter==2&&!bL2CompletionTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety"))){bL2CompletionTestDone=true;RunL2CompletionTests();}
- if(Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))Flag("L3_Completed");
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this))){Flag("L3_Completed");Maze->Refresh();}
  Flag(Completed);
  if(bTesting&&Chapter==1&&!bStandalonePreview&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety")))RunMirrorPrefabTests();
  if(bTesting)TestCheck(true,TEXT("B public completion API accepted authored conditions"));
@@ -262,7 +262,7 @@ void AWMDirector::Tick(float Dt){
   }
   if(Transition>=1.2f){Transition=-1;PendingMirror=nullptr;}return;
  }
- if(MechanismTime>=0){
+ if(MechanismTime>=0&&!Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this))){
   if(bTesting&&Chapter==2&&!bWaterMechanismTestDone&&MechanismTime>.5f){
    bWaterMechanismTestDone=true;
    auto* Mirror=Find("M3");auto* Lever=Find("GateL2");
@@ -274,8 +274,8 @@ void AWMDirector::Tick(float Dt){
    auto* Snapshot=NewObject<UWMProgressSave>();
    TestCheck(CaptureSave(Snapshot)&&FMath::IsNearlyEqual(Snapshot->MechanismTime,Before),TEXT("L2 mid-animation snapshot retains mechanism time"));
   }
-  MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/3.f,0.f,1.f);
-  for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,70*A));}
+  MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/WaterRiseDuration,0.f,1.f);
+  for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,WaterRiseHeight*A));}
   if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2){Flag("bL2MirrorActive");ApplyWorld();}else Flag("bL3Mirror1Active");MechanismTime=-1;}
  }
  if(Has("bL1GateOpened")&&Chapter==1){for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("Wheel"))I->AddActorLocalRotation(FRotator(0,0,Dt*45));if(I->ActorHasTag("Flow")){I->SetActorHiddenInGame(World!=EWMWorld::Reality);}}}

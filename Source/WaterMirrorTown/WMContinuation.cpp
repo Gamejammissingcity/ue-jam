@@ -101,8 +101,8 @@ bool AWMDirector::RestoreSavedScene() {
  return true;
 }
 float AWMDirector::GetMechanismProgress() const {
- if(Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))return Has("L3_M5Active")?1.f:0.f;
- if(MechanismTime>=0)return FMath::Clamp(MechanismTime/3.f,0.f,1.f);
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))return Maze->GetFountainProgress();
+ if(MechanismTime>=0)return FMath::Clamp(MechanismTime/WaterRiseDuration,0.f,1.f);
  const FName Complete=Chapter==1?FName("bL1BoatMoved"):Chapter==2?FName("bL2MirrorActive"):Chapter==3?FName("bL3Mirror1Active"):NAME_None;
  return Has(Complete)?1.f:0.f;
 }
@@ -114,6 +114,7 @@ bool AWMDirector::TryCompleteLevel() {
   NoticeTime=3;
   return false;
  }
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))if(!Maze->CanEnterExit()){Notice=TEXT("请在现实出口区域站稳，并结束当前交互后通关");NoticeTime=3;return false;}
  FinishLevel();return Has(Key);
 }
 TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {

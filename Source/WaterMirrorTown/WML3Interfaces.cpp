@@ -1,5 +1,6 @@
 #include "WML3Maze.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "Misc/CommandLine.h"
 
 bool AWML3MazeDirector::UsesThirdPerson() const {
  if(!Quest||!Quest->Player()||Quest->World!=EWMWorld::Memory)return false;
@@ -7,7 +8,7 @@ bool AWML3MazeDirector::UsesThirdPerson() const {
 }
 bool AWML3MazeDirector::IsExitReady() const {
  if(!Quest||Quest->World!=EWMWorld::Reality||Has("bL3Completed")||Has("L3_Completed"))return false;
- const FName Required[]={"L3_RouteIntelKnown","L3_M6Reached","L3_M7Unlocked","L3_CloudEntered","L3_AnchorAActive","L3_AnchorBActive","L3_Evidence_L1","L3_Evidence_L2","L3_MapRead","L3_MapPuzzleSolved","L3_M9Active","L3_ReturnedToReality"};
+ const auto& Required=ExitRequirements();
  for(FName Key:Required)if(!Has(Key))return false;return true;
 }
 bool AWML3MazeDirector::IsMirrorAvailable(FName Id) const {
@@ -36,11 +37,15 @@ bool AWML3MazeDirector::RestoreSave(const UWMProgressSave* Save) {
     !FMath::IsFinite(Data.MirrorCooldown)||Data.MirrorCooldown<0||Data.Expiries.Num()!=Blocks.Num())return false;
  if(Data.StairA!=int(Save->Flags.FindRef("L3_StairANorth"))||Data.StairB!=int(Save->Flags.FindRef("L3_StairBAcross")))return false;
  for(auto* B:Blocks)if(!IsValid(B)||!Data.Expiries.Contains(B->Id)||!FMath::IsFinite(Data.Expiries[B->Id]))return false;
+ if(Save->Flags.FindRef("L3_M5Active")){if(Save->MechanismTime>=0)return false;}
+ else if(Save->Flags.FindRef("L3_FountainStarted")){if(Save->MechanismTime<0||Save->MechanismTime>=AWMDirector::WaterRiseDuration)return false;}
+ else if(Save->MechanismTime>=0)return false;
  if(!Super::RestoreSave(Save))return false;
  CPIndex=Data.Checkpoint;StairAOrientation=Data.StairA;StairBOrientation=Data.StairB;
  MazeTime=Data.Time;MirrorCooldown=Data.MirrorCooldown;
  for(auto* B:Blocks)B->Expiry=Data.Expiries[B->Id];
  if(bMazeTest){MazeStep=Data.RouteIndex;MazePhase=0;MazeStepTime=MazeAirTime=0;bJump1=bJump2=bDashSent=false;}
+ if(FParse::Param(FCommandLine::Get(),TEXT("WML3FountainResume")))Verify(GetFountainProgress()>0&&GetFountainProgress()<1&&!IsMirrorAvailable("M5"),TEXT("L3_FOUNTAIN_MID_RISE_RESTORED"));
  MazeRespawns=Quest->RespawnCount;bMazeReady=true;Refresh();
  if(Quest->bTesting)Verify(CurrentCP==CPIndex&&StairAOrientation==Data.StairA&&StairBOrientation==Data.StairB,TEXT("L3_INTERFACE_SNAPSHOT_RESTORED"));
  return true;
