@@ -1,33 +1,12 @@
-# L3 记忆迷径：当前本地工程交付
+# 记忆迷径公共接口整合
 
-分支：`delivery/l3-memory-maze-20261029`。本分支交付当前本地 L3 三层迷宫、机关逻辑和城市/档案室/交互灰模，基于对应本地工程的旧 L2 快照 `40d7ebf`。
+当前 L3 交付保留原三分区地图、1069 个装饰灰模与玩法碰撞，接入已整合新版 L2 的公共运行时。唯一工程入口为根目录 MissingWaterCity.uproject，实际使用 UE 5.8.4，EngineAssociation 保持 5.8。
 
-**这是独立可运行的本地快照，不是最新统一工程 main 或最新 L2 整合分支的替代版本。** 未覆盖这两个远端分支，尚未合入它们新增的公共存档与对话系统；不要整体合并覆盖队友代码。后续接入统一工程需逐项移植 L3 及其小量公共接入点，并重新测试。
+- 状态统一由 WMGameInstance 存储，世界与机关变化通过同一状态事件广播。
+- 新版镜面、楼梯、封印、锚点与档案室有明确查询/写入归属；通关请求统一进入 WMDirector。
+- 增加楼梯布局、限时平台、镜面冷却、检查点世界和玩家位置的磁盘快照恢复。
+- 交互、出口和接入边界见 [接口与状态映射](Docs/L3/接口与状态映射.md)。验证结果见 [接口验收记录](Docs/L3/接口验收记录.md)。
 
-## 打开正确工程
+普通启动仍用根目录工程。单关原路线：Scripts/PlayL3.ps1 -Test；边界专项：-Audit；两进程恢复：Scripts/TestL3InterfacesResume.ps1。引擎不在默认目录时指定 -EngineRoot。
 
-工程：`Prototypes/WaterMirrorTown_L1/MissingWaterCity.uproject`。
-
-关卡：`/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze`。
-
-需要 UE 5.8.4、Visual Studio C++ 构建组件及 Git LFS。拉取 LFS 文件后，在上述工程目录运行（引擎路径按本机调整）：
-
-```powershell
-./Scripts/Project.ps1 -Action Build -EngineRoot D:/UE/UE_5.8
-./Scripts/PlayL3.ps1 -EngineRoot D:/UE/UE_5.8
-```
-
-输入：WASD、鼠标视角、E 交互、Space 二段跳/按住滑翔、Shift 空冲、Q/左键冲击、J 证据。地图已保存灰模，不需要先跑生成脚本。
-
-## 内容
-
-- 现实街区、记忆小镇、记忆云端三分区及 M5–M10 水镜网络。
-- 双楼梯重构、三封印、双锚点、永久回救路径、档案室推理、CP1–CP8。
-- 50 栋城市场景建筑、1,069 个新增灰模构件，以及全部交互点的实体造型。
-- 关卡生成/灰模补齐脚本、实现/测试/交接文档与实景截图。
-
-报告位于工程目录：`L3_IMPLEMENTATION_REPORT.md`、`L3_TEST_REPORT.md`、`L3_SETDRESS_REPORT.md`、`L3_HANDOFF.md`。美术替换分组在 Outliner `L3/Art`；新增装饰模型不承担玩法碰撞，保持原有机关和平台碰撞。
-
-正常地图入口和角色控制保持不变。自动测试 `PlayL3.ps1 -Test` / `-Audit` / `-Chain`；Chain 使用 L2 出口状态夹具，不能当作完整 L2 通关测试。人工首玩时长及发行打包未验证。
-
-不上传生成缓存、编译产物、备份或本机敏感配置；使用已有交付分支的脱敏配置。
+本次在独立工作树完成，原共享目录的未提交改动未被覆盖。只更新 L3 交付分支，不自动合入 main。原交付记录已归档至 Docs/L3，历史独立工程的路径和测试不作为当前接口版本的验收结果。

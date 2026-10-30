@@ -1,0 +1,43 @@
+B 公共功能与 L1 验收：2026-10-28
+
+范围
+目标为 Wangqinyang / A 交付的 MissingWaterCity 工程，L1_BrokenBridge。
+用户明确要求 L2/L3 保持搁置，本轮不串联三关、不重做关卡。
+保留 A 的角色、GameMode、交互、Director 和单一 GameInstance。
+已有 .umap / .uasset 无改动；仅增加六个继承 WMNode 的 B 公共预设。
+
+交付
+1. 暂停保存、主菜单/暂停继续；重载 L1 后恢复玩家视角、现实/记忆、机关和任务证据。
+2. 位置受阻回安全点，跌落不清空线索；重叠/销毁镜头区正确恢复相机。
+3. 水镜失效取消切换；可选配置目标朝向；保持 A 原水镜默认行为。
+4. 离线 NPC 配置文本、带条件的推荐话题（界面最多三个）、稳定 ID 证据去重。
+5. 保留统一状态查询、变化/通关通知；重复通关不重复通知。
+6. Windows Development 包仅烘焙 L1；编辑器工具插件不进入游戏目标。
+
+验证
+UE 5.8.4 / CL 58902052；WaterMirrorTownEditor 和游戏目标编译通过。
+WaterMirror.B.PublicProgress：Success，20 条断言，独立临时槽真实磁盘读写。
+编辑器 -game L1：85 PASS，0 FAIL，含 A 原路线及 B 异常恢复。
+编辑器两个独立进程：保存退出、重启读取、恢复世界/玩家/机关、完成 L1，通过。
+实际 Windows 成品程序两个独立进程：94 PASS，0 FAIL；同样验证恢复并完成 L1。
+成品主菜单和完成界面截图已检查，中文正常显示；运行日志无 Error/Fatal error。
+PAK 内容仅有引擎 Entry 与 L1_BrokenBridge 两张地图，无 L2/L3。
+六个预设重新加载后的 Kind 校验全部通过。
+运行记录分别见 B_L1_RUNTIME_TESTS.txt、B_PACKAGED_RESUME_TESTS.txt。
+
+复现
+Scripts/Project.ps1 -Action Build / TestPublic / TestL1 / TestResume / PackageL1 -EngineRoot <UE5.8路径>
+打包后：Scripts/TestPackagedL1.ps1 -Resume
+成品：Releases/L1-Windows/Windows/WaterMirrorTown.exe（整个 Windows 目录一起交付）
+测试使用独立存档，未覆盖玩家默认存档。生成包、日志、缓存留在 D 盘，不提交 Git。
+
+飞书 B 分工边界
+B01：当前机项目构建可运行；队友加入、另一台电脑打开仍需队友实际验收。
+B02/B03/B05：公共交互/水镜/状态基础已接入 A 的 L1 并回归。
+B04/B06：相机与恢复公共能力已验证；L2/L3 实际跳跃路线验收继续搁置。
+B07：离线对话/话题/证据接口完成；正式剧情文本和节点摆放由对应负责人确认。
+B08：三关串联明确搁置，不标完成。
+B09：本机 Windows 打包与脱离编辑器运行通过；独立队友电脑验收待进行。
+B10：本轮 L1 已发现的恢复问题已修复；后续团队试玩问题仍按实际反馈处理。
+没有替 A/C/E 修改飞书任务状态，也未改变 A 的现实开闸流程。
+编辑器 -game 中既有 ToolsetRegistry PythonTestRunner/AgentSkill 日志问题仍存在，未阻断回归；成品无此编辑器插件问题。
