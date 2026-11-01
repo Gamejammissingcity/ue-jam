@@ -34,3 +34,6 @@ __pycache__/
 *.pfx
 *.p12
 *.key
+# Local asset-import logs and Windows folder metadata.
+/SourceArt/**/*.log
+/SourceArt/**/desktop.ini

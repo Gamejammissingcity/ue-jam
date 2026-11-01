@@ -1,0 +1,411 @@
+[
+  {
+    "file": "l1 .fbx",
+    "models": [
+      {
+        "model": "Retopo_modular_wooden_pier_section_05\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "jianbian z\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31bridge.png"
+                  ],
+                  [
+                    "31bridge.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "Retopo_房屋1\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "house.001\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31house1.png"
+                  ],
+                  [
+                    "31house1.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "bottom\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "31shuikeng\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31shuikeng.png"
+                  ],
+                  [
+                    "31shuikeng.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "modular_wooden_pier_planks\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "jianbian z\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31bridge.png"
+                  ],
+                  [
+                    "31bridge.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "water\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "31shuikeng\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31shuikeng.png"
+                  ],
+                  [
+                    "31shuikeng.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "柱体\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "31crrler\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31controler.png"
+                  ],
+                  [
+                    "31controler.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.001\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.002\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.003\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.004\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.005\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.006\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "boat\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31boat.png"
+                  ],
+                  [
+                    "31boat.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.007\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "shuizha\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31shuizha.png"
+                  ],
+                  [
+                    "31shuizha.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.008\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "New Group Material.002\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\textures\\packed\\31shuiqu"
+                  ],
+                  [
+                    "textures\\packed\\31shuiqu"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.009\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "shuizha\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31shuizha.png"
+                  ],
+                  [
+                    "31shuizha.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "立方体.010\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "31crrler\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "E:\\TGJ L1\\31controler.png"
+                  ],
+                  [
+                    "31controler.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "水车.fbx",
+    "models": [
+      {
+        "model": "Retopo_Obj3d66-1458406-15-127\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "Lime._Mat3d66-1537433-4-704.001\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "C:\\Users\\Administrator\\Desktop\\jianmo\\wood.png"
+                  ],
+                  [
+                    "C:\\Users\\Administrator\\Desktop\\jianmo\\wood.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "水车2\u0000\u0001Model",
+        "materials": [
+          {
+            "name": "Lime._Mat3d66-1537433-4-704.001\u0000\u0001Material",
+            "textures": [
+              {
+                "channel": "DiffuseColor",
+                "files": [
+                  [
+                    "C:\\Users\\Administrator\\Desktop\\jianmo\\wood.png"
+                  ],
+                  [
+                    "C:\\Users\\Administrator\\Desktop\\jianmo\\wood.png"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

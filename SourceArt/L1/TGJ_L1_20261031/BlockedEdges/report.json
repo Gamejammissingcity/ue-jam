@@ -1,0 +1,28 @@
+{
+  "new_visuals": 92,
+  "protected_actors": 27,
+  "formal_unchanged": true,
+  "interaction_clearance_cm": 160,
+  "collision_policy": "Existing proxies retained; new visuals have no collision",
+  "river_opening_preserved": true,
+  "views": [
+    {
+      "name": "land-boundary",
+      "location": [
+        2700,
+        0,
+        165
+      ],
+      "yaw": 0
+    },
+    {
+      "name": "river-opening",
+      "location": [
+        650,
+        1600,
+        165
+      ],
+      "yaw": 100
+    }
+  ]
+}

@@ -124,7 +124,7 @@ void AWMDirector::BeginPlay(){
  UE_LOG(LogTemp,Display,TEXT("WM_LEVEL_READY L%d nodes=%d"),Chapter,Nodes.Num());
 }
 void AWMDirector::StartGame(){bMainMenu=false;if(State())State()->bGameStarted=true;if(auto* P=Player())if(auto* PC=Cast<AWMController>(P->GetController())){PC->SetControlRotation(FRotator(0,PC->GetControlRotation().Yaw,0));PC->RefreshInputMode();}}
-void AWMDirector::Restart(){UGameplayStatics::SetGamePaused(this,false);if(State())State()->ResetRun();UGameplayStatics::OpenLevel(this,TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"));}
+void AWMDirector::Restart(){const FName Target=ResolveRestartMap(Chapter,CurrentSceneMap());UGameplayStatics::SetGamePaused(this,false);if(State())State()->ResetRun();UGameplayStatics::OpenLevel(this,Target);}
 void AWMDirector::Escape(){if(Transition>=0)return;if(!Dialogue.IsEmpty()){CloseDialogue(false);return;}if(bJournal){bJournal=false;return;}if(!bMainMenu&&!bWon){bPaused=!bPaused;UGameplayStatics::SetGamePaused(this,bPaused);}}
 void AWMDirector::Journal(){if(Transition>=0||bMainMenu||bWon)return;bJournal=!bJournal;CloseDialogue(false);}
 FString AWMDirector::Objective()const{

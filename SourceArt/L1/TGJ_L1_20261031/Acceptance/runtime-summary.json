@@ -1,0 +1,28 @@
+﻿[
+    {
+        "phase":  "02-04-interactions-mechanisms-worlds",
+        "gameplay_checks":  "passed",
+        "log":  "C:\\Users\\tiany\\ue-gj\\SourceArt\\L1\\TGJ_L1_20261031\\Acceptance\\02-04-interactions-mechanisms-worlds.log"
+    },
+    {
+        "phase":  "05-save-write",
+        "gameplay_checks":  "passed",
+        "log":  "C:\\Users\\tiany\\ue-gj\\SourceArt\\L1\\TGJ_L1_20261031\\Acceptance\\05-save-write.log"
+    },
+    {
+        "resumed_art_map":  false,
+        "loaded_maps":  [
+                            "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration?Name=Player",
+                            "/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"
+                        ],
+        "visual_persistence":  "failed: continue loads formal graybox map",
+        "gameplay_checks":  "passed",
+        "phase":  "05-save-read",
+        "log":  "C:\\Users\\tiany\\ue-gj\\SourceArt\\L1\\TGJ_L1_20261031\\Acceptance\\05-save-read.log"
+    },
+    {
+        "phase":  "06-full-route",
+        "gameplay_checks":  "passed",
+        "log":  "C:\\Users\\tiany\\ue-gj\\SourceArt\\L1\\TGJ_L1_20261031\\Acceptance\\06-full-route.log"
+    }
+]

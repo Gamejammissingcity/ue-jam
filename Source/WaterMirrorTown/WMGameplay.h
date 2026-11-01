@@ -30,6 +30,8 @@ public:
  UPROPERTY() bool CheckpointThirdPerson=false;
  UPROPERTY() TMap<FName,FString> Evidence;
  UPROPERTY() bool HasSceneSnapshot=false;
+ // Optional in schema 2: older saves use their chapter's formal map.
+ UPROPERTY() FName SceneMap;
  UPROPERTY() FTransform PlayerTransform;
  UPROPERTY() FRotator ViewRotation;
  UPROPERTY() TMap<FName,FTransform> MechanismTransforms;
@@ -195,6 +197,9 @@ public:
  bool CaptureSave(UWMProgressSave* Save) const;
  bool RestoreSavedScene();
  FString ProgressSlot() const;
+ FName CurrentSceneMap() const;
+ static FName ResolveSceneMap(int32 Level,FName SavedMap=NAME_None);
+ static FName ResolveRestartMap(int32 Level,FName CurrentMap);
  UPROPERTY() AWMNode* DialogueNode=nullptr;
  bool bPendingDoctorCompletion=false;
  bool bNeedsRestore=false;

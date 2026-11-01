@@ -1,0 +1,35 @@
+{
+  "adjusted_visuals": 77,
+  "new_actors": 8,
+  "protected_actors": 27,
+  "formal_unchanged": true,
+  "views": [
+    {
+      "name": "spawn",
+      "location": [
+        2350,
+        1700,
+        165
+      ],
+      "yaw": -90
+    },
+    {
+      "name": "gate",
+      "location": [
+        1800,
+        -1000,
+        165
+      ],
+      "yaw": 145
+    },
+    {
+      "name": "far-bank",
+      "location": [
+        -1100,
+        600,
+        165
+      ],
+      "yaw": -125
+    }
+  ]
+}

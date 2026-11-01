@@ -1,0 +1,42 @@
+
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Main menu visible
+PASS | L1 | Spawn looks horizontally, not into floor
+PASS | L1 | MouseX input reaches Enhanced Input and rotates yaw
+PASS | L1 | MouseY input reaches Enhanced Input and rotates pitch
+PASS | L1 | Menu releases cursor and restores look input
+PASS | L1 | B05 public completion API rejects missing conditions
+PASS | L1 | Premature exit rejected
+PASS | L1 | physical route step 0 negative_exit
+PASS | L1 | B07 authored NPC has offline dialogue and recommended topics
+PASS | L1 | B07 authored NPC topic can be selected
+PASS | L1 | physical route step 1 use
+PASS | L1 | physical route step 2
+PASS | L1 | Gate rejected before observation or while in memory
+PASS | L1 | physical route step 3 reject_gate
+PASS | L1 | Repeated mirror input locked
+PASS | L1 | physical route step 4 use
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | Boat physically blocks bridge approach
+PASS | L1 | bL1EnteredMemory
+PASS | L1 | physical route step 5 assert
+PASS | L1 | physical route step 6
+PASS | L1 | bL1BridgeObserved
+PASS | L1 | physical route step 7 assert
+PASS | L1 | physical route step 8
+PASS | L1 | Gate rejected before observation or while in memory
+PASS | L1 | physical route step 9 reject_gate
+PASS | L1 | Repeated mirror input locked
+PASS | L1 | physical route step 10 use
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | bL1ReturnedForGate
+PASS | L1 | physical route step 11 assert
+PASS | L1 | physical route step 12 use
+PASS | L1 | Gate opened in reality after memory observation
+PASS | L1 | physical route step 13 check_reality_gate
+PASS | L1 | World visibility and collision synchronized
+PASS | L1 | Reality bridge gap / memory bridge floor collision
+PASS | L1 | B_RESUME_SNAPSHOT_WRITTEN

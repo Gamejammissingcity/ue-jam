@@ -29,3 +29,10 @@
 *.ogg filter=lfs diff=lfs merge=lfs -text
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+# Source archives and binary interchange data.
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.xlsx filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+# Preserve upstream license text without normalizing its trailing spaces.
+SourceArt/Quaternius/StylizedNatureMegaKit/Standard/License_Standard.txt whitespace=-blank-at-eol

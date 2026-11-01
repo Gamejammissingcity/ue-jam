@@ -1,0 +1,13 @@
+{
+  "template": "/PCG/GraphTemplates/TPL_Showcase_RuntimeGrassGPU",
+  "adaptation": "CPU point sampling for static mesh banks, weighted mesh spawner retained",
+  "graph": "/Game/Art/L1/PCG/PCG_L1_Grass_FromTemplate",
+  "grass_instances": 2434,
+  "instance_components": 3,
+  "ridge_meshes_replaced": 0,
+  "protected_actors": 27,
+  "formal_unchanged": true,
+  "ridge_meshes_replaced_total": 36,
+  "material_fixed": true,
+  "water_channel_excluded": true
+}
