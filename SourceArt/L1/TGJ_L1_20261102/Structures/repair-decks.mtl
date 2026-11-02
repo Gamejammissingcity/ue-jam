@@ -1,0 +1,4 @@
+newmtl Plank
+Kd 0.5 0.3 0.15
+newmtl Underlay
+Kd 0.3 0.2 0.09

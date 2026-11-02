@@ -155,6 +155,9 @@ public:
  virtual void Tick(float Delta) override;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") int32 Chapter=1;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") bool bStandalonePreview=false;
+ // Opt-in visual test; existing chapter maps retain their original world lighting.
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror|Visual") bool bUseMemoryLook=false;
+ UPROPERTY(BlueprintReadOnly,Category="Water Mirror|Visual") float MemoryLookBlend=0;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") FVector SpawnPoint;
  UPROPERTY(EditAnywhere,Category="Water Mirror") TArray<FWMTestStep> TestRoute;
  UPROPERTY(BlueprintReadOnly) EWMWorld World=EWMWorld::Reality;
@@ -208,6 +211,8 @@ public:
  bool bWaterMechanismTestDone=false;
  bool bL2CompletionTestDone=false;
  void ApplyWorld();
+ void UpdateMemoryLook(float DeltaSeconds,bool Snap=false);
+ bool bMemoryLookInitialized=false;
  bool SafeTeleport(FVector Target);
  void Respawn();
  void FinishLevel();
@@ -242,6 +247,9 @@ public:
  virtual void EndPlay(const EEndPlayReason::Type Reason) override;
  virtual void DrawHUD() override;
  TSharedPtr<class SWidget> RootWidget;
+ TSharedPtr<class SWidget> MemoryLookReviewWidget;
+ bool IsMemoryDialogueReview() const;
+ void CreateMemoryLookReview();
  AWMDirector* Director() const;
 };
 

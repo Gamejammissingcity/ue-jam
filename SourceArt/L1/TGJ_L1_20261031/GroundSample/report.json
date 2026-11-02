@@ -1,0 +1,15 @@
+{
+  "material": "/Game/Art/L1/Materials/Ground/M_L1_GrassSoilWet.M_L1_GrassSoilWet",
+  "instance": "/Game/Art/L1/Materials/Ground/MI_L1_GroundSample.MI_L1_GroundSample",
+  "actor": "Render_EastBank_0",
+  "previous_material": "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil",
+  "sample_bounds_cm": [
+    250,
+    -1800,
+    2350,
+    100
+  ],
+  "protected_actors": 26,
+  "formal_unchanged": true,
+  "procedural_no_new_textures": true
+}

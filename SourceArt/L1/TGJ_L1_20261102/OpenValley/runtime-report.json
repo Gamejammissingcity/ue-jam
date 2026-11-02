@@ -1,0 +1,50 @@
+{
+  "shots": [
+    {
+      "name": "runtime_00_north_reality",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "view": 0
+    },
+    {
+      "name": "runtime_01_waterwheel_reality",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "view": 1
+    },
+    {
+      "name": "runtime_02_bridge_reality",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "view": 2
+    },
+    {
+      "name": "runtime_03_far_bank_reality",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "view": 3
+    },
+    {
+      "name": "runtime_04_north_memory",
+      "world": "<WMWorld.MEMORY: 1>",
+      "weight": 1.0,
+      "view": 0
+    },
+    {
+      "name": "runtime_05_south_memory",
+      "world": "<WMWorld.MEMORY: 1>",
+      "weight": 1.0,
+      "view": 1
+    },
+    {
+      "name": "runtime_06_north_return_reality",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "view": 0
+    }
+  ],
+  "intermediate_filter_frames": 76,
+  "formal_unchanged": true,
+  "normal_player_saves_unchanged": true,
+  "pass": true
+}

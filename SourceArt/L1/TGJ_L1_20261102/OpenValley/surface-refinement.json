@@ -1,0 +1,101 @@
+{
+  "updates": [
+    {
+      "actor": "StaticMeshActor_1161",
+      "label": "OpenValley_River_-1",
+      "material": "/Game/Art/L1/Materials/OpenValley/M_Valley_MatteWater.M_Valley_MatteWater",
+      "origin": [
+        -6775.0,
+        -21125.0,
+        -124.5
+      ],
+      "extent": [
+        7175.0,
+        18875.0,
+        0.0
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1162",
+      "label": "OpenValley_Bank_-1_-1",
+      "material": "/Game/Art/L1/Materials/OpenValley/M_Valley_BroadMeadow.M_Valley_BroadMeadow",
+      "origin": [
+        -22175.0,
+        -21125.0,
+        247.97500610351562
+      ],
+      "extent": [
+        21775.0,
+        18875.0,
+        379.9750061035156
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1163",
+      "label": "OpenValley_Bank_-1_1",
+      "material": "/Game/Art/L1/Materials/OpenValley/M_Valley_BroadMeadow.M_Valley_BroadMeadow",
+      "origin": [
+        9275.0,
+        -21125.0,
+        313.6722717285156
+      ],
+      "extent": [
+        21125.0,
+        18875.0,
+        445.6722717285156
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1164",
+      "label": "OpenValley_River_1",
+      "material": "/Game/Art/L1/Materials/OpenValley/M_Valley_MatteWater.M_Valley_MatteWater",
+      "origin": [
+        6775.0,
+        21125.0,
+        -124.5
+      ],
+      "extent": [
+        7175.0,
+        18875.0,
+        0.0
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1165",
+      "label": "OpenValley_Bank_1_-1",
+      "material": "/Game/Art/L1/Materials/OpenValley/M_Valley_BroadMeadow.M_Valley_BroadMeadow",
+      "origin": [
+        -9275.0,
+        21125.0,
+        241.65713500976562
+      ],
+      "extent": [
+        21125.0,
+        18875.0,
+        373.6571350097656
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1166",
+      "label": "OpenValley_Bank_1_1",
+      "material": "/Game/Art/L1/Materials/OpenValley/M_Valley_BroadMeadow.M_Valley_BroadMeadow",
+      "origin": [
+        22175.0,
+        21125.0,
+        320.49444580078125
+      ],
+      "extent": [
+        21775.0,
+        18875.0,
+        452.49444580078125
+      ]
+    }
+  ],
+  "original_river_material_unchanged": true,
+  "collision_unchanged": true,
+  "background_ground_support": {
+    "label": "OpenValley_DistantGroundSupport",
+    "height_cm": -250,
+    "extent_cm": 250000
+  }
+}

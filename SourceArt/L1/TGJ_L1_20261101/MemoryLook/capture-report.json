@@ -1,0 +1,47 @@
+{
+  "shots": [
+    {
+      "name": "01_现实场景",
+      "world": "<WMWorld.REALITY: 0>",
+      "blend": 0.0,
+      "saturation": 0.6499999761581421,
+      "vignette": 0.07999999821186066,
+      "ui": false
+    },
+    {
+      "name": "02_现实浅色对话UI",
+      "world": "<WMWorld.REALITY: 0>",
+      "blend": 0.0,
+      "saturation": 0.6499999761581421,
+      "vignette": 0.07999999821186066,
+      "ui": true
+    },
+    {
+      "name": "03_回忆怀旧与暗角",
+      "world": "<WMWorld.MEMORY: 1>",
+      "blend": 1.0,
+      "saturation": 0.550000011920929,
+      "vignette": 0.30000001192092896,
+      "ui": false
+    },
+    {
+      "name": "04_回忆浅色对话UI",
+      "world": "<WMWorld.MEMORY: 1>",
+      "blend": 1.0,
+      "saturation": 0.550000011920929,
+      "vignette": 0.30000001192092896,
+      "ui": true
+    },
+    {
+      "name": "05_返回现实",
+      "world": "<WMWorld.REALITY: 0>",
+      "blend": 0.0,
+      "saturation": 0.6499999761581421,
+      "vignette": 0.07999999821186066,
+      "ui": false
+    }
+  ],
+  "smooth_intermediate_frames": 72,
+  "reality_restored": true,
+  "ui_review_only": true
+}

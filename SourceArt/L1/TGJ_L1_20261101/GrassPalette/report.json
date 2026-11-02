@@ -1,0 +1,67 @@
+{
+  "colors": {
+    "GrassMain": [
+      0.16,
+      0.28,
+      0.045
+    ],
+    "GrassSun": [
+      0.26,
+      0.36,
+      0.055
+    ],
+    "GrassDeep": [
+      0.065,
+      0.17,
+      0.045
+    ],
+    "GrassDry": [
+      0.3,
+      0.26,
+      0.075
+    ]
+  },
+  "parameters": {
+    "GrassMacroScale": 650,
+    "GrassMesoScale": 220,
+    "GrassVariation": 0.65
+  },
+  "materials": [
+    {
+      "instance": "/Game/Art/L1/Materials/NatureCel/MI_Ground_Meadow.MI_Ground_Meadow",
+      "parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GroundLayered.M_L1_GroundLayered",
+      "previous_parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GroundLayered.M_L1_GroundLayered",
+      "variation": 0.65
+    },
+    {
+      "instance": "/Game/Art/L1/Materials/NatureCel/MI_Ground_Playable.MI_Ground_Playable",
+      "parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GroundLayered.M_L1_GroundLayered",
+      "previous_parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GroundLayered.M_L1_GroundLayered",
+      "variation": 0.65
+    },
+    {
+      "instance": "/Game/Art/L1/Materials/NatureCel/MI_Ground_Soil.MI_Ground_Soil",
+      "parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GroundLayered.M_L1_GroundLayered",
+      "previous_parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GroundLayered.M_L1_GroundLayered",
+      "variation": 0.65
+    },
+    {
+      "instance": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Grass.MI_Nature_Grass",
+      "parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GrassLayered.M_L1_GrassLayered",
+      "previous_parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GrassLayered.M_L1_GrassLayered",
+      "variation": 0.65
+    },
+    {
+      "instance": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves.MI_Nature_Leaves",
+      "parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GrassLayered.M_L1_GrassLayered",
+      "previous_parent": "/Game/Art/L1/Materials/NatureCel/M_L1_GrassLayered.M_L1_GrassLayered",
+      "variation": 0.5
+    }
+  ],
+  "maps_byte_unchanged": true,
+  "grass_instances_unchanged": 3640,
+  "placement_changed": false,
+  "new_textures": false,
+  "soil_and_wet_masks_changed": false,
+  "three_band_lighting_preserved": true
+}

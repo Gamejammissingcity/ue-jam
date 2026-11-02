@@ -1,0 +1,1280 @@
+{
+  "fbx": [
+    {
+      "file": "l1 addition.fbx",
+      "version": 7400,
+      "settings": {
+        "UpAxis": [
+          1
+        ],
+        "UpAxisSign": [
+          1
+        ],
+        "FrontAxis": [
+          2
+        ],
+        "FrontAxisSign": [
+          1
+        ],
+        "CoordAxis": [
+          0
+        ],
+        "CoordAxisSign": [
+          1
+        ],
+        "OriginalUpAxis": [
+          -1
+        ],
+        "OriginalUpAxisSign": [
+          1
+        ],
+        "UnitScaleFactor": [
+          1.0
+        ],
+        "OriginalUnitScaleFactor": [
+          1.0
+        ],
+        "AmbientColor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "DefaultCamera": [
+          "Producer Perspective"
+        ],
+        "TimeMode": [
+          11
+        ],
+        "TimeSpanStart": [
+          0
+        ],
+        "TimeSpanStop": [
+          46186158000
+        ],
+        "CustomFrameRate": [
+          24.0
+        ]
+      },
+      "geometries": [
+        {
+          "name": "Mesh.072\u0000\u0001Geometry",
+          "vertices": 321,
+          "polygons": 336,
+          "bounds": [
+            [
+              -0.46797943115234375,
+              -0.7044792175292969,
+              -0.5289891362190247
+            ],
+            [
+              0.46149444580078125,
+              0.6941757202148438,
+              0.7114977240562439
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.078\u0000\u0001Geometry",
+          "vertices": 13,
+          "polygons": 16,
+          "bounds": [
+            [
+              -4.452096939086914,
+              1.6523492336273193,
+              -1.1089050769805908
+            ],
+            [
+              -4.112116813659668,
+              1.9601037502288818,
+              0.059399425983428955
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.074\u0000\u0001Geometry",
+          "vertices": 62,
+          "polygons": 62,
+          "bounds": [
+            [
+              -1.080306053161621,
+              -0.16773223876953125,
+              -0.5872392654418945
+            ],
+            [
+              1.0078210830688477,
+              0.24374771118164062,
+              0.581575870513916
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.018\u0000\u0001Geometry",
+          "vertices": 107,
+          "polygons": 112,
+          "bounds": [
+            [
+              -0.361419677734375,
+              -0.38712310791015625,
+              -0.4047938585281372
+            ],
+            [
+              0.4091644287109375,
+              0.3614463806152344,
+              0.43910008668899536
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.079\u0000\u0001Geometry",
+          "vertices": 12,
+          "polygons": 8,
+          "bounds": [
+            [
+              -4.066826820373535,
+              0.8493375778198242,
+              0.021696440875530243
+            ],
+            [
+              -1.959003210067749,
+              1.003169059753418,
+              0.4367469549179077
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.075\u0000\u0001Geometry",
+          "vertices": 50,
+          "polygons": 52,
+          "bounds": [
+            [
+              -1.1157560348510742,
+              -0.1797027587890625,
+              -0.6057367324829102
+            ],
+            [
+              1.0188837051391602,
+              0.23892974853515625,
+              0.5630788803100586
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.080\u0000\u0001Geometry",
+          "vertices": 12,
+          "polygons": 10,
+          "bounds": [
+            [
+              -3.8218841552734375,
+              1.3574986457824707,
+              -0.9180572032928467
+            ],
+            [
+              -1.973489761352539,
+              1.4786877632141113,
+              -0.3867346942424774
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.073\u0000\u0001Geometry",
+          "vertices": 50,
+          "polygons": 52,
+          "bounds": [
+            [
+              -1.0369863510131836,
+              -0.15106582641601562,
+              -0.6040716171264648
+            ],
+            [
+              1.028731346130371,
+              0.23731613159179688,
+              0.5647439956665039
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.081\u0000\u0001Geometry",
+          "vertices": 144,
+          "polygons": 100,
+          "bounds": [
+            [
+              -1.326021671295166,
+              -1.3053970336914062,
+              -0.7624324560165405
+            ],
+            [
+              1.3548016548156738,
+              1.3578567504882812,
+              0.28461754322052
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.082\u0000\u0001Geometry",
+          "vertices": 336,
+          "polygons": 235,
+          "bounds": [
+            [
+              -2.625415802001953,
+              -2.8824386596679688,
+              -0.7077738046646118
+            ],
+            [
+              2.5995101928710938,
+              2.3022613525390625,
+              0.34582722187042236
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.070\u0000\u0001Geometry",
+          "vertices": 86,
+          "polygons": 82,
+          "bounds": [
+            [
+              -0.4854316711425781,
+              -0.5228309631347656,
+              -0.5953803062438965
+            ],
+            [
+              0.4951171875,
+              0.5356826782226562,
+              0.370455265045166
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.071\u0000\u0001Geometry",
+          "vertices": 82,
+          "polygons": 72,
+          "bounds": [
+            [
+              -0.31513214111328125,
+              -0.472198486328125,
+              -0.3098633289337158
+            ],
+            [
+              0.3185272216796875,
+              0.460205078125,
+              0.18502295017242432
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        },
+        {
+          "name": "Mesh.076\u0000\u0001Geometry",
+          "vertices": 208,
+          "polygons": 150,
+          "bounds": [
+            [
+              -2.0173349380493164,
+              -1.3109207153320312,
+              -0.6895766258239746
+            ],
+            [
+              1.8839445114135742,
+              1.3523292541503906,
+              0.3672947883605957
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "name": "1\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              255.8341064453125,
+              0.0,
+              0.0
+            ],
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "w2\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w2.png"
+                    ],
+                    [
+                      "w2.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_metal_02\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\m1.png"
+                    ],
+                    [
+                      "m1.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "1.001\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              132.06568908691406,
+              0.0,
+              113.30412292480469
+            ],
+            "Lcl Rotation": [
+              -90.00000250447816,
+              90.00000250447816,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w3.png"
+                    ],
+                    [
+                      "w3.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w4.png"
+                    ],
+                    [
+                      "w4.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_detail_01\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w5.png"
+                    ],
+                    [
+                      "w5.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "1.002\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w3.png"
+                    ],
+                    [
+                      "w3.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w4.png"
+                    ],
+                    [
+                      "w4.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_detail_01\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w5.png"
+                    ],
+                    [
+                      "w5.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "w2\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w2.png"
+                    ],
+                    [
+                      "w2.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_metal_02\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\m1.png"
+                    ],
+                    [
+                      "m1.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2.001\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              132.06568908691406,
+              0.0,
+              113.30412292480469
+            ],
+            "Lcl Rotation": [
+              -90.00000250447816,
+              90.00000250447816,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w3.png"
+                    ],
+                    [
+                      "w3.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w4.png"
+                    ],
+                    [
+                      "w4.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_detail_01\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w5.png"
+                    ],
+                    [
+                      "w5.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2.002\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              132.06568908691406,
+              0.0,
+              113.30412292480469
+            ],
+            "Lcl Rotation": [
+              -90.00000250447816,
+              90.00000250447816,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w3.png"
+                    ],
+                    [
+                      "w3.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w4.png"
+                    ],
+                    [
+                      "w4.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_detail_01\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w5.png"
+                    ],
+                    [
+                      "w5.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "3\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              132.06568908691406,
+              0.0,
+              113.30412292480469
+            ],
+            "Lcl Rotation": [
+              -90.00000250447816,
+              90.00000250447816,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w3.png"
+                    ],
+                    [
+                      "w3.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w4.png"
+                    ],
+                    [
+                      "w4.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_detail_01\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w5.png"
+                    ],
+                    [
+                      "w5.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "3.001\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              -220.070556640625,
+              0.0,
+              0.0
+            ],
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w3.png"
+                    ],
+                    [
+                      "w3.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_05\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w4.png"
+                    ],
+                    [
+                      "w4.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "M_wood_detail_01\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w5.png"
+                    ],
+                    [
+                      "w5.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SM_PROP_foundation_wood_02\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_07\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\diji.png"
+                    ],
+                    [
+                      "diji.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SM_PROP_foundation_wood_05\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              -985.0133666992188,
+              0.0,
+              0.0
+            ],
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_07\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\diji.png"
+                    ],
+                    [
+                      "diji.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "box1\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "w1\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w1.png"
+                    ],
+                    [
+                      "w1.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "w2\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w2.png"
+                    ],
+                    [
+                      "w2.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "box2\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              -141.4503936767578,
+              0.0,
+              0.0
+            ],
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "w1\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w1.png"
+                    ],
+                    [
+                      "w1.png"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "w2\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\w2.png"
+                    ],
+                    [
+                      "w2.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "diji\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Translation": [
+              -392.4930725097656,
+              0.0,
+              0.0
+            ],
+            "Lcl Rotation": [
+              -90.00000933466734,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              173.98402404785156
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_wood_planks_07\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\diji.png"
+                    ],
+                    [
+                      "diji.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "longwood.fbx",
+      "version": 7400,
+      "settings": {
+        "UpAxis": [
+          1
+        ],
+        "UpAxisSign": [
+          1
+        ],
+        "FrontAxis": [
+          2
+        ],
+        "FrontAxisSign": [
+          1
+        ],
+        "CoordAxis": [
+          0
+        ],
+        "CoordAxisSign": [
+          1
+        ],
+        "OriginalUpAxis": [
+          -1
+        ],
+        "OriginalUpAxisSign": [
+          1
+        ],
+        "UnitScaleFactor": [
+          1.0
+        ],
+        "OriginalUnitScaleFactor": [
+          1.0
+        ],
+        "AmbientColor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "DefaultCamera": [
+          "Producer Perspective"
+        ],
+        "TimeMode": [
+          11
+        ],
+        "TimeSpanStart": [
+          0
+        ],
+        "TimeSpanStop": [
+          46186158000
+        ],
+        "CustomFrameRate": [
+          24.0
+        ]
+      },
+      "geometries": [
+        {
+          "name": "SM_TreeLog\u0000\u0001Geometry",
+          "vertices": 9948,
+          "polygons": 3316,
+          "bounds": [
+            [
+              -1.1500000953674316,
+              0.0,
+              -0.4671471118927002
+            ],
+            [
+              1.1500000953674316,
+              0.8468385934829712,
+              0.4671471118927002
+            ]
+          ],
+          "layers": [
+            "LayerElementNormal",
+            "LayerElementUV",
+            "LayerElementMaterial"
+          ]
+        }
+      ],
+      "models": [
+        {
+          "name": "long wood\u0000\u0001Model",
+          "type": "Mesh",
+          "transform": {
+            "Lcl Rotation": [
+              -1.798608740899559e-05,
+              0.0,
+              0.0
+            ],
+            "Lcl Scaling": [
+              100.0,
+              100.0,
+              100.0
+            ]
+          },
+          "materials": [
+            {
+              "name": "M_TreeLog\u0000\u0001Material",
+              "textures": [
+                {
+                  "channel": "DiffuseColor",
+                  "files": [
+                    [
+                      "E:\\TGJ L1\\l1补充\\long wood.png"
+                    ],
+                    [
+                      "long wood.png"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "diji.png",
+      "width": 2048,
+      "height": 2048,
+      "bit_depth": 8,
+      "png_color_type": 2
+    },
+    {
+      "file": "long wood.png",
+      "width": 1024,
+      "height": 1024,
+      "bit_depth": 8,
+      "png_color_type": 6
+    },
+    {
+      "file": "m1.png",
+      "width": 1024,
+      "height": 1024,
+      "bit_depth": 8,
+      "png_color_type": 2
+    },
+    {
+      "file": "w1.png",
+      "width": 2048,
+      "height": 2048,
+      "bit_depth": 8,
+      "png_color_type": 2
+    },
+    {
+      "file": "w2.png",
+      "width": 2048,
+      "height": 2048,
+      "bit_depth": 8,
+      "png_color_type": 2
+    },
+    {
+      "file": "w3.png",
+      "width": 2048,
+      "height": 2048,
+      "bit_depth": 8,
+      "png_color_type": 2
+    },
+    {
+      "file": "w4.png",
+      "width": 2048,
+      "height": 2048,
+      "bit_depth": 8,
+      "png_color_type": 2
+    },
+    {
+      "file": "w5.png",
+      "width": 1024,
+      "height": 1024,
+      "bit_depth": 8,
+      "png_color_type": 2
+    }
+  ]
+}

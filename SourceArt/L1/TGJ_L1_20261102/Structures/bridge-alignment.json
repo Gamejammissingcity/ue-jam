@@ -1,0 +1,60 @@
+{
+  "principal_axes": [
+    [
+      0.08689259820406413,
+      0.006217917662062668,
+      0.9961982804026993
+    ],
+    [
+      0.0032892289732459647,
+      0.999973280255106,
+      -0.006528380243573015
+    ],
+    [
+      -0.9962122551696043,
+      0.0038439921684265063,
+      0.08686982430107963
+    ]
+  ],
+  "native_aligned_size_cm": [
+    41.205490459277634,
+    210.622012270961,
+    13.892892227090623
+  ],
+  "uniform_instance_scale": 0.8498636874180088,
+  "rigid_transform_determinant": 1.0000000000000002,
+  "max_distance_error_cm": 1.0658141036401503e-14,
+  "decks": [
+    {
+      "name": "SM_Repair_Deck_East",
+      "rows": 27,
+      "planks": 54,
+      "start_cm": 400,
+      "end_cm": 1300,
+      "deck_bottom_cm": -2,
+      "board_bottom_cm": -5.807064617016229,
+      "board_top_cm": 6
+    },
+    {
+      "name": "SM_Repair_Deck_West",
+      "rows": 27,
+      "planks": 54,
+      "start_cm": -1300,
+      "end_cm": -400,
+      "deck_bottom_cm": -2,
+      "board_bottom_cm": -5.807064617016229,
+      "board_top_cm": 6
+    },
+    {
+      "name": "SM_Repair_Deck_Memory",
+      "rows": 24,
+      "planks": 48,
+      "start_cm": -400,
+      "end_cm": 400,
+      "deck_bottom_cm": -2,
+      "board_bottom_cm": -5.807064617016229,
+      "board_top_cm": 6
+    }
+  ],
+  "uv_preserved": true
+}

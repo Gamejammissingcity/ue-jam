@@ -21,6 +21,7 @@ Saved/
 .DS_Store
 Thumbs.db
 __pycache__/
+node_modules/
 /Releases/
 /Artifacts/
 /Backups/

@@ -1,0 +1,163 @@
+{
+  "meshes": [
+    {
+      "name": "SM_Valley_River_-1",
+      "kind": "water",
+      "vertices": 242,
+      "triangles": 480,
+      "source": "SM_Valley_River_-1.obj",
+      "sha256": "fdbe1851883ee52b63d0f65863d1356d2621fb5121df000287b92cf7fd1affbb",
+      "side": -1,
+      "start_cm": 2250,
+      "end_cm": 40000
+    },
+    {
+      "name": "SM_Valley_Bank_-1_-1",
+      "kind": "bank",
+      "vertices": 1331,
+      "triangles": 2400,
+      "source": "SM_Valley_Bank_-1_-1.obj",
+      "sha256": "b1573b13dab40978bd35e93f77b89cbcd8d87975e6a496569405a87962383217",
+      "side": -1,
+      "bank": -1
+    },
+    {
+      "name": "SM_Valley_Bank_-1_1",
+      "kind": "bank",
+      "vertices": 1331,
+      "triangles": 2400,
+      "source": "SM_Valley_Bank_-1_1.obj",
+      "sha256": "b0e7d4bc63a78fac77b8aa1cb87c94015c1a74488994d99a5cd81f19f03c66c6",
+      "side": -1,
+      "bank": 1
+    },
+    {
+      "name": "SM_Valley_River_1",
+      "kind": "water",
+      "vertices": 242,
+      "triangles": 480,
+      "source": "SM_Valley_River_1.obj",
+      "sha256": "5c1c8433000a90032c44bf5ef588071c8a7a7427f5bc676174044b6fd9736972",
+      "side": 1,
+      "start_cm": 2250,
+      "end_cm": 40000
+    },
+    {
+      "name": "SM_Valley_Bank_1_-1",
+      "kind": "bank",
+      "vertices": 1331,
+      "triangles": 2400,
+      "source": "SM_Valley_Bank_1_-1.obj",
+      "sha256": "b3308aeb45b603445ebd0b232bfcf6a995cfec6a490588ad5f9304b904e3e6e2",
+      "side": 1,
+      "bank": -1
+    },
+    {
+      "name": "SM_Valley_Bank_1_1",
+      "kind": "bank",
+      "vertices": 1331,
+      "triangles": 2400,
+      "source": "SM_Valley_Bank_1_1.obj",
+      "sha256": "a343dcbc91cca5a0e10a374fb23ea1fcc9f8e14728f3614ea6eab4586a7b2fa9",
+      "side": 1,
+      "bank": 1
+    },
+    {
+      "name": "SM_Valley_Range_L1_0",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L1_0.obj",
+      "sha256": "ce0c5d66e5545362ec6c74f54daa93ec77ffd5c286258290e9dc8490001b839b",
+      "layer": 1,
+      "direction": 0,
+      "range_center_cm": 55000,
+      "nominal_summit_cm": 6200
+    },
+    {
+      "name": "SM_Valley_Range_L1_1",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L1_1.obj",
+      "sha256": "8fb49a2714bb7855fdda019ea3d4e110474a4487038bb443af64460beeb86c28",
+      "layer": 1,
+      "direction": 1,
+      "range_center_cm": 64000,
+      "nominal_summit_cm": 6200
+    },
+    {
+      "name": "SM_Valley_Range_L1_2",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L1_2.obj",
+      "sha256": "69c94c0d31d52605e3f64c55880b64cc5490a7e5d1b82899577fea4bbbe61133",
+      "layer": 1,
+      "direction": 2,
+      "range_center_cm": 55000,
+      "nominal_summit_cm": 6200
+    },
+    {
+      "name": "SM_Valley_Range_L1_3",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L1_3.obj",
+      "sha256": "80720a29a4384d892a4407b5f471a11abb830e8d40bea6d91a7a3e050d5d8451",
+      "layer": 1,
+      "direction": 3,
+      "range_center_cm": 64000,
+      "nominal_summit_cm": 6200
+    },
+    {
+      "name": "SM_Valley_Range_L2_0",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L2_0.obj",
+      "sha256": "6868fd198ab462ea4777c7a53b7ef10f76b19d7c36f4b4947cf69c962ad37576",
+      "layer": 2,
+      "direction": 0,
+      "range_center_cm": 125000,
+      "nominal_summit_cm": 19500
+    },
+    {
+      "name": "SM_Valley_Range_L2_1",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L2_1.obj",
+      "sha256": "4b2e2a89b352aa4124945b60a33ed1d1277dd46c51beebc406bdd1f0c04ae9d0",
+      "layer": 2,
+      "direction": 1,
+      "range_center_cm": 134000,
+      "nominal_summit_cm": 19500
+    },
+    {
+      "name": "SM_Valley_Range_L2_2",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L2_2.obj",
+      "sha256": "33a6e1dfe56e4debf538f8eb656f0a9416e7b98d30eafb6fe55fe86a53ce8b2c",
+      "layer": 2,
+      "direction": 2,
+      "range_center_cm": 125000,
+      "nominal_summit_cm": 19500
+    },
+    {
+      "name": "SM_Valley_Range_L2_3",
+      "kind": "mountain",
+      "vertices": 759,
+      "triangles": 1360,
+      "source": "SM_Valley_Range_L2_3.obj",
+      "sha256": "7adbdc151a58ae2087ce061878d8e711ceb923fb8bc8a03cff60b3164af530c2",
+      "layer": 2,
+      "direction": 3,
+      "range_center_cm": 134000,
+      "nominal_summit_cm": 19500
+    }
+  ],
+  "total_triangles": 21440
+}

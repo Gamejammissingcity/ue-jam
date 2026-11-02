@@ -1,0 +1,51 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration",
+  "formal_sha256": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+  "before_fog": [
+    {
+      "actor": "L1_DistanceHaze",
+      "color": "<Struct 'LinearColor' (0x000001E9D30B52B4) {r: 0.280000, g: 0.250000, b: 0.200000, a: 1.000000}>",
+      "density": 0.0024999999441206455,
+      "start": 4500.0
+    }
+  ],
+  "shots": [
+    {
+      "name": "02_reality_runtime",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "blend": 0.0
+    },
+    {
+      "name": "03_memory_runtime",
+      "world": "<WMWorld.MEMORY: 1>",
+      "weight": 1.0,
+      "blend": 1.0
+    },
+    {
+      "name": "04_return_reality_runtime",
+      "world": "<WMWorld.REALITY: 0>",
+      "weight": 0.0,
+      "blend": 0.0
+    }
+  ],
+  "sky_colors_srgb": {
+    "zenith": "#91C6DE",
+    "middle": "#C0DEE7",
+    "horizon": "#EEEAD6",
+    "cloud": "#FFF7E6"
+  },
+  "scope": "Art-test sky material, visual-only sphere and distance-fog color; lights/exposure unchanged",
+  "unexpected_actor_changes": [],
+  "protected_actor_count": 1193,
+  "material": "/Game/Art/L1/Materials/StylizedSky/M_L1_PaintedSky",
+  "sky_luminance": 8000,
+  "formal_unchanged": true,
+  "startup_config_unchanged": true,
+  "reality_memory_reality_weights": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "runtime_pass": true
+}

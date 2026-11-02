@@ -1,0 +1,5 @@
+{
+  "uniform_scale": 0.32,
+  "reason": "Fit actual inside faces of both dock rails, not merely their centreline spacing.",
+  "beached_bottom_cm": 3
+}

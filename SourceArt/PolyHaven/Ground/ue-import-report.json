@@ -1,0 +1,15 @@
+{
+  "textures": [
+    "/Game/Art/L1/Textures/Ground/T_PH_brown_mud_02_diff_1k.T_PH_brown_mud_02_diff_1k",
+    "/Game/Art/L1/Textures/Ground/T_PH_brown_mud_02_rough_1k.T_PH_brown_mud_02_rough_1k",
+    "/Game/Art/L1/Textures/Ground/T_PH_leafy_grass_diff_1k.T_PH_leafy_grass_diff_1k",
+    "/Game/Art/L1/Textures/Ground/T_PH_leafy_grass_rough_1k.T_PH_leafy_grass_rough_1k",
+    "/Game/Art/L1/Textures/Ground/T_PH_brown_mud_02_nor_dx_1k.T_PH_brown_mud_02_nor_dx_1k",
+    "/Game/Art/L1/Textures/Ground/T_PH_leafy_grass_nor_dx_1k.T_PH_leafy_grass_nor_dx_1k"
+  ],
+  "material": "/Game/Art/L1/Materials/Ground/M_L1_GrassSoilWet.M_L1_GrassSoilWet",
+  "tile_size_cm": 150,
+  "color_detail_strength": 0.55,
+  "normal_strength": 0.22,
+  "roughness_detail": 0.35
+}

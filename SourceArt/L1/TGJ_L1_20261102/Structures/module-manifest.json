@@ -1,0 +1,17 @@
+[
+  {
+    "name": "SM_Repair_ChannelStone",
+    "vertices": 704,
+    "triangles": 1232
+  },
+  {
+    "name": "SM_Repair_InnPlinth",
+    "vertices": 16,
+    "triangles": 28
+  },
+  {
+    "name": "SM_Repair_ChannelWater",
+    "vertices": 56,
+    "triangles": 28
+  }
+]

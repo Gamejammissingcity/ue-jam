@@ -105,6 +105,7 @@ bool AWMDirector::RestoreSavedScene() {
  }
  bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))Third=true;
  P->CameraMode(Third);S->InMemory=World==EWMWorld::Memory;
+ UpdateMemoryLook(0,true);
  bMainMenu=false;bPaused=false;bWon=(bStandalonePreview&&Has("bL1Completed"))||(Chapter==3&&Has("bL3Completed"));
  Dialogue.Empty();DialogueNode=nullptr;bPendingDoctorCompletion=false;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
  Notice=Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留");NoticeTime=6;

@@ -1,0 +1,133 @@
+{
+  "changed": [
+    {
+      "actor": "StaticMeshActor_1138",
+      "label": "Supplement_DockRail_0_0",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1139",
+      "label": "Supplement_DockRail_0_1",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1140",
+      "label": "Supplement_DockRail_0_2",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1141",
+      "label": "Supplement_DockRail_0_3",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1146",
+      "label": "Supplement_DockEndPost_0_0",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1148",
+      "label": "Supplement_DockRail_1_0",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1149",
+      "label": "Supplement_DockRail_1_1",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1150",
+      "label": "Supplement_DockRail_1_2",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1151",
+      "label": "Supplement_DockRail_1_3",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1156",
+      "label": "Supplement_DockEndPost_1_0",
+      "before_tags": [
+        "L1SupplementPlacement",
+        "VisualOnly",
+        "NoCollision"
+      ]
+    }
+  ],
+  "supports": [
+    "StaticMeshActor_1740",
+    "StaticMeshActor_1741",
+    "StaticMeshActor_1742",
+    "StaticMeshActor_1743",
+    "StaticMeshActor_1744",
+    "StaticMeshActor_1745",
+    "StaticMeshActor_1746",
+    "StaticMeshActor_1747",
+    "StaticMeshActor_1748",
+    "StaticMeshActor_1749",
+    "StaticMeshActor_1750",
+    "StaticMeshActor_1751",
+    "StaticMeshActor_1752",
+    "StaticMeshActor_1753",
+    "StaticMeshActor_1754",
+    "StaticMeshActor_1755",
+    "StaticMeshActor_1756",
+    "StaticMeshActor_1757",
+    "StaticMeshActor_1758",
+    "StaticMeshActor_1759",
+    "StaticMeshActor_1760",
+    "StaticMeshActor_1761",
+    "StaticMeshActor_1762",
+    "StaticMeshActor_1763",
+    "StaticMeshActor_1764",
+    "StaticMeshActor_1765",
+    "StaticMeshActor_1766",
+    "StaticMeshActor_1767",
+    "StaticMeshActor_1768",
+    "StaticMeshActor_1769",
+    "StaticMeshActor_1770",
+    "StaticMeshActor_1771",
+    "StaticMeshActor_1772",
+    "StaticMeshActor_1773",
+    "StaticMeshActor_1774",
+    "StaticMeshActor_1775"
+  ],
+  "reason": "Memory-only rails no longer float across the reality bridge gap; outriggers support the existing side rails without extending walkable collision."
+}

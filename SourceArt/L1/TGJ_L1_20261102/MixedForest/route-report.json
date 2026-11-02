@@ -1,0 +1,10 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration",
+  "pass": 112,
+  "fail": 0,
+  "completed": true,
+  "core_safety_extended": true,
+  "exit_status": 0,
+  "save_slot": "__L1MixedForest_20261102",
+  "log": "Saved/Logs/MixedForestRoute.log"
+}
