@@ -144,9 +144,6 @@ TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
  }
  return Result;
 }
-void AWMDirector::SelectTopic(FName Id) {
- for(const auto& Topic:AvailableTopics())if(Topic.Id==Id){Dialogue=Topic.Text;return;}
-}
 void AWMDirector::CloseDialogue(bool Confirmed) {
  const bool FinishDoctor=Confirmed&&!Dialogue.IsEmpty()&&bPendingDoctorCompletion&&
   Chapter==2&&IsValid(DialogueNode)&&DialogueNode->Id=="Doctor"&&

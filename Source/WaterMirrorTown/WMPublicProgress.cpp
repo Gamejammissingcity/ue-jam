@@ -23,7 +23,7 @@ void UWMGameInstance::SetState(FName Name,bool Value) {
  OnStateChanged.Broadcast(Name,Value,++Revision);
 }
 void UWMGameInstance::ResetRun() {
- Flags.Empty();Clues.Empty();Evidence.Empty();PendingRestore=nullptr;bSaveOnChapterArrival=false;bGameStarted=true;CurrentLevel=1;InMemory=false;
+ Flags.Empty();Clues.Empty();DialogueHistory.Empty();Evidence.Empty();PendingRestore=nullptr;bSaveOnChapterArrival=false;bGameStarted=true;CurrentLevel=1;InMemory=false;
  HasCheckpoint=false;CheckpointTransform=FTransform::Identity;CheckpointThirdPerson=false;LastSaveSucceeded=false;
  OnStateChanged.Broadcast("ProgressReset",false,++Revision);
 }
@@ -40,6 +40,7 @@ bool UWMGameInstance::SaveProgress(const FString& Slot) {
  if(!Save)return false;
  if(UWorld* W=GetWorld())for(TActorIterator<AWMDirector> It(W);It;++It) { if(!It->CaptureSave(Save))return false;break; }
  Save->Evidence=Evidence;
+ Save->DialogueHistory=DialogueHistory;
  Save->Flags=Flags;Save->Flags.Remove("bL2InJumpArea");Save->Clues=Clues;
  Save->CurrentLevel=CurrentLevel;Save->InMemory=InMemory;
  Save->HasCheckpoint=HasCheckpoint;Save->CheckpointTransform=CheckpointTransform;Save->CheckpointThirdPerson=CheckpointThirdPerson;
@@ -57,6 +58,7 @@ bool UWMGameInstance::LoadProgress(const FString& Slot) {
 }
 void UWMGameInstance::ApplySave(const UWMProgressSave* Save) {
  Flags=Save->Flags;Flags.Remove("bL2InJumpArea");Clues=Save->Clues;Evidence=Save->Evidence;
+ DialogueHistory=Save->DialogueHistory;
  CurrentLevel=Save->CurrentLevel;InMemory=Save->InMemory;HasCheckpoint=Save->HasCheckpoint;
  CheckpointTransform=Save->CheckpointTransform;CheckpointThirdPerson=Save->CheckpointThirdPerson;
  bGameStarted=true;

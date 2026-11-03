@@ -20,12 +20,14 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  State->CurrentLevel=2;State->InMemory=true;
  const FTransform Checkpoint(FRotator(0,90,0),FVector(100,200,300));
  State->RecordCheckpoint(Checkpoint,true);
+ State->DialogueHistory.Add(TEXT("旅店老板：先去岸边水镜看看。"));
  const FString Slot=TEXT("__BIntegration_")+FGuid::NewGuid().ToString(EGuidFormats::Digits);
  TestTrue(TEXT("Save to isolated real disk slot"),State->SaveProgress(Slot));
  auto* Restored=NewObject<UWMGameInstance>();
  TestTrue(TEXT("Load into independent state instance"),Restored->LoadProgress(Slot));
  TestTrue(TEXT("Native state and B alias retained"),Restored->Has("bL1GateOpened")&&Restored->HasState("bGateOpened"));
  TestTrue(TEXT("Clues retained"),Restored->Clues==State->Clues);
+ TestTrue(TEXT("Dialogue history survives a disk save"),Restored->DialogueHistory==State->DialogueHistory);
  TestTrue(TEXT("Evidence IDs retained"),Restored->Evidence.Contains("L1.Test")&&Restored->Evidence.Num()==1);
  TestTrue(TEXT("L1 L2 L3 flags survive the same save"),Restored->HasState("bL1GateOpened")&&Restored->HasState("bL2ClueCollected")&&Restored->HasState("bL3RouteFound"));
  TestEqual(TEXT("Chapter retained"),Restored->CurrentLevel,2);
@@ -57,6 +59,7 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestTrue(TEXT("Remove chapter test slot"),UGameplayStatics::DeleteGameInSlot(Slot,0));
  TestTrue(TEXT("Invalid chapter has no map"),AWMDirector::LevelMap(0).IsNone()&&AWMDirector::LevelMap(4).IsNone());
  Restored->ResetRun();
+ TestTrue(TEXT("New game clears dialogue history"),Restored->DialogueHistory.IsEmpty());
  TestTrue(TEXT("Reset clears run data"),Restored->Flags.IsEmpty()&&Restored->Clues.IsEmpty()&&Restored->Evidence.IsEmpty()&&!Restored->HasCheckpoint&&Restored->CurrentLevel==1&&!Restored->InMemory);
  return true;
 }

@@ -23,6 +23,7 @@ public:
  UPROPERTY() int32 SchemaVersion=2;
  UPROPERTY() TMap<FName,bool> Flags;
  UPROPERTY() TArray<FString> Clues;
+ UPROPERTY() TArray<FString> DialogueHistory;
  UPROPERTY() int32 CurrentLevel=1;
  UPROPERTY() bool InMemory=false;
  UPROPERTY() bool HasCheckpoint=false;
@@ -44,6 +45,7 @@ UCLASS() class WATERMIRRORTOWN_API UWMGameInstance : public UGameInstance {
 public:
  UPROPERTY(BlueprintReadOnly) TMap<FName,bool> Flags;
  UPROPERTY(BlueprintReadOnly) TArray<FString> Clues;
+ TArray<FString> DialogueHistory;
  UPROPERTY(BlueprintReadOnly) bool bGameStarted=false;
  UFUNCTION(BlueprintPure) bool Has(FName Key) const { const bool* V=Flags.Find(Key); return V && *V; }
  UFUNCTION(BlueprintCallable) void Set(FName Key);
@@ -153,6 +155,7 @@ public:
  AWMDirector();
  virtual void BeginPlay() override;
  virtual void Tick(float Delta) override;
+ virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") int32 Chapter=1;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") bool bStandalonePreview=false;
  // Opt-in visual test; existing chapter maps retain their original world lighting.
@@ -165,7 +168,6 @@ public:
  UPROPERTY(BlueprintReadOnly) bool bPaused=false;
  UPROPERTY(BlueprintReadOnly) bool bWon=false;
  UPROPERTY(BlueprintReadOnly) FString Dialogue;
- TArray<FString> DialogueHistory;
  UPROPERTY(BlueprintReadOnly) FString EvidenceTitle;
  UPROPERTY(BlueprintReadOnly) FString Notice;
  UPROPERTY(BlueprintReadOnly) bool bJournal=false;
@@ -187,6 +189,7 @@ public:
  UFUNCTION(BlueprintCallable) void StartGame();
  UFUNCTION(BlueprintCallable) void Escape();
  UFUNCTION(BlueprintCallable) void Restart();
+ void ReturnToTitle();
  UFUNCTION(BlueprintCallable) void Journal();
  UFUNCTION(BlueprintCallable,Category="B Public") bool SaveGame();
  UFUNCTION(BlueprintCallable,Category="B Public") bool ContinueGame();
@@ -211,6 +214,11 @@ public:
  bool bRecoveryTestDone=false;
  bool bWaterMechanismTestDone=false;
  bool bL2CompletionTestDone=false;
+ void UpdateTitleCamera(float DeltaSeconds, APlayerController& Controller);
+ void RestoreTitleSkyNotifications();
+ UPROPERTY(Transient) TObjectPtr<class ACameraActor> TitleCamera;
+ float TitleCameraTime=0.f;
+ TOptional<int32> PreviousTitleSkyNotifications;
  void ApplyWorld();
  void UpdateMemoryLook(float DeltaSeconds,bool Snap=false);
  bool bMemoryLookInitialized=false;
@@ -251,6 +259,9 @@ public:
  TSharedPtr<struct FWMHUDArt> HUDArt;
  void BuildReferenceLayout(const TSharedRef<class SOverlay>& Root);
  bool CloseLayoutPage();
+ UFUNCTION() void OpenHistory();
+ UFUNCTION() void OpenOptions();
+ TSharedPtr<class SVerticalBox> HistoryRows;
  enum class ELayoutPage { Main, Save, Options, History };
  ELayoutPage LayoutPage = ELayoutPage::Main;
  float MasterVolume = 1.f;

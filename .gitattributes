@@ -36,3 +36,5 @@
 *.obj filter=lfs diff=lfs merge=lfs -text
 # Preserve upstream license text without normalizing its trailing spaces.
 SourceArt/Quaternius/StylizedNatureMegaKit/Standard/License_Standard.txt whitespace=-blank-at-eol
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.otf filter=lfs diff=lfs merge=lfs -text
