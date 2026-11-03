@@ -155,6 +155,7 @@ public:
  AWMDirector();
  virtual void BeginPlay() override;
  virtual void Tick(float Delta) override;
+ virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") int32 Chapter=1;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") bool bStandalonePreview=false;
  // Opt-in visual test; existing chapter maps retain their original world lighting.
@@ -214,8 +215,10 @@ public:
  bool bWaterMechanismTestDone=false;
  bool bL2CompletionTestDone=false;
  void UpdateTitleCamera(float DeltaSeconds, APlayerController& Controller);
+ void RestoreTitleSkyNotifications();
  UPROPERTY(Transient) TObjectPtr<class ACameraActor> TitleCamera;
  float TitleCameraTime=0.f;
+ TOptional<int32> PreviousTitleSkyNotifications;
  void ApplyWorld();
  void UpdateMemoryLook(float DeltaSeconds,bool Snap=false);
  bool bMemoryLookInitialized=false;
