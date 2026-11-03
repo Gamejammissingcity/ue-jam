@@ -165,6 +165,7 @@ public:
  UPROPERTY(BlueprintReadOnly) bool bPaused=false;
  UPROPERTY(BlueprintReadOnly) bool bWon=false;
  UPROPERTY(BlueprintReadOnly) FString Dialogue;
+ TArray<FString> DialogueHistory;
  UPROPERTY(BlueprintReadOnly) FString EvidenceTitle;
  UPROPERTY(BlueprintReadOnly) FString Notice;
  UPROPERTY(BlueprintReadOnly) bool bJournal=false;
@@ -247,6 +248,12 @@ public:
  virtual void EndPlay(const EEndPlayReason::Type Reason) override;
  virtual void DrawHUD() override;
  TSharedPtr<class SWidget> RootWidget;
+ TSharedPtr<struct FWMHUDArt> HUDArt;
+ void BuildReferenceLayout(const TSharedRef<class SOverlay>& Root);
+ bool CloseLayoutPage();
+ enum class ELayoutPage { Main, Save, Options, History };
+ ELayoutPage LayoutPage = ELayoutPage::Main;
+ float MasterVolume = 1.f;
  TSharedPtr<class SWidget> MemoryLookReviewWidget;
  bool IsMemoryDialogueReview() const;
  void CreateMemoryLookReview();
