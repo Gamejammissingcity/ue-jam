@@ -1,0 +1,16 @@
+{
+  "houses": 28,
+  "road_sections": 7,
+  "mountain_ridges": 32,
+  "landscape_extent_cm": 120000,
+  "new_mesh_actors": 744,
+  "preserved_actors": 363,
+  "new_scenery_collision": false,
+  "sky_source_branch": "l1-additional-assets",
+  "sky_source_commit": "dff78b5",
+  "sun_lux": 24000,
+  "fill_lux": 3000,
+  "skylight": 0.65,
+  "fog_density": 0.0025,
+  "original_gameplay_bounds_unchanged": true
+}

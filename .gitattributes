@@ -29,3 +29,5 @@
 *.ogg filter=lfs diff=lfs merge=lfs -text
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+SourceArt/Quaternius/L2MegaKits/*-Standard.zip filter=lfs diff=lfs merge=lfs -text
+SourceArt/Quaternius/L2MegaKits/**/*.bin -text -diff
