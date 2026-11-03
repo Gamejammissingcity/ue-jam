@@ -29,7 +29,7 @@ if($Action -eq 'Build'){
 if($Action -eq 'PackageL1' -or $Action -eq 'PackageCampaign'){
     $folder=if($Action -eq 'PackageL1'){'L1-Windows'}else{'Campaign-Windows'}
     $archive=Join-Path $projectRoot "Releases/$folder"
-    $maps='/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration+/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge'
+    $maps='/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge'
     if($Action -eq 'PackageCampaign'){$maps+='+/Game/WaterMirrorTown/Levels/L2/L2_Apothecary+/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze'}
     & (Join-Path $EngineRoot 'Engine/Build/BatchFiles/RunUAT.bat') BuildCookRun "-project=$projectFile" -noP4 -platform=Win64 -clientconfig=Development -build -cook -stage -pak -archive "-archivedirectory=$archive" "-map=$maps" "-UbtArgs=-MaxParallelActions=4" -utf8output -unattended
     if($LASTEXITCODE -ne 0){throw 'Windows packaging failed.'}

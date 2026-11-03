@@ -12,12 +12,10 @@
 #include "Engine/DirectionalLight.h"
 #include "Engine/PostProcessVolume.h"
 #include "Engine/StaticMeshActor.h"
-#include "Engine/TextRenderActor.h"
 #include "Engine/World.h"
 #include "Engine/Engine.h"
 #include "Engine/Canvas.h"
 #include "Engine/GameViewportClient.h"
-#include "GameMapsSettings.h"
 #include "UnrealClient.h"
 #include "EngineUtils.h"
 #include "Kismet/GameplayStatics.h"
@@ -32,7 +30,6 @@
 #include "Misc/PackageName.h"
 #include "Misc/FileHelper.h"
 #include "HAL/PlatformMisc.h"
-#include "HAL/IConsoleManager.h"
 #include "Widgets/SOverlay.h"
 #include "Widgets/Layout/SBorder.h"
 #include "Widgets/Layout/SBox.h"
@@ -141,8 +138,7 @@ void AWMDirector::BeginPlay(){
 }
 namespace
 {
-const FVector TitleCameraOrigin(1500.f, -30.f, 490.f);
-constexpr TCHAR TitleSkyNotifications[] = TEXT("r.SkyAtmosphere.EditorNotifications");
+const FVector TitleCameraOrigin(1500.f, -30.f, 1050.f);
 }
 
 void AWMDirector::UpdateTitleCamera(float DeltaSeconds, APlayerController& Controller)
@@ -156,17 +152,6 @@ void AWMDirector::UpdateTitleCamera(float DeltaSeconds, APlayerController& Contr
   TitleCamera = GetWorld()->SpawnActor<ACameraActor>(Params);
   if (!IsValid(TitleCamera)) return;
   TitleCamera->GetCameraComponent()->SetFieldOfView(76.f);
-  if (GetWorld()->URL.HasOption(TEXT("WMTitlePreview")))
-  {
-   // This preview contains greybox labels that should stay out of the opening shot.
-   for (TActorIterator<ATextRenderActor> Label(GetWorld()); Label; ++Label)
-    Controller.HiddenActors.AddUnique(*Label);
-   if (auto* Notifications = IConsoleManager::Get().FindConsoleVariable(TitleSkyNotifications))
-   {
-    PreviousTitleSkyNotifications = Notifications->GetInt();
-    Notifications->SetWithCurrentPriority(0);
-   }
-  }
  }
 
  TitleCameraTime = FMath::Fmod(TitleCameraTime + DeltaSeconds, 24.f);
@@ -175,20 +160,6 @@ void AWMDirector::UpdateTitleCamera(float DeltaSeconds, APlayerController& Contr
  const FVector LookAt(150.f, 410.f + 95.f * Glide, 155.f);
  TitleCamera->SetActorLocationAndRotation(Position, (LookAt - Position).Rotation());
  if (Controller.GetViewTarget() != TitleCamera) Controller.SetViewTarget(TitleCamera);
-}
-
-void AWMDirector::RestoreTitleSkyNotifications()
-{
- if (!PreviousTitleSkyNotifications.IsSet()) return;
- if (auto* Notifications = IConsoleManager::Get().FindConsoleVariable(TitleSkyNotifications))
-  Notifications->SetWithCurrentPriority(PreviousTitleSkyNotifications.GetValue());
- PreviousTitleSkyNotifications.Reset();
-}
-
-void AWMDirector::EndPlay(const EEndPlayReason::Type EndPlayReason)
-{
- RestoreTitleSkyNotifications();
- Super::EndPlay(EndPlayReason);
 }
 
 void AWMDirector::StartGame()
@@ -206,9 +177,6 @@ void AWMDirector::StartGame()
  }
  if (IsValid(TitleCamera)) TitleCamera->Destroy();
  TitleCamera = nullptr;
- RestoreTitleSkyNotifications();
- if (GetWorld()->URL.HasOption(TEXT("WMTitlePreview")) && CurrentSceneMap() != LevelMap(1))
-  UGameplayStatics::OpenLevel(this, LevelMap(1));
 }
 void AWMDirector::Restart(){const FName Target=ResolveRestartMap(Chapter,CurrentSceneMap());UGameplayStatics::SetGamePaused(this,false);if(State())State()->ResetRun();UGameplayStatics::OpenLevel(this,Target);}
 void AWMDirector::ReturnToTitle()
@@ -219,7 +187,7 @@ void AWMDirector::ReturnToTitle()
   Progress->ResetRun();
   Progress->bGameStarted = false;
  }
- UGameplayStatics::OpenLevel(this, FName(*UGameMapsSettings::GetGameDefaultMap()), true, TEXT("WMTitlePreview"));
+ UGameplayStatics::OpenLevel(this, LevelMap(1));
 }
 void AWMDirector::Escape(){if(Transition>=0)return;if(!Dialogue.IsEmpty()){CloseDialogue(false);return;}if(bJournal){bJournal=false;return;}if(!bMainMenu&&!bWon){bPaused=!bPaused;UGameplayStatics::SetGamePaused(this,bPaused);}}
 void AWMDirector::Journal(){if(Transition>=0||bMainMenu||bWon)return;bJournal=!bJournal;CloseDialogue(false);}
@@ -414,8 +382,7 @@ void AWMDirector::TestTick(float Dt){
  if(FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeWrite"))&&Chapter==ResumeChapter&&ResumePoint&&!Locked()&&!Player()->GetCharacterMovement()->IsFalling()){
   TestCheck(State()->SaveProgress(ProgressSlot()),TEXT("B_RESUME_SNAPSHOT_WRITTEN"));FPlatformMisc::RequestExitWithStatus(false,0);return;
  }
- const bool bArtTitle = bMainMenu && GetWorld()->URL.HasOption(TEXT("WMTitlePreview"));
- const float MenuShotTime = bArtTitle ? 5.f : .4f;
+ constexpr float MenuShotTime = .4f;
  TestWarmup += Dt;
  if (TestWarmup < MenuShotTime + .6f)
  {
