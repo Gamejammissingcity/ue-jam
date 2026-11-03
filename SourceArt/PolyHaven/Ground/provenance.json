@@ -1,0 +1,37 @@
+{
+  "provider": "Poly Haven",
+  "api_credit": "Powered by Poly Haven",
+  "license": "CC0 1.0",
+  "license_url": "https://polyhaven.com/license",
+  "assets": [
+    "https://polyhaven.com/a/leafy_grass",
+    "https://polyhaven.com/a/brown_mud_02"
+  ],
+  "resolution": "1k",
+  "files": [
+    {
+      "file": "brown_mud_02_diff_1k.jpg",
+      "sha256": "058b6f12493305ec6b47cb5ea77f013c9e7e58216b34af3700a3d3d7d821732d"
+    },
+    {
+      "file": "brown_mud_02_nor_dx_1k.png",
+      "sha256": "9bf8178634f760b25dc35230e68ac0f4a201dc218833db32eb2cd1bf4af5f226"
+    },
+    {
+      "file": "brown_mud_02_rough_1k.jpg",
+      "sha256": "c6d5891f090554c8f51172b2c4056f490ab1ed1a69127f1f876f9d58c46f0f23"
+    },
+    {
+      "file": "leafy_grass_diff_1k.jpg",
+      "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a"
+    },
+    {
+      "file": "leafy_grass_nor_dx_1k.png",
+      "sha256": "d4055bbc35c9945858d3139e4f1f30fd15872425c52ff8671b7460ad80e5b6bf"
+    },
+    {
+      "file": "leafy_grass_rough_1k.jpg",
+      "sha256": "0c2a1d91aacb8e54a496051b59854e51e456fe858abeade778e308359ef16463"
+    }
+  ]
+}

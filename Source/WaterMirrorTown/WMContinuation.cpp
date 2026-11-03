@@ -11,6 +11,25 @@ FName AWMDirector::LevelMap(int32 Level) {
  return Level>=1&&Level<=3?Maps[Level-1]:NAME_None;
 }
 
+FName AWMDirector::ResolveSceneMap(int32 Level,FName SavedMap) {
+ const FName Formal=LevelMap(Level);
+ if(Formal.IsNone())return NAME_None;
+ if(SavedMap.IsNone()||SavedMap==Formal)return Formal;
+ static const FName ArtTest=TEXT("/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration");
+ return Level==1&&SavedMap==ArtTest?ArtTest:NAME_None;
+}
+FName AWMDirector::CurrentSceneMap() const {
+ if(!GetWorld())return NAME_None;
+ // Keep the full asset path while dropping the editor's PIE instance prefix.
+ const FString Package=GetWorld()->GetOutermost()->GetName();
+ const FString Map=FPackageName::GetLongPackagePath(Package)/UGameplayStatics::GetCurrentLevelName(this,true);
+ return ResolveSceneMap(Chapter,FName(*Map));
+}
+FName AWMDirector::ResolveRestartMap(int32 Level,FName CurrentMap) {
+ const FName Scene=ResolveSceneMap(Level,CurrentMap);
+ return !Scene.IsNone()&&Scene!=LevelMap(Level)?Scene:LevelMap(1);
+}
+
 FString AWMDirector::ProgressSlot() const {
  FString Slot=TEXT("MissingWaterCityProgress");
  if(bTesting) {
@@ -21,7 +40,9 @@ FString AWMDirector::ProgressSlot() const {
 }
 bool AWMDirector::CaptureSave(UWMProgressSave* Save) const {
  const auto* P=Player();
- if(!P||Transition>=0||P->GetCharacterMovement()->IsFalling())return false;
+ if(!Save||!P||Transition>=0||P->GetCharacterMovement()->IsFalling())return false;
+ const FName Scene=CurrentSceneMap();if(Scene.IsNone())return false;
+ Save->SceneMap=Scene;
  Save->HasSceneSnapshot=true;Save->PlayerTransform=P->GetActorTransform();
  Save->ViewRotation=P->GetController()?P->GetController()->GetControlRotation():P->GetActorRotation();
  Save->MechanismTime=MechanismTime;Save->ValidationRouteIndex=bTesting?TestIndex:0;
@@ -47,13 +68,16 @@ bool AWMDirector::ContinueGame() {
   Notice=TEXT("存档不存在或不兼容；原存档未删除");NoticeTime=8;return false;
  }
  for(const auto& Pair:Save->MechanismTransforms)if(Pair.Value.ContainsNaN())return false;
+ if(Save->HasSceneSnapshot&&ResolveSceneMap(Save->CurrentLevel,Save->SceneMap).IsNone()){
+  Notice=TEXT("存档地图与章节不兼容，原存档保留");NoticeTime=8;return false;
+ }
  // 兼容旧版在已完成章节出口保存的记录，继续时进入下一章，避免卡在已完成出口。
  if(!bStandalonePreview&&Save->CurrentLevel<3&&Save->Flags.FindRef(FName(*FString::Printf(TEXT("bL%dCompleted"),Save->CurrentLevel)))) {
   ++Save->CurrentLevel;Save->InMemory=false;Save->HasCheckpoint=false;Save->HasSceneSnapshot=false;
  }
  if(Save->CurrentLevel==2&&Save->HasSceneSnapshot&&Save->Cloud.Version!=1){Notice=TEXT("此 L2 存档来自旧地图，请从新游戏进入新版 L2；原存档保留");NoticeTime=8;return false;}
- const FName Map=LevelMap(Save->CurrentLevel);
- if(!FPackageName::DoesPackageExist(Map.ToString()))return false;
+ const FName Map=Save->HasSceneSnapshot?ResolveSceneMap(Save->CurrentLevel,Save->SceneMap):LevelMap(Save->CurrentLevel);
+ if(Map.IsNone()||!FPackageName::DoesPackageExist(Map.ToString())){Notice=TEXT("存档对应地图不可用，原存档保留");NoticeTime=8;return false;}
  S->PendingRestore=Save;
  UGameplayStatics::SetGamePaused(this,false);
  UGameplayStatics::OpenLevel(this,Map);
@@ -61,7 +85,7 @@ bool AWMDirector::ContinueGame() {
 }
 bool AWMDirector::RestoreSavedScene() {
  auto* S=State();auto* P=Player();auto* Save=S?S->PendingRestore:nullptr;
- if(!Save||!P)return false;
+ if(!Save||!P||ResolveSceneMap(Save->CurrentLevel,Save->SceneMap)!=CurrentSceneMap())return false;
  TMap<FName,AActor*> Live;
  for(TActorIterator<AActor> It(GetWorld());It;++It)
   if(It->ActorHasTag("Boat")||It->ActorHasTag("Gate")||It->ActorHasTag("WaterLevel")||It->ActorHasTag("Wheel"))Live.Add(It->GetFName(),*It);
@@ -87,6 +111,7 @@ bool AWMDirector::RestoreSavedScene() {
  bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))Third=true;
  if(AWML2CloudDirector::Get(this))Third=World==EWMWorld::Memory&&(P->GetActorLocation().Z>900||P->GetActorLocation().X>2600);
  P->CameraMode(Third);S->InMemory=World==EWMWorld::Memory;
+ UpdateMemoryLook(0,true);
  bMainMenu=false;bPaused=false;bWon=(bStandalonePreview&&Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter))))||(Chapter==3&&Has("bL3Completed"));
  Dialogue.Empty();DialogueNode=nullptr;bPendingDoctorCompletion=false;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
  Notice=Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留");NoticeTime=6;

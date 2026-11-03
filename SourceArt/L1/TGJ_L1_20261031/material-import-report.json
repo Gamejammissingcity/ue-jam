@@ -1,0 +1,136 @@
+{
+  "textures": {
+    "31boat.png": "/Game/Art/L1/Textures/T_L1_31boat.T_L1_31boat",
+    "31bridge.png": "/Game/Art/L1/Textures/T_L1_31bridge.T_L1_31bridge",
+    "31controler.png": "/Game/Art/L1/Textures/T_L1_31controler.T_L1_31controler",
+    "31house1.png": "/Game/Art/L1/Textures/T_L1_31house1.T_L1_31house1",
+    "31shuikeng.png": "/Game/Art/L1/Textures/T_L1_31shuikeng.T_L1_31shuikeng",
+    "31shuizha.png": "/Game/Art/L1/Textures/T_L1_31shuizha.T_L1_31shuizha",
+    "shuiqu1normal.jpg": "/Game/Art/L1/Textures/T_L1_shuiqu1normal.T_L1_shuiqu1normal",
+    "shuizha_normal.png": "/Game/Art/L1/Textures/T_L1_shuizha_normal.T_L1_shuizha_normal",
+    "wood.png": "/Game/Art/L1/Textures/T_L1_wood.T_L1_wood"
+  },
+  "masters": [
+    "/Game/Art/L1/Materials/M_L1_Textured.M_L1_Textured",
+    "/Game/Art/L1/Materials/M_L1_Solid.M_L1_Solid"
+  ],
+  "instances": [
+    "/Game/Art/L1/Materials/MI_L1_Bridge.MI_L1_Bridge",
+    "/Game/Art/L1/Materials/MI_L1_House.MI_L1_House",
+    "/Game/Art/L1/Materials/MI_L1_Basin.MI_L1_Basin",
+    "/Game/Art/L1/Materials/MI_L1_Controller.MI_L1_Controller",
+    "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+    "/Game/Art/L1/Materials/MI_L1_SluiceGate.MI_L1_SluiceGate",
+    "/Game/Art/L1/Materials/MI_L1_WaterWheel.MI_L1_WaterWheel",
+    "/Game/Art/L1/Materials/MI_L1_Canal_PendingBaseColor.MI_L1_Canal_PendingBaseColor",
+    "/Game/Art/L1/Materials/MI_L1_Reference.MI_L1_Reference"
+  ],
+  "assignments": [
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_bottom.SM_L1_bottom",
+      "material": "/Game/Art/L1/Materials/MI_L1_Basin.MI_L1_Basin",
+      "source_texture": "31shuikeng.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_modular_wooden_pier_planks.SM_L1_modular_wooden_pier_planks",
+      "material": "/Game/Art/L1/Materials/MI_L1_Bridge.MI_L1_Bridge",
+      "source_texture": "31bridge.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_Retopo_modular_wooden_pier_section_05.SM_L1_Retopo_modular_wooden_pier_section_05",
+      "material": "/Game/Art/L1/Materials/MI_L1_Bridge.MI_L1_Bridge",
+      "source_texture": "31bridge.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_Retopo_房屋1.SM_L1_Retopo_房屋1",
+      "material": "/Game/Art/L1/Materials/MI_L1_House.MI_L1_House",
+      "source_texture": "31house1.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_water.SM_L1_water",
+      "material": "/Game/Art/L1/Materials/MI_L1_Basin.MI_L1_Basin",
+      "source_texture": "31shuikeng.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_参照物2m.SM_L1_参照物2m",
+      "material": "/Game/Art/L1/Materials/MI_L1_Reference.MI_L1_Reference",
+      "source_texture": "reference marker"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_柱体.SM_L1_柱体",
+      "material": "/Game/Art/L1/Materials/MI_L1_Controller.MI_L1_Controller",
+      "source_texture": "31controler.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体.SM_L1_立方体",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_001.SM_L1_立方体_001",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_002.SM_L1_立方体_002",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_003.SM_L1_立方体_003",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_004.SM_L1_立方体_004",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_005.SM_L1_立方体_005",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_006.SM_L1_立方体_006",
+      "material": "/Game/Art/L1/Materials/MI_L1_Boat.MI_L1_Boat",
+      "source_texture": "31boat.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_007.SM_L1_立方体_007",
+      "material": "/Game/Art/L1/Materials/MI_L1_SluiceGate.MI_L1_SluiceGate",
+      "source_texture": "31shuizha.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_008.SM_L1_立方体_008",
+      "material": "/Game/Art/L1/Materials/MI_L1_Canal_PendingBaseColor.MI_L1_Canal_PendingBaseColor",
+      "source_texture": "31shuiqu"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_009.SM_L1_立方体_009",
+      "material": "/Game/Art/L1/Materials/MI_L1_SluiceGate.MI_L1_SluiceGate",
+      "source_texture": "31shuizha.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_010.SM_L1_立方体_010",
+      "material": "/Game/Art/L1/Materials/MI_L1_Controller.MI_L1_Controller",
+      "source_texture": "31controler.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/WaterWheel/SM_WaterWheel_水车2.SM_WaterWheel_水车2",
+      "material": "/Game/Art/L1/Materials/MI_L1_WaterWheel.MI_L1_WaterWheel",
+      "source_texture": "wood.png"
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/WaterWheel/SM_WaterWheel_Retopo_Obj3d66-1458406-15-127.SM_WaterWheel_Retopo_Obj3d66-1458406-15-127",
+      "material": "/Game/Art/L1/Materials/MI_L1_WaterWheel.MI_L1_WaterWheel",
+      "source_texture": "wood.png"
+    }
+  ],
+  "l1_map_unchanged": true,
+  "pending": [
+    "水渠基础色 31shuiqu 缺失，使用临时底色",
+    "两张法线坐标空间/绿色通道约定待确认，NormalStrength=0",
+    "原网格 UV/切线警告仍待修复"
+  ]
+}

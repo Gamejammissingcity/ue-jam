@@ -1,0 +1,22 @@
+{
+  "mesh": "/Game/Art/L1/Meshes/Terrain/SM_L1_WaterwheelTerrain.SM_L1_WaterwheelTerrain",
+  "hidden_old_rises": [
+    "WaterwheelGarden_LowRise_0",
+    "WaterwheelGarden_LowRise_1",
+    "WaterwheelGarden_LowRise_2",
+    "WaterwheelGarden_LowRise_3"
+  ],
+  "decorations_reprojected": 79,
+  "grass_instances_reprojected": 1854,
+  "grass_surface_verified": 1854,
+  "protected_actors": 27,
+  "formal_unchanged": true,
+  "formal_sha256": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+  "collision": "visual only; original route collision retained",
+  "height_range_cm": [
+    0.6,
+    67.963
+  ],
+  "generated_geometry": true,
+  "new_textures": false
+}

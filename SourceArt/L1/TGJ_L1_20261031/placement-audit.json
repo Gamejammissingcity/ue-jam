@@ -1,0 +1,10 @@
+{
+  "visuals": 20,
+  "original_actor_positions_preserved": true,
+  "checks": [
+    "Boat follows original movement exactly",
+    "SluiceAssembly follows original movement exactly",
+    "Wheel rotor stays centered on original pivot while frame remains fixed"
+  ],
+  "original_map_unchanged": true
+}

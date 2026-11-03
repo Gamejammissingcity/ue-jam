@@ -1,0 +1,39 @@
+{
+  "shots": [
+    {
+      "name": "01_现实_原始场景配色",
+      "world": "<WMWorld.REALITY: 0>",
+      "transition": 0.0,
+      "camera_filter_weight": 0.0,
+      "preset_saturation": 0.8500000238418579
+    },
+    {
+      "name": "02_回忆_轻微怀旧与暗角",
+      "world": "<WMWorld.MEMORY: 1>",
+      "transition": 1.0,
+      "camera_filter_weight": 1.0,
+      "preset_saturation": 0.8500000238418579
+    },
+    {
+      "name": "03_返回现实_滤镜完全退出",
+      "world": "<WMWorld.REALITY: 0>",
+      "transition": 0.0,
+      "camera_filter_weight": 0.0,
+      "preset_saturation": 0.8500000238418579
+    }
+  ],
+  "scene_volumes": [
+    {
+      "actor": "PostProcessVolume",
+      "saturation_override": false,
+      "saturation": 1.0
+    },
+    {
+      "actor": "L1_WarmExposure",
+      "saturation_override": false,
+      "saturation": 1.0
+    }
+  ],
+  "intermediate_frames": 22,
+  "reality_has_zero_filter": true
+}

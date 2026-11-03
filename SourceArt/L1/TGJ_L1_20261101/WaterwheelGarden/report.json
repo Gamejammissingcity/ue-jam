@@ -1,0 +1,20 @@
+{
+  "local_grass_instances": 1854,
+  "outside_grass_instances": 1878,
+  "total_grass_instances": 3732,
+  "instance_components": 6,
+  "new_visual_actors": 53,
+  "protected_actors": 27,
+  "formal_sha256": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+  "formal_unchanged": true,
+  "route_clearance_cm": 160,
+  "interaction_clearance_cm": 230,
+  "seed": 11012026,
+  "local_bounds_cm": [
+    430,
+    -2120,
+    2900,
+    130
+  ],
+  "new_source_assets": false
+}

@@ -1,0 +1,66 @@
+{
+  "models": [
+    "CommonTree_1",
+    "CommonTree_2",
+    "CommonTree_3",
+    "CommonTree_4",
+    "CommonTree_5",
+    "Bush_Common",
+    "Bush_Common_Flowers",
+    "Grass_Common_Short",
+    "Grass_Common_Tall",
+    "Fern_1",
+    "Plant_1",
+    "Plant_7",
+    "Flower_3_Group",
+    "Clover_2",
+    "Rock_Medium_1",
+    "Rock_Medium_2",
+    "Rock_Medium_3",
+    "Pebble_Round_1",
+    "Pebble_Round_2",
+    "Pebble_Round_3"
+  ],
+  "materials": {
+    "Bark_NormalTree": {
+      "texture": "Bark_NormalTree.png",
+      "masked": true,
+      "two_sided": true
+    },
+    "Leaves_NormalTree": {
+      "texture": "Leaves_NormalTree_C.png",
+      "masked": true,
+      "two_sided": true
+    },
+    "Leaves_TwistedTree": {
+      "texture": "Leaves_TwistedTree_C.png",
+      "masked": true,
+      "two_sided": true
+    },
+    "Flowers": {
+      "texture": "Flowers.png",
+      "masked": true,
+      "two_sided": true
+    },
+    "Grass": {
+      "texture": "Grass.png",
+      "masked": false,
+      "two_sided": true
+    },
+    "Leaves": {
+      "texture": "Leaves.png",
+      "masked": true,
+      "two_sided": true
+    },
+    "Rocks": {
+      "texture": "Rocks_Diffuse.png",
+      "masked": false,
+      "two_sided": true
+    },
+    "PathRocks": {
+      "texture": "PathRocks_Diffuse.png",
+      "masked": false,
+      "two_sided": true
+    }
+  }
+}

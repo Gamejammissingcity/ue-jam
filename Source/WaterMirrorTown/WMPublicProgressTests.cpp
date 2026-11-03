@@ -31,6 +31,21 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestEqual(TEXT("Chapter retained"),Restored->CurrentLevel,2);
  TestTrue(TEXT("World and checkpoint retained"),Restored->InMemory&&Restored->HasCheckpoint&&Restored->CheckpointTransform.Equals(Checkpoint)&&Restored->CheckpointThirdPerson);
  TestFalse(TEXT("Transient jump area cleared"),Restored->HasState("bL2InJumpArea"));
+ const FName ArtMap=TEXT("/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration");
+ for(int32 Level=1;Level<=3;++Level){
+  TestEqual(TEXT("Legacy saves retain formal chapter map"),AWMDirector::ResolveSceneMap(Level),AWMDirector::LevelMap(Level));
+  TestEqual(TEXT("Formal scene round trips"),AWMDirector::ResolveSceneMap(Level,AWMDirector::LevelMap(Level)),AWMDirector::LevelMap(Level));
+ }
+ TestEqual(TEXT("Art save keeps its map"),AWMDirector::ResolveSceneMap(1,ArtMap),ArtMap);
+ TestTrue(TEXT("Cross-chapter scene rejected"),AWMDirector::ResolveSceneMap(2,ArtMap).IsNone()&&AWMDirector::ResolveSceneMap(1,AWMDirector::LevelMap(2)).IsNone());
+ TestTrue(TEXT("Unknown scene rejected"),AWMDirector::ResolveSceneMap(1,TEXT("/Game/Unknown")).IsNone());
+ TestTrue(TEXT("Invalid chapter rejected"),AWMDirector::ResolveSceneMap(0,ArtMap).IsNone());
+ TestEqual(TEXT("Art restart stays in art scene"),AWMDirector::ResolveRestartMap(1,ArtMap),ArtMap);
+ TestEqual(TEXT("Formal campaign restart still starts L1"),AWMDirector::ResolveRestartMap(2,AWMDirector::LevelMap(2)),AWMDirector::LevelMap(1));
+ auto* MapSave=NewObject<UWMProgressSave>();MapSave->SceneMap=ArtMap;MapSave->HasSceneSnapshot=true;
+ TestTrue(TEXT("Write scene identity to isolated slot"),UGameplayStatics::SaveGameToSlot(MapSave,Slot,0));
+ auto* MapLoaded=Cast<UWMProgressSave>(UGameplayStatics::LoadGameFromSlot(Slot,0));
+ TestTrue(TEXT("Scene identity survives disk serialization"),MapLoaded&&MapLoaded->SceneMap==ArtMap&&MapLoaded->SchemaVersion==2);
  auto* Invalid=NewObject<UWMProgressSave>();Invalid->SchemaVersion=99;
  TestTrue(TEXT("Write incompatible test schema"),UGameplayStatics::SaveGameToSlot(Invalid,Slot,0));
  const int32 Before=Restored->Revision;

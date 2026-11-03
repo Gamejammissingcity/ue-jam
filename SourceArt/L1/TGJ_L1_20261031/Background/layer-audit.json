@@ -1,0 +1,3514 @@
+{
+  "actors": [
+    {
+      "label": "NaturalBoundary_Slope0",
+      "location": [
+        -3500.0,
+        -2087.4789646117542,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock0",
+      "location": [
+        -3500.0,
+        -2087.4789646117542,
+        37.37589568196352
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk0",
+      "location": [
+        -3500.0,
+        -2087.4789646117542,
+        268.3526835284387
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown0",
+      "location": [
+        -3500.0,
+        -2087.4789646117542,
+        536.7053670568774
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub0_0",
+      "location": [
+        -3615.0666934728697,
+        -2202.9486299325204,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub0_1",
+      "location": [
+        -3551.0104153937596,
+        -2076.986000530681,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope1",
+      "location": [
+        -3500.0,
+        -1595.7082195222724,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock1",
+      "location": [
+        -3500.0,
+        -1595.7082195222724,
+        48.07618666191155
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub1_0",
+      "location": [
+        -3475.3188962176528,
+        -1540.6044511756545,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub1_1",
+      "location": [
+        -3521.6502667859786,
+        -1668.0827768793852,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope2",
+      "location": [
+        -3500.0,
+        -844.9978210103136,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock2",
+      "location": [
+        -3500.0,
+        -844.9978210103136,
+        38.09629964531119
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk2",
+      "location": [
+        -3500.0,
+        -844.9978210103136,
+        248.2728997156911
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown2",
+      "location": [
+        -3500.0,
+        -844.9978210103136,
+        496.5457994313822
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub2_0",
+      "location": [
+        -3475.7357474915116,
+        -775.0840454740417,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub2_1",
+      "location": [
+        -3491.670011990526,
+        -701.2446122294953,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope3",
+      "location": [
+        -3500.0,
+        -351.4149854613679,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock3",
+      "location": [
+        -3500.0,
+        -351.4149854613679,
+        48.040340127202825
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk3",
+      "location": [
+        -3500.0,
+        -351.4149854613679,
+        239.1871679875705
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown3",
+      "location": [
+        -3500.0,
+        -351.4149854613679,
+        478.374335975141
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub3_0",
+      "location": [
+        -3457.1557804885515,
+        -391.09540927832006,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub3_1",
+      "location": [
+        -3407.736046925128,
+        -321.15445210963753,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope4",
+      "location": [
+        -3500.0,
+        413.96457144157046,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock4",
+      "location": [
+        -3500.0,
+        413.96457144157046,
+        65.301646518964
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub4_0",
+      "location": [
+        -3416.684130417729,
+        521.1838693720499,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub4_1",
+      "location": [
+        -3468.9406192863544,
+        323.2934207275473,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope5",
+      "location": [
+        -3500.0,
+        820.1067702889858,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock5",
+      "location": [
+        -3500.0,
+        820.1067702889858,
+        31.341542948644648
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk5",
+      "location": [
+        -3500.0,
+        820.1067702889858,
+        371.0087046740854
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown5",
+      "location": [
+        -3500.0,
+        820.1067702889858,
+        742.0174093481708
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub5_0",
+      "location": [
+        -3580.7865955978864,
+        951.8392917870407,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub5_1",
+      "location": [
+        -3419.441774208967,
+        865.6025360528188,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope6",
+      "location": [
+        -3500.0,
+        1568.116101870857,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock6",
+      "location": [
+        -3500.0,
+        1568.116101870857,
+        66.66534366836973
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk6",
+      "location": [
+        -3500.0,
+        1568.116101870857,
+        348.0048069340028
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown6",
+      "location": [
+        -3500.0,
+        1568.116101870857,
+        696.0096138680055
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub6_0",
+      "location": [
+        -3416.9461621836926,
+        1439.9064585750946,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub6_1",
+      "location": [
+        -3623.9326110724596,
+        1664.4703022063354,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope7",
+      "location": [
+        -3500.0,
+        2013.066802324406,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock7",
+      "location": [
+        -3500.0,
+        2013.066802324406,
+        41.68415269569082
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub7_0",
+      "location": [
+        -3536.214478602191,
+        2094.8558969105648,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub7_1",
+      "location": [
+        -3446.701160081271,
+        2003.2520416375764,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope8",
+      "location": [
+        -2678.8173419999284,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock8",
+      "location": [
+        -2678.8173419999284,
+        -2700.0,
+        63.22077879516376
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk8",
+      "location": [
+        -2678.8173419999284,
+        -2700.0,
+        271.52649289410135
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown8",
+      "location": [
+        -2678.8173419999284,
+        -2700.0,
+        543.0529857882027
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub8_0",
+      "location": [
+        -2534.45545913082,
+        -2749.2446090785384,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub8_1",
+      "location": [
+        -2817.568406928593,
+        -2689.642679564977,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope9",
+      "location": [
+        -2052.8618178448464,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock9",
+      "location": [
+        -2052.8618178448464,
+        -2700.0,
+        55.87747483629302
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk9",
+      "location": [
+        -2052.8618178448464,
+        -2700.0,
+        327.61630221328255
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown9",
+      "location": [
+        -2052.8618178448464,
+        -2700.0,
+        655.2326044265651
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub9_0",
+      "location": [
+        -1911.636771601491,
+        -2664.376559481043,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub9_1",
+      "location": [
+        -2171.2967706713953,
+        -2782.189066663593,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope10",
+      "location": [
+        -1602.0449135586555,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock10",
+      "location": [
+        -1602.0449135586555,
+        -2700.0,
+        62.541945310453784
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub10_0",
+      "location": [
+        -1501.3140217762057,
+        -2560.1029289365133,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub10_1",
+      "location": [
+        -1728.9025981381353,
+        -2620.865038299327,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope11",
+      "location": [
+        -811.1777219377162,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock11",
+      "location": [
+        -811.1777219377162,
+        -2700.0,
+        47.60237819455417
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk11",
+      "location": [
+        -811.1777219377162,
+        -2700.0,
+        358.0492674214938
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown11",
+      "location": [
+        -811.1777219377162,
+        -2700.0,
+        716.0985348429876
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub11_0",
+      "location": [
+        -783.3179956664962,
+        -2688.1381189893486,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub11_1",
+      "location": [
+        -721.748283797528,
+        -2599.9280045925098,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope12",
+      "location": [
+        -273.30717013636,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock12",
+      "location": [
+        -273.30717013636,
+        -2700.0,
+        55.85191235610006
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk12",
+      "location": [
+        -273.30717013636,
+        -2700.0,
+        251.36300755695282
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown12",
+      "location": [
+        -273.30717013636,
+        -2700.0,
+        502.72601511390565
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub12_0",
+      "location": [
+        -330.5817640883769,
+        -2605.122864483514,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub12_1",
+      "location": [
+        -187.7090509736331,
+        -2681.123889267308,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope13",
+      "location": [
+        453.0161044352245,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock13",
+      "location": [
+        453.0161044352245,
+        -2700.0,
+        47.96127003976988
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub13_0",
+      "location": [
+        424.75955127040595,
+        -2759.1501639833978,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub13_1",
+      "location": [
+        321.73336668922155,
+        -2597.815248592721,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope14",
+      "location": [
+        1191.0806701498645,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock14",
+      "location": [
+        1191.0806701498645,
+        -2700.0,
+        63.86293377927442
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk14",
+      "location": [
+        1191.0806701498645,
+        -2700.0,
+        323.1800841306239
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown14",
+      "location": [
+        1191.0806701498645,
+        -2700.0,
+        646.3601682612478
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub14_0",
+      "location": [
+        1294.7976379431868,
+        -2828.875159339261,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub14_1",
+      "location": [
+        1205.1350802564436,
+        -2849.3084324092065,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope15",
+      "location": [
+        1660.278051366396,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock15",
+      "location": [
+        1660.278051366396,
+        -2700.0,
+        64.45329783848747
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk15",
+      "location": [
+        1660.278051366396,
+        -2700.0,
+        268.05027015694037
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown15",
+      "location": [
+        1660.278051366396,
+        -2700.0,
+        536.1005403138807
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub15_0",
+      "location": [
+        1652.963233915078,
+        -2719.280270391218,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub15_1",
+      "location": [
+        1672.3029881646448,
+        -2847.191209788982,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope16",
+      "location": [
+        2326.4471686427814,
+        -2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock16",
+      "location": [
+        2326.4471686427814,
+        -2700.0,
+        52.80153062169672
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub16_0",
+      "location": [
+        2288.023288812219,
+        -2688.089527795847,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub16_1",
+      "location": [
+        2422.6420392338973,
+        -2648.499076292518,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope17",
+      "location": [
+        3500.0,
+        -2210.9372095005056,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock17",
+      "location": [
+        3500.0,
+        -2210.9372095005056,
+        33.90602294843962
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk17",
+      "location": [
+        3500.0,
+        -2210.9372095005056,
+        267.41950198385797
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown17",
+      "location": [
+        3500.0,
+        -2210.9372095005056,
+        534.8390039677159
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub17_0",
+      "location": [
+        3529.7398993525608,
+        -2147.489626715189,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub17_1",
+      "location": [
+        3461.2325847028974,
+        -2335.938545567267,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope18",
+      "location": [
+        3500.0,
+        -1613.488660645184,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock18",
+      "location": [
+        3500.0,
+        -1613.488660645184,
+        61.77807975256701
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk18",
+      "location": [
+        3500.0,
+        -1613.488660645184,
+        369.1912839907127
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown18",
+      "location": [
+        3500.0,
+        -1613.488660645184,
+        738.3825679814254
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub18_0",
+      "location": [
+        3370.5071353172084,
+        -1525.8349071269506,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub18_1",
+      "location": [
+        3626.54447881788,
+        -1606.568320548629,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope19",
+      "location": [
+        3500.0,
+        -900.2896027655253,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock19",
+      "location": [
+        3500.0,
+        -900.2896027655253,
+        68.29441091904418
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub19_0",
+      "location": [
+        3573.526891638747,
+        -1003.9027252683719,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub19_1",
+      "location": [
+        3635.844884396648,
+        -1048.137364476287,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope20",
+      "location": [
+        3500.0,
+        -387.61096457263113,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock20",
+      "location": [
+        3500.0,
+        -387.61096457263113,
+        61.54478032463262
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk20",
+      "location": [
+        3500.0,
+        -387.61096457263113,
+        293.9406301153772
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown20",
+      "location": [
+        3500.0,
+        -387.61096457263113,
+        587.8812602307544
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub20_0",
+      "location": [
+        3491.27719496372,
+        -273.5469398897441,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub20_1",
+      "location": [
+        3431.8129702067677,
+        -258.1478919156677,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope21",
+      "location": [
+        3500.0,
+        203.497886618346,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock21",
+      "location": [
+        3500.0,
+        203.497886618346,
+        52.77571300352144
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk21",
+      "location": [
+        3500.0,
+        203.497886618346,
+        242.7181851138303
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown21",
+      "location": [
+        3500.0,
+        203.497886618346,
+        485.4363702276606
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub21_0",
+      "location": [
+        3591.8916036531655,
+        240.14445324359428,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub21_1",
+      "location": [
+        3504.828297885961,
+        116.1944417476762,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope22",
+      "location": [
+        3500.0,
+        951.5177267977284,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock22",
+      "location": [
+        3500.0,
+        951.5177267977284,
+        36.68083331655606
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub22_0",
+      "location": [
+        3607.286997146108,
+        1077.1155683604964,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub22_1",
+      "location": [
+        3364.3625252198285,
+        975.6013938491604,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope23",
+      "location": [
+        3500.0,
+        1445.855664040636,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock23",
+      "location": [
+        3500.0,
+        1445.855664040636,
+        60.600903911158085
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk23",
+      "location": [
+        3500.0,
+        1445.855664040636,
+        244.99225575366756
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown23",
+      "location": [
+        3500.0,
+        1445.855664040636,
+        489.9845115073351
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub23_0",
+      "location": [
+        3576.9498064483155,
+        1405.5137107175256,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub23_1",
+      "location": [
+        3571.1073272551535,
+        1496.9742879516155,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope24",
+      "location": [
+        3500.0,
+        2058.162786525945,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock24",
+      "location": [
+        3500.0,
+        2058.162786525945,
+        70.32660629719892
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk24",
+      "location": [
+        3500.0,
+        2058.162786525945,
+        238.68797520352584
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown24",
+      "location": [
+        3500.0,
+        2058.162786525945,
+        477.3759504070517
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub24_0",
+      "location": [
+        3527.433603248298,
+        2200.480402661354,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub24_1",
+      "location": [
+        3552.9127677371976,
+        1945.1613750343236,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope25",
+      "location": [
+        -2842.1846930335496,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock25",
+      "location": [
+        -2842.1846930335496,
+        2700.0,
+        58.20159477417808
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub25_0",
+      "location": [
+        -2773.6418810537934,
+        2807.403054496956,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub25_1",
+      "location": [
+        -2873.495023136309,
+        2665.4490679243117,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope26",
+      "location": [
+        -2061.1782149819196,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock26",
+      "location": [
+        -2061.1782149819196,
+        2700.0,
+        58.76864114132082
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk26",
+      "location": [
+        -2061.1782149819196,
+        2700.0,
+        335.57459745627256
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown26",
+      "location": [
+        -2061.1782149819196,
+        2700.0,
+        671.1491949125451
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub26_0",
+      "location": [
+        -1978.9192247023075,
+        2669.5002115751317,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub26_1",
+      "location": [
+        -2099.43722467355,
+        2794.127627969521,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope27",
+      "location": [
+        -1559.3020656041529,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock27",
+      "location": [
+        -1559.3020656041529,
+        2700.0,
+        61.18431280494591
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk27",
+      "location": [
+        -1559.3020656041529,
+        2700.0,
+        370.84779447377264
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown27",
+      "location": [
+        -1559.3020656041529,
+        2700.0,
+        741.6955889475453
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub27_0",
+      "location": [
+        -1604.2616402489539,
+        2645.860263561321,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub27_1",
+      "location": [
+        -1592.1809215865658,
+        2654.497954749934,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope28",
+      "location": [
+        -811.5052151398555,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock28",
+      "location": [
+        -811.5052151398555,
+        2700.0,
+        58.08821051166507
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub28_0",
+      "location": [
+        -893.4001566426177,
+        2812.843307499253,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub28_1",
+      "location": [
+        -721.5249345280583,
+        2768.5345726499604,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope29",
+      "location": [
+        -86.69772036934594,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock29",
+      "location": [
+        -86.69772036934594,
+        2700.0,
+        32.164297511116686
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk29",
+      "location": [
+        -86.69772036934594,
+        2700.0,
+        239.5746773512214
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown29",
+      "location": [
+        -86.69772036934594,
+        2700.0,
+        479.1493547024428
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub29_0",
+      "location": [
+        -165.4723013934932,
+        2763.4989933696306,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub29_1",
+      "location": [
+        -105.16233839153006,
+        2779.4744739164953,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope30",
+      "location": [
+        468.49637429172674,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock30",
+      "location": [
+        468.49637429172674,
+        2700.0,
+        46.42059298507399
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk30",
+      "location": [
+        468.49637429172674,
+        2700.0,
+        374.09030775032363
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown30",
+      "location": [
+        468.49637429172674,
+        2700.0,
+        748.1806155006473
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub30_0",
+      "location": [
+        567.6856653901862,
+        2703.493437116367,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub30_1",
+      "location": [
+        617.5343544104969,
+        2673.962321787274,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope31",
+      "location": [
+        1043.5568289767775,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock31",
+      "location": [
+        1043.5568289767775,
+        2700.0,
+        41.8127121696709
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub31_0",
+      "location": [
+        1039.2638428361117,
+        2597.5327996091874,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub31_1",
+      "location": [
+        1075.610122000693,
+        2697.1729657927667,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope32",
+      "location": [
+        1655.9278764696458,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock32",
+      "location": [
+        1655.9278764696458,
+        2700.0,
+        59.78963419082759
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk32",
+      "location": [
+        1655.9278764696458,
+        2700.0,
+        258.0821676632671
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown32",
+      "location": [
+        1655.9278764696458,
+        2700.0,
+        516.1643353265342
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub32_0",
+      "location": [
+        1773.5752752708522,
+        2589.6300248892585,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub32_1",
+      "location": [
+        1666.5695582665219,
+        2639.9335641559405,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Slope33",
+      "location": [
+        2439.7258741687906,
+        2700.0,
+        -80.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Rock33",
+      "location": [
+        2439.7258741687906,
+        2700.0,
+        41.88711047595144
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Trunk33",
+      "location": [
+        2439.7258741687906,
+        2700.0,
+        276.75539744719885
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Crown33",
+      "location": [
+        2439.7258741687906,
+        2700.0,
+        553.5107948943977
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub33_0",
+      "location": [
+        2344.6844688997485,
+        2621.568185245762,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "NaturalBoundary_Shrub33_1",
+      "location": [
+        2485.84872603424,
+        2754.6521427988214,
+        70.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_GroundEast",
+      "location": [
+        6800.0,
+        0.0,
+        -100.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_GroundWest",
+      "location": [
+        -6800.0,
+        0.0,
+        -100.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_GroundNorth",
+      "location": [
+        0.0,
+        5700.0,
+        -100.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_GroundSouth",
+      "location": [
+        0.0,
+        -5700.0,
+        -100.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk0",
+      "location": [
+        7841.581444930884,
+        0.0,
+        517.6572308219555
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown0",
+      "location": [
+        7841.581444930884,
+        0.0,
+        1085.314461643911
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk1",
+      "location": [
+        6227.765977902295,
+        994.9179486832163,
+        499.44039894423895
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown1",
+      "location": [
+        6227.765977902295,
+        994.9179486832163,
+        1048.880797888478
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk2",
+      "location": [
+        6185.71664850772,
+        1989.2242244303422,
+        315.3814464952291
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown2",
+      "location": [
+        6185.71664850772,
+        1989.2242244303422,
+        680.7628929904582
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk3",
+      "location": [
+        6854.18960346354,
+        3385.282664276921,
+        317.9228690731618
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown3",
+      "location": [
+        6854.18960346354,
+        3385.282664276921,
+        685.8457381463236
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk4",
+      "location": [
+        4649.940991511672,
+        3692.8816165009857,
+        404.6817046011114
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown4",
+      "location": [
+        4649.940991511672,
+        3692.8816165009857,
+        859.3634092022228
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk5",
+      "location": [
+        4824.543326100356,
+        4202.1317779087385,
+        422.52564699581234
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown5",
+      "location": [
+        4824.543326100356,
+        4202.1317779087385,
+        895.0512939916247
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk6",
+      "location": [
+        3076.3638389164544,
+        4525.182559144409,
+        294.6950199573012
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown6",
+      "location": [
+        3076.3638389164544,
+        4525.182559144409,
+        639.3900399146024
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk7",
+      "location": [
+        2394.4018888612486,
+        5568.203564542857,
+        429.2491473217791
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown7",
+      "location": [
+        2394.4018888612486,
+        5568.203564542857,
+        908.4982946435582
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk8",
+      "location": [
+        1364.5932159554532,
+        5330.627191115224,
+        360.6605439676111
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown8",
+      "location": [
+        1364.5932159554532,
+        5330.627191115224,
+        771.3210879352222
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk9",
+      "location": [
+        4.175275760931501e-13,
+        6691.998201840096,
+        351.8488829290321
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown9",
+      "location": [
+        4.175275760931501e-13,
+        6691.998201840096,
+        753.6977658580641
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk10",
+      "location": [
+        -1118.1223221622186,
+        5567.601148994013,
+        447.43862824486826
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown10",
+      "location": [
+        -1118.1223221622186,
+        5567.601148994013,
+        944.8772564897365
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk11",
+      "location": [
+        -2194.122453483808,
+        4835.536707937014,
+        457.9314567716094
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown11",
+      "location": [
+        -2194.122453483808,
+        4835.536707937014,
+        965.8629135432188
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk12",
+      "location": [
+        -3532.6508814605945,
+        5160.01168945376,
+        278.4217930359434
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown12",
+      "location": [
+        -3532.6508814605945,
+        5160.01168945376,
+        606.8435860718868
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk13",
+      "location": [
+        -4080.6400522201698,
+        3832.8140357108514,
+        366.31390312630907
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown13",
+      "location": [
+        -4080.6400522201698,
+        3832.8140357108514,
+        782.6278062526181
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk14",
+      "location": [
+        -5969.301707205722,
+        4356.748656943952,
+        486.64286174299366
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown14",
+      "location": [
+        -5969.301707205722,
+        4356.748656943952,
+        1023.2857234859873
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk15",
+      "location": [
+        -5727.0838785442,
+        2965.728469719088,
+        499.1696718331291
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown15",
+      "location": [
+        -5727.0838785442,
+        2965.728469719088,
+        1048.3393436662582
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk16",
+      "location": [
+        -6159.854840205136,
+        1914.6763588965885,
+        453.5140137892166
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown16",
+      "location": [
+        -6159.854840205136,
+        1914.6763588965885,
+        957.0280275784332
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk17",
+      "location": [
+        -6454.420110485933,
+        998.1006538172979,
+        365.5267848430164
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown17",
+      "location": [
+        -6454.420110485933,
+        998.1006538172979,
+        781.0535696860328
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk18",
+      "location": [
+        -7611.129909548843,
+        7.148003562347851e-13,
+        299.45047903476893
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown18",
+      "location": [
+        -7611.129909548843,
+        7.148003562347851e-13,
+        648.9009580695379
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk19",
+      "location": [
+        -5746.551590160938,
+        -1056.6341538140066,
+        304.0763503313161
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown19",
+      "location": [
+        -5746.551590160938,
+        -1056.6341538140066,
+        658.1527006626322
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk20",
+      "location": [
+        -6833.7472070550375,
+        -1793.7643871694845,
+        407.7778274801468
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown20",
+      "location": [
+        -6833.7472070550375,
+        -1793.7643871694845,
+        865.5556549602936
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk21",
+      "location": [
+        -5676.8972195476335,
+        -3054.6865173481733,
+        308.20440455361495
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown21",
+      "location": [
+        -5676.8972195476335,
+        -3054.6865173481733,
+        666.4088091072299
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk22",
+      "location": [
+        -5132.058051425658,
+        -3929.8833242082455,
+        339.90508861987223
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown22",
+      "location": [
+        -5132.058051425658,
+        -3929.8833242082455,
+        729.8101772397445
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk23",
+      "location": [
+        -5130.045615749318,
+        -5195.87032486768,
+        516.9895116082549
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown23",
+      "location": [
+        -5130.045615749318,
+        -5195.87032486768,
+        1083.9790232165099
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk24",
+      "location": [
+        -3924.6619398440425,
+        -5787.449670440445,
+        417.7032283051152
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown24",
+      "location": [
+        -3924.6619398440425,
+        -5787.449670440445,
+        885.4064566102304
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk25",
+      "location": [
+        -2613.9828082794475,
+        -5273.434305427668,
+        291.4616451894804
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown25",
+      "location": [
+        -2613.9828082794475,
+        -5273.434305427668,
+        632.9232903789608
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk26",
+      "location": [
+        -1360.6992744330464,
+        -6537.7577845099795,
+        339.47818577772637
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown26",
+      "location": [
+        -1360.6992744330464,
+        -6537.7577845099795,
+        728.9563715554527
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk27",
+      "location": [
+        -1.2171576547176284e-12,
+        -5268.826913288984,
+        453.26278539088025
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown27",
+      "location": [
+        -1.2171576547176284e-12,
+        -5268.826913288984,
+        956.5255707817605
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk28",
+      "location": [
+        1071.6265155570445,
+        -6329.340219249289,
+        284.27464410039954
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown28",
+      "location": [
+        1071.6265155570445,
+        -6329.340219249289,
+        618.5492882007991
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk29",
+      "location": [
+        2287.1212069833628,
+        -5980.47149825743,
+        396.51646493664754
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown29",
+      "location": [
+        2287.1212069833628,
+        -5980.47149825743,
+        843.0329298732951
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk30",
+      "location": [
+        3051.4498378129847,
+        -4208.692372639172,
+        445.1686406650424
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown30",
+      "location": [
+        3051.4498378129847,
+        -4208.692372639172,
+        940.3372813300848
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk31",
+      "location": [
+        3835.1448826915457,
+        -4108.802354254645,
+        425.53156062726225
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown31",
+      "location": [
+        3835.1448826915457,
+        -4108.802354254645,
+        901.0631212545245
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk32",
+      "location": [
+        4963.733100397228,
+        -3132.6812540102546,
+        473.7079735681747
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown32",
+      "location": [
+        4963.733100397228,
+        -3132.6812540102546,
+        997.4159471363494
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk33",
+      "location": [
+        6400.240940556525,
+        -3012.0791831044503,
+        300.0391879007365
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown33",
+      "location": [
+        6400.240940556525,
+        -3012.0791831044503,
+        650.078375801473
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk34",
+      "location": [
+        6452.161664449907,
+        -2301.2213186014055,
+        402.91082991487775
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown34",
+      "location": [
+        6452.161664449907,
+        -2301.2213186014055,
+        855.8216598297555
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestTrunk35",
+      "location": [
+        6263.538944125529,
+        -1158.8841051747445,
+        361.7556041213161
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_ForestCrown35",
+      "location": [
+        6263.538944125529,
+        -1158.8841051747445,
+        773.5112082426322
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge0",
+      "location": [
+        14500.0,
+        0.0,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge1",
+      "location": [
+        13396.253221413657,
+        4783.542904563622,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge2",
+      "location": [
+        10253.04832720494,
+        8838.834764831845,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge3",
+      "location": [
+        5548.909769293803,
+        11548.494156391083,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge4",
+      "location": [
+        8.878689293818311e-13,
+        12500.0,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge5",
+      "location": [
+        -5548.909769293801,
+        11548.494156391083,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge6",
+      "location": [
+        -10253.048327204939,
+        8838.834764831845,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge7",
+      "location": [
+        -13396.253221413657,
+        4783.542904563624,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge8",
+      "location": [
+        -14500.0,
+        1.5308084989341915e-12,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge9",
+      "location": [
+        -13396.253221413659,
+        -4783.542904563621,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge10",
+      "location": [
+        -10253.04832720494,
+        -8838.834764831843,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge11",
+      "location": [
+        -5548.90976929381,
+        -11548.494156391082,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge12",
+      "location": [
+        -2.663606788145493e-12,
+        -12500.0,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge13",
+      "location": [
+        5548.909769293805,
+        -11548.494156391083,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge14",
+      "location": [
+        10253.048327204937,
+        -8838.834764831847,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_Ridge15",
+      "location": [
+        13396.253221413654,
+        -4783.54290456363,
+        -500.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "Background_SkyBackdrop",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_SideApron-1",
+      "location": [
+        -3190.0,
+        0.0,
+        -25.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_EndApron-1_-1700",
+      "location": [
+        -1700.0,
+        -2390.0,
+        -25.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_EndApron-1_1700",
+      "location": [
+        1700.0,
+        -2390.0,
+        -25.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_SideApron1",
+      "location": [
+        3190.0,
+        0.0,
+        -25.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_EndApron1_-1700",
+      "location": [
+        -1700.0,
+        2390.0,
+        -25.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_EndApron1_1700",
+      "location": [
+        1700.0,
+        2390.0,
+        -25.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge0",
+      "location": [
+        20000.0,
+        0.0,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge1",
+      "location": [
+        19021.130325903072,
+        5562.305898749053,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge2",
+      "location": [
+        16180.339887498949,
+        10580.134541264517,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge3",
+      "location": [
+        11755.705045849463,
+        14562.305898749055,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge4",
+      "location": [
+        6180.339887498949,
+        17119.017293312765,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge5",
+      "location": [
+        1.2246467991473533e-12,
+        18000.0,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge6",
+      "location": [
+        -6180.339887498947,
+        17119.017293312765,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge7",
+      "location": [
+        -11755.705045849461,
+        14562.305898749055,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge8",
+      "location": [
+        -16180.339887498947,
+        10580.134541264519,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge9",
+      "location": [
+        -19021.130325903072,
+        5562.305898749055,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge10",
+      "location": [
+        -20000.0,
+        2.204364238465236e-12,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge11",
+      "location": [
+        -19021.130325903076,
+        -5562.305898749044,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge12",
+      "location": [
+        -16180.339887498949,
+        -10580.134541264515,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge13",
+      "location": [
+        -11755.705045849465,
+        -14562.305898749051,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge14",
+      "location": [
+        -6180.339887498952,
+        -17119.017293312765,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge15",
+      "location": [
+        -3.67394039744206e-12,
+        -18000.0,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge16",
+      "location": [
+        6180.339887498944,
+        -17119.017293312765,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge17",
+      "location": [
+        11755.705045849458,
+        -14562.305898749057,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge18",
+      "location": [
+        16180.339887498947,
+        -10580.13454126452,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_FarRidge19",
+      "location": [
+        19021.130325903072,
+        -5562.3058987490585,
+        -900.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_0",
+      "location": [
+        -3500.0,
+        -2100.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_1",
+      "location": [
+        -3500.0,
+        -1575.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_2",
+      "location": [
+        -3500.0,
+        -1050.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_3",
+      "location": [
+        -3500.0,
+        -525.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_4",
+      "location": [
+        -3500.0,
+        0.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_5",
+      "location": [
+        -3500.0,
+        525.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_6",
+      "location": [
+        -3500.0,
+        1050.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_7",
+      "location": [
+        -3500.0,
+        1575.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder-1_8",
+      "location": [
+        -3500.0,
+        2100.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_0",
+      "location": [
+        3500.0,
+        -2100.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_1",
+      "location": [
+        3500.0,
+        -1575.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_2",
+      "location": [
+        3500.0,
+        -1050.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_3",
+      "location": [
+        3500.0,
+        -525.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_4",
+      "location": [
+        3500.0,
+        0.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_5",
+      "location": [
+        3500.0,
+        525.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_6",
+      "location": [
+        3500.0,
+        1050.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_7",
+      "location": [
+        3500.0,
+        1575.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    },
+    {
+      "label": "LandscapePolish_Shoulder1_8",
+      "location": [
+        3500.0,
+        2100.0,
+        -95.0
+      ],
+      "visible": true,
+      "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+      "actor_hidden": false
+    }
+  ],
+  "formal_sha256": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6"
+}

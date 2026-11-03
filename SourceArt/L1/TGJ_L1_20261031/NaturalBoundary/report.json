@@ -1,0 +1,12 @@
+{
+  "hidden_wall_visuals": [
+    "StaticMeshActor_50",
+    "StaticMeshActor_51",
+    "StaticMeshActor_52",
+    "StaticMeshActor_53"
+  ],
+  "new_visuals": 182,
+  "protected_actors": 26,
+  "formal_unchanged": true,
+  "placeholder_geometry": true
+}

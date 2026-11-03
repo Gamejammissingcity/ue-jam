@@ -1,0 +1,349 @@
+[
+  {
+    "name": "CommonTree_1",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1",
+    "materials": [
+      "Bark_NormalTree",
+      "Leaves_NormalTree"
+    ],
+    "origin": [
+      -3.8747329711914062,
+      6.433723449707031,
+      338.9620428085327
+    ],
+    "extent": [
+      215.5711441040039,
+      228.88570404052734,
+      363.2392511367798
+    ]
+  },
+  {
+    "name": "CommonTree_2",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2",
+    "materials": [
+      "Bark_NormalTree",
+      "Leaves_NormalTree"
+    ],
+    "origin": [
+      0.9137191772460938,
+      28.645584106445312,
+      357.87259578704834
+    ],
+    "extent": [
+      223.21508026123047,
+      213.79261779785156,
+      382.1498041152954
+    ]
+  },
+  {
+    "name": "CommonTree_3",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3",
+    "materials": [
+      "Bark_NormalTree",
+      "Leaves_NormalTree"
+    ],
+    "origin": [
+      4.49578857421875,
+      5.957206726074219,
+      446.9822759628296
+    ],
+    "extent": [
+      203.14230346679688,
+      212.05387115478516,
+      471.25948429107666
+    ]
+  },
+  {
+    "name": "CommonTree_4",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_4",
+    "materials": [
+      "Bark_NormalTree",
+      "Leaves_NormalTree"
+    ],
+    "origin": [
+      11.566757202148438,
+      -20.192481994628906,
+      447.6418523788452
+    ],
+    "extent": [
+      191.2762908935547,
+      187.76866912841797,
+      471.9190607070923
+    ]
+  },
+  {
+    "name": "CommonTree_5",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_5",
+    "materials": [
+      "Bark_NormalTree",
+      "Leaves_NormalTree"
+    ],
+    "origin": [
+      -7.677192687988281,
+      -5.2623748779296875,
+      326.0347967147827
+    ],
+    "extent": [
+      183.55826568603516,
+      210.98251342773438,
+      350.3120050430298
+    ]
+  },
+  {
+    "name": "Bush_Common",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Bush_Common",
+    "materials": [
+      "Leaves_TwistedTree"
+    ],
+    "origin": [
+      3.3946189880371094,
+      0.8181114196777344,
+      55.61980628967285
+    ],
+    "extent": [
+      95.74223709106445,
+      98.25704574584961,
+      79.08928489685059
+    ]
+  },
+  {
+    "name": "Bush_Common_Flowers",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Bush_Common_Flowers",
+    "materials": [
+      "Leaves_NormalTree",
+      "Flowers"
+    ],
+    "origin": [
+      3.3946189880371094,
+      0.8181114196777344,
+      55.61980628967285
+    ],
+    "extent": [
+      95.74223709106445,
+      98.25704574584961,
+      79.08928489685059
+    ]
+  },
+  {
+    "name": "Grass_Common_Short",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short",
+    "materials": [
+      "Grass"
+    ],
+    "origin": [
+      -3.620716094970703,
+      -11.074573516845703,
+      64.46664667129517
+    ],
+    "extent": [
+      31.943523406982422,
+      36.86327362060547,
+      66.70516729354858
+    ]
+  },
+  {
+    "name": "Grass_Common_Tall",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Tall",
+    "materials": [
+      "Grass"
+    ],
+    "origin": [
+      4.397697448730469,
+      1.752227783203125,
+      90.49853646755219
+    ],
+    "extent": [
+      44.75446319580078,
+      49.65559387207031,
+      93.63476431369781
+    ]
+  },
+  {
+    "name": "Fern_1",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Fern_1",
+    "materials": [
+      "Leaves"
+    ],
+    "origin": [
+      10.3118896484375,
+      15.239608764648438,
+      109.6918888092041
+    ],
+    "extent": [
+      452.3094177246094,
+      424.37120056152344,
+      134.4388942718506
+    ]
+  },
+  {
+    "name": "Plant_1",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Plant_1",
+    "materials": [
+      "Leaves"
+    ],
+    "origin": [
+      -7.402826309204102,
+      -7.05784797668457,
+      47.17609965801239
+    ],
+    "extent": [
+      63.669546127319336,
+      69.3013744354248,
+      50.67849934101105
+    ]
+  },
+  {
+    "name": "Plant_7",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Plant_7",
+    "materials": [
+      "Leaves"
+    ],
+    "origin": [
+      7.576648712158203,
+      1.719461441040039,
+      20.386192083358765
+    ],
+    "extent": [
+      52.39177322387695,
+      48.10605049133301,
+      12.47574257850647
+    ]
+  },
+  {
+    "name": "Flower_3_Group",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Flower_3_Group",
+    "materials": [
+      "Leaves",
+      "Flowers"
+    ],
+    "origin": [
+      13.063695907592773,
+      -0.6198501586914062,
+      99.28339552879333
+    ],
+    "extent": [
+      74.42383003234863,
+      79.55635070800781,
+      102.74175095558167
+    ]
+  },
+  {
+    "name": "Clover_2",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Clover_2",
+    "materials": [
+      "Leaves"
+    ],
+    "origin": [
+      -7.673410415649414,
+      -5.39935302734375,
+      62.95418953895569
+    ],
+    "extent": [
+      42.556413650512695,
+      41.83171844482422,
+      63.189265966415405
+    ]
+  },
+  {
+    "name": "Rock_Medium_1",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1",
+    "materials": [
+      "Rocks"
+    ],
+    "origin": [
+      -11.471305847167969,
+      34.46848678588867,
+      85.87669563293457
+    ],
+    "extent": [
+      161.2574234008789,
+      149.4568214416504,
+      112.9898509979248
+    ]
+  },
+  {
+    "name": "Rock_Medium_2",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2",
+    "materials": [
+      "Rocks"
+    ],
+    "origin": [
+      -18.926162719726562,
+      8.041038513183594,
+      89.86458373069763
+    ],
+    "extent": [
+      152.43801879882812,
+      123.95357513427734,
+      94.94872498512268
+    ]
+  },
+  {
+    "name": "Rock_Medium_3",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3",
+    "materials": [
+      "Rocks"
+    ],
+    "origin": [
+      -11.423698425292969,
+      84.75928497314453,
+      84.2497091293335
+    ],
+    "extent": [
+      171.00423431396484,
+      173.80550384521484,
+      115.81411838531494
+    ]
+  },
+  {
+    "name": "Pebble_Round_1",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_1",
+    "materials": [
+      "PathRocks"
+    ],
+    "origin": [
+      3.021031379699707,
+      2.38987398147583,
+      3.9940319061279297
+    ],
+    "extent": [
+      25.00193691253662,
+      18.351142406463623,
+      4.773825645446777
+    ]
+  },
+  {
+    "name": "Pebble_Round_2",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_2",
+    "materials": [
+      "PathRocks"
+    ],
+    "origin": [
+      0.9534969329833984,
+      -1.6743755340576172,
+      4.41346387565136
+    ],
+    "extent": [
+      22.473844528198242,
+      20.552936553955078,
+      4.711487486958504
+    ]
+  },
+  {
+    "name": "Pebble_Round_3",
+    "asset": "/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_3",
+    "materials": [
+      "PathRocks"
+    ],
+    "origin": [
+      -0.2252645492553711,
+      2.0919113159179688,
+      4.755816675722599
+    ],
+    "extent": [
+      22.484564781188965,
+      24.240514755249023,
+      4.931120656430721
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "vertices": 14250,
+  "triangles": 28024,
+  "max_height_cm": 67.9624833788098,
+  "max_slope_degrees": 30.64077063908954,
+  "world_origin_cm": [
+    1665,
+    -995
+  ],
+  "bounds_cm": [
+    430,
+    -2120,
+    2900,
+    130
+  ],
+  "sha256": "658199edc7f2b7efe10babe977e41c7a539a5ff1922476c6f74670efadc3eacb",
+  "generated_geometry": true,
+  "ai_generated_images": false
+}

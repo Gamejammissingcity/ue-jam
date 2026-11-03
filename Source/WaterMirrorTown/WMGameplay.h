@@ -48,6 +48,8 @@ public:
  UPROPERTY() FWMCloudSnapshot Cloud;
  UPROPERTY() TMap<FName,FString> Evidence;
  UPROPERTY() bool HasSceneSnapshot=false;
+ // Optional in schema 2: older saves use their chapter's formal map.
+ UPROPERTY() FName SceneMap;
  UPROPERTY() FTransform PlayerTransform;
  UPROPERTY() FRotator ViewRotation;
  UPROPERTY() TMap<FName,FTransform> MechanismTransforms;
@@ -172,6 +174,9 @@ public:
  virtual void Tick(float Delta) override;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") int32 Chapter=1;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") bool bStandalonePreview=false;
+ // Opt-in visual test; existing chapter maps retain their original world lighting.
+ UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror|Visual") bool bUseMemoryLook=false;
+ UPROPERTY(BlueprintReadOnly,Category="Water Mirror|Visual") float MemoryLookBlend=0;
  UPROPERTY(EditAnywhere,BlueprintReadOnly,Category="Water Mirror") FVector SpawnPoint;
  UPROPERTY(EditAnywhere,Category="Water Mirror") TArray<FWMTestStep> TestRoute;
  UPROPERTY(BlueprintReadOnly) EWMWorld World=EWMWorld::Reality;
@@ -214,6 +219,9 @@ public:
  bool CaptureSave(UWMProgressSave* Save) const;
  bool RestoreSavedScene();
  FString ProgressSlot() const;
+ FName CurrentSceneMap() const;
+ static FName ResolveSceneMap(int32 Level,FName SavedMap=NAME_None);
+ static FName ResolveRestartMap(int32 Level,FName CurrentMap);
  UPROPERTY() AWMNode* DialogueNode=nullptr;
  bool bPendingDoctorCompletion=false;
  bool bNeedsRestore=false;
@@ -222,6 +230,8 @@ public:
  bool bWaterMechanismTestDone=false;
  bool bL2CompletionTestDone=false;
  void ApplyWorld();
+ void UpdateMemoryLook(float DeltaSeconds,bool Snap=false);
+ bool bMemoryLookInitialized=false;
  bool SafeTeleport(FVector Target);
  void Respawn();
  void FinishLevel();
@@ -260,6 +270,9 @@ public:
  virtual void EndPlay(const EEndPlayReason::Type Reason) override;
  virtual void DrawHUD() override;
  TSharedPtr<class SWidget> RootWidget;
+ TSharedPtr<class SWidget> MemoryLookReviewWidget;
+ bool IsMemoryDialogueReview() const;
+ void CreateMemoryLookReview();
  AWMDirector* Director() const;
 };
 

@@ -1,0 +1,33 @@
+{
+  "selected_trees": [
+    {
+      "actor": "WaterwheelGarden_CommonTree_2_4",
+      "tones": 3
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_4_5",
+      "tones": 3
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_1_6",
+      "tones": 3
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_5_7",
+      "tones": 2
+    }
+  ],
+  "log_actor": "CelTest_LogSpiral",
+  "material": "/Game/Art/L1/Materials/TreeCelTest/M_L1_CelPainted.M_L1_CelPainted",
+  "light_direction": [
+    -0.6710100716628344,
+    0.4698463103929542,
+    0.573576436351046
+  ],
+  "protected_actors": 27,
+  "formal_unchanged": true,
+  "mode": "Unlit palette from normals and captured main-light direction; no received dynamic shadow quantization",
+  "spiral": "existing painted long wood.png",
+  "noise": "low-frequency world-space value noise; quantized patches",
+  "shared_source_materials_changed": false
+}

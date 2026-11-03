@@ -1,0 +1,9 @@
+{
+  "maps": {
+    "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration": 1660,
+    "/Game/WaterMirrorTown/Levels/L2/L2_Apothecary": 1146
+  },
+  "l1_assets": 199,
+  "nature_assets": 46,
+  "missing_art_dependencies": []
+}

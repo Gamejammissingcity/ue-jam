@@ -1,0 +1,27 @@
+{
+  "creator": "Quaternius",
+  "title": "Medieval Village Pack",
+  "official_page": "https://quaternius.com/packs/medievalvillage.html",
+  "official_folder": "https://drive.google.com/drive/folders/18T92VcNldHG0ugWo1u0hSJGDLua-n7o5",
+  "license": "CC0",
+  "files": [
+    {
+      "file": "Inn.fbx",
+      "drive_id": "1xvTGMIJ8tRqbuuZo5igMoUt0egER_4GI",
+      "bytes": 169260,
+      "sha256": "2e1d2b3b2cca22b250939aa28bf2b2aba0de6bd7f0cc9f3f4f4fa6e291adaef2"
+    },
+    {
+      "file": "House_1.fbx",
+      "drive_id": "1CznBFGM58ugGFg5b4u8N4ZSyfzjevXkb",
+      "bytes": 115132,
+      "sha256": "437024abc6b756f859b69844b644c4bdbc3178c759af900f40d913f34ffce536"
+    },
+    {
+      "file": "License.txt",
+      "drive_id": "1LR9tv4lpj1lS5ndYkWMWxZLHaAKjCNDk",
+      "bytes": 364,
+      "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "stage": 1,
+  "map": "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration",
+  "checks": [
+    {
+      "name": "尺寸有效 Inn StaticMeshActor_28",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_28",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_28",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 BridgeEastStub StaticMeshActor_29",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_29",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_29",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 BridgeWestStub StaticMeshActor_30",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_30",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_30",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 MemoryBridge StaticMeshActor_31",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_31",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_31",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_33",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_33",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_33",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_34",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_34",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_34",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_35",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_35",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_35",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_36",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_36",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_36",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_37",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_37",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_37",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Boat StaticMeshActor_38",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_38",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_38",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 SluiceAssembly StaticMeshActor_39",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_39",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_39",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 SluiceAssembly StaticMeshActor_40",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_40",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_40",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 GateControl StaticMeshActor_41",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_41",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_41",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 GateControl StaticMeshActor_42",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_42",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_42",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Canal StaticMeshActor_43",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_43",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_43",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 Basin StaticMeshActor_44",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_44",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_44",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 WaterFeedback StaticMeshActor_45",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_45",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_45",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 WheelFrame StaticMeshActor_46",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_46",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_46",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "尺寸有效 WheelRotor StaticMeshActor_47",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "美术不产生重复阻挡 StaticMeshActor_47",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "材质槽已绑定 StaticMeshActor_47",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 EastBank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 EastBank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 EastBank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 WestBank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 WestBank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 WestBank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 Boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 Inn",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 Inn",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 Inn",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 BridgeEastStub",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 BridgeEastStub",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 BridgeEastStub",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 BridgeWestStub",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 BridgeWestStub",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 BridgeWestStub",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 MemoryBridge",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 MemoryBridge",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 MemoryBridge",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 DockRail",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 DockRail",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 DockRail",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 DockRail",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 DockRail",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 DockRail",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 MooredBoat",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 MooredBoat",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 MooredBoat",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 BoatCabin",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 BoatCabin",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 BoatCabin",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 SluiceGate",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 SluiceGate",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 SluiceGate",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "玩法支撑/阻挡 WaterWheel",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "结构相机阻挡 WaterWheel",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "代理不显示及投影 WaterWheel",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "保守包围盒正对照：船体内部必须相交",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "保守胶囊包围盒净空 Owner",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE64F0) {x: 2350.000000, y: 1350.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 BridgeNote",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE6400) {x: 1250.000000, y: 1050.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 BoatNote",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE64F0) {x: 1000.000000, y: 600.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 M1",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE6400) {x: 1700.000000, y: -150.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 GateL1",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE64F0) {x: 1650.000000, y: -1150.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 FarBank",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE6400) {x: -1100.000000, y: 600.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 M2",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE64F0) {x: -1450.000000, y: -450.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 ClueL1",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE6400) {x: -2150.000000, y: -1450.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "保守胶囊包围盒净空 ExitL1",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027D37DE64F0) {x: -2350.000000, y: -1800.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "水镜安全点保守净空 M1",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027C875A76B8) {x: 1850.000000, y: -150.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    },
+    {
+      "name": "水镜安全点保守净空 M2",
+      "passed": true,
+      "details": {
+        "position": "<Struct 'Vector' (0x0000027C875A88B8) {x: -1650.000000, y: -450.000000, z: 90.000000}>",
+        "blocked": []
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "role": "Inn",
+      "proxy_size": [
+        1000.0,
+        700.0,
+        480.0
+      ],
+      "visual_size": [
+        826.4731571421034,
+        700.0000000000005,
+        968.472260679346
+      ],
+      "note": "原灰盒包络与美术外形不同，需后续人工走查/拟合，不作为已完成贴合"
+    },
+    {
+      "role": "Boat",
+      "proxy_size": [
+        360.0,
+        390.0,
+        340.0
+      ],
+      "visual_size": [
+        292.95756290905194,
+        615.3413259456447,
+        450.0
+      ],
+      "note": "原灰盒包络与美术外形不同，需后续人工走查/拟合，不作为已完成贴合"
+    },
+    {
+      "role": "SluiceAssembly",
+      "proxy_size": [
+        250.0,
+        70.0,
+        200.0
+      ],
+      "visual_size": [
+        296.44078661039384,
+        90.79492008526438,
+        420.0
+      ],
+      "note": "原灰盒包络与美术外形不同，需后续人工走查/拟合，不作为已完成贴合"
+    },
+    {
+      "role": "WheelRotor",
+      "proxy_size": [
+        250.0,
+        250.00000000000006,
+        70.00000000000006
+      ],
+      "visual_size": [
+        67.56840932901287,
+        300.0000000000002,
+        299.9998983260668
+      ],
+      "note": "原灰盒包络与美术外形不同，需后续人工走查/拟合，不作为已完成贴合"
+    }
+  ],
+  "scope": "静态尺寸、胶囊与碰撞代理 AABB 的保守净空及相机通道；不把命令行物理查询作为证据，实际支撑/阻挡由运行测试覆盖"
+}

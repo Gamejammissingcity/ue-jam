@@ -1,0 +1,150 @@
+{
+  "branch": "main",
+  "combine_meshes": false,
+  "import_materials": false,
+  "import_textures": false,
+  "auto_generate_collision": false,
+  "l1_map_unchanged": true,
+  "meshes": [
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_bottom.SM_L1_bottom",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F4418) {x: 179.832672, y: 211.013489, z: 35.775177}>",
+      "bounds_radius": 226.059447383153,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_modular_wooden_pier_planks.SM_L1_modular_wooden_pier_planks",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F4B18) {x: 315.119675, y: 292.205292, z: 96.498688}>",
+      "bounds_radius": 398.23667217123125,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_Retopo_modular_wooden_pier_section_05.SM_L1_Retopo_modular_wooden_pier_section_05",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F4B58) {x: 596.191559, y: 2509.814697, z: 944.500061}>",
+      "bounds_radius": 2668.227245593652,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_Retopo_房屋1.SM_L1_Retopo_房屋1",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F5198) {x: 606.540787, y: 716.128113, z: 839.168467}>",
+      "bounds_radius": 1054.8921159199137,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_water.SM_L1_water",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F5818) {x: 87.457092, y: 87.973877, z: 13.651958}>",
+      "bounds_radius": 93.15369730849164,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_参照物2m.SM_L1_参照物2m",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F5ED8) {x: 99.999939, y: 100.000000, z: 100.000004}>",
+      "bounds_radius": 100.00009692149204,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_柱体.SM_L1_柱体",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F5998) {x: 79.864258, y: 16.433289, z: 93.812988}>",
+      "bounds_radius": 115.82363626796494,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体.SM_L1_立方体",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F54D8) {x: 654.047394, y: 285.969696, z: 201.974535}>",
+      "bounds_radius": 675.0720634103072,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_001.SM_L1_立方体_001",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F5398) {x: 67.903236, y: 160.513309, z: 67.903230}>",
+      "bounds_radius": 178.6431767817737,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_002.SM_L1_立方体_002",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F61D8) {x: 43.036484, y: 43.036482, z: 400.595001}>",
+      "bounds_radius": 404.41359864697694,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_003.SM_L1_立方体_003",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F6958) {x: 180.954979, y: 256.739777, z: 235.303894}>",
+      "bounds_radius": 303.9528969719423,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_004.SM_L1_立方体_004",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F6BD8) {x: 81.412712, y: 81.412727, z: 36.394119}>",
+      "bounds_radius": 83.75446669604428,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_005.SM_L1_立方体_005",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F6518) {x: 64.290054, y: 64.049207, z: 29.829834}>",
+      "bounds_radius": 67.6448337372719,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_006.SM_L1_立方体_006",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F69D8) {x: 60.630775, y: 100.000008, z: 43.474705}>",
+      "bounds_radius": 124.76434751238115,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_007.SM_L1_立方体_007",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F7218) {x: 317.901947, y: 598.874817, z: 1470.553833}>",
+      "bounds_radius": 1600.9122757688272,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_008.SM_L1_立方体_008",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F7B18) {x: 7562.893829, y: 5199.187195, z: 1088.418457}>",
+      "bounds_radius": 9055.756877877717,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_009.SM_L1_立方体_009",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F7D18) {x: 137.500824, y: 1037.933655, z: 1225.187958}>",
+      "bounds_radius": 1533.3220327232411,
+      "material_slots": 1
+    },
+    {
+      "source": "l1 .fbx",
+      "asset": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_010.SM_L1_立方体_010",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0F69D8) {x: 115.804382, y: 49.526672, z: 62.437787}>",
+      "bounds_radius": 140.5774643864378,
+      "material_slots": 1
+    },
+    {
+      "source": "水车.fbx",
+      "asset": "/Game/Art/L1/Meshes/WaterWheel/SM_WaterWheel_水车2.SM_WaterWheel_水车2",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0FC958) {x: 74.111633, y: 16.819372, z: 177.276876}>",
+      "bounds_radius": 192.87953603844596,
+      "material_slots": 1
+    },
+    {
+      "source": "水车.fbx",
+      "asset": "/Game/Art/L1/Meshes/WaterWheel/SM_WaterWheel_Retopo_Obj3d66-1458406-15-127.SM_WaterWheel_Retopo_Obj3d66-1458406-15-127",
+      "bounds_extent": "<Struct 'Vector' (0x000001D3CD0FC758) {x: 202.602226, y: 45.631701, z: 202.602158}>",
+      "bounds_radius": 207.86540527513364,
+      "material_slots": 1
+    }
+  ]
+}

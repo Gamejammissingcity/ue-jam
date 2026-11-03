@@ -1,0 +1,20 @@
+{
+  "changed": [
+    "BlockedEdge_EndRock-1_4",
+    "BlockedEdge_EndThicket-1_4",
+    "BlockedEdge_EndRock-1_5",
+    "BlockedEdge_EndThicket-1_5",
+    "BlockedEdge_EndRock-1_6",
+    "BlockedEdge_EndThicket-1_6",
+    "BlockedEdge_EndRock-1_7",
+    "BlockedEdge_EndRock1_4",
+    "BlockedEdge_EndThicket1_4",
+    "BlockedEdge_EndRock1_5",
+    "BlockedEdge_EndThicket1_5",
+    "BlockedEdge_EndRock1_6",
+    "BlockedEdge_EndThicket1_6",
+    "BlockedEdge_EndRock1_7"
+  ],
+  "visual_only": true,
+  "reason": "Widen river view and lower near-opening dressing"
+}

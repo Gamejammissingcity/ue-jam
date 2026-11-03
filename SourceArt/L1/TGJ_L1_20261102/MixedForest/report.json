@@ -1,0 +1,5065 @@
+{
+  "trees": [
+    {
+      "actor": "StaticMeshActor_1176",
+      "label": "MixedForest_Near_TwistedTree_1_000",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        3426.8030785247065,
+        -1522.4226507384278,
+        0
+      ],
+      "height_cm": 981.9001370848291,
+      "route_clearance_cm": 1661.0940293823096
+    },
+    {
+      "actor": "StaticMeshActor_1181",
+      "label": "MixedForest_Near_TwistedTree_1_005",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        2602.9951429748617,
+        -1966.1445175309443,
+        16.525887072697255
+      ],
+      "height_cm": 1463.1884559054993,
+      "route_clearance_cm": 1224.923227838722
+    },
+    {
+      "actor": "StaticMeshActor_1182",
+      "label": "MixedForest_Near_Pine_3_006",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2724.2213343254925,
+        -1415.9261764173343,
+        53.82822018939376
+      ],
+      "height_cm": 1422.2533636259604,
+      "route_clearance_cm": 968.1206152226014
+    },
+    {
+      "actor": "StaticMeshActor_1187",
+      "label": "MixedForest_Near_Pine_5_011",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        3250.283524438849,
+        -277.10885069689016,
+        0
+      ],
+      "height_cm": 1222.6349564947745,
+      "route_clearance_cm": 1183.147702581959
+    },
+    {
+      "actor": "StaticMeshActor_1188",
+      "label": "MixedForest_Near_Pine_3_012",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2909.932943069428,
+        661.9708649272814,
+        0
+      ],
+      "height_cm": 1436.2301044856051,
+      "route_clearance_cm": 625.1988528584614
+    },
+    {
+      "actor": "StaticMeshActor_1193",
+      "label": "MixedForest_Near_CommonTree_3_017",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        3170.0365798809885,
+        83.42262190765535,
+        0
+      ],
+      "height_cm": 1254.9092026776327,
+      "route_clearance_cm": 1017.8550051061594
+    },
+    {
+      "actor": "StaticMeshActor_1198",
+      "label": "MixedForest_Near_CommonTree_4_022",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        3124.7396463625305,
+        445.01984771065713,
+        0
+      ],
+      "height_cm": 885.2855972014249,
+      "route_clearance_cm": 886.2103156021107
+    },
+    {
+      "actor": "StaticMeshActor_1199",
+      "label": "MixedForest_Near_TwistedTree_1_023",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Near",
+      "position": [
+        3145.0581104353087,
+        2423.680716915683,
+        0
+      ],
+      "height_cm": 854.5581057277998,
+      "route_clearance_cm": 1075.0958929344679
+    },
+    {
+      "actor": "StaticMeshActor_1204",
+      "label": "MixedForest_Near_Pine_2_028",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2862.4038557044078,
+        2499.2897385307365,
+        -5.0
+      ],
+      "height_cm": 1518.5334438636394,
+      "route_clearance_cm": 949.4323553899333
+    },
+    {
+      "actor": "StaticMeshActor_1205",
+      "label": "MixedForest_Near_CommonTree_2_029",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Near",
+      "position": [
+        3027.329905233921,
+        2092.512734437213,
+        0
+      ],
+      "height_cm": 1248.561360403925,
+      "route_clearance_cm": 782.8422875774985
+    },
+    {
+      "actor": "StaticMeshActor_1210",
+      "label": "MixedForest_Near_Pine_5_034",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -3181.877555787755,
+        -1171.2679836287098,
+        0
+      ],
+      "height_cm": 1105.8654144113436,
+      "route_clearance_cm": 831.8775557877552
+    },
+    {
+      "actor": "StaticMeshActor_1215",
+      "label": "MixedForest_Near_Pine_2_039",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -3267.3484980018216,
+        -363.1976304080281,
+        0
+      ],
+      "height_cm": 1358.4699733820844,
+      "route_clearance_cm": 921.4461015995344
+    },
+    {
+      "actor": "StaticMeshActor_1220",
+      "label": "MixedForest_Near_Pine_2_044",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -2701.2323250395407,
+        1947.5042642287247,
+        0
+      ],
+      "height_cm": 1896.909171875909,
+      "route_clearance_cm": 1709.0515332554005
+    },
+    {
+      "actor": "StaticMeshActor_1225",
+      "label": "MixedForest_Near_TwistedTree_1_049",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        -3008.5920405903016,
+        1567.8426055712964,
+        0
+      ],
+      "height_cm": 1225.868792970607,
+      "route_clearance_cm": 1668.0802264622514
+    },
+    {
+      "actor": "StaticMeshActor_1226",
+      "label": "MixedForest_Near_Pine_3_050",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -2650.3013838022166,
+        1583.90082160872,
+        0
+      ],
+      "height_cm": 1617.5608079149104,
+      "route_clearance_cm": 1403.090761568525
+    },
+    {
+      "actor": "StaticMeshActor_1231",
+      "label": "MixedForest_Near_Pine_5_055",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -3435.05077773714,
+        1966.1782657272151,
+        0
+      ],
+      "height_cm": 1465.2147826005712,
+      "route_clearance_cm": 2247.8543842618874
+    },
+    {
+      "actor": "StaticMeshActor_1232",
+      "label": "MixedForest_Near_CommonTree_4_056",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        -2481.8846133245333,
+        907.1715253819731,
+        0
+      ],
+      "height_cm": 961.1346255052837,
+      "route_clearance_cm": 886.7842781035287
+    },
+    {
+      "actor": "StaticMeshActor_1233",
+      "label": "MixedForest_Near_CommonTree_2_057",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        -3272.5166666230507,
+        1535.8730336854119,
+        0
+      ],
+      "height_cm": 1166.2964345430644,
+      "route_clearance_cm": 1873.0773258595364
+    },
+    {
+      "actor": "StaticMeshActor_1234",
+      "label": "MixedForest_Near_Pine_5_058",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -2319.9914358612614,
+        2940.8330656026205,
+        -5.0
+      ],
+      "height_cm": 1732.2529981744,
+      "route_clearance_cm": 2434.828118193561
+    },
+    {
+      "actor": "StaticMeshActor_1239",
+      "label": "MixedForest_Near_CommonTree_4_063",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Near",
+      "position": [
+        -1512.7908051180034,
+        2709.864316610492,
+        -5.0
+      ],
+      "height_cm": 1235.3997563356581,
+      "route_clearance_cm": 2109.864316610492
+    },
+    {
+      "actor": "StaticMeshActor_1240",
+      "label": "MixedForest_Near_Pine_4_064",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -1990.0158863271529,
+        3471.390337353986,
+        -5.0
+      ],
+      "height_cm": 1820.8550671990977,
+      "route_clearance_cm": 2891.4517586161933
+    },
+    {
+      "actor": "StaticMeshActor_1245",
+      "label": "MixedForest_Near_Pine_2_069",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -1701.0277524480853,
+        3738.585530114333,
+        -5.0
+      ],
+      "height_cm": 1578.2408759243922,
+      "route_clearance_cm": 3139.000312418425
+    },
+    {
+      "actor": "StaticMeshActor_1246",
+      "label": "MixedForest_Near_TwistedTree_1_070",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Near",
+      "position": [
+        -1644.98015325739,
+        3324.9664499419596,
+        -5.0
+      ],
+      "height_cm": 1070.0212126699619,
+      "route_clearance_cm": 2724.9664499419596
+    },
+    {
+      "actor": "StaticMeshActor_1251",
+      "label": "MixedForest_Near_Pine_1_075",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -1382.0323550659864,
+        3218.553243086919,
+        -5.0
+      ],
+      "height_cm": 1563.0842963037705,
+      "route_clearance_cm": 2618.553243086919
+    },
+    {
+      "actor": "StaticMeshActor_1252",
+      "label": "MixedForest_Near_TwistedTree_3_076",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Near",
+      "position": [
+        -2369.7218179248393,
+        3507.7742472206914,
+        -5.0
+      ],
+      "height_cm": 1451.7115062625692,
+      "route_clearance_cm": 2995.5217522156127
+    },
+    {
+      "actor": "StaticMeshActor_1253",
+      "label": "MixedForest_Near_Pine_4_077",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        1652.7588485157362,
+        2977.060373220669,
+        -5.0
+      ],
+      "height_cm": 1589.8349695031643,
+      "route_clearance_cm": 1455.0011753169194
+    },
+    {
+      "actor": "StaticMeshActor_1258",
+      "label": "MixedForest_Near_Pine_4_082",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2104.6020233082722,
+        3372.834171711314,
+        -5.0
+      ],
+      "height_cm": 1819.8829642248947,
+      "route_clearance_cm": 1690.737807292861
+    },
+    {
+      "actor": "StaticMeshActor_1259",
+      "label": "MixedForest_Near_CommonTree_3_083",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Near",
+      "position": [
+        1840.6712927345998,
+        3186.8021871799365,
+        -5.0
+      ],
+      "height_cm": 935.0311620968281,
+      "route_clearance_cm": 1571.6222433675614
+    },
+    {
+      "actor": "StaticMeshActor_1264",
+      "label": "MixedForest_Near_Pine_3_088",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        1824.6294348926037,
+        3509.989874359884,
+        -5.0
+      ],
+      "height_cm": 1502.3691863874715,
+      "route_clearance_cm": 1884.6956189174352
+    },
+    {
+      "actor": "StaticMeshActor_1265",
+      "label": "MixedForest_Near_CommonTree_5_089",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        -1455.772874104429,
+        -3560.9349628639407,
+        -5.0
+      ],
+      "height_cm": 1293.2590918615756,
+      "route_clearance_cm": 1974.9769862264425
+    },
+    {
+      "actor": "StaticMeshActor_1268",
+      "label": "MixedForest_Near_Pine_1_092",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -1665.8636173770312,
+        -3275.9272739134135,
+        -5.0
+      ],
+      "height_cm": 1654.9048366970724,
+      "route_clearance_cm": 1626.777153733701
+    },
+    {
+      "actor": "StaticMeshActor_1273",
+      "label": "MixedForest_Near_TwistedTree_2_097",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Near",
+      "position": [
+        -1828.7497181501003,
+        -3563.6324589559363,
+        -5.0
+      ],
+      "height_cm": 1396.0079609789536,
+      "route_clearance_cm": 1839.0490223513789
+    },
+    {
+      "actor": "StaticMeshActor_1274",
+      "label": "MixedForest_Near_Pine_1_098",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -2217.275659610428,
+        -3671.92104514957,
+        -5.0
+      ],
+      "height_cm": 1565.2537261395814,
+      "route_clearance_cm": 1876.6204064236608
+    },
+    {
+      "actor": "StaticMeshActor_1279",
+      "label": "MixedForest_Near_Pine_5_103",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        -1927.0385160441422,
+        -3083.0481203649942,
+        -5.0
+      ],
+      "height_cm": 1827.289737382811,
+      "route_clearance_cm": 1350.9659122577025
+    },
+    {
+      "actor": "StaticMeshActor_1280",
+      "label": "MixedForest_Near_TwistedTree_3_104",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        1940.373831169021,
+        -3305.700991207494,
+        -5.0
+      ],
+      "height_cm": 1315.4378670410767,
+      "route_clearance_cm": 2307.4714494908458
+    },
+    {
+      "actor": "StaticMeshActor_1285",
+      "label": "MixedForest_Near_Pine_5_109",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        1653.9655213668007,
+        -2969.537708683987,
+        -5.0
+      ],
+      "height_cm": 1130.298622258666,
+      "route_clearance_cm": 1979.269638715544
+    },
+    {
+      "actor": "StaticMeshActor_1286",
+      "label": "MixedForest_Near_CommonTree_2_110",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        1581.3916497139544,
+        -3631.162224900929,
+        -5.0
+      ],
+      "height_cm": 1373.3611288944962,
+      "route_clearance_cm": 2644.837442942193
+    },
+    {
+      "actor": "StaticMeshActor_1291",
+      "label": "MixedForest_Near_TwistedTree_2_115",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2426.634074821178,
+        -3204.0964067055543,
+        -5.0
+      ],
+      "height_cm": 1127.9591956139943,
+      "route_clearance_cm": 2278.2773813338026
+    },
+    {
+      "actor": "StaticMeshActor_1296",
+      "label": "MixedForest_Near_Pine_5_120",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2386.7516708153253,
+        -3471.329981246787,
+        -5.0
+      ],
+      "height_cm": 1513.4550257070491,
+      "route_clearance_cm": 2528.9472577205493
+    },
+    {
+      "actor": "StaticMeshActor_1297",
+      "label": "MixedForest_Near_TwistedTree_1_121",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        1687.4599649102213,
+        -3227.8356691352974,
+        -5.0
+      ],
+      "height_cm": 1285.0608982314989,
+      "route_clearance_cm": 2233.757155932243
+    },
+    {
+      "actor": "StaticMeshActor_1302",
+      "label": "MixedForest_Near_CommonTree_3_126",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Near",
+      "position": [
+        2556.611997789978,
+        -2954.7702886549155,
+        -5.0
+      ],
+      "height_cm": 1222.6218465400138,
+      "route_clearance_cm": 2078.563782237333
+    },
+    {
+      "actor": "StaticMeshActor_1303",
+      "label": "MixedForest_Middle_Pine_1_127",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2947.589551411016,
+        -5059.364205806831,
+        -5.0
+      ],
+      "height_cm": 1304.9746690195313,
+      "route_clearance_cm": 3313.6940561932406
+    },
+    {
+      "actor": "StaticMeshActor_1304",
+      "label": "MixedForest_Middle_CommonTree_3_128",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        -3337.8832947251194,
+        -4646.645148510161,
+        0
+      ],
+      "height_cm": 1236.2191817409991,
+      "route_clearance_cm": 3013.188013638278
+    },
+    {
+      "actor": "StaticMeshActor_1305",
+      "label": "MixedForest_Middle_TwistedTree_2_129",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        -2602.6489336283444,
+        -4472.401493145235,
+        -5.0
+      ],
+      "height_cm": 1045.7615057247785,
+      "route_clearance_cm": 2684.317645925761
+    },
+    {
+      "actor": "StaticMeshActor_1306",
+      "label": "MixedForest_Middle_CommonTree_2_130",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        -3771.5526424173877,
+        -4056.4059173149394,
+        0
+      ],
+      "height_cm": 1265.5368182049065,
+      "route_clearance_cm": 2666.866996844374
+    },
+    {
+      "actor": "StaticMeshActor_1307",
+      "label": "MixedForest_Middle_Pine_5_131",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -3241.8995482844707,
+        -4001.4695234236224,
+        0
+      ],
+      "height_cm": 1898.1828495145455,
+      "route_clearance_cm": 2375.2795344533815
+    },
+    {
+      "actor": "StaticMeshActor_1308",
+      "label": "MixedForest_Middle_CommonTree_3_132",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        2267.625763405655,
+        -4813.544329809189,
+        -5.0
+      ],
+      "height_cm": 1196.1096410646442,
+      "route_clearance_cm": 3836.3435239404685
+    },
+    {
+      "actor": "StaticMeshActor_1309",
+      "label": "MixedForest_Middle_Pine_5_133",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2930.364820650834,
+        -4575.736610717766,
+        -5.0
+      ],
+      "height_cm": 1809.38245771209,
+      "route_clearance_cm": 3735.3822367901366
+    },
+    {
+      "actor": "StaticMeshActor_1310",
+      "label": "MixedForest_Middle_CommonTree_1_134",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        2228.8895739984587,
+        -5517.3877534699595,
+        -5.0
+      ],
+      "height_cm": 1382.7941774665032,
+      "route_clearance_cm": 4533.2493230005675
+    },
+    {
+      "actor": "StaticMeshActor_1311",
+      "label": "MixedForest_Middle_TwistedTree_3_135",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        1853.9875145151439,
+        -4006.823705344849,
+        -5.0
+      ],
+      "height_cm": 1090.3719071973849,
+      "route_clearance_cm": 3006.8263493749905
+    },
+    {
+      "actor": "StaticMeshActor_1312",
+      "label": "MixedForest_Middle_Pine_2_136",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        3250.0024343276214,
+        -5544.675248412175,
+        0
+      ],
+      "height_cm": 1542.7059928067001,
+      "route_clearance_cm": 4755.426366757615
+    },
+    {
+      "actor": "StaticMeshActor_1313",
+      "label": "MixedForest_Middle_Pine_2_137",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -4323.772340609527,
+        -6896.312144002507,
+        0
+      ],
+      "height_cm": 1693.6533400918784,
+      "route_clearance_cm": 5465.178379674596
+    },
+    {
+      "actor": "StaticMeshActor_1314",
+      "label": "MixedForest_Middle_Pine_5_138",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -5374.432448242975,
+        -7165.258590234574,
+        -4.98519198173576
+      ],
+      "height_cm": 1086.0753232546506,
+      "route_clearance_cm": 6158.992723982622
+    },
+    {
+      "actor": "StaticMeshActor_1315",
+      "label": "MixedForest_Middle_Pine_2_139",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -5043.247908856455,
+        -6859.3253495094405,
+        0
+      ],
+      "height_cm": 1849.7822493840508,
+      "route_clearance_cm": 5731.523121365602
+    },
+    {
+      "actor": "StaticMeshActor_1316",
+      "label": "MixedForest_Middle_TwistedTree_2_140",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -5029.270033989432,
+        -7774.888110688685,
+        -4.843030387752159
+      ],
+      "height_cm": 1495.278180065182,
+      "route_clearance_cm": 6548.112388336255
+    },
+    {
+      "actor": "StaticMeshActor_1317",
+      "label": "MixedForest_Middle_Pine_4_141",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -4604.519983067485,
+        -7877.609511409675,
+        -4.885003932696599
+      ],
+      "height_cm": 1689.7504469122691,
+      "route_clearance_cm": 6482.298799594782
+    },
+    {
+      "actor": "StaticMeshActor_1318",
+      "label": "MixedForest_Middle_Pine_2_142",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -4105.001707369245,
+        -7458.125813955394,
+        -4.970760847517262
+      ],
+      "height_cm": 1882.7269120770166,
+      "route_clearance_cm": 5924.054246832768
+    },
+    {
+      "actor": "StaticMeshActor_1319",
+      "label": "MixedForest_Middle_TwistedTree_3_143",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        809.019600523315,
+        -6730.019266227038,
+        -5.0
+      ],
+      "height_cm": 1354.1751053218231,
+      "route_clearance_cm": 5823.8098340714805
+    },
+    {
+      "actor": "StaticMeshActor_1320",
+      "label": "MixedForest_Middle_TwistedTree_2_144",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        1592.1279014539327,
+        -7856.391359567345,
+        -4.388728544385783
+      ],
+      "height_cm": 1075.0169345930176,
+      "route_clearance_cm": 6861.238991228792
+    },
+    {
+      "actor": "StaticMeshActor_1321",
+      "label": "MixedForest_Middle_Pine_3_145",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2101.1108162669425,
+        -7108.112429769647,
+        -4.99002589610716
+      ],
+      "height_cm": 1284.3986416577893,
+      "route_clearance_cm": 6113.271963257705
+    },
+    {
+      "actor": "StaticMeshActor_1322",
+      "label": "MixedForest_Middle_Pine_4_146",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        1200.6930483869983,
+        -7411.516416128365,
+        -4.891479857688733
+      ],
+      "height_cm": 1675.6780352927483,
+      "route_clearance_cm": 6444.310845365583
+    },
+    {
+      "actor": "StaticMeshActor_1323",
+      "label": "MixedForest_Middle_Pine_1_147",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        1445.3339623585966,
+        -7062.619495169406,
+        -4.997446461064149
+      ],
+      "height_cm": 1719.5182821864,
+      "route_clearance_cm": 6076.109754211862
+    },
+    {
+      "actor": "StaticMeshActor_1324",
+      "label": "MixedForest_Middle_Pine_2_148",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -5971.807848336416,
+        -10443.374020486379,
+        -0.8029009034197494
+      ],
+      "height_cm": 1163.7286738423202,
+      "route_clearance_cm": 9371.521037072378
+    },
+    {
+      "actor": "StaticMeshActor_1325",
+      "label": "MixedForest_Middle_TwistedTree_2_149",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -4957.475049324076,
+        -11335.996855873742,
+        -2.6037824790201256
+      ],
+      "height_cm": 851.0716909340441,
+      "route_clearance_cm": 9886.058980609083
+    },
+    {
+      "actor": "StaticMeshActor_1326",
+      "label": "MixedForest_Middle_TwistedTree_3_150",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -7427.299899740279,
+        -9513.56388937528,
+        0.7664638170506441
+      ],
+      "height_cm": 871.5898033328202,
+      "route_clearance_cm": 9234.611098870215
+    },
+    {
+      "actor": "StaticMeshActor_1327",
+      "label": "MixedForest_Middle_CommonTree_4_151",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -7486.980340732274,
+        -11479.872130756063,
+        8.332447981126142
+      ],
+      "height_cm": 1285.9099448099137,
+      "route_clearance_cm": 10958.489471129576
+    },
+    {
+      "actor": "StaticMeshActor_1328",
+      "label": "MixedForest_Middle_TwistedTree_1_152",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -6626.087907224114,
+        -11255.959286756017,
+        3.0285166231459195
+      ],
+      "height_cm": 1244.0700261619213,
+      "route_clearance_cm": 10377.865571643124
+    },
+    {
+      "actor": "StaticMeshActor_1329",
+      "label": "MixedForest_Middle_TwistedTree_1_153",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -6110.206494035369,
+        -9485.055443512138,
+        -2.109321433309494
+      ],
+      "height_cm": 1104.2412069141947,
+      "route_clearance_cm": 8555.654857907797
+    },
+    {
+      "actor": "StaticMeshActor_1330",
+      "label": "MixedForest_Middle_CommonTree_1_154",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -5854.303012641758,
+        -11811.856747928066,
+        0.33006795298909175
+      ],
+      "height_cm": 864.2889625324032,
+      "route_clearance_cm": 10607.422643858537
+    },
+    {
+      "actor": "StaticMeshActor_1331",
+      "label": "MixedForest_Middle_TwistedTree_2_155",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -6207.375101543245,
+        -11441.299201463324,
+        1.4432516124143162
+      ],
+      "height_cm": 999.942571555921,
+      "route_clearance_cm": 10384.314756696424
+    },
+    {
+      "actor": "StaticMeshActor_1332",
+      "label": "MixedForest_Middle_Pine_5_156",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2099.4281691176525,
+        -11115.372665837493,
+        8.970942468996464
+      ],
+      "height_cm": 1554.8370070515157,
+      "route_clearance_cm": 10118.447439223159
+    },
+    {
+      "actor": "StaticMeshActor_1333",
+      "label": "MixedForest_Middle_Pine_5_157",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2467.591354078412,
+        -10365.299225312536,
+        5.123461480328151
+      ],
+      "height_cm": 1486.5293558871035,
+      "route_clearance_cm": 9385.640556737297
+    },
+    {
+      "actor": "StaticMeshActor_1334",
+      "label": "MixedForest_Middle_TwistedTree_3_158",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        1028.2948849433694,
+        -11276.850415370945,
+        6.1900657403237815
+      ],
+      "height_cm": 1445.518912078926,
+      "route_clearance_cm": 10060.992501982644
+    },
+    {
+      "actor": "StaticMeshActor_1335",
+      "label": "MixedForest_Middle_CommonTree_4_159",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        1803.41150373667,
+        -9615.076347997176,
+        0.20661609366837363
+      ],
+      "height_cm": 1137.743635934274,
+      "route_clearance_cm": 8615.202317404068
+    },
+    {
+      "actor": "StaticMeshActor_1336",
+      "label": "MixedForest_Middle_CommonTree_4_160",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        461.80018690056806,
+        -9226.160621920244,
+        -2.6178257105487255
+      ],
+      "height_cm": 1150.9671052043698,
+      "route_clearance_cm": 7940.660040173798
+    },
+    {
+      "actor": "StaticMeshActor_1337",
+      "label": "MixedForest_Middle_CommonTree_5_161",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        34.198902905313616,
+        -11099.600047410158,
+        2.115101093227552
+      ],
+      "height_cm": 1390.4112464391178,
+      "route_clearance_cm": 9600.362777020768
+    },
+    {
+      "actor": "StaticMeshActor_1338",
+      "label": "MixedForest_Middle_TwistedTree_3_162",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -7811.2018837444175,
+        -13225.035341278355,
+        16.575238310390866
+      ],
+      "height_cm": 1367.8443209942443,
+      "route_clearance_cm": 12663.181218180249
+    },
+    {
+      "actor": "StaticMeshActor_1339",
+      "label": "MixedForest_Middle_TwistedTree_1_163",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -8607.104002644923,
+        -15711.166685096756,
+        32.06343438761955
+      ],
+      "height_cm": 1239.7864734952284,
+      "route_clearance_cm": 15253.58675985622
+    },
+    {
+      "actor": "StaticMeshActor_1340",
+      "label": "MixedForest_Middle_Pine_2_164",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -7611.916447238953,
+        -14928.840931246512,
+        15.274775290169739
+      ],
+      "height_cm": 1456.0400458470804,
+      "route_clearance_cm": 14144.052774777729
+    },
+    {
+      "actor": "StaticMeshActor_1341",
+      "label": "MixedForest_Middle_Pine_5_165",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -8986.537089504018,
+        -14766.43002059874,
+        39.43151295861552
+      ],
+      "height_cm": 1109.0271315509708,
+      "route_clearance_cm": 14566.122751763653
+    },
+    {
+      "actor": "StaticMeshActor_1342",
+      "label": "MixedForest_Middle_Pine_2_166",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -6894.56547212531,
+        -15656.098499153273,
+        4.003219342497166
+      ],
+      "height_cm": 1343.189171829404,
+      "route_clearance_cm": 14582.336607988143
+    },
+    {
+      "actor": "StaticMeshActor_1343",
+      "label": "MixedForest_Middle_CommonTree_1_167",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -7165.426528535814,
+        -15278.003906911235,
+        8.384171052775095
+      ],
+      "height_cm": 1463.4423360994847,
+      "route_clearance_cm": 14312.404478858227
+    },
+    {
+      "actor": "StaticMeshActor_1344",
+      "label": "MixedForest_Middle_TwistedTree_1_168",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -9466.927543443266,
+        -15386.492336525665,
+        52.3258938868113
+      ],
+      "height_cm": 988.8740833078634,
+      "route_clearance_cm": 15337.64752721525
+    },
+    {
+      "actor": "StaticMeshActor_1345",
+      "label": "MixedForest_Middle_CommonTree_5_169",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -9459.445944171883,
+        -14678.093962875897,
+        48.769827116836034
+      ],
+      "height_cm": 1135.7969879081913,
+      "route_clearance_cm": 14710.184422697177
+    },
+    {
+      "actor": "StaticMeshActor_1346",
+      "label": "MixedForest_Middle_CommonTree_5_170",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -8645.062925900067,
+        -13678.59599297665,
+        28.928977420821354
+      ],
+      "height_cm": 1231.388260457644,
+      "route_clearance_cm": 13443.543431900775
+    },
+    {
+      "actor": "StaticMeshActor_1347",
+      "label": "MixedForest_Middle_TwistedTree_3_171",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        -60.18714663611854,
+        -14374.583945756944,
+        28.14444660485645
+      ],
+      "height_cm": 1446.3457566101615,
+      "route_clearance_cm": 12781.369422417878
+    },
+    {
+      "actor": "StaticMeshActor_1348",
+      "label": "MixedForest_Middle_Pine_3_172",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        892.1134333076161,
+        -13435.208974883148,
+        25.054031897852113
+      ],
+      "height_cm": 1764.1769058153277,
+      "route_clearance_cm": 12078.467924519031
+    },
+    {
+      "actor": "StaticMeshActor_1349",
+      "label": "MixedForest_Middle_Pine_2_173",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -745.8592082408676,
+        -14890.56208454824,
+        27.15919520026923
+      ],
+      "height_cm": 1444.776793492058,
+      "route_clearance_cm": 13188.482982102134
+    },
+    {
+      "actor": "StaticMeshActor_1350",
+      "label": "MixedForest_Middle_Pine_2_174",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -577.1313630740246,
+        -13796.434955047898,
+        16.567524663285067
+      ],
+      "height_cm": 1385.1945136781183,
+      "route_clearance_cm": 12126.727292822694
+    },
+    {
+      "actor": "StaticMeshActor_1351",
+      "label": "MixedForest_Middle_CommonTree_1_175",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        -824.0344515386048,
+        -15912.429269914122,
+        40.36035453418118
+      ],
+      "height_cm": 893.6669971317523,
+      "route_clearance_cm": 14194.690230977918
+    },
+    {
+      "actor": "StaticMeshActor_1352",
+      "label": "MixedForest_Middle_TwistedTree_3_176",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        -455.36112064174256,
+        -13409.647060539046,
+        13.955158323355798
+      ],
+      "height_cm": 952.9401338920412,
+      "route_clearance_cm": 11763.22920602412
+    },
+    {
+      "actor": "StaticMeshActor_1353",
+      "label": "MixedForest_Middle_CommonTree_3_177",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        1061.931388876886,
+        -14945.561584701369,
+        51.110021620027354
+      ],
+      "height_cm": 1212.2166068398515,
+      "route_clearance_cm": 13581.129009753928
+    },
+    {
+      "actor": "StaticMeshActor_1354",
+      "label": "MixedForest_Middle_CommonTree_2_178",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        -12156.858527701175,
+        -18362.801641439448,
+        156.93151167003737
+      ],
+      "height_cm": 964.1504201392518,
+      "route_clearance_cm": 19248.399216454716
+    },
+    {
+      "actor": "StaticMeshActor_1355",
+      "label": "MixedForest_Middle_TwistedTree_3_179",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        -11554.076844884306,
+        -18536.041259753398,
+        123.76620650674009
+      ],
+      "height_cm": 1242.539026641257,
+      "route_clearance_cm": 19100.00281713863
+    },
+    {
+      "actor": "StaticMeshActor_1356",
+      "label": "MixedForest_Middle_Pine_4_180",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -10791.552473285574,
+        -20883.471661838576,
+        30.486548346233604
+      ],
+      "height_cm": 1602.7243282144404,
+      "route_clearance_cm": 20867.167963751806
+    },
+    {
+      "actor": "StaticMeshActor_1357",
+      "label": "MixedForest_Middle_CommonTree_4_181",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        -13108.817858360311,
+        -20609.372706092243,
+        170.61413082030796
+      ],
+      "height_cm": 973.5326120121609,
+      "route_clearance_cm": 21668.979286206828
+    },
+    {
+      "actor": "StaticMeshActor_1358",
+      "label": "MixedForest_Middle_Pine_4_182",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -11127.359595082553,
+        -19241.669430074875,
+        89.07764199255485
+      ],
+      "height_cm": 1862.45222257376,
+      "route_clearance_cm": 19525.72339170552
+    },
+    {
+      "actor": "StaticMeshActor_1359",
+      "label": "MixedForest_Middle_TwistedTree_1_183",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Cool",
+      "category": "Middle",
+      "position": [
+        -11687.512195008936,
+        -20118.500052725125,
+        97.2466258651549
+      ],
+      "height_cm": 1261.7330612433066,
+      "route_clearance_cm": 20561.045162482158
+    },
+    {
+      "actor": "StaticMeshActor_1360",
+      "label": "MixedForest_Middle_Pine_2_184",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -10339.462526143741,
+        -20366.889488453933,
+        25.71649156223893
+      ],
+      "height_cm": 1050.4807861687063,
+      "route_clearance_cm": 20212.88937121846
+    },
+    {
+      "actor": "StaticMeshActor_1361",
+      "label": "MixedForest_Middle_Pine_1_185",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -12131.127569971777,
+        -19258.960277977236,
+        144.2048450352513
+      ],
+      "height_cm": 1509.022951826991,
+      "route_clearance_cm": 20012.140078663477
+    },
+    {
+      "actor": "StaticMeshActor_1362",
+      "label": "MixedForest_Middle_Pine_2_186",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1372.2465388128285,
+        -20542.93531372239,
+        75.296917812115
+      ],
+      "height_cm": 1218.5851970624853,
+      "route_clearance_cm": 18768.420977941787
+    },
+    {
+      "actor": "StaticMeshActor_1363",
+      "label": "MixedForest_Middle_CommonTree_2_187",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -1843.1309112027275,
+        -20693.28319312488,
+        68.32109241592325
+      ],
+      "height_cm": 1436.1428825387347,
+      "route_clearance_cm": 18900.08111328608
+    },
+    {
+      "actor": "StaticMeshActor_1364",
+      "label": "MixedForest_Middle_CommonTree_3_188",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -730.2327623537535,
+        -20647.62877546231,
+        85.64436254555207
+      ],
+      "height_cm": 1213.7362985365623,
+      "route_clearance_cm": 18917.102218939006
+    },
+    {
+      "actor": "StaticMeshActor_1365",
+      "label": "MixedForest_Middle_Pine_3_189",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -810.5193951267406,
+        -18126.029948359334,
+        72.4977011756678
+      ],
+      "height_cm": 1285.5012944559871,
+      "route_clearance_cm": 16398.45280529559
+    },
+    {
+      "actor": "StaticMeshActor_1366",
+      "label": "MixedForest_Middle_CommonTree_1_190",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -2161.66977772083,
+        -20063.876992174824,
+        62.901370308104866
+      ],
+      "height_cm": 892.0816761466383,
+      "route_clearance_cm": 18264.84796153301
+    },
+    {
+      "actor": "StaticMeshActor_1367",
+      "label": "MixedForest_Middle_TwistedTree_3_191",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -939.2372018293145,
+        -19996.049719434035,
+        82.11851117565506
+      ],
+      "height_cm": 1467.6920939804404,
+      "route_clearance_cm": 18250.65689406323
+    },
+    {
+      "actor": "StaticMeshActor_1368",
+      "label": "MixedForest_Middle_CommonTree_2_192",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -1701.992302088684,
+        -19652.590673766386,
+        68.62163013162782
+      ],
+      "height_cm": 1450.1333960788475,
+      "route_clearance_cm": 17864.347391987285
+    },
+    {
+      "actor": "StaticMeshActor_1369",
+      "label": "MixedForest_Far_Pine_5_193",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -14785.910343133299,
+        -24164.799335362604,
+        124.97072456711565
+      ],
+      "height_cm": 1319.5726967424514,
+      "route_clearance_cm": 25589.76583272081
+    },
+    {
+      "actor": "StaticMeshActor_1370",
+      "label": "MixedForest_Far_Pine_4_194",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -12636.870678932642,
+        -21268.23551930704,
+        115.9421124972178
+      ],
+      "height_cm": 2136.5515475032475,
+      "route_clearance_cm": 22018.898759935575
+    },
+    {
+      "actor": "StaticMeshActor_1371",
+      "label": "MixedForest_Far_Pine_4_195",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -15482.57414887544,
+        -22762.948847174037,
+        245.5834904416428
+      ],
+      "height_cm": 2465.257625571844,
+      "route_clearance_cm": 24736.80917468837
+    },
+    {
+      "actor": "StaticMeshActor_1372",
+      "label": "MixedForest_Far_CommonTree_5_196",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -13313.693061166843,
+        -22531.661990542125,
+        106.73205069626006
+      ],
+      "height_cm": 1081.90358178305,
+      "route_clearance_cm": 23452.17206208344
+    },
+    {
+      "actor": "StaticMeshActor_1373",
+      "label": "MixedForest_Far_CommonTree_3_197",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -13148.192359202227,
+        -24857.616845968372,
+        13.345489755685662
+      ],
+      "height_cm": 1731.1656240722023,
+      "route_clearance_cm": 25460.845485604317
+    },
+    {
+      "actor": "StaticMeshActor_1374",
+      "label": "MixedForest_Far_CommonTree_3_198",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -12227.02624042618,
+        -23443.199641657575,
+        16.732814104930856
+      ],
+      "height_cm": 1004.9787561269159,
+      "route_clearance_cm": 23790.412734602018
+    },
+    {
+      "actor": "StaticMeshActor_1375",
+      "label": "MixedForest_Far_Pine_2_199",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -14539.151236518772,
+        -21999.579009910838,
+        215.36115901894007
+      ],
+      "height_cm": 2241.395209679021,
+      "route_clearance_cm": 23592.3377401299
+    },
+    {
+      "actor": "StaticMeshActor_1376",
+      "label": "MixedForest_Far_CommonTree_3_200",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Far",
+      "position": [
+        -2207.0399991967,
+        -24313.990302661547,
+        85.63233974716302
+      ],
+      "height_cm": 1718.6299635254738,
+      "route_clearance_cm": 22514.44418390487
+    },
+    {
+      "actor": "StaticMeshActor_1377",
+      "label": "MixedForest_Far_CommonTree_3_201",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Far",
+      "position": [
+        -4383.978014918786,
+        -24291.424969025036,
+        57.34122265816052
+      ],
+      "height_cm": 1114.2362825730015,
+      "route_clearance_cm": 22583.20756009774
+    },
+    {
+      "actor": "StaticMeshActor_1378",
+      "label": "MixedForest_Far_CommonTree_1_202",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Far",
+      "position": [
+        -4671.425442098054,
+        -22006.14558148382,
+        38.30503494601749
+      ],
+      "height_cm": 1336.1137376646448,
+      "route_clearance_cm": 20339.059352471006
+    },
+    {
+      "actor": "StaticMeshActor_1379",
+      "label": "MixedForest_Far_CommonTree_4_203",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Far",
+      "position": [
+        -5280.818677197668,
+        -24619.076252791096,
+        52.47674984347154
+      ],
+      "height_cm": 1597.1316701307312,
+      "route_clearance_cm": 23006.51949229403
+    },
+    {
+      "actor": "StaticMeshActor_1380",
+      "label": "MixedForest_Far_CommonTree_3_204",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Far",
+      "position": [
+        -3795.3370547679306,
+        -23546.576392657495,
+        54.0820842164532
+      ],
+      "height_cm": 1394.5305464723097,
+      "route_clearance_cm": 21794.55399873036
+    },
+    {
+      "actor": "StaticMeshActor_1381",
+      "label": "MixedForest_Far_TwistedTree_1_205",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Far",
+      "position": [
+        -5473.077129788345,
+        -21344.454590621343,
+        26.05252442862689
+      ],
+      "height_cm": 1356.4518170036097,
+      "route_clearance_cm": 19792.40551331411
+    },
+    {
+      "actor": "StaticMeshActor_1382",
+      "label": "MixedForest_Far_Pine_4_206",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -16963.821072374776,
+        -26662.480076296804,
+        155.1558243942725
+      ],
+      "height_cm": 1447.4822055209936,
+      "route_clearance_cm": 28839.325267412907
+    },
+    {
+      "actor": "StaticMeshActor_1383",
+      "label": "MixedForest_Far_Pine_1_207",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -17679.467139493892,
+        -26695.027106077967,
+        200.440887126336
+      ],
+      "height_cm": 1340.409690160794,
+      "route_clearance_cm": 29236.192251953395
+    },
+    {
+      "actor": "StaticMeshActor_1384",
+      "label": "MixedForest_Far_Pine_4_208",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -15685.601256704129,
+        -28987.4524278874,
+        42.94284255376312
+      ],
+      "height_cm": 1513.7417812179262,
+      "route_clearance_cm": 30281.939013155174
+    },
+    {
+      "actor": "StaticMeshActor_1385",
+      "label": "MixedForest_Far_Pine_1_209",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -16507.68025702367,
+        -28410.400212625624,
+        90.18369147763838
+      ],
+      "height_cm": 1360.487024840056,
+      "route_clearance_cm": 30142.218062648004
+    },
+    {
+      "actor": "StaticMeshActor_1386",
+      "label": "MixedForest_Far_Pine_2_210",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -17975.977903303505,
+        -27286.93677013482,
+        202.11272002766242
+      ],
+      "height_cm": 1244.8138455306857,
+      "route_clearance_cm": 29895.737678795947
+    },
+    {
+      "actor": "StaticMeshActor_1387",
+      "label": "MixedForest_Far_TwistedTree_1_211",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        -14967.78951729053,
+        -27755.72621486985,
+        22.632324814279315
+      ],
+      "height_cm": 1615.0502551756338,
+      "route_clearance_cm": 28860.151344785576
+    },
+    {
+      "actor": "StaticMeshActor_1388",
+      "label": "MixedForest_Far_TwistedTree_2_212",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        -15295.035517191202,
+        -28134.68268754317,
+        32.003681215109644
+      ],
+      "height_cm": 1400.6669545970096,
+      "route_clearance_cm": 29344.3258023579
+    },
+    {
+      "actor": "StaticMeshActor_1389",
+      "label": "MixedForest_Far_Pine_1_213",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -6781.538641111358,
+        -28800.389714776476,
+        105.8624800181323
+      ],
+      "height_cm": 1512.56922652582,
+      "route_clearance_cm": 27361.644312385
+    },
+    {
+      "actor": "StaticMeshActor_1390",
+      "label": "MixedForest_Far_Pine_1_214",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -4974.558056860369,
+        -28352.262286416466,
+        166.67792835027623
+      ],
+      "height_cm": 1322.7281336915414,
+      "route_clearance_cm": 26681.6591972929
+    },
+    {
+      "actor": "StaticMeshActor_1391",
+      "label": "MixedForest_Far_TwistedTree_1_215",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -6085.0247108459735,
+        -26832.28604871708,
+        83.3815080695549
+      ],
+      "height_cm": 996.9700127624913,
+      "route_clearance_cm": 25309.40051473811
+    },
+    {
+      "actor": "StaticMeshActor_1392",
+      "label": "MixedForest_Far_TwistedTree_3_216",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -5132.976108374769,
+        -29475.249863298955,
+        198.28184036491513
+      ],
+      "height_cm": 1293.3640034630087,
+      "route_clearance_cm": 27814.823584121717
+    },
+    {
+      "actor": "StaticMeshActor_1393",
+      "label": "MixedForest_Far_Pine_1_217",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -5635.818761029024,
+        -30044.39306560743,
+        187.90775606708314
+      ],
+      "height_cm": 1599.566795326799,
+      "route_clearance_cm": 28434.87901459866
+    },
+    {
+      "actor": "StaticMeshActor_1394",
+      "label": "MixedForest_Far_Pine_4_218",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -4515.636692279163,
+        -26811.539197857674,
+        123.1984856203031
+      ],
+      "height_cm": 2265.134441875353,
+      "route_clearance_cm": 25105.120500187142
+    },
+    {
+      "actor": "StaticMeshActor_1395",
+      "label": "MixedForest_Far_Pine_4_219",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -16481.819047175028,
+        -32696.265755290693,
+        73.19530674812033
+      ],
+      "height_cm": 1637.0831236585652,
+      "route_clearance_cm": 33974.807537404056
+    },
+    {
+      "actor": "StaticMeshActor_1396",
+      "label": "MixedForest_Far_CommonTree_5_220",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -18989.263047371314,
+        -32464.85514959457,
+        247.04036117261867
+      ],
+      "height_cm": 1250.480118711918,
+      "route_clearance_cm": 34888.37078605467
+    },
+    {
+      "actor": "StaticMeshActor_1397",
+      "label": "MixedForest_Far_CommonTree_1_221",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -19505.829323899048,
+        -31325.360960403636,
+        290.39278806575743
+      ],
+      "height_cm": 1576.764970157728,
+      "route_clearance_cm": 34147.758632637684
+    },
+    {
+      "actor": "StaticMeshActor_1398",
+      "label": "MixedForest_Far_CommonTree_1_222",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -18421.35710155656,
+        -31394.34486586794,
+        209.65600633588892
+      ],
+      "height_cm": 1515.14844643857,
+      "route_clearance_cm": 33676.605635450804
+    },
+    {
+      "actor": "StaticMeshActor_1399",
+      "label": "MixedForest_Far_Pine_1_223",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -19103.15463022244,
+        -33571.86774898818,
+        239.98983568389474
+      ],
+      "height_cm": 1688.3856934781918,
+      "route_clearance_cm": 35918.23729421224
+    },
+    {
+      "actor": "StaticMeshActor_1400",
+      "label": "MixedForest_Far_TwistedTree_1_224",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        -17609.059711405673,
+        -34745.07052523944,
+        107.06131606154133
+      ],
+      "height_cm": 1174.4889083044063,
+      "route_clearance_cm": 36307.252377303965
+    },
+    {
+      "actor": "StaticMeshActor_1401",
+      "label": "MixedForest_Far_Pine_5_225",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -5783.953540885499,
+        -31255.96578716735,
+        206.0810130226506
+      ],
+      "height_cm": 1251.9164584646,
+      "route_clearance_cm": 29655.45409154501
+    },
+    {
+      "actor": "StaticMeshActor_1402",
+      "label": "MixedForest_Far_Pine_2_226",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -5397.65636761734,
+        -33629.12703529387,
+        263.0352084878842
+      ],
+      "height_cm": 1704.4339625979994,
+      "route_clearance_cm": 31974.701517980648
+    },
+    {
+      "actor": "StaticMeshActor_1403",
+      "label": "MixedForest_Far_CommonTree_3_227",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Far",
+      "position": [
+        -4311.807144392056,
+        -32267.87557283499,
+        315.02676352095995
+      ],
+      "height_cm": 1881.725078479358,
+      "route_clearance_cm": 30530.970000862122
+    },
+    {
+      "actor": "StaticMeshActor_1404",
+      "label": "MixedForest_Far_Pine_2_228",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -5354.2926787937295,
+        -32198.06318970049,
+        248.87789814493868
+      ],
+      "height_cm": 1959.2623755857794,
+      "route_clearance_cm": 30546.162118748693
+    },
+    {
+      "actor": "StaticMeshActor_1405",
+      "label": "MixedForest_Far_CommonTree_3_229",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Far",
+      "position": [
+        -5862.645684986044,
+        -34870.556687273995,
+        241.9446703278198
+      ],
+      "height_cm": 1232.3064888547933,
+      "route_clearance_cm": 33256.58430017211
+    },
+    {
+      "actor": "StaticMeshActor_1406",
+      "label": "MixedForest_Far_Pine_2_230",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        -5176.029214823562,
+        -33976.30503797593,
+        279.131717643009
+      ],
+      "height_cm": 1998.4672889860633,
+      "route_clearance_cm": 32300.171006047498
+    },
+    {
+      "actor": "StaticMeshActor_1407",
+      "label": "MixedForest_Far_CommonTree_1_231",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Cool",
+      "category": "Far",
+      "position": [
+        -4391.459332351958,
+        -31661.927711757344,
+        298.59179689868176
+      ],
+      "height_cm": 1287.775724451176,
+      "route_clearance_cm": 29931.626799555484
+    },
+    {
+      "actor": "StaticMeshActor_1408",
+      "label": "MixedForest_Middle_CommonTree_1_232",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -2184.5381356939697,
+        4897.557209329101,
+        -5.0
+      ],
+      "height_cm": 923.9675653849164,
+      "route_clearance_cm": 4330.67304076026
+    },
+    {
+      "actor": "StaticMeshActor_1409",
+      "label": "MixedForest_Middle_TwistedTree_2_233",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        -1830.041051069677,
+        4226.584703357679,
+        -5.0
+      ],
+      "height_cm": 1200.36867406064,
+      "route_clearance_cm": 3631.0510035936127
+    },
+    {
+      "actor": "StaticMeshActor_1410",
+      "label": "MixedForest_Middle_Pine_4_234",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2533.5954619362974,
+        4510.025099428402,
+        -5.0
+      ],
+      "height_cm": 1834.36149803114,
+      "route_clearance_cm": 4008.6203634809954
+    },
+    {
+      "actor": "StaticMeshActor_1411",
+      "label": "MixedForest_Middle_Pine_5_235",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2731.265131658105,
+        5553.0348130419,
+        -5.0
+      ],
+      "height_cm": 1469.6874220571895,
+      "route_clearance_cm": 5069.683239034232
+    },
+    {
+      "actor": "StaticMeshActor_1412",
+      "label": "MixedForest_Middle_Pine_2_236",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        3473.9529562754888,
+        5543.4580741949,
+        0
+      ],
+      "height_cm": 1727.032607053278,
+      "route_clearance_cm": 4004.4275765725097
+    },
+    {
+      "actor": "StaticMeshActor_1413",
+      "label": "MixedForest_Middle_TwistedTree_1_237",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        2709.538653099664,
+        5198.372821879586,
+        -5.0
+      ],
+      "height_cm": 870.299069889495,
+      "route_clearance_cm": 3516.799744645472
+    },
+    {
+      "actor": "StaticMeshActor_1414",
+      "label": "MixedForest_Middle_Pine_5_238",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2792.1672114496064,
+        4568.218316887767,
+        -5.0
+      ],
+      "height_cm": 1424.7492807628578,
+      "route_clearance_cm": 2902.100645431102
+    },
+    {
+      "actor": "StaticMeshActor_1415",
+      "label": "MixedForest_Middle_Pine_5_239",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        3635.4949317322926,
+        4262.026661280628,
+        0
+      ],
+      "height_cm": 1868.1874656170535,
+      "route_clearance_cm": 2866.4399230791796
+    },
+    {
+      "actor": "StaticMeshActor_1416",
+      "label": "MixedForest_Middle_Pine_1_240",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2564.418356713651,
+        4037.2787650892974,
+        -5.0
+      ],
+      "height_cm": 1724.3631001633107,
+      "route_clearance_cm": 2347.0933635953074
+    },
+    {
+      "actor": "StaticMeshActor_1417",
+      "label": "MixedForest_Middle_Pine_3_241",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2202.4812559725287,
+        7188.23825642422,
+        -4.971036910013284
+      ],
+      "height_cm": 1896.1564749320262,
+      "route_clearance_cm": 6611.362859623772
+    },
+    {
+      "actor": "StaticMeshActor_1418",
+      "label": "MixedForest_Middle_Pine_2_242",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2275.9447056573913,
+        6530.798635721715,
+        -5.0
+      ],
+      "height_cm": 1569.0393877354227,
+      "route_clearance_cm": 5963.738695819852
+    },
+    {
+      "actor": "StaticMeshActor_1419",
+      "label": "MixedForest_Middle_TwistedTree_2_243",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -1116.5699364561772,
+        6637.242452114815,
+        -5.0
+      ],
+      "height_cm": 1392.4192767038962,
+      "route_clearance_cm": 6032.700071718011
+    },
+    {
+      "actor": "StaticMeshActor_1420",
+      "label": "MixedForest_Middle_CommonTree_5_244",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -636.6646663134873,
+        7113.858048415146,
+        -4.99465139658096
+      ],
+      "height_cm": 1040.6116606155422,
+      "route_clearance_cm": 6183.043328118841
+    },
+    {
+      "actor": "StaticMeshActor_1421",
+      "label": "MixedForest_Middle_CommonTree_1_245",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -635.1353478819717,
+        7707.200061428289,
+        -4.726619341080119
+      ],
+      "height_cm": 1461.9398770232028,
+      "route_clearance_cm": 6708.016519299759
+    },
+    {
+      "actor": "StaticMeshActor_1422",
+      "label": "MixedForest_Middle_Pine_5_246",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1806.2444843978567,
+        7012.324191481935,
+        -4.999900236282633
+      ],
+      "height_cm": 1196.5772234493302,
+      "route_clearance_cm": 6414.227457423785
+    },
+    {
+      "actor": "StaticMeshActor_1423",
+      "label": "MixedForest_Middle_Pine_4_247",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1445.7049401148513,
+        7994.84304406441,
+        -4.204751139027884
+      ],
+      "height_cm": 1685.66811849312,
+      "route_clearance_cm": 7350.675135102787
+    },
+    {
+      "actor": "StaticMeshActor_1424",
+      "label": "MixedForest_Middle_CommonTree_3_248",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        -1851.5163740072512,
+        7686.262679810001,
+        -4.58964605547292
+      ],
+      "height_cm": 1328.9558949782195,
+      "route_clearance_cm": 7089.127422769395
+    },
+    {
+      "actor": "StaticMeshActor_1425",
+      "label": "MixedForest_Middle_CommonTree_5_249",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        5058.6096742557875,
+        7448.882484473489,
+        -4.9177620214460696
+      ],
+      "height_cm": 1078.6262517630662,
+      "route_clearance_cm": 6355.0150422920415
+    },
+    {
+      "actor": "StaticMeshActor_1426",
+      "label": "MixedForest_Middle_Pine_3_250",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        4129.076254422989,
+        6649.149971462076,
+        0
+      ],
+      "height_cm": 1716.5466851673498,
+      "route_clearance_cm": 5259.20124724989
+    },
+    {
+      "actor": "StaticMeshActor_1427",
+      "label": "MixedForest_Middle_TwistedTree_1_251",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        4104.474382998017,
+        7895.782005019177,
+        -4.898716596624791
+      ],
+      "height_cm": 856.3363944570295,
+      "route_clearance_cm": 6439.4017590390895
+    },
+    {
+      "actor": "StaticMeshActor_1428",
+      "label": "MixedForest_Middle_TwistedTree_2_252",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        4569.565842931993,
+        6829.255737896932,
+        0
+      ],
+      "height_cm": 1328.7481820267526,
+      "route_clearance_cm": 5588.894072699804
+    },
+    {
+      "actor": "StaticMeshActor_1429",
+      "label": "MixedForest_Middle_TwistedTree_2_253",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        4340.374832432542,
+        7320.209446128503,
+        -4.96892313639025
+      ],
+      "height_cm": 1424.994551372075,
+      "route_clearance_cm": 5962.243385834977
+    },
+    {
+      "actor": "StaticMeshActor_1430",
+      "label": "MixedForest_Middle_CommonTree_3_254",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        5449.1558145911295,
+        7701.774896356719,
+        -4.799390692375114
+      ],
+      "height_cm": 1316.3456696876235,
+      "route_clearance_cm": 6754.70714906662
+    },
+    {
+      "actor": "StaticMeshActor_1431",
+      "label": "MixedForest_Middle_CommonTree_1_255",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        349.0301600350217,
+        11189.384753538026,
+        1.5340610894891848
+      ],
+      "height_cm": 1455.3170185881083,
+      "route_clearance_cm": 9698.056676526974
+    },
+    {
+      "actor": "StaticMeshActor_1432",
+      "label": "MixedForest_Middle_Pine_3_256",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1055.529526550829,
+        11468.43079231472,
+        10.484491289385563
+      ],
+      "height_cm": 1584.345753596339,
+      "route_clearance_cm": 10345.040913425713
+    },
+    {
+      "actor": "StaticMeshActor_1433",
+      "label": "MixedForest_Middle_CommonTree_4_257",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -530.7451970767954,
+        11416.553686946372,
+        7.082513000566473
+      ],
+      "height_cm": 1334.3796294685749,
+      "route_clearance_cm": 10134.599569879027
+    },
+    {
+      "actor": "StaticMeshActor_1434",
+      "label": "MixedForest_Middle_Pine_5_258",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2128.6996735639227,
+        11208.640397560594,
+        13.998807188276087
+      ],
+      "height_cm": 1707.4326508582042,
+      "route_clearance_cm": 10510.613349186757
+    },
+    {
+      "actor": "StaticMeshActor_1435",
+      "label": "MixedForest_Middle_TwistedTree_3_259",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1040.3189422027922,
+        10866.091923192598,
+        6.01929059511568
+      ],
+      "height_cm": 970.3745913936317,
+      "route_clearance_cm": 9772.998704301339
+    },
+    {
+      "actor": "StaticMeshActor_1436",
+      "label": "MixedForest_Middle_TwistedTree_3_260",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -2041.6882659321577,
+        10514.166921980284,
+        7.446104738157284
+      ],
+      "height_cm": 1122.6013070431472,
+      "route_clearance_cm": 9847.662887896682
+    },
+    {
+      "actor": "StaticMeshActor_1437",
+      "label": "MixedForest_Middle_Pine_4_261",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1872.8654576586557,
+        9270.633360331514,
+        -0.22635025056576308
+      ],
+      "height_cm": 1523.146906214534,
+      "route_clearance_cm": 8668.74167051084
+    },
+    {
+      "actor": "StaticMeshActor_1438",
+      "label": "MixedForest_Middle_Pine_3_262",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        73.45473180552608,
+        9361.526487069506,
+        -2.7146176404343523
+      ],
+      "height_cm": 1899.4222140932668,
+      "route_clearance_cm": 7992.599481408177
+    },
+    {
+      "actor": "StaticMeshActor_1439",
+      "label": "MixedForest_Middle_CommonTree_1_263",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        4857.780823529167,
+        10523.095347954106,
+        -4.63727468550916
+      ],
+      "height_cm": 1051.316753950946,
+      "route_clearance_cm": 9172.566498965816
+    },
+    {
+      "actor": "StaticMeshActor_1440",
+      "label": "MixedForest_Middle_TwistedTree_3_264",
+      "mesh": "TwistedTree_3",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        6932.756923123476,
+        10395.400313822358,
+        0.8333850885945355
+      ],
+      "height_cm": 1347.4667165590924,
+      "route_clearance_cm": 9829.122424410945
+    },
+    {
+      "actor": "StaticMeshActor_1441",
+      "label": "MixedForest_Middle_Pine_5_265",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        7055.690857317812,
+        11811.162083207628,
+        4.909512761292028
+      ],
+      "height_cm": 1856.2008430945732,
+      "route_clearance_cm": 11152.538953867861
+    },
+    {
+      "actor": "StaticMeshActor_1442",
+      "label": "MixedForest_Middle_CommonTree_4_266",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        5543.79988759704,
+        10961.798047972605,
+        -3.3418572321047098
+      ],
+      "height_cm": 1258.2076399365021,
+      "route_clearance_cm": 9797.00264384184
+    },
+    {
+      "actor": "StaticMeshActor_1443",
+      "label": "MixedForest_Middle_CommonTree_1_267",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        6505.9991358684965,
+        10666.90489345668,
+        -0.21297838335096753
+      ],
+      "height_cm": 1444.112982244294,
+      "route_clearance_cm": 9883.203538612217
+    },
+    {
+      "actor": "StaticMeshActor_1444",
+      "label": "MixedForest_Middle_Pine_1_268",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        7159.943648044383,
+        10986.687227692077,
+        3.3834344395012232
+      ],
+      "height_cm": 1317.7260914618792,
+      "route_clearance_cm": 10458.399378601951
+    },
+    {
+      "actor": "StaticMeshActor_1445",
+      "label": "MixedForest_Middle_Pine_3_269",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        5299.379867511789,
+        11847.998324520533,
+        -4.961027476162235
+      ],
+      "height_cm": 1225.9505838658338,
+      "route_clearance_cm": 10567.909518791093
+    },
+    {
+      "actor": "StaticMeshActor_1446",
+      "label": "MixedForest_Middle_Pine_3_270",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        5536.849904986856,
+        9223.01051942435,
+        -3.7840061837598777
+      ],
+      "height_cm": 1566.1701925186135,
+      "route_clearance_cm": 8170.171331880633
+    },
+    {
+      "actor": "StaticMeshActor_1447",
+      "label": "MixedForest_Middle_Pine_4_271",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -1189.2717472878394,
+        15048.862995738238,
+        79.31913083142828
+      ],
+      "height_cm": 1273.743754984725,
+      "route_clearance_cm": 13810.090071398505
+    },
+    {
+      "actor": "StaticMeshActor_1448",
+      "label": "MixedForest_Middle_Pine_3_272",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        287.5950779422333,
+        14243.96982690493,
+        26.750248099458904
+      ],
+      "height_cm": 1191.6114226420248,
+      "route_clearance_cm": 12712.383453972327
+    },
+    {
+      "actor": "StaticMeshActor_1449",
+      "label": "MixedForest_Middle_Pine_1_273",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -804.3105637882659,
+        14027.41484920113,
+        43.0574865734792
+      ],
+      "height_cm": 1114.5491956227625,
+      "route_clearance_cm": 12724.575906376242
+    },
+    {
+      "actor": "StaticMeshActor_1450",
+      "label": "MixedForest_Middle_Pine_2_274",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -448.4829647049812,
+        13382.381624642734,
+        25.891044916618533
+      ],
+      "height_cm": 1056.1007459798466,
+      "route_clearance_cm": 12012.890881362995
+    },
+    {
+      "actor": "StaticMeshActor_1451",
+      "label": "MixedForest_Middle_Pine_4_275",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -541.896883308413,
+        15315.149116211443,
+        70.74444155041476
+      ],
+      "height_cm": 1796.8924840209856,
+      "route_clearance_cm": 13918.8847628092
+    },
+    {
+      "actor": "StaticMeshActor_1452",
+      "label": "MixedForest_Middle_Pine_4_276",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        -50.55947277249129,
+        15655.964511795442,
+        66.69864598579362
+      ],
+      "height_cm": 1841.5402049120494,
+      "route_clearance_cm": 14160.919152258852
+    },
+    {
+      "actor": "StaticMeshActor_1453",
+      "label": "MixedForest_Middle_Pine_5_277",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        50.97946899142107,
+        13613.71947942817,
+        21.8478076320931
+      ],
+      "height_cm": 1882.8748477191261,
+      "route_clearance_cm": 12133.515864600218
+    },
+    {
+      "actor": "StaticMeshActor_1454",
+      "label": "MixedForest_Middle_Pine_1_278",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        9669.30431362434,
+        15272.920134452357,
+        59.71156654441408
+      ],
+      "height_cm": 1437.5176323971448,
+      "route_clearance_cm": 15420.647736449402
+    },
+    {
+      "actor": "StaticMeshActor_1455",
+      "label": "MixedForest_Middle_Pine_1_279",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        7095.462094255259,
+        14248.470370619942,
+        7.336712286691748
+      ],
+      "height_cm": 1462.3579244673736,
+      "route_clearance_cm": 13415.793645190734
+    },
+    {
+      "actor": "StaticMeshActor_1456",
+      "label": "MixedForest_Middle_TwistedTree_1_280",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        9130.170818859573,
+        14956.885046028427,
+        46.61404413176677
+      ],
+      "height_cm": 1028.711691231608,
+      "route_clearance_cm": 14890.121472188432
+    },
+    {
+      "actor": "StaticMeshActor_1457",
+      "label": "MixedForest_Middle_TwistedTree_1_281",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        9229.145872406663,
+        15814.208741214723,
+        49.71938581077964
+      ],
+      "height_cm": 1175.2964824477194,
+      "route_clearance_cm": 15701.386445929918
+    },
+    {
+      "actor": "StaticMeshActor_1458",
+      "label": "MixedForest_Middle_Pine_2_282",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        6899.066715009236,
+        15627.888592576677,
+        0.39434264468127633
+      ],
+      "height_cm": 1853.8072653941686,
+      "route_clearance_cm": 14651.965350246786
+    },
+    {
+      "actor": "StaticMeshActor_1459",
+      "label": "MixedForest_Middle_Pine_4_283",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        8578.781808632166,
+        15203.892625339506,
+        34.77285851488511
+      ],
+      "height_cm": 1701.2757742856438,
+      "route_clearance_cm": 14871.208385879261
+    },
+    {
+      "actor": "StaticMeshActor_1460",
+      "label": "MixedForest_Middle_CommonTree_2_284",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        8983.542558184687,
+        14065.352368349786,
+        39.55030271165806
+      ],
+      "height_cm": 923.6452141441144,
+      "route_clearance_cm": 14032.313639051155
+    },
+    {
+      "actor": "StaticMeshActor_1461",
+      "label": "MixedForest_Middle_CommonTree_3_285",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Middle",
+      "position": [
+        7214.140027030153,
+        15091.187380711415,
+        7.505499241225458
+      ],
+      "height_cm": 1067.5697707884165,
+      "route_clearance_cm": 14247.236843257768
+    },
+    {
+      "actor": "StaticMeshActor_1462",
+      "label": "MixedForest_Middle_Pine_3_286",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        1971.3624142859144,
+        19045.323915181216,
+        96.57968298330039
+      ],
+      "height_cm": 1272.3205578097366,
+      "route_clearance_cm": 17349.456133950505
+    },
+    {
+      "actor": "StaticMeshActor_1463",
+      "label": "MixedForest_Middle_Pine_2_287",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        1565.9317207567478,
+        19103.80737306083,
+        121.48976288117171
+      ],
+      "height_cm": 1335.2081868200085,
+      "route_clearance_cm": 17421.4601611094
+    },
+    {
+      "actor": "StaticMeshActor_1464",
+      "label": "MixedForest_Middle_Pine_2_288",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        1152.756578062268,
+        20051.6428461772,
+        185.1856213876193
+      ],
+      "height_cm": 1128.8318180921035,
+      "route_clearance_cm": 18390.65488135265
+    },
+    {
+      "actor": "StaticMeshActor_1465",
+      "label": "MixedForest_Middle_CommonTree_2_289",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        793.5644426323979,
+        19768.254118980538,
+        196.0387240139342
+      ],
+      "height_cm": 1080.8307461071158,
+      "route_clearance_cm": 18135.167453108763
+    },
+    {
+      "actor": "StaticMeshActor_1466",
+      "label": "MixedForest_Middle_CommonTree_3_290",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        2407.027413324852,
+        18360.064026678097,
+        51.72141808296253
+      ],
+      "height_cm": 1363.078209615313,
+      "route_clearance_cm": 16660.161628834343
+    },
+    {
+      "actor": "StaticMeshActor_1467",
+      "label": "MixedForest_Middle_CommonTree_5_291",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        1878.7982013742499,
+        19582.87979306902,
+        122.28950546488772
+      ],
+      "height_cm": 1080.433522904471,
+      "route_clearance_cm": 17889.086640418074
+    },
+    {
+      "actor": "StaticMeshActor_1468",
+      "label": "MixedForest_Middle_TwistedTree_2_292",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Middle",
+      "position": [
+        2636.393915763551,
+        19307.2379337729,
+        71.06589080842532
+      ],
+      "height_cm": 1004.6055908019731,
+      "route_clearance_cm": 17609.56697739833
+    },
+    {
+      "actor": "StaticMeshActor_1469",
+      "label": "MixedForest_Middle_Pine_3_293",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        2553.6102968145055,
+        18877.75646447041,
+        61.03815174362026
+      ],
+      "height_cm": 1373.7280456750552,
+      "route_clearance_cm": 17178.96313243683
+    },
+    {
+      "actor": "StaticMeshActor_1470",
+      "label": "MixedForest_Middle_CommonTree_4_294",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        11541.892184022001,
+        19158.199047226164,
+        69.75273599168496
+      ],
+      "height_cm": 1234.6561563852488,
+      "route_clearance_cm": 19730.169687441954
+    },
+    {
+      "actor": "StaticMeshActor_1471",
+      "label": "MixedForest_Middle_TwistedTree_2_295",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        10368.368274107614,
+        20130.37758310961,
+        35.42878611981413
+      ],
+      "height_cm": 1055.977495223174,
+      "route_clearance_cm": 20099.080765925708
+    },
+    {
+      "actor": "StaticMeshActor_1472",
+      "label": "MixedForest_Middle_CommonTree_1_296",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        10321.58013569419,
+        19153.79923311974,
+        47.46360268503692
+      ],
+      "height_cm": 1018.8730529132631,
+      "route_clearance_cm": 19188.0482991326
+    },
+    {
+      "actor": "StaticMeshActor_1473",
+      "label": "MixedForest_Middle_Pine_5_297",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        11323.420297201857,
+        20051.78654240954,
+        48.05147225372462
+      ],
+      "height_cm": 1455.4459431770847,
+      "route_clearance_cm": 20428.17517862029
+    },
+    {
+      "actor": "StaticMeshActor_1474",
+      "label": "MixedForest_Middle_Pine_3_298",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        10849.635766113175,
+        18779.229583496657,
+        63.401787942889186
+      ],
+      "height_cm": 1199.787364322622,
+      "route_clearance_cm": 19077.31352477014
+    },
+    {
+      "actor": "StaticMeshActor_1475",
+      "label": "MixedForest_Middle_Pine_5_299",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Middle",
+      "position": [
+        13162.498741323283,
+        20188.379594972095,
+        70.2176203944213
+      ],
+      "height_cm": 1539.663933118875,
+      "route_clearance_cm": 21417.99031372687
+    },
+    {
+      "actor": "StaticMeshActor_1476",
+      "label": "MixedForest_Middle_CommonTree_1_300",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Gold",
+      "category": "Middle",
+      "position": [
+        12256.854762736602,
+        19534.353782032533,
+        73.68528657924679
+      ],
+      "height_cm": 1094.0137689725998,
+      "route_clearance_cm": 20401.224132699856
+    },
+    {
+      "actor": "StaticMeshActor_1477",
+      "label": "MixedForest_Far_Pine_2_301",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        3679.68269871552,
+        24503.362301361798,
+        141.68493227550343
+      ],
+      "height_cm": 1260.5526881759793,
+      "route_clearance_cm": 22842.096846096065
+    },
+    {
+      "actor": "StaticMeshActor_1478",
+      "label": "MixedForest_Far_Pine_3_302",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        2766.1397138942402,
+        23535.190421781477,
+        174.01863160537587
+      ],
+      "height_cm": 1708.8451907327571,
+      "route_clearance_cm": 21839.1555014597
+    },
+    {
+      "actor": "StaticMeshActor_1479",
+      "label": "MixedForest_Far_TwistedTree_2_303",
+      "mesh": "TwistedTree_2",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        5248.108145370234,
+        21193.333431904244,
+        23.40780734063223
+      ],
+      "height_cm": 1638.7680475360035,
+      "route_clearance_cm": 19707.589378451565
+    },
+    {
+      "actor": "StaticMeshActor_1480",
+      "label": "MixedForest_Far_Pine_4_304",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        3973.25972411289,
+        21656.65502788142,
+        79.64019937446119
+      ],
+      "height_cm": 1661.78436229683,
+      "route_clearance_cm": 20022.563572974163
+    },
+    {
+      "actor": "StaticMeshActor_1481",
+      "label": "MixedForest_Far_Pine_5_305",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        5676.893120619948,
+        23360.604813731254,
+        58.222774189788694
+      ],
+      "height_cm": 1621.5137661666695,
+      "route_clearance_cm": 21914.607428212486
+    },
+    {
+      "actor": "StaticMeshActor_1482",
+      "label": "MixedForest_Far_CommonTree_5_306",
+      "mesh": "CommonTree_5",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        2536.5209869389605,
+        22709.321100200632,
+        175.95712811700946
+      ],
+      "height_cm": 1852.6972014463993,
+      "route_clearance_cm": 21010.14905158705
+    },
+    {
+      "actor": "StaticMeshActor_1483",
+      "label": "MixedForest_Far_CommonTree_1_307",
+      "mesh": "CommonTree_1",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        15208.710314474607,
+        22917.897797189868,
+        32.83548244706073
+      ],
+      "height_cm": 1739.419928127959,
+      "route_clearance_cm": 24810.191814727477
+    },
+    {
+      "actor": "StaticMeshActor_1484",
+      "label": "MixedForest_Far_Pine_4_308",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        13756.810438898106,
+        23242.753003418275,
+        3.5487579065656014
+      ],
+      "height_cm": 2114.808018562613,
+      "route_clearance_cm": 24376.331376054968
+    },
+    {
+      "actor": "StaticMeshActor_1485",
+      "label": "MixedForest_Far_CommonTree_4_309",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        12200.889987438097,
+        22608.515859908643,
+        8.095835985379015
+      ],
+      "height_cm": 1071.3070191629474,
+      "route_clearance_cm": 23112.89832558131
+    },
+    {
+      "actor": "StaticMeshActor_1486",
+      "label": "MixedForest_Far_Pine_2_310",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        13104.957325755578,
+        22157.584194983592,
+        17.64747436122896
+      ],
+      "height_cm": 2369.3398701259,
+      "route_clearance_cm": 23112.37456804614
+    },
+    {
+      "actor": "StaticMeshActor_1487",
+      "label": "MixedForest_Far_TwistedTree_1_311",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        15563.339370670801,
+        21578.282053892206,
+        75.61348546923911
+      ],
+      "height_cm": 1053.684974707043,
+      "route_clearance_cm": 23869.194262450754
+    },
+    {
+      "actor": "StaticMeshActor_1488",
+      "label": "MixedForest_Far_Pine_4_312",
+      "mesh": "Pine_4",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        12062.07449616588,
+        21421.991813964723,
+        27.37249951682312
+      ],
+      "height_cm": 2098.7536075578487,
+      "route_clearance_cm": 21983.661026525297
+    },
+    {
+      "actor": "StaticMeshActor_1489",
+      "label": "MixedForest_Far_Pine_2_313",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        3776.0537366343037,
+        29262.67407626091,
+        189.64896925871147
+      ],
+      "height_cm": 2093.5852598064043,
+      "route_clearance_cm": 27599.540421788803
+    },
+    {
+      "actor": "StaticMeshActor_1490",
+      "label": "MixedForest_Far_Pine_3_314",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        3414.218826745373,
+        27434.498072970066,
+        166.442033120195
+      ],
+      "height_cm": 2035.3532835242877,
+      "route_clearance_cm": 25756.493409990795
+    },
+    {
+      "actor": "StaticMeshActor_1491",
+      "label": "MixedForest_Far_TwistedTree_1_315",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        6176.589626741426,
+        28885.701592064244,
+        99.30742328697875
+      ],
+      "height_cm": 1616.6339517927995,
+      "route_clearance_cm": 27453.691176675122
+    },
+    {
+      "actor": "StaticMeshActor_1492",
+      "label": "MixedForest_Far_Pine_1_316",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        4535.983720824602,
+        29415.476538177092,
+        166.7388246715873
+      ],
+      "height_cm": 1235.102190120563,
+      "route_clearance_cm": 27801.549679216714
+    },
+    {
+      "actor": "StaticMeshActor_1493",
+      "label": "MixedForest_Far_Pine_2_317",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        4495.286397091603,
+        28373.236613943514,
+        147.167238431049
+      ],
+      "height_cm": 1998.0236991733195,
+      "route_clearance_cm": 26759.368549892264
+    },
+    {
+      "actor": "StaticMeshActor_1494",
+      "label": "MixedForest_Far_Pine_3_318",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        18087.771837662374,
+        27377.411025897305,
+        238.63745183865058
+      ],
+      "height_cm": 2440.0323210893025,
+      "route_clearance_cm": 30116.5552380612
+    },
+    {
+      "actor": "StaticMeshActor_1495",
+      "label": "MixedForest_Far_Pine_1_319",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        16584.15645808485,
+        29401.923795264014,
+        200.25356629931542
+      ],
+      "height_cm": 1308.7205236011741,
+      "route_clearance_cm": 31144.948098076085
+    },
+    {
+      "actor": "StaticMeshActor_1496",
+      "label": "MixedForest_Far_Pine_2_320",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        16571.74503061406,
+        28795.772740976347,
+        182.60897120744937
+      ],
+      "height_cm": 2248.5521755570776,
+      "route_clearance_cm": 30601.28971377567
+    },
+    {
+      "actor": "StaticMeshActor_1497",
+      "label": "MixedForest_Far_TwistedTree_1_321",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Cool",
+      "category": "Far",
+      "position": [
+        14909.287855015966,
+        26984.16477243364,
+        34.13205321000936
+      ],
+      "height_cm": 1692.5925190622245,
+      "route_clearance_cm": 28231.625877103248
+    },
+    {
+      "actor": "StaticMeshActor_1498",
+      "label": "MixedForest_Far_Pine_5_322",
+      "mesh": "Pine_5",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        16086.13171050909,
+        28100.78869538075,
+        125.92379853055996
+      ],
+      "height_cm": 1984.783461466848,
+      "route_clearance_cm": 29760.426040408045
+    },
+    {
+      "actor": "StaticMeshActor_1499",
+      "label": "MixedForest_Far_Pine_1_323",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        15862.114990795972,
+        30289.510756836688,
+        154.3661925452342
+      ],
+      "height_cm": 1636.9690628306246,
+      "route_clearance_cm": 31621.786427078623
+    },
+    {
+      "actor": "StaticMeshActor_1500",
+      "label": "MixedForest_Far_CommonTree_4_324",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        7005.407321326665,
+        33076.56435436845,
+        106.84534003685215
+      ],
+      "height_cm": 1553.6954810887878,
+      "route_clearance_cm": 31720.050567602924
+    },
+    {
+      "actor": "StaticMeshActor_1501",
+      "label": "MixedForest_Far_CommonTree_3_325",
+      "mesh": "CommonTree_3",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        6033.564465917024,
+        31637.80589210647,
+        145.78707950234138
+      ],
+      "height_cm": 1208.2598398229015,
+      "route_clearance_cm": 30163.568568854902
+    },
+    {
+      "actor": "StaticMeshActor_1502",
+      "label": "MixedForest_Far_TwistedTree_1_326",
+      "mesh": "TwistedTree_1",
+      "kind": "Twisted",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        5309.079960629854,
+        32595.40736825922,
+        208.4997110500132
+      ],
+      "height_cm": 1545.9057630287336,
+      "route_clearance_cm": 31036.79027644591
+    },
+    {
+      "actor": "StaticMeshActor_1503",
+      "label": "MixedForest_Far_Pine_2_327",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        6221.7994445062195,
+        32654.88005602559,
+        152.0507813956714
+      ],
+      "height_cm": 1922.8313530758019,
+      "route_clearance_cm": 31196.080366312202
+    },
+    {
+      "actor": "StaticMeshActor_1504",
+      "label": "MixedForest_Far_CommonTree_4_328",
+      "mesh": "CommonTree_4",
+      "kind": "Common",
+      "color": "Forest",
+      "category": "Far",
+      "position": [
+        6564.080397547211,
+        34237.62580841364,
+        147.01215579773663
+      ],
+      "height_cm": 978.1523631924704,
+      "route_clearance_cm": 32809.38229905185
+    },
+    {
+      "actor": "StaticMeshActor_1505",
+      "label": "MixedForest_Far_Pine_3_329",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        19568.662325609326,
+        33908.022860509765,
+        416.8552070584438
+      ],
+      "height_cm": 1433.404976870703,
+      "route_clearance_cm": 36521.76157945394
+    },
+    {
+      "actor": "StaticMeshActor_1506",
+      "label": "MixedForest_Far_Pine_3_330",
+      "mesh": "Pine_3",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        17327.922292411018,
+        32726.964147499613,
+        279.5762798751718
+      ],
+      "height_cm": 2119.3268837503224,
+      "route_clearance_cm": 34453.02106358352
+    },
+    {
+      "actor": "StaticMeshActor_1507",
+      "label": "MixedForest_Far_Pine_2_331",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        19012.99146926905,
+        33736.40601044748,
+        387.2431072286577
+      ],
+      "height_cm": 1607.5509187578277,
+      "route_clearance_cm": 36110.75455831917
+    },
+    {
+      "actor": "StaticMeshActor_1508",
+      "label": "MixedForest_Far_Pine_1_332",
+      "mesh": "Pine_1",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        16606.878198679853,
+        34625.81424529032,
+        176.6467249029031
+      ],
+      "height_cm": 1571.3896419826806,
+      "route_clearance_cm": 35879.908300988674
+    },
+    {
+      "actor": "StaticMeshActor_1509",
+      "label": "MixedForest_Far_CommonTree_2_333",
+      "mesh": "CommonTree_2",
+      "kind": "Common",
+      "color": "Olive",
+      "category": "Far",
+      "position": [
+        17550.38772008801,
+        31293.081593763683,
+        314.3596084996361
+      ],
+      "height_cm": 1396.6913005045599,
+      "route_clearance_cm": 33268.63785994487
+    },
+    {
+      "actor": "StaticMeshActor_1510",
+      "label": "MixedForest_Far_Pine_2_334",
+      "mesh": "Pine_2",
+      "kind": "Pine",
+      "color": "Pine",
+      "category": "Far",
+      "position": [
+        16914.852953002428,
+        32024.742311946487,
+        252.21216496265623
+      ],
+      "height_cm": 2320.4164673770706,
+      "route_clearance_cm": 33641.119746948694
+    }
+  ],
+  "understory": [
+    {
+      "actor": "StaticMeshActor_1177",
+      "label": "MixedForest_Understory_Fern_1_001",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3580.373341131035,
+        -1546.1907933920097,
+        0
+      ],
+      "height_cm": 103.63273541035355,
+      "route_clearance_cm": 1814.529217864285
+    },
+    {
+      "actor": "StaticMeshActor_1178",
+      "label": "MixedForest_Understory_Plant_7_002",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3191.8547174133637,
+        -1741.4252708866018,
+        0
+      ],
+      "height_cm": 108.44541934564367,
+      "route_clearance_cm": 1533.0640935570073
+    },
+    {
+      "actor": "StaticMeshActor_1179",
+      "label": "MixedForest_Understory_Bush_Common_003",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3671.107693163967,
+        -1544.5266393252573,
+        0
+      ],
+      "height_cm": 79.31481010930625,
+      "route_clearance_cm": 1900.7741820205376
+    },
+    {
+      "actor": "StaticMeshActor_1180",
+      "label": "MixedForest_Understory_Grass_Common_Tall_004",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3471.839263392592,
+        -1840.5437490725012,
+        0
+      ],
+      "height_cm": 73.72087822702956,
+      "route_clearance_cm": 1826.7119067840667
+    },
+    {
+      "actor": "StaticMeshActor_1183",
+      "label": "MixedForest_Understory_Fern_1_007",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2715.489810675631,
+        -1135.5679706544925,
+        50.96875759042671
+      ],
+      "height_cm": 107.74359813712744,
+      "route_clearance_cm": 872.5285112767612
+    },
+    {
+      "actor": "StaticMeshActor_1184",
+      "label": "MixedForest_Understory_Plant_7_008",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2738.297829122383,
+        -1260.9881350981607,
+        45.69057793818628
+      ],
+      "height_cm": 55.65947013656491,
+      "route_clearance_cm": 925.8443929114407
+    },
+    {
+      "actor": "StaticMeshActor_1185",
+      "label": "MixedForest_Understory_Bush_Common_009",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2711.4732311280095,
+        -1261.5864202790708,
+        50.42119590030423
+      ],
+      "height_cm": 86.65185193458305,
+      "route_clearance_cm": 900.3130473477275
+    },
+    {
+      "actor": "StaticMeshActor_1186",
+      "label": "MixedForest_Understory_Grass_Common_Tall_010",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2593.56759378361,
+        -1133.4378817788354,
+        67.02688016103693
+      ],
+      "height_cm": 87.96880865765232,
+      "route_clearance_cm": 753.7299645210342
+    },
+    {
+      "actor": "StaticMeshActor_1189",
+      "label": "MixedForest_Understory_Fern_1_013",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3027.7571894413604,
+        395.9350959882175,
+        0
+      ],
+      "height_cm": 89.01408363663776,
+      "route_clearance_cm": 804.028313313125
+    },
+    {
+      "actor": "StaticMeshActor_1190",
+      "label": "MixedForest_Understory_Plant_7_014",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2851.982993012698,
+        399.59899087914835,
+        0
+      ],
+      "height_cm": 80.87504317799888,
+      "route_clearance_cm": 632.6136698913463
+    },
+    {
+      "actor": "StaticMeshActor_1191",
+      "label": "MixedForest_Understory_Bush_Common_015",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2679.4755714357757,
+        710.1306833236191,
+        0
+      ],
+      "height_cm": 94.8021732398565,
+      "route_clearance_cm": 389.94189050847615
+    },
+    {
+      "actor": "StaticMeshActor_1192",
+      "label": "MixedForest_Understory_Grass_Common_Tall_016",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2888.147269199516,
+        511.6812376464694,
+        0
+      ],
+      "height_cm": 107.39214713606367,
+      "route_clearance_cm": 640.5142334319835
+    },
+    {
+      "actor": "StaticMeshActor_1194",
+      "label": "MixedForest_Understory_Fern_1_018",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3361.4432681188046,
+        5.113905215304285,
+        0
+      ],
+      "height_cm": 71.09241406993793,
+      "route_clearance_cm": 1222.539421726505
+    },
+    {
+      "actor": "StaticMeshActor_1195",
+      "label": "MixedForest_Understory_Plant_7_019",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3474.5232453788262,
+        226.5506880509896,
+        0
+      ],
+      "height_cm": 89.2346863564899,
+      "route_clearance_cm": 1278.5368050508318
+    },
+    {
+      "actor": "StaticMeshActor_1196",
+      "label": "MixedForest_Understory_Bush_Common_020",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3213.8374124192687,
+        -72.53781970062698,
+        0
+      ],
+      "height_cm": 93.20370114036403,
+      "route_clearance_cm": 1098.174017479701
+    },
+    {
+      "actor": "StaticMeshActor_1197",
+      "label": "MixedForest_Understory_Grass_Common_Tall_021",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3078.5253433713133,
+        -44.516647023727046,
+        0
+      ],
+      "height_cm": 62.846004485043295,
+      "route_clearance_cm": 960.1058958842367
+    },
+    {
+      "actor": "StaticMeshActor_1200",
+      "label": "MixedForest_Understory_Fern_1_024",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2931.7492113440303,
+        2549.2580644710793,
+        -5.0
+      ],
+      "height_cm": 90.91728877400615,
+      "route_clearance_cm": 1029.4034218752943
+    },
+    {
+      "actor": "StaticMeshActor_1201",
+      "label": "MixedForest_Understory_Plant_7_025",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3476.4861329769356,
+        2430.920912433072,
+        0
+      ],
+      "height_cm": 66.36612483271475,
+      "route_clearance_cm": 1342.838928547026
+    },
+    {
+      "actor": "StaticMeshActor_1202",
+      "label": "MixedForest_Understory_Bush_Common_026",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3208.338067323049,
+        2620.782619639629,
+        0
+      ],
+      "height_cm": 100.74245168765273,
+      "route_clearance_cm": 1258.8029513971933
+    },
+    {
+      "actor": "StaticMeshActor_1203",
+      "label": "MixedForest_Understory_Grass_Common_Tall_027",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3162.93693123494,
+        2236.963976304882,
+        0
+      ],
+      "height_cm": 82.2343512674272,
+      "route_clearance_cm": 974.2672970057199
+    },
+    {
+      "actor": "StaticMeshActor_1206",
+      "label": "MixedForest_Understory_Fern_1_030",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3160.312373782918,
+        1990.750735986449,
+        0
+      ],
+      "height_cm": 91.16245787215487,
+      "route_clearance_cm": 860.8961224110426
+    },
+    {
+      "actor": "StaticMeshActor_1207",
+      "label": "MixedForest_Understory_Plant_7_031",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3195.692005933923,
+        2131.2355194890038,
+        0
+      ],
+      "height_cm": 98.80130081693395,
+      "route_clearance_cm": 949.2939703640246
+    },
+    {
+      "actor": "StaticMeshActor_1208",
+      "label": "MixedForest_Understory_Bush_Common_032",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3283.2151648496247,
+        1902.7066279988362,
+        0
+      ],
+      "height_cm": 103.2964104851956,
+      "route_clearance_cm": 954.9767122500792
+    },
+    {
+      "actor": "StaticMeshActor_1209",
+      "label": "MixedForest_Understory_Grass_Common_Tall_033",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        3123.631440713861,
+        2265.6808197118753,
+        0
+      ],
+      "height_cm": 104.21647182028894,
+      "route_clearance_cm": 958.3842631486098
+    },
+    {
+      "actor": "StaticMeshActor_1211",
+      "label": "MixedForest_Understory_Fern_1_035",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3354.4384720376156,
+        -1248.0099669636181,
+        0
+      ],
+      "height_cm": 106.35395434398774,
+      "route_clearance_cm": 1004.4384720376156
+    },
+    {
+      "actor": "StaticMeshActor_1212",
+      "label": "MixedForest_Understory_Plant_7_036",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3201.323004312775,
+        -997.9020391016461,
+        0
+      ],
+      "height_cm": 74.33534395005182,
+      "route_clearance_cm": 851.3230043127751
+    },
+    {
+      "actor": "StaticMeshActor_1213",
+      "label": "MixedForest_Understory_Bush_Common_037",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3410.425478855393,
+        -1175.2595941502418,
+        0
+      ],
+      "height_cm": 90.33901271373028,
+      "route_clearance_cm": 1060.425478855393
+    },
+    {
+      "actor": "StaticMeshActor_1214",
+      "label": "MixedForest_Understory_Grass_Common_Tall_038",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3288.8191627519054,
+        -1049.6152131160131,
+        0
+      ],
+      "height_cm": 102.06225061681869,
+      "route_clearance_cm": 938.8191627519054
+    },
+    {
+      "actor": "StaticMeshActor_1216",
+      "label": "MixedForest_Understory_Fern_1_040",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3065.7309469496327,
+        -187.8806558642107,
+        0
+      ],
+      "height_cm": 66.07985467618337,
+      "route_clearance_cm": 762.2186949895641
+    },
+    {
+      "actor": "StaticMeshActor_1217",
+      "label": "MixedForest_Understory_Plant_7_041",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3391.4838067842115,
+        -193.34326375040882,
+        0
+      ],
+      "height_cm": 56.876293200784424,
+      "route_clearance_cm": 1072.6421584368316
+    },
+    {
+      "actor": "StaticMeshActor_1218",
+      "label": "MixedForest_Understory_Bush_Common_042",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3251.4129083396497,
+        -172.06036142441806,
+        0
+      ],
+      "height_cm": 56.2749115504756,
+      "route_clearance_cm": 943.2898144329084
+    },
+    {
+      "actor": "StaticMeshActor_1219",
+      "label": "MixedForest_Understory_Grass_Common_Tall_043",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -3207.795257163643,
+        -166.3463523921933,
+        0
+      ],
+      "height_cm": 106.64799584862924,
+      "route_clearance_cm": 903.4777778194957
+    },
+    {
+      "actor": "StaticMeshActor_1221",
+      "label": "MixedForest_Understory_Fern_1_045",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2839.170858595158,
+        2212.3020121743234,
+        0
+      ],
+      "height_cm": 106.9137423062688,
+      "route_clearance_cm": 2003.4083730965378
+    },
+    {
+      "actor": "StaticMeshActor_1222",
+      "label": "MixedForest_Understory_Plant_7_046",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2851.45839540188,
+        1958.496183240324,
+        0
+      ],
+      "height_cm": 72.21134663642954,
+      "route_clearance_cm": 1813.563937599165
+    },
+    {
+      "actor": "StaticMeshActor_1223",
+      "label": "MixedForest_Understory_Bush_Common_047",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2367.8655446320063,
+        1970.3157877970948,
+        0
+      ],
+      "height_cm": 58.095063287269554,
+      "route_clearance_cm": 1546.9635737326782
+    },
+    {
+      "actor": "StaticMeshActor_1224",
+      "label": "MixedForest_Understory_Grass_Common_Tall_048",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2381.1331918102555,
+        1891.4981173434844,
+        0
+      ],
+      "height_cm": 88.65854527738252,
+      "route_clearance_cm": 1484.0900010674611
+    },
+    {
+      "actor": "StaticMeshActor_1227",
+      "label": "MixedForest_Understory_Fern_1_051",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2685.005851900442,
+        1387.5454271117576,
+        0
+      ],
+      "height_cm": 78.74979440525112,
+      "route_clearance_cm": 1300.563306122697
+    },
+    {
+      "actor": "StaticMeshActor_1228",
+      "label": "MixedForest_Understory_Plant_7_052",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2502.8903529634968,
+        1330.0087508317604,
+        0
+      ],
+      "height_cm": 65.76216326530003,
+      "route_clearance_cm": 1122.646306932484
+    },
+    {
+      "actor": "StaticMeshActor_1229",
+      "label": "MixedForest_Understory_Bush_Common_053",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2639.9588436183362,
+        1752.764069312036,
+        0
+      ],
+      "height_cm": 58.02172602654039,
+      "route_clearance_cm": 1519.5010732325918
+    },
+    {
+      "actor": "StaticMeshActor_1230",
+      "label": "MixedForest_Understory_Grass_Common_Tall_054",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2387.1596738668522,
+        1611.2397860133754,
+        0
+      ],
+      "height_cm": 96.51312794280092,
+      "route_clearance_cm": 1251.4033281048364
+    },
+    {
+      "actor": "StaticMeshActor_1235",
+      "label": "MixedForest_Understory_Fern_1_059",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2156.3509993828875,
+        2955.705680148484,
+        -5.0
+      ],
+      "height_cm": 58.25011625837525,
+      "route_clearance_cm": 2409.5104453103913
+    },
+    {
+      "actor": "StaticMeshActor_1236",
+      "label": "MixedForest_Understory_Plant_7_060",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2576.4680498558505,
+        2815.9980776266575,
+        -5.0
+      ],
+      "height_cm": 92.49505381364631,
+      "route_clearance_cm": 2401.8722962407355
+    },
+    {
+      "actor": "StaticMeshActor_1237",
+      "label": "MixedForest_Understory_Bush_Common_061",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2656.6855378185796,
+        2960.232145390499,
+        -5.0
+      ],
+      "height_cm": 66.643529440191,
+      "route_clearance_cm": 2565.9523674822417
+    },
+    {
+      "actor": "StaticMeshActor_1238",
+      "label": "MixedForest_Understory_Grass_Common_Tall_062",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2493.8003958533154,
+        2884.9965660197577,
+        -5.0
+      ],
+      "height_cm": 73.24976009086652,
+      "route_clearance_cm": 2435.8178123095117
+    },
+    {
+      "actor": "StaticMeshActor_1241",
+      "label": "MixedForest_Understory_Fern_1_065",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2157.608971733854,
+        3464.52691669084,
+        -5.0
+      ],
+      "height_cm": 65.3044994290039,
+      "route_clearance_cm": 2909.1547440160402
+    },
+    {
+      "actor": "StaticMeshActor_1242",
+      "label": "MixedForest_Understory_Plant_7_066",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2142.667804103606,
+        3319.763145601929,
+        -5.0
+      ],
+      "height_cm": 63.1384052650657,
+      "route_clearance_cm": 2764.0248069391073
+    },
+    {
+      "actor": "StaticMeshActor_1243",
+      "label": "MixedForest_Understory_Bush_Common_067",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1810.8147684441356,
+        3520.9125484000456,
+        -5.0
+      ],
+      "height_cm": 80.53098297248823,
+      "route_clearance_cm": 2925.336135412577
+    },
+    {
+      "actor": "StaticMeshActor_1244",
+      "label": "MixedForest_Understory_Grass_Common_Tall_068",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2306.720756299945,
+        3482.4719048906736,
+        -5.0
+      ],
+      "height_cm": 77.44229049313849,
+      "route_clearance_cm": 2956.3366577978295
+    },
+    {
+      "actor": "StaticMeshActor_1247",
+      "label": "MixedForest_Understory_Fern_1_071",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1808.729099276221,
+        3145.3257602641115,
+        -5.0
+      ],
+      "height_cm": 107.9213360594328,
+      "route_clearance_cm": 2550.270211726812
+    },
+    {
+      "actor": "StaticMeshActor_1248",
+      "label": "MixedForest_Understory_Plant_7_072",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1668.3349167978533,
+        3519.865547136348,
+        -5.0
+      ],
+      "height_cm": 55.2275273284384,
+      "route_clearance_cm": 2919.923112434269
+    },
+    {
+      "actor": "StaticMeshActor_1249",
+      "label": "MixedForest_Understory_Bush_Common_073",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1539.0287894091757,
+        3200.2623201061665,
+        -5.0
+      ],
+      "height_cm": 79.07734405946009,
+      "route_clearance_cm": 2600.2623201061665
+    },
+    {
+      "actor": "StaticMeshActor_1250",
+      "label": "MixedForest_Understory_Grass_Common_Tall_074",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1903.4651478910023,
+        3180.8733169371585,
+        -5.0
+      ],
+      "height_cm": 76.85762294298806,
+      "route_clearance_cm": 2593.2897368542563
+    },
+    {
+      "actor": "StaticMeshActor_1254",
+      "label": "MixedForest_Understory_Fern_1_078",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1382.597079876577,
+        2862.367948107946,
+        -5.0
+      ],
+      "height_cm": 104.49869599873605,
+      "route_clearance_cm": 1512.2723487031042
+    },
+    {
+      "actor": "StaticMeshActor_1255",
+      "label": "MixedForest_Understory_Plant_7_079",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1361.5883130228635,
+        3031.1488199046503,
+        -5.0
+      ],
+      "height_cm": 75.05747258943558,
+      "route_clearance_cm": 1657.985175955
+    },
+    {
+      "actor": "StaticMeshActor_1256",
+      "label": "MixedForest_Understory_Bush_Common_080",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1467.9005930894957,
+        3152.7020406807346,
+        -5.0
+      ],
+      "height_cm": 108.24668487225459,
+      "route_clearance_cm": 1699.5418743502128
+    },
+    {
+      "actor": "StaticMeshActor_1257",
+      "label": "MixedForest_Understory_Grass_Common_Tall_081",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1506.1524503646763,
+        3269.3516166508944,
+        -5.0
+      ],
+      "height_cm": 88.01265647988032,
+      "route_clearance_cm": 1781.8370250138803
+    },
+    {
+      "actor": "StaticMeshActor_1260",
+      "label": "MixedForest_Understory_Fern_1_084",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1522.2221590954707,
+        3236.443711051199,
+        -5.0
+      ],
+      "height_cm": 74.64856968198114,
+      "route_clearance_cm": 1745.2436595276158
+    },
+    {
+      "actor": "StaticMeshActor_1261",
+      "label": "MixedForest_Understory_Plant_7_085",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2014.6826719220478,
+        3336.247624219559,
+        -5.0
+      ],
+      "height_cm": 96.25453689152855,
+      "route_clearance_cm": 1670.2526749786955
+    },
+    {
+      "actor": "StaticMeshActor_1262",
+      "label": "MixedForest_Understory_Bush_Common_086",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2103.997058206424,
+        3242.022793728978,
+        -5.0
+      ],
+      "height_cm": 69.25337149743244,
+      "route_clearance_cm": 1561.5222520831444
+    },
+    {
+      "actor": "StaticMeshActor_1263",
+      "label": "MixedForest_Understory_Grass_Common_Tall_087",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2026.726922629982,
+        3012.6325779600124,
+        -5.0
+      ],
+      "height_cm": 90.90101141655055,
+      "route_clearance_cm": 1351.8541960116222
+    },
+    {
+      "actor": "StaticMeshActor_1266",
+      "label": "MixedForest_Understory_Fern_1_090",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1665.5852798989724,
+        -3671.59647172812,
+        -5.0
+      ],
+      "height_cm": 84.04076861224385,
+      "route_clearance_cm": 1992.8112961532797
+    },
+    {
+      "actor": "StaticMeshActor_1267",
+      "label": "MixedForest_Understory_Plant_7_091",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1613.7851530196465,
+        -3482.0526896339934,
+        -5.0
+      ],
+      "height_cm": 97.49448743879947,
+      "route_clearance_cm": 1836.113708793455
+    },
+    {
+      "actor": "StaticMeshActor_1269",
+      "label": "MixedForest_Understory_Fern_1_093",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1378.1906752275415,
+        -3265.3683403512523,
+        -5.0
+      ],
+      "height_cm": 109.33165547978109,
+      "route_clearance_cm": 1758.3281083513639
+    },
+    {
+      "actor": "StaticMeshActor_1270",
+      "label": "MixedForest_Understory_Plant_7_094",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1857.495748178697,
+        -3332.2964328046432,
+        -5.0
+      ],
+      "height_cm": 93.93678558803195,
+      "route_clearance_cm": 1609.5007909435446
+    },
+    {
+      "actor": "StaticMeshActor_1271",
+      "label": "MixedForest_Understory_Bush_Common_095",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1755.2852218648063,
+        -2990.7640903171814,
+        -5.0
+      ],
+      "height_cm": 59.51447449912254,
+      "route_clearance_cm": 1331.0164484788672
+    },
+    {
+      "actor": "StaticMeshActor_1272",
+      "label": "MixedForest_Understory_Grass_Common_Tall_096",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1811.600120511144,
+        -3381.705169405051,
+        -5.0
+      ],
+      "height_cm": 80.3430516711324,
+      "route_clearance_cm": 1670.8278406694915
+    },
+    {
+      "actor": "StaticMeshActor_1275",
+      "label": "MixedForest_Understory_Fern_1_099",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2472.3441629574672,
+        -3666.3586184639744,
+        -5.0
+      ],
+      "height_cm": 89.40788947291946,
+      "route_clearance_cm": 1870.3642925709735
+    },
+    {
+      "actor": "StaticMeshActor_1276",
+      "label": "MixedForest_Understory_Plant_7_100",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2533.7453879496543,
+        -3598.0641501269656,
+        -5.0
+      ],
+      "height_cm": 72.54861970701766,
+      "route_clearance_cm": 1807.4282988723442
+    },
+    {
+      "actor": "StaticMeshActor_1277",
+      "label": "MixedForest_Understory_Bush_Common_101",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -1980.8958027608126,
+        -3534.6500122887073,
+        -5.0
+      ],
+      "height_cm": 73.04064050770602,
+      "route_clearance_cm": 1773.4848670210856
+    },
+    {
+      "actor": "StaticMeshActor_1278",
+      "label": "MixedForest_Understory_Grass_Common_Tall_102",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        -2074.999246024434,
+        -3484.8262355162547,
+        -5.0
+      ],
+      "height_cm": 104.2524278526048,
+      "route_clearance_cm": 1707.1218054289518
+    },
+    {
+      "actor": "StaticMeshActor_1281",
+      "label": "MixedForest_Understory_Fern_1_105",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2249.51661137566,
+        -3302.883877176676,
+        -5.0
+      ],
+      "height_cm": 94.64822896248701,
+      "route_clearance_cm": 2337.282112738077
+    },
+    {
+      "actor": "StaticMeshActor_1282",
+      "label": "MixedForest_Understory_Plant_7_106",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1788.2652014207697,
+        -3205.6671144898423,
+        -5.0
+      ],
+      "height_cm": 59.02082532527736,
+      "route_clearance_cm": 2206.530898332848
+    },
+    {
+      "actor": "StaticMeshActor_1283",
+      "label": "MixedForest_Understory_Bush_Common_107",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2106.3639152607493,
+        -3597.338180514398,
+        -5.0
+      ],
+      "height_cm": 75.1794848696363,
+      "route_clearance_cm": 2609.9594021757625
+    },
+    {
+      "actor": "StaticMeshActor_1284",
+      "label": "MixedForest_Understory_Grass_Common_Tall_108",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1930.092193863596,
+        -3549.5456994762717,
+        -5.0
+      ],
+      "height_cm": 68.45684194811788,
+      "route_clearance_cm": 2550.8034093665146
+    },
+    {
+      "actor": "StaticMeshActor_1287",
+      "label": "MixedForest_Understory_Fern_1_111",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1395.1042327330535,
+        -3613.7737042165213,
+        -5.0
+      ],
+      "height_cm": 106.30190483581276,
+      "route_clearance_cm": 2653.062972477498
+    },
+    {
+      "actor": "StaticMeshActor_1288",
+      "label": "MixedForest_Understory_Plant_7_112",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1362.1881045150335,
+        -3483.069239728054,
+        -5.0
+      ],
+      "height_cm": 108.34399937689807,
+      "route_clearance_cm": 2530.5322156930333
+    },
+    {
+      "actor": "StaticMeshActor_1289",
+      "label": "MixedForest_Understory_Bush_Common_113",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1820.0353741042293,
+        -3584.9442018074237,
+        -5.0
+      ],
+      "height_cm": 59.37368864600617,
+      "route_clearance_cm": 2585.1178706710634
+    },
+    {
+      "actor": "StaticMeshActor_1290",
+      "label": "MixedForest_Understory_Grass_Common_Tall_114",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1519.2805894766072,
+        -3914.5895525342808,
+        -5.0
+      ],
+      "height_cm": 81.17554740034532,
+      "route_clearance_cm": 2933.2929598386377
+    },
+    {
+      "actor": "StaticMeshActor_1292",
+      "label": "MixedForest_Understory_Fern_1_116",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2616.8629863351694,
+        -3159.8348436700635,
+        -5.0
+      ],
+      "height_cm": 57.68488732047965,
+      "route_clearance_cm": 2291.934857656775
+    },
+    {
+      "actor": "StaticMeshActor_1293",
+      "label": "MixedForest_Understory_Plant_7_117",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2119.9779316438157,
+        -3242.0870662481357,
+        -5.0
+      ],
+      "height_cm": 60.4840553095759,
+      "route_clearance_cm": 2258.2830859331707
+    },
+    {
+      "actor": "StaticMeshActor_1294",
+      "label": "MixedForest_Understory_Bush_Common_118",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2197.145753016423,
+        -3312.2525213449962,
+        -5.0
+      ],
+      "height_cm": 90.40025162593052,
+      "route_clearance_cm": 2338.1663534281797
+    },
+    {
+      "actor": "StaticMeshActor_1295",
+      "label": "MixedForest_Understory_Grass_Common_Tall_119",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        2117.3445694140787,
+        -3249.797582468238,
+        -5.0
+      ],
+      "height_cm": 78.0115198897104,
+      "route_clearance_cm": 2265.6262447445138
+    },
+    {
+      "actor": "StaticMeshActor_1298",
+      "label": "MixedForest_Understory_Fern_1_122",
+      "mesh": "Fern_1",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1880.9993040331453,
+        -3199.715001960365,
+        -5.0
+      ],
+      "height_cm": 108.73983243643075,
+      "route_clearance_cm": 2199.933418697036
+    },
+    {
+      "actor": "StaticMeshActor_1299",
+      "label": "MixedForest_Understory_Plant_7_123",
+      "mesh": "Plant_7",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1585.8808250145307,
+        -3350.059695367629,
+        -5.0
+      ],
+      "height_cm": 87.67234824790019,
+      "route_clearance_cm": 2364.8550717509934
+    },
+    {
+      "actor": "StaticMeshActor_1300",
+      "label": "MixedForest_Understory_Bush_Common_124",
+      "mesh": "Bush_Common",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1840.8150291450902,
+        -3138.5839425777417,
+        -5.0
+      ],
+      "height_cm": 86.3298689049288,
+      "route_clearance_cm": 2138.603666680893
+    },
+    {
+      "actor": "StaticMeshActor_1301",
+      "label": "MixedForest_Understory_Grass_Common_Tall_125",
+      "mesh": "Grass_Common_Tall",
+      "kind": "Understory",
+      "color": "Forest",
+      "category": "Understory",
+      "position": [
+        1998.1109614828438,
+        -3109.807843464607,
+        -5.0
+      ],
+      "height_cm": 76.03558614432151,
+      "route_clearance_cm": 2115.000234812315
+    }
+  ],
+  "new_trees": 249,
+  "new_understory": 86,
+  "original_actor_count": 1209,
+  "original_actor_changes": [],
+  "formal_sha256": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+  "formal_unchanged": true,
+  "startup_config_unchanged": true,
+  "counts_by_kind": {
+    "Twisted": 53,
+    "Pine": 126,
+    "Common": 70
+  },
+  "counts_by_distance": {
+    "Near": 41,
+    "Middle": 135,
+    "Far": 73
+  },
+  "counts_by_mesh": {
+    "TwistedTree_1": 23,
+    "Pine_3": 22,
+    "Pine_5": 26,
+    "CommonTree_3": 19,
+    "CommonTree_4": 14,
+    "Pine_2": 34,
+    "CommonTree_2": 10,
+    "Pine_4": 23,
+    "Pine_1": 21,
+    "TwistedTree_3": 15,
+    "CommonTree_5": 10,
+    "TwistedTree_2": 15,
+    "CommonTree_1": 17
+  },
+  "all_new_collision_disabled": true,
+  "seed": 11022026
+}

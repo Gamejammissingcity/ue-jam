@@ -1,0 +1,13 @@
+{
+  "material": "/Game/Art/L1/Materials/Ground/M_L1_GrassSoilWet.M_L1_GrassSoilWet",
+  "edge_breakup_cm": 65,
+  "noise_scale_cm": 240,
+  "transition_halfwidth_cm": 55,
+  "rebound_color_patches": [
+    "ShoreSample_GrassPatch1",
+    "ShoreSample_GrassPatch2",
+    "ShoreSample_GrassPatch3"
+  ],
+  "protected_actors": 26,
+  "formal_unchanged": true
+}

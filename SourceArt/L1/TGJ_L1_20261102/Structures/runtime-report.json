@@ -1,0 +1,33 @@
+{
+  "shots": [
+    "final_00_inn_front",
+    "final_01_inn_rear",
+    "final_02_bridge",
+    "final_03_boat",
+    "final_04_sluice",
+    "final_05_wheel",
+    "final_06_canal",
+    "runtime_00_reality_broken_bridge",
+    "runtime_01_memory_complete_bridge",
+    "runtime_02_gate_closed",
+    "runtime_03_launch_mid",
+    "runtime_04_boat_afloat",
+    "runtime_05_gate_open",
+    "runtime_06_memory_bridge_clear"
+  ],
+  "max_boat_part_error_cm": 2.842170943040401e-14,
+  "max_gate_travel_error_cm": 1.5020370483398438e-05,
+  "max_wheel_pivot_error_cm": 5.083696683442939e-05,
+  "launch_samples": 767,
+  "filter_weights": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "boat_hull_bottom_cm": -177.0,
+  "boat_in_river": true,
+  "gate_header_clearance_cm": 15.049805836725454,
+  "normal_saves_unchanged": true,
+  "formal_unchanged": true,
+  "pass": true
+}

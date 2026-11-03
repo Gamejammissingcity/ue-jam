@@ -1,0 +1,374 @@
+{
+  "test_map": "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration",
+  "original_map_unchanged": true,
+  "original_actor_count": 52,
+  "visual_count": 20,
+  "visuals": [
+    {
+      "actor": "StaticMeshActor_28",
+      "role": "Inn",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_Retopo_房屋1.SM_L1_Retopo_房屋1",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11C7C10) {x: 1382.518504, y: 1393.437523, z: -7.846489}>",
+      "scale": [
+        0.5770428100628381,
+        0.5770428100628381,
+        0.5770428100628381
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_29",
+      "role": "BridgeEastStub",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_modular_wooden_pier_planks.SM_L1_modular_wooden_pier_planks",
+      "parent": null,
+      "world_location": [
+        848.1636048742371,
+        32.41278444045281,
+        -17.995347982602524
+      ],
+      "scale": [
+        1.4280288923667868,
+        0.6160052712365129,
+        0.10362835219598307
+      ],
+      "yaw": 0,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_30",
+      "role": "BridgeWestStub",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_modular_wooden_pier_planks.SM_L1_modular_wooden_pier_planks",
+      "parent": null,
+      "world_location": [
+        -851.8363951257629,
+        32.41278444045281,
+        -17.995347982602524
+      ],
+      "scale": [
+        1.4280288923667868,
+        0.6160052712365129,
+        0.10362835219598307
+      ],
+      "yaw": 0,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_31",
+      "role": "MemoryBridge",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_modular_wooden_pier_planks.SM_L1_modular_wooden_pier_planks",
+      "parent": null,
+      "world_location": [
+        -1.632351222900332,
+        32.41278444045281,
+        -17.995347982602524
+      ],
+      "scale": [
+        1.2693590154371437,
+        0.6160052712365129,
+        0.10362835219598307
+      ],
+      "yaw": 0,
+      "tags": [
+        "Memory"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_32",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体.SM_L1_立方体",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11C7FD0) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_33",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_001.SM_L1_立方体_001",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11E80B0) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_34",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_002.SM_L1_立方体_002",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11E8150) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_35",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_003.SM_L1_立方体_003",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11E81F0) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_36",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_004.SM_L1_立方体_004",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11E8290) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_37",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_005.SM_L1_立方体_005",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11E8330) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_38",
+      "role": "Boat",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_006.SM_L1_立方体_006",
+      "parent": "StaticMeshActor_14",
+      "world_location": "<Struct 'Vector' (0x00000136C11E83D0) {x: 529.844793, y: 535.850933, z: -6.399155}>",
+      "scale": [
+        0.47041034929565917,
+        0.47041034929565917,
+        0.47041034929565917
+      ],
+      "yaw": 90,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_39",
+      "role": "SluiceAssembly",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_007.SM_L1_立方体_007",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E84C0) {x: 949.928771, y: -419.976880, z: 128.812135}>",
+      "scale": [
+        0.1428033406777597,
+        0.1428033406777597,
+        0.1428033406777597
+      ],
+      "yaw": 90,
+      "tags": [
+        "Reality"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_40",
+      "role": "SluiceAssembly",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_009.SM_L1_立方体_009",
+      "parent": "StaticMeshActor_17",
+      "world_location": "<Struct 'Vector' (0x00000136C11E8560) {x: 949.928771, y: -419.976880, z: 128.812135}>",
+      "scale": [
+        0.1428033406777597,
+        0.1428033406777597,
+        0.1428033406777597
+      ],
+      "yaw": 90,
+      "tags": [
+        "Reality"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_41",
+      "role": "GateControl",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_柱体.SM_L1_柱体",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E85B0) {x: 1031.950626, y: -57.929952, z: 5.224881}>",
+      "scale": [
+        0.5297275532906867,
+        0.5297275532906867,
+        0.5297275532906867
+      ],
+      "yaw": 0,
+      "tags": [
+        "Reality"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_42",
+      "role": "GateControl",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_010.SM_L1_立方体_010",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E85B0) {x: 1031.950626, y: -57.929952, z: 5.224881}>",
+      "scale": [
+        0.5297275532906867,
+        0.5297275532906867,
+        0.5297275532906867
+      ],
+      "yaw": 0,
+      "tags": [
+        "Reality"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_43",
+      "role": "Canal",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_立方体_008.SM_L1_立方体_008",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E86F0) {x: 1569.521211, y: 58.645974, z: 42.196434}>",
+      "scale": [
+        0.06280664659827628,
+        0.13463642945898327,
+        0.07350114239904247
+      ],
+      "yaw": 0,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_44",
+      "role": "Basin",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_bottom.SM_L1_bottom",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E8790) {x: 456.066553, y: 374.991859, z: -101.888352}>",
+      "scale": [
+        0.6950906002063211,
+        0.6950906002063211,
+        0.6950906002063211
+      ],
+      "yaw": 0,
+      "tags": []
+    },
+    {
+      "actor": "StaticMeshActor_45",
+      "role": "WaterFeedback",
+      "mesh": "/Game/Art/L1/Meshes/MainSet/SM_L1_water.SM_L1_water",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E87E0) {x: -253.470002, y: 2227.353063, z: -7.960967}>",
+      "scale": [
+        1.3149305218728213,
+        1.5913814969709248,
+        0.18312390902036702
+      ],
+      "yaw": 0,
+      "tags": [
+        "Reality",
+        "Flow"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_46",
+      "role": "WheelFrame",
+      "mesh": "/Game/Art/L1/Meshes/WaterWheel/SM_WaterWheel_水车2.SM_WaterWheel_水车2",
+      "parent": null,
+      "world_location": "<Struct 'Vector' (0x00000136C11E8880) {x: 1449.999995, y: -599.999948, z: -0.000018}>",
+      "scale": [
+        0.8461340463190367,
+        0.8461340463190367,
+        0.8461340463190367
+      ],
+      "yaw": 90,
+      "tags": [
+        "Reality"
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_47",
+      "role": "WheelRotor",
+      "mesh": "/Game/Art/L1/Meshes/WaterWheel/SM_WaterWheel_Retopo_Obj3d66-1458406-15-127.SM_WaterWheel_Retopo_Obj3d66-1458406-15-127",
+      "parent": "StaticMeshActor_18",
+      "world_location": "<Struct 'Vector' (0x00000136C11E8920) {x: 1499.934377, y: -599.731451, z: -63.749670}>",
+      "scale": [
+        0.7403669879198941,
+        0.7403669879198941,
+        0.7403669879198941
+      ],
+      "yaw": 90,
+      "tags": [
+        "Reality"
+      ]
+    }
+  ],
+  "hidden_visual_proxies": [
+    {
+      "actor": "StaticMeshActor_7",
+      "label": "Inn"
+    },
+    {
+      "actor": "StaticMeshActor_8",
+      "label": "InnDoor"
+    },
+    {
+      "actor": "StaticMeshActor_9",
+      "label": "BridgeEastStub"
+    },
+    {
+      "actor": "StaticMeshActor_10",
+      "label": "BridgeWestStub"
+    },
+    {
+      "actor": "StaticMeshActor_11",
+      "label": "MemoryBridge"
+    },
+    {
+      "actor": "StaticMeshActor_14",
+      "label": "MooredBoat"
+    },
+    {
+      "actor": "StaticMeshActor_15",
+      "label": "BoatCabin"
+    },
+    {
+      "actor": "StaticMeshActor_17",
+      "label": "SluiceGate"
+    },
+    {
+      "actor": "StaticMeshActor_24",
+      "label": "Visual_GateL1"
+    },
+    {
+      "actor": "StaticMeshActor_16",
+      "label": "WaterChannel"
+    },
+    {
+      "actor": "StaticMeshActor_19",
+      "label": "FlowFeedback"
+    },
+    {
+      "actor": "StaticMeshActor_18",
+      "label": "WaterWheel"
+    }
+  ],
+  "pending": [
+    "完整桥体网格未强行缩放替代通路，现用桥板覆盖三段原桥面；2m参照物不进玩法场景",
+    "水渠临时棕色底色，法线未启用",
+    "水闸框架/滑板按当前两网格暂分配，需人工确认部件语义",
+    "玩法碰撞仍由原灰盒负责，正式美术碰撞尚未接管"
+  ],
+  "bridge_visual_lift_cm": 20
+}

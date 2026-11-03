@@ -1,0 +1,4924 @@
+{
+  "StaticMeshActor_99/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch0",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/MI_Waterwheel_Ground.MI_Waterwheel_Ground"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_104/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch1",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/MI_Waterwheel_Ground.MI_Waterwheel_Ground"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_109/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch2",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/MI_Waterwheel_Ground.MI_Waterwheel_Ground"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_114/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch3",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/MI_Waterwheel_Ground.MI_Waterwheel_Ground"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_119/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_124/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_129/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_134/StaticMeshComponent0": {
+    "actor": "ShoreSample_GrassPatch7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_138/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_144/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_148/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_154/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_160/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_164/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_170/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_176/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_180/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_186/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope9",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_192/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_218/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope15",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_224/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope16",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_228/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope17",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_234/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope18",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_240/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope19",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_244/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope20",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_250/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope21",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_256/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope22",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_260/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope23",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_266/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope24",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_272/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope25",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_276/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope26",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_282/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope27",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_308/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope32",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_314/StaticMeshComponent0": {
+    "actor": "NaturalBoundary_Slope33",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_320/StaticMeshComponent0": {
+    "actor": "Background_GroundEast",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_321/StaticMeshComponent0": {
+    "actor": "Background_GroundWest",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_396/StaticMeshComponent0": {
+    "actor": "Background_Ridge0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_397/StaticMeshComponent0": {
+    "actor": "Background_Ridge1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_398/StaticMeshComponent0": {
+    "actor": "Background_Ridge2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_399/StaticMeshComponent0": {
+    "actor": "Background_Ridge3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_400/StaticMeshComponent0": {
+    "actor": "Background_Ridge4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_401/StaticMeshComponent0": {
+    "actor": "Background_Ridge5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_402/StaticMeshComponent0": {
+    "actor": "Background_Ridge6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_403/StaticMeshComponent0": {
+    "actor": "Background_Ridge7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_404/StaticMeshComponent0": {
+    "actor": "Background_Ridge8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_405/StaticMeshComponent0": {
+    "actor": "Background_Ridge9",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_406/StaticMeshComponent0": {
+    "actor": "Background_Ridge10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_407/StaticMeshComponent0": {
+    "actor": "Background_Ridge11",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_408/StaticMeshComponent0": {
+    "actor": "Background_Ridge12",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_409/StaticMeshComponent0": {
+    "actor": "Background_Ridge13",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_410/StaticMeshComponent0": {
+    "actor": "Background_Ridge14",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_411/StaticMeshComponent0": {
+    "actor": "Background_Ridge15",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_DistantRidge.M_DistantRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_413/StaticMeshComponent0": {
+    "actor": "LandscapePolish_SideApron-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_414/StaticMeshComponent0": {
+    "actor": "LandscapePolish_EndApron-1_-1700",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_415/StaticMeshComponent0": {
+    "actor": "LandscapePolish_EndApron-1_1700",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_416/StaticMeshComponent0": {
+    "actor": "LandscapePolish_SideApron1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_417/StaticMeshComponent0": {
+    "actor": "LandscapePolish_EndApron1_-1700",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_418/StaticMeshComponent0": {
+    "actor": "LandscapePolish_EndApron1_1700",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_419/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_420/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_421/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_422/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_423/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_424/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_425/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_426/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_427/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_428/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge9",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_429/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_430/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge11",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_431/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge12",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_432/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge13",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_433/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge14",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_434/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge15",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_435/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge16",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_436/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge17",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_437/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge18",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_438/StaticMeshComponent0": {
+    "actor": "LandscapePolish_FarRidge19",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_FarRidge.M_FarRidge"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_439/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_440/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_441/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_442/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_443/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_444/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_445/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_446/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_447/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder-1_8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_448/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_449/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_450/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_451/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_452/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_453/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_454/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_455/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_456/StaticMeshComponent0": {
+    "actor": "LandscapePolish_Shoulder1_8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_457/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_0_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_458/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_0_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_460/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_1_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_461/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_463/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_2_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_464/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_2_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_466/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_469/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_3_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_470/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_3_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_472/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_4_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_473/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_4_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_475/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_478/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_5_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_479/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_5_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_481/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_6_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_482/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_6_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_484/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_487/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_7_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_488/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_7_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_490/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_8_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_491/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_8_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_493/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_496/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_9_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_497/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_9_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_499/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_10_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_500/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_10_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_502/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_505/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_11_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_506/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_11_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_508/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_12_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_509/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_12_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_511/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_12",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_514/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_13_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_515/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_13_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_517/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_14_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_518/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank-1_14_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_519/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder-1_14",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_522/StaticMeshComponent0": {
+    "actor": "RiverExtension_HiddenEnd-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_523/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_0_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_524/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_0_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_526/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_1_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_527/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_529/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_2_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_530/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_2_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_532/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_535/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_3_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_536/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_3_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_538/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_4_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_539/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_4_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_541/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_544/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_5_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_545/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_5_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_547/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_6_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_548/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_6_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_550/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_553/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_7_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_554/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_7_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_556/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_8_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_557/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_8_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_559/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_562/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_9_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_563/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_9_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_565/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_10_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_566/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_10_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_568/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_571/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_11_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_572/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_11_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_574/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_12_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_575/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_12_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_577/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_12",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_580/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_13_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_581/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_13_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_583/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_14_-1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_584/StaticMeshComponent0": {
+    "actor": "RiverExtension_Bank1_14_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_585/StaticMeshComponent0": {
+    "actor": "RiverExtension_Shoulder1_14",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_588/StaticMeshComponent0": {
+    "actor": "RiverExtension_HiddenEnd1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Grass.M_Shore_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_589/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_590/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_591/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_592/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_593/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_594/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_595/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_596/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise-1_7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_597/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_598/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_599/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_600/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_601/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_602/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_603/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_604/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_605/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_606/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_9",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_607/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_608/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge-1_11",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_616/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_617/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_618/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_619/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_620/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_621/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_622/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_623/StaticMeshComponent0": {
+    "actor": "TerrainRelief_MeadowRise1_7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_624/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_625/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_626/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_627/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_628/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_629/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_5",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_630/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_631/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_7",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_632/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_8",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_633/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_9",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_634/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_10",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_635/StaticMeshComponent0": {
+    "actor": "TerrainRelief_OuterEdge1_11",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_643/StaticMeshComponent0": {
+    "actor": "TerrainRelief_InnSoil0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_645/StaticMeshComponent0": {
+    "actor": "TerrainRelief_InnSoil1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_647/StaticMeshComponent0": {
+    "actor": "TerrainRelief_InnSoil2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_649/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge-1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_650/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge-1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_651/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge-1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_652/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge-1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_653/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge-1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_654/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge1_0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_655/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge1_1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_656/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge1_2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_657/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge1_3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_658/StaticMeshComponent0": {
+    "actor": "TerrainRelief_EndEdge1_4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_OuterMeadow.M_OuterMeadow"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_659/StaticMeshComponent0": {
+    "actor": "Sightline_PathPatch0",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_660/StaticMeshComponent0": {
+    "actor": "Sightline_PathPatch1",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_661/StaticMeshComponent0": {
+    "actor": "Sightline_PathPatch2",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_662/StaticMeshComponent0": {
+    "actor": "Sightline_PathPatch3",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_663/StaticMeshComponent0": {
+    "actor": "Sightline_PathPatch4",
+    "materials": [
+      "/Game/Art/L1/Materials/ShoreSample/M_Shore_Soil.M_Shore_Soil"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_756/StaticMeshComponent0": {
+    "actor": "QN_Trees_1",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_757/StaticMeshComponent0": {
+    "actor": "QN_Trees_2",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_758/StaticMeshComponent0": {
+    "actor": "QN_Trees_3",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_759/StaticMeshComponent0": {
+    "actor": "QN_Trees_4",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_760/StaticMeshComponent0": {
+    "actor": "QN_Trees_5",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_761/StaticMeshComponent0": {
+    "actor": "QN_Trees_6",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_762/StaticMeshComponent0": {
+    "actor": "QN_Trees_7",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_763/StaticMeshComponent0": {
+    "actor": "QN_Trees_8",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_764/StaticMeshComponent0": {
+    "actor": "QN_Trees_9",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_765/StaticMeshComponent0": {
+    "actor": "QN_Trees_10",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_766/StaticMeshComponent0": {
+    "actor": "QN_Trees_11",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_767/StaticMeshComponent0": {
+    "actor": "QN_Trees_12",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_768/StaticMeshComponent0": {
+    "actor": "QN_Trees_13",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_769/StaticMeshComponent0": {
+    "actor": "QN_Trees_14",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_770/StaticMeshComponent0": {
+    "actor": "QN_Trees_15",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_771/StaticMeshComponent0": {
+    "actor": "QN_Trees_16",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_772/StaticMeshComponent0": {
+    "actor": "QN_Trees_17",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_773/StaticMeshComponent0": {
+    "actor": "QN_Trees_18",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_774/StaticMeshComponent0": {
+    "actor": "QN_Trees_19",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_775/StaticMeshComponent0": {
+    "actor": "QN_Trees_20",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_776/StaticMeshComponent0": {
+    "actor": "QN_Trees_21",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_777/StaticMeshComponent0": {
+    "actor": "QN_Trees_22",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_778/StaticMeshComponent0": {
+    "actor": "QN_Trees_23",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_779/StaticMeshComponent0": {
+    "actor": "QN_Trees_24",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_780/StaticMeshComponent0": {
+    "actor": "QN_Trees_25",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_781/StaticMeshComponent0": {
+    "actor": "QN_Trees_26",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_782/StaticMeshComponent0": {
+    "actor": "QN_Trees_27",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_783/StaticMeshComponent0": {
+    "actor": "QN_Trees_28",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_784/StaticMeshComponent0": {
+    "actor": "QN_Trees_29",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_785/StaticMeshComponent0": {
+    "actor": "QN_Trees_30",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_786/StaticMeshComponent0": {
+    "actor": "QN_Trees_31",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_787/StaticMeshComponent0": {
+    "actor": "QN_Trees_32",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_788/StaticMeshComponent0": {
+    "actor": "QN_Trees_33",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_789/StaticMeshComponent0": {
+    "actor": "QN_Trees_34",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_790/StaticMeshComponent0": {
+    "actor": "QN_Trees_35",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_791/StaticMeshComponent0": {
+    "actor": "QN_Trees_36",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_792/StaticMeshComponent0": {
+    "actor": "QN_Trees_37",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_793/StaticMeshComponent0": {
+    "actor": "QN_Trees_38",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_794/StaticMeshComponent0": {
+    "actor": "QN_Trees_39",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_795/StaticMeshComponent0": {
+    "actor": "QN_Trees_40",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_796/StaticMeshComponent0": {
+    "actor": "QN_Trees_41",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_797/StaticMeshComponent0": {
+    "actor": "QN_Trees_42",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_798/StaticMeshComponent0": {
+    "actor": "QN_Trees_43",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_799/StaticMeshComponent0": {
+    "actor": "QN_Trees_44",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_800/StaticMeshComponent0": {
+    "actor": "QN_Trees_45",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_801/StaticMeshComponent0": {
+    "actor": "QN_Trees_46",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_802/StaticMeshComponent0": {
+    "actor": "QN_Trees_47",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_803/StaticMeshComponent0": {
+    "actor": "QN_Trees_48",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_804/StaticMeshComponent0": {
+    "actor": "QN_Trees_49",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_805/StaticMeshComponent0": {
+    "actor": "QN_Trees_50",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_806/StaticMeshComponent0": {
+    "actor": "QN_Trees_51",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_807/StaticMeshComponent0": {
+    "actor": "QN_Trees_52",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_808/StaticMeshComponent0": {
+    "actor": "QN_Trees_53",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_809/StaticMeshComponent0": {
+    "actor": "QN_Trees_54",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_810/StaticMeshComponent0": {
+    "actor": "QN_Trees_55",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_811/StaticMeshComponent0": {
+    "actor": "QN_Trees_56",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_812/StaticMeshComponent0": {
+    "actor": "QN_Trees_57",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_813/StaticMeshComponent0": {
+    "actor": "QN_Trees_58",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_814/StaticMeshComponent0": {
+    "actor": "QN_Trees_59",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_815/StaticMeshComponent0": {
+    "actor": "QN_Trees_60",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_816/StaticMeshComponent0": {
+    "actor": "QN_Trees_61",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_817/StaticMeshComponent0": {
+    "actor": "QN_Trees_62",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_818/StaticMeshComponent0": {
+    "actor": "QN_Trees_63",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_819/StaticMeshComponent0": {
+    "actor": "QN_Trees_64",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_820/StaticMeshComponent0": {
+    "actor": "QN_Trees_65",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_821/StaticMeshComponent0": {
+    "actor": "QN_Trees_66",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_822/StaticMeshComponent0": {
+    "actor": "QN_Trees_67",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_823/StaticMeshComponent0": {
+    "actor": "QN_Trees_68",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_824/StaticMeshComponent0": {
+    "actor": "QN_Trees_69",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_825/StaticMeshComponent0": {
+    "actor": "QN_Trees_70",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_826/StaticMeshComponent0": {
+    "actor": "QN_Trees_71",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_827/StaticMeshComponent0": {
+    "actor": "QN_Trees_72",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_828/StaticMeshComponent0": {
+    "actor": "QN_Trees_73",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.M_Bark_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_829/StaticMeshComponent0": {
+    "actor": "QN_Bushes_74",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_830/StaticMeshComponent0": {
+    "actor": "QN_Bushes_75",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_831/StaticMeshComponent0": {
+    "actor": "QN_Bushes_76",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_832/StaticMeshComponent0": {
+    "actor": "QN_Bushes_77",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_833/StaticMeshComponent0": {
+    "actor": "QN_Bushes_78",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_834/StaticMeshComponent0": {
+    "actor": "QN_Bushes_79",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_835/StaticMeshComponent0": {
+    "actor": "QN_Bushes_80",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_836/StaticMeshComponent0": {
+    "actor": "QN_Bushes_81",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_837/StaticMeshComponent0": {
+    "actor": "QN_Bushes_82",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_838/StaticMeshComponent0": {
+    "actor": "QN_Bushes_83",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_839/StaticMeshComponent0": {
+    "actor": "QN_Bushes_84",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_840/StaticMeshComponent0": {
+    "actor": "QN_Bushes_85",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_841/StaticMeshComponent0": {
+    "actor": "QN_Bushes_86",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_842/StaticMeshComponent0": {
+    "actor": "QN_Bushes_87",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_843/StaticMeshComponent0": {
+    "actor": "QN_Bushes_88",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_844/StaticMeshComponent0": {
+    "actor": "QN_Bushes_89",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_845/StaticMeshComponent0": {
+    "actor": "QN_Bushes_90",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_846/StaticMeshComponent0": {
+    "actor": "QN_Bushes_91",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_847/StaticMeshComponent0": {
+    "actor": "QN_Bushes_92",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_848/StaticMeshComponent0": {
+    "actor": "QN_Bushes_93",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_849/StaticMeshComponent0": {
+    "actor": "QN_Bushes_94",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_850/StaticMeshComponent0": {
+    "actor": "QN_Bushes_95",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_851/StaticMeshComponent0": {
+    "actor": "QN_Rocks_96",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_852/StaticMeshComponent0": {
+    "actor": "QN_Plants_97",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_853/StaticMeshComponent0": {
+    "actor": "QN_Plants_98",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_854/StaticMeshComponent0": {
+    "actor": "QN_Plants_99",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_855/StaticMeshComponent0": {
+    "actor": "QN_Rocks_100",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_856/StaticMeshComponent0": {
+    "actor": "QN_Plants_101",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_857/StaticMeshComponent0": {
+    "actor": "QN_Plants_102",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_858/StaticMeshComponent0": {
+    "actor": "QN_Plants_103",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_859/StaticMeshComponent0": {
+    "actor": "QN_Rocks_104",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_860/StaticMeshComponent0": {
+    "actor": "QN_Plants_105",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_861/StaticMeshComponent0": {
+    "actor": "QN_Plants_106",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_862/StaticMeshComponent0": {
+    "actor": "QN_Plants_107",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_863/StaticMeshComponent0": {
+    "actor": "QN_Rocks_108",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_864/StaticMeshComponent0": {
+    "actor": "QN_Plants_109",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_865/StaticMeshComponent0": {
+    "actor": "QN_Plants_110",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_866/StaticMeshComponent0": {
+    "actor": "QN_Plants_111",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_867/StaticMeshComponent0": {
+    "actor": "QN_Rocks_112",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_868/StaticMeshComponent0": {
+    "actor": "QN_Plants_113",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_869/StaticMeshComponent0": {
+    "actor": "QN_Plants_114",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_870/StaticMeshComponent0": {
+    "actor": "QN_Plants_115",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_871/StaticMeshComponent0": {
+    "actor": "QN_Rocks_116",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_872/StaticMeshComponent0": {
+    "actor": "QN_Plants_117",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_873/StaticMeshComponent0": {
+    "actor": "QN_Plants_118",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_874/StaticMeshComponent0": {
+    "actor": "QN_Plants_119",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_875/StaticMeshComponent0": {
+    "actor": "QN_Rocks_120",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_876/StaticMeshComponent0": {
+    "actor": "QN_Plants_121",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_877/StaticMeshComponent0": {
+    "actor": "QN_Plants_122",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_878/StaticMeshComponent0": {
+    "actor": "QN_Plants_123",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_879/StaticMeshComponent0": {
+    "actor": "QN_Rocks_124",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_880/StaticMeshComponent0": {
+    "actor": "QN_Plants_125",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_881/StaticMeshComponent0": {
+    "actor": "QN_Plants_126",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_882/StaticMeshComponent0": {
+    "actor": "QN_Plants_127",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_883/StaticMeshComponent0": {
+    "actor": "QN_Rocks_128",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_884/StaticMeshComponent0": {
+    "actor": "QN_Bushes_129",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_885/StaticMeshComponent0": {
+    "actor": "QN_Bushes_130",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_886/StaticMeshComponent0": {
+    "actor": "QN_Rocks_131",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_887/StaticMeshComponent0": {
+    "actor": "QN_Bushes_132",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_888/StaticMeshComponent0": {
+    "actor": "QN_Bushes_133",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_889/StaticMeshComponent0": {
+    "actor": "QN_Rocks_134",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_890/StaticMeshComponent0": {
+    "actor": "QN_Bushes_135",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_891/StaticMeshComponent0": {
+    "actor": "QN_Bushes_136",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_892/StaticMeshComponent0": {
+    "actor": "QN_Rocks_137",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_893/StaticMeshComponent0": {
+    "actor": "QN_Bushes_138",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_894/StaticMeshComponent0": {
+    "actor": "QN_Bushes_139",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_895/StaticMeshComponent0": {
+    "actor": "QN_Rocks_140",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_896/StaticMeshComponent0": {
+    "actor": "QN_Bushes_141",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_897/StaticMeshComponent0": {
+    "actor": "QN_Bushes_142",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_898/StaticMeshComponent0": {
+    "actor": "QN_Rocks_143",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_899/StaticMeshComponent0": {
+    "actor": "QN_Bushes_144",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_900/StaticMeshComponent0": {
+    "actor": "QN_Bushes_145",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_901/StaticMeshComponent0": {
+    "actor": "QN_Rocks_146",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_902/StaticMeshComponent0": {
+    "actor": "QN_Bushes_147",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_903/StaticMeshComponent0": {
+    "actor": "QN_Bushes_148",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_904/StaticMeshComponent0": {
+    "actor": "QN_Rocks_149",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_905/StaticMeshComponent0": {
+    "actor": "QN_Bushes_150",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_906/StaticMeshComponent0": {
+    "actor": "QN_Bushes_151",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_907/StaticMeshComponent0": {
+    "actor": "QN_Rocks_152",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_908/StaticMeshComponent0": {
+    "actor": "QN_Bushes_153",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_909/StaticMeshComponent0": {
+    "actor": "QN_Bushes_154",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_910/StaticMeshComponent0": {
+    "actor": "QN_Rocks_155",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_911/StaticMeshComponent0": {
+    "actor": "QN_Bushes_156",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_912/StaticMeshComponent0": {
+    "actor": "QN_Bushes_157",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_913/StaticMeshComponent0": {
+    "actor": "QN_Rocks_158",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_914/StaticMeshComponent0": {
+    "actor": "QN_Bushes_159",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_915/StaticMeshComponent0": {
+    "actor": "QN_Bushes_160",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_916/StaticMeshComponent0": {
+    "actor": "QN_Bushes_161",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_917/StaticMeshComponent0": {
+    "actor": "QN_Rocks_162",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_918/StaticMeshComponent0": {
+    "actor": "QN_Bushes_163",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_919/StaticMeshComponent0": {
+    "actor": "QN_Bushes_164",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_920/StaticMeshComponent0": {
+    "actor": "QN_Rocks_165",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_921/StaticMeshComponent0": {
+    "actor": "QN_Bushes_166",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_922/StaticMeshComponent0": {
+    "actor": "QN_Bushes_167",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_923/StaticMeshComponent0": {
+    "actor": "QN_Rocks_168",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_924/StaticMeshComponent0": {
+    "actor": "QN_Bushes_169",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_925/StaticMeshComponent0": {
+    "actor": "QN_Bushes_170",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_926/StaticMeshComponent0": {
+    "actor": "QN_Rocks_171",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_927/StaticMeshComponent0": {
+    "actor": "QN_Bushes_172",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_928/StaticMeshComponent0": {
+    "actor": "QN_Bushes_173",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_929/StaticMeshComponent0": {
+    "actor": "QN_Rocks_174",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_930/StaticMeshComponent0": {
+    "actor": "QN_Bushes_175",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_931/StaticMeshComponent0": {
+    "actor": "QN_Bushes_176",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_932/StaticMeshComponent0": {
+    "actor": "QN_Rocks_177",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_933/StaticMeshComponent0": {
+    "actor": "QN_Bushes_178",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_934/StaticMeshComponent0": {
+    "actor": "QN_Bushes_179",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_935/StaticMeshComponent0": {
+    "actor": "QN_Rocks_180",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_936/StaticMeshComponent0": {
+    "actor": "QN_Bushes_181",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_937/StaticMeshComponent0": {
+    "actor": "QN_Bushes_182",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_938/StaticMeshComponent0": {
+    "actor": "QN_Rocks_183",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_939/StaticMeshComponent0": {
+    "actor": "QN_Bushes_184",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_940/StaticMeshComponent0": {
+    "actor": "QN_Bushes_185",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_941/StaticMeshComponent0": {
+    "actor": "QN_Rocks_186",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_942/StaticMeshComponent0": {
+    "actor": "QN_Bushes_187",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_943/StaticMeshComponent0": {
+    "actor": "QN_Bushes_188",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_944/StaticMeshComponent0": {
+    "actor": "QN_Rocks_189",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_945/StaticMeshComponent0": {
+    "actor": "QN_Bushes_190",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_946/StaticMeshComponent0": {
+    "actor": "QN_Bushes_191",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_947/StaticMeshComponent0": {
+    "actor": "QN_Rocks_192",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_948/StaticMeshComponent0": {
+    "actor": "QN_Bushes_193",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_949/StaticMeshComponent0": {
+    "actor": "QN_Bushes_194",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_950/StaticMeshComponent0": {
+    "actor": "QN_Rocks_195",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_951/StaticMeshComponent0": {
+    "actor": "QN_Bushes_196",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_952/StaticMeshComponent0": {
+    "actor": "QN_Bushes_197",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_953/StaticMeshComponent0": {
+    "actor": "QN_Rocks_198",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_954/StaticMeshComponent0": {
+    "actor": "QN_Bushes_199",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_955/StaticMeshComponent0": {
+    "actor": "QN_Bushes_200",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_956/StaticMeshComponent0": {
+    "actor": "QN_Rocks_201",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_957/StaticMeshComponent0": {
+    "actor": "QN_Bushes_202",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_958/StaticMeshComponent0": {
+    "actor": "QN_Bushes_203",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_959/StaticMeshComponent0": {
+    "actor": "QN_Rocks_204",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_960/StaticMeshComponent0": {
+    "actor": "QN_Bushes_205",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_961/StaticMeshComponent0": {
+    "actor": "QN_Bushes_206",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_962/StaticMeshComponent0": {
+    "actor": "QN_Rocks_207",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_963/StaticMeshComponent0": {
+    "actor": "QN_Rocks_208",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_964/StaticMeshComponent0": {
+    "actor": "QN_Rocks_209",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_965/StaticMeshComponent0": {
+    "actor": "QN_Rocks_210",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_966/StaticMeshComponent0": {
+    "actor": "QN_Rocks_211",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_967/StaticMeshComponent0": {
+    "actor": "QN_Rocks_212",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_968/StaticMeshComponent0": {
+    "actor": "QN_Rocks_213",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_969/StaticMeshComponent0": {
+    "actor": "QN_Rocks_214",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_970/StaticMeshComponent0": {
+    "actor": "QN_Rocks_215",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_971/StaticMeshComponent0": {
+    "actor": "QN_Rocks_216",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_972/StaticMeshComponent0": {
+    "actor": "QN_Rocks_217",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_973/StaticMeshComponent0": {
+    "actor": "QN_Rocks_218",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_974/StaticMeshComponent0": {
+    "actor": "QN_Rocks_219",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_975/StaticMeshComponent0": {
+    "actor": "QN_Rocks_220",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_976/StaticMeshComponent0": {
+    "actor": "QN_Bushes_221",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_977/StaticMeshComponent0": {
+    "actor": "QN_Bushes_222",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_978/StaticMeshComponent0": {
+    "actor": "QN_Bushes_223",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_979/StaticMeshComponent0": {
+    "actor": "QN_Rocks_224",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_980/StaticMeshComponent0": {
+    "actor": "QN_Bushes_225",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_981/StaticMeshComponent0": {
+    "actor": "QN_Rocks_226",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_982/StaticMeshComponent0": {
+    "actor": "QN_Bushes_227",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_983/StaticMeshComponent0": {
+    "actor": "QN_Rocks_228",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_984/StaticMeshComponent0": {
+    "actor": "QN_Bushes_229",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_985/StaticMeshComponent0": {
+    "actor": "QN_Rocks_230",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_986/StaticMeshComponent0": {
+    "actor": "QN_Bushes_231",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_987/StaticMeshComponent0": {
+    "actor": "QN_Rocks_232",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_988/StaticMeshComponent0": {
+    "actor": "QN_Bushes_233",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_989/StaticMeshComponent0": {
+    "actor": "QN_Rocks_234",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_990/StaticMeshComponent0": {
+    "actor": "QN_Bushes_235",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_991/StaticMeshComponent0": {
+    "actor": "QN_Rocks_236",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_992/StaticMeshComponent0": {
+    "actor": "QN_Bushes_237",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_993/StaticMeshComponent0": {
+    "actor": "QN_Rocks_238",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_994/StaticMeshComponent0": {
+    "actor": "QN_Bushes_239",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_995/StaticMeshComponent0": {
+    "actor": "QN_Rocks_240",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_996/StaticMeshComponent0": {
+    "actor": "QN_Bushes_241",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_997/StaticMeshComponent0": {
+    "actor": "QN_Rocks_242",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_998/StaticMeshComponent0": {
+    "actor": "QN_Bushes_243",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_999/StaticMeshComponent0": {
+    "actor": "QN_Rocks_244",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1000/StaticMeshComponent0": {
+    "actor": "QN_Bushes_245",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1001/StaticMeshComponent0": {
+    "actor": "QN_Rocks_246",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1002/StaticMeshComponent0": {
+    "actor": "QN_Bushes_247",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1003/StaticMeshComponent0": {
+    "actor": "QN_Rocks_248",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1004/StaticMeshComponent0": {
+    "actor": "QN_Bushes_249",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1005/StaticMeshComponent0": {
+    "actor": "QN_Rocks_250",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1006/StaticMeshComponent0": {
+    "actor": "QN_Bushes_251",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1007/StaticMeshComponent0": {
+    "actor": "QN_Rocks_252",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1008/StaticMeshComponent0": {
+    "actor": "QN_Bushes_253",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1009/StaticMeshComponent0": {
+    "actor": "QN_Rocks_254",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1010/StaticMeshComponent0": {
+    "actor": "QN_Bushes_255",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1011/StaticMeshComponent0": {
+    "actor": "QN_Rocks_256",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1012/StaticMeshComponent0": {
+    "actor": "QN_Bushes_257",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1013/StaticMeshComponent0": {
+    "actor": "QN_Rocks_258",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1014/StaticMeshComponent0": {
+    "actor": "QN_Bushes_259",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1015/StaticMeshComponent0": {
+    "actor": "QN_Rocks_260",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1016/StaticMeshComponent0": {
+    "actor": "QN_Bushes_261",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1017/StaticMeshComponent0": {
+    "actor": "QN_Rocks_262",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1018/StaticMeshComponent0": {
+    "actor": "QN_Bushes_263",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1019/StaticMeshComponent0": {
+    "actor": "QN_Rocks_264",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1020/StaticMeshComponent0": {
+    "actor": "QN_Bushes_265",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1021/StaticMeshComponent0": {
+    "actor": "QN_Rocks_266",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1022/StaticMeshComponent0": {
+    "actor": "QN_Bushes_267",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1023/StaticMeshComponent0": {
+    "actor": "QN_Rocks_268",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1024/StaticMeshComponent0": {
+    "actor": "QN_Bushes_269",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1025/StaticMeshComponent0": {
+    "actor": "QN_Rocks_270",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1026/StaticMeshComponent0": {
+    "actor": "QN_Bushes_271",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1027/StaticMeshComponent0": {
+    "actor": "QN_Rocks_272",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1028/StaticMeshComponent0": {
+    "actor": "QN_Bushes_273",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1029/StaticMeshComponent0": {
+    "actor": "QN_Rocks_274",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1030/StaticMeshComponent0": {
+    "actor": "QN_Bushes_275",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1031/StaticMeshComponent0": {
+    "actor": "QN_Rocks_276",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1032/StaticMeshComponent0": {
+    "actor": "QN_Bushes_277",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1033/StaticMeshComponent0": {
+    "actor": "QN_Rocks_278",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1034/StaticMeshComponent0": {
+    "actor": "QN_Bushes_279",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1035/StaticMeshComponent0": {
+    "actor": "QN_Rocks_280",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1036/StaticMeshComponent0": {
+    "actor": "QN_Bushes_281",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1037/StaticMeshComponent0": {
+    "actor": "QN_Rocks_282",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1038/StaticMeshComponent0": {
+    "actor": "QN_Bushes_283",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1039/StaticMeshComponent0": {
+    "actor": "QN_Rocks_284",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1040/StaticMeshComponent0": {
+    "actor": "QN_Bushes_285",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1041/StaticMeshComponent0": {
+    "actor": "QN_Rocks_286",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1042/StaticMeshComponent0": {
+    "actor": "QN_Bushes_287",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1043/StaticMeshComponent0": {
+    "actor": "QN_Rocks_288",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1044/StaticMeshComponent0": {
+    "actor": "QN_Bushes_289",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1045/StaticMeshComponent0": {
+    "actor": "QN_Rocks_290",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1046/StaticMeshComponent0": {
+    "actor": "QN_Bushes_291",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1047/StaticMeshComponent0": {
+    "actor": "QN_Rocks_292",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1048/StaticMeshComponent0": {
+    "actor": "QN_Bushes_293",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1049/StaticMeshComponent0": {
+    "actor": "QN_Rocks_294",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1050/StaticMeshComponent0": {
+    "actor": "QN_Bushes_295",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1051/StaticMeshComponent0": {
+    "actor": "QN_Rocks_296",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1052/StaticMeshComponent0": {
+    "actor": "QN_Bushes_297",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1053/StaticMeshComponent0": {
+    "actor": "QN_Rocks_298",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1054/StaticMeshComponent0": {
+    "actor": "QN_Bushes_299",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1055/StaticMeshComponent0": {
+    "actor": "QN_Rocks_300",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1056/StaticMeshComponent0": {
+    "actor": "QN_Bushes_301",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1057/StaticMeshComponent0": {
+    "actor": "QN_Rocks_302",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1058/StaticMeshComponent0": {
+    "actor": "QN_Bushes_303",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1059/StaticMeshComponent0": {
+    "actor": "QN_Rocks_304",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1060/StaticMeshComponent0": {
+    "actor": "QN_Bushes_305",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1061/StaticMeshComponent0": {
+    "actor": "QN_Rocks_306",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1062/StaticMeshComponent0": {
+    "actor": "QN_Bushes_307",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1063/StaticMeshComponent0": {
+    "actor": "QN_Rocks_308",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1064/StaticMeshComponent0": {
+    "actor": "QN_Bushes_309",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.M_Leaves_NormalTree",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1065/StaticMeshComponent0": {
+    "actor": "QN_Rocks_310",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1066/StaticMeshComponent0": {
+    "actor": "QN_Bushes_311",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1067/StaticMeshComponent0": {
+    "actor": "QN_Rocks_312",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1068/StaticMeshComponent0": {
+    "actor": "QN_Bushes_313",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1069/StaticMeshComponent0": {
+    "actor": "QN_Rocks_314",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1070/StaticMeshComponent0": {
+    "actor": "QN_Bushes_315",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.M_Leaves_TwistedTree"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "PCGVolume_0/ISM_SM_Clover_0": {
+    "actor": "PCG_L1_BankGrass",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Leaves.M_Leaves"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "PCGVolume_0/ISM_SM_Grass_Common_Short_0": {
+    "actor": "PCG_L1_BankGrass",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "PCGVolume_0/ISM_SM_Grass_Common_Tall_0": {
+    "actor": "PCG_L1_BankGrass",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Grass.M_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1075/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_CommonTree_2_4",
+    "materials": [
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Bark.MI_L1_Cel_Bark",
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Leaves_3Tone.MI_L1_Cel_Leaves_3Tone"
+    ],
+    "indirect": false,
+    "distance_field": false
+  },
+  "StaticMeshActor_1076/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_CommonTree_4_5",
+    "materials": [
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Bark.MI_L1_Cel_Bark",
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Leaves_3Tone.MI_L1_Cel_Leaves_3Tone"
+    ],
+    "indirect": false,
+    "distance_field": false
+  },
+  "StaticMeshActor_1077/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_CommonTree_1_6",
+    "materials": [
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Bark.MI_L1_Cel_Bark",
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Leaves_3Tone.MI_L1_Cel_Leaves_3Tone"
+    ],
+    "indirect": false,
+    "distance_field": false
+  },
+  "StaticMeshActor_1078/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_CommonTree_5_7",
+    "materials": [
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Bark.MI_L1_Cel_Bark",
+      "/Game/Art/L1/Materials/TreeCelTest/MI_L1_Cel_Leaves_2Tone.MI_L1_Cel_Leaves_2Tone"
+    ],
+    "indirect": false,
+    "distance_field": false
+  },
+  "StaticMeshActor_1079/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_RockGroup_0",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1080/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_2_9",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1081/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_3_10",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1082/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_1_11",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1083/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Fern_1_12",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1084/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_1_13",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1085/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Bush_Common_14",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1086/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Flower_3_Group_15",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1087/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_7_16",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1088/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_RockGroup_1",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1089/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_3_18",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1090/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_1_19",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1091/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_2_20",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1092/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Fern_1_21",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1093/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_1_22",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1094/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Bush_Common_23",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1095/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Flower_3_Group_24",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1096/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_7_25",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1097/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_RockGroup_2",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1098/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_1_27",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1099/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_2_28",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1100/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_3_29",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1101/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Fern_1_30",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1102/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_1_31",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1103/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Bush_Common_32",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1104/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Flower_3_Group_33",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1105/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_7_34",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1106/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_RockGroup_3",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1107/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_2_36",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1108/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_3_37",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1109/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_1_38",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1110/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Fern_1_39",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1111/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_1_40",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1112/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Bush_Common_41",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1113/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Flower_3_Group_42",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1114/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_7_43",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1115/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_RockGroup_4",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1116/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_3_45",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1117/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_1_46",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1118/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Rock_Medium_2_47",
+    "materials": [
+      "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1119/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Fern_1_48",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1120/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_1_49",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1121/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Bush_Common_50",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Bushes.M_Waterwheel_Bushes"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1122/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Flower_3_Group_51",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth",
+      "/Game/Art/Quaternius/Nature/Materials/M_Flowers.M_Flowers"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1123/StaticMeshComponent0": {
+    "actor": "WaterwheelGarden_Plant_7_52",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "PCGVolume_1/ISM_SM_Clover_0": {
+    "actor": "PCG_L1_WaterwheelGarden",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Undergrowth.M_Waterwheel_Undergrowth"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "PCGVolume_1/ISM_SM_Grass_Common_Short_0": {
+    "actor": "PCG_L1_WaterwheelGarden",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Grass.M_Waterwheel_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "PCGVolume_1/ISM_SM_Grass_Common_Tall_0": {
+    "actor": "PCG_L1_WaterwheelGarden",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/M_Waterwheel_Grass.M_Waterwheel_Grass"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_1124/StaticMeshComponent0": {
+    "actor": "WaterwheelTerrain_ContinuousGround",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/MI_WaterwheelTerrain.MI_WaterwheelTerrain"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_48/StaticMeshComponent0": {
+    "actor": "Render_EastBank_0",
+    "materials": [
+      "/Game/Art/L1/Materials/WaterwheelGarden/MI_Waterwheel_Ground.MI_Waterwheel_Ground"
+    ],
+    "indirect": true,
+    "distance_field": true
+  },
+  "StaticMeshActor_49/StaticMeshComponent0": {
+    "actor": "Render_WestBank_1",
+    "materials": [
+      "/Game/WaterMirrorTown/Materials/MI_Ground.MI_Ground"
+    ],
+    "indirect": true,
+    "distance_field": true
+  }
+}

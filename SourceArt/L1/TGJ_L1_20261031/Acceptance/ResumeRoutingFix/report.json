@@ -1,0 +1,22 @@
+﻿[
+    {
+        "phase":  "Write",
+        "passed":  true,
+        "slot":  "__L1ArtSceneResume_68496a8a5666482d93e5642ceea2853d"
+    },
+    {
+        "phase":  "Read",
+        "passed":  true,
+        "loaded_maps":  [
+                            "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration?Name=Player",
+                            "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration"
+                        ],
+        "slot":  "__L1ArtSceneResume_68496a8a5666482d93e5642ceea2853d"
+    },
+    {
+        "phase":  "LegacyRead",
+        "passed":  true,
+        "original_slot_unchanged":  true,
+        "slot":  "__L1ArtAcceptance_252a5a0c6b4047fc9695498b432b1532"
+    }
+]

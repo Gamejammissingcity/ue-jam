@@ -1,0 +1,10 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration",
+  "pass": 78,
+  "fail": 0,
+  "completed": true,
+  "exit_status": 0,
+  "core_safety_extended": false,
+  "save_slot": "__L1StylizedSky_20261102",
+  "log": "Saved/Logs/StylizedSkyRoute.log"
+}

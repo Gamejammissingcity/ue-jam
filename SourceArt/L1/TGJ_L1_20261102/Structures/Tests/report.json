@@ -1,0 +1,41 @@
+[
+  {
+    "slot": "__L1StructureResume_03f2b59feb3d40319351ccc14ccc5bd1",
+    "exit_status": 0,
+    "released_boat_art_cm": [
+      280.0,
+      -1100.0,
+      -177.0
+    ],
+    "phase": "Full",
+    "passed": true,
+    "fail_count": 0,
+    "pass_count": 112
+  },
+  {
+    "slot": "__L1StructureResume_03f2b59feb3d40319351ccc14ccc5bd1",
+    "exit_status": 0,
+    "released_boat_art_cm": [
+      280.0,
+      -1100.0,
+      -177.0
+    ],
+    "phase": "Write",
+    "passed": true,
+    "fail_count": 0,
+    "pass_count": 41
+  },
+  {
+    "slot": "__L1StructureResume_03f2b59feb3d40319351ccc14ccc5bd1",
+    "exit_status": 0,
+    "released_boat_art_cm": [
+      280.0,
+      -1100.0,
+      -177.0
+    ],
+    "phase": "Read",
+    "passed": true,
+    "fail_count": 0,
+    "pass_count": 80
+  }
+]

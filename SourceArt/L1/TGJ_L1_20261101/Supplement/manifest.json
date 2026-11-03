@@ -1,0 +1,65 @@
+{
+  "source_archive": "l1补充.zip",
+  "archive_bytes": 7662004,
+  "archive_sha256": "279d78654579607b8364e482a61c9c8a602fcb9ef04ba3f358fb35a901a87f30",
+  "archive_crc_passed": true,
+  "nested_archive_crc_passed": true,
+  "files": [
+    {
+      "path": "Original/l1 addition.fbx",
+      "bytes": 170828,
+      "sha256": "f24e7f50dcec9e05e58068551abcfab5b3b7fd41da2fe2208d44e3f3022cec20"
+    },
+    {
+      "path": "Original/longwood.fbx",
+      "bytes": 281420,
+      "sha256": "c04c514b3d428a43e82165b339dc57ce4e7926efa8fc4bf737170787cb2aba04"
+    },
+    {
+      "path": "Original/colour.zip",
+      "bytes": 7296384,
+      "sha256": "9e2e25ae62770d69f9beaea44e582c87ebc9a2653c69fddf65f8c74ab909a165"
+    },
+    {
+      "path": "Original/colour/long wood.png",
+      "bytes": 94767,
+      "sha256": "6f5d7a81e0724671ad3844cb2e785ebb5afc46962f59cf30fa97ea65c7c32645"
+    },
+    {
+      "path": "Original/colour/m1.png",
+      "bytes": 280182,
+      "sha256": "8e3079236a3dbe9ffc0826303e7b2a3ee8c672a8b6af5a01dc917599af74f414"
+    },
+    {
+      "path": "Original/colour/w1.png",
+      "bytes": 2421218,
+      "sha256": "8d9d154ac0e8d26374f1849470d7b4eba1a5207398849c9582defb090a395912"
+    },
+    {
+      "path": "Original/colour/w2.png",
+      "bytes": 1786372,
+      "sha256": "3e0315bbd9aae9785f08f2183bd8c13e812f6fe25a022c9e84950221d4cc6bcf"
+    },
+    {
+      "path": "Original/colour/w3.png",
+      "bytes": 1478174,
+      "sha256": "5b029fa496c9daa57750dc9e358ad19b4dea98c5f13115fd651415bcd053e422"
+    },
+    {
+      "path": "Original/colour/w4.png",
+      "bytes": 117924,
+      "sha256": "426e778a05e49334efb78732d80b5b5f494da430ba062c34fb7dd5ec1c76db78"
+    },
+    {
+      "path": "Original/colour/w5.png",
+      "bytes": 738496,
+      "sha256": "e76f8a880302e2dbef1c817dbaee9367de03ce867c9b8130899e2df2f0f78920"
+    },
+    {
+      "path": "Original/colour/diji.png",
+      "bytes": 437011,
+      "sha256": "dbad7300b2b841ce30fddcf8fcd568529517bd55b4c15756ce8784b6dd1aedac"
+    }
+  ],
+  "unreal_imported": false
+}

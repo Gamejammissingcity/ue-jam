@@ -1,0 +1,22 @@
+{
+  "changed_lights": [
+    "DirectionalLight",
+    "SkyLight",
+    "L1_DistanceHaze",
+    "L1_SoftFill"
+  ],
+  "sun_lux": 24000,
+  "fill_lux": 3000,
+  "skylight_intensity": 0.65,
+  "fog_density": 0.0025,
+  "exposure_bias": 0,
+  "bloom": 0.1,
+  "formal_unchanged": true,
+  "protected_actors": 26,
+  "exposure_mode": "Manual physical camera",
+  "iso": 100,
+  "shutter_speed": 125,
+  "fstop": 8,
+  "approx_ev100": 13,
+  "PIE_screenshots_verified": true
+}

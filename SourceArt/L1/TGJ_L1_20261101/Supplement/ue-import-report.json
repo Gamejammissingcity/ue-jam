@@ -1,0 +1,451 @@
+{
+  "destination": "/Game/Art/L1/Supplement",
+  "mesh_count": 14,
+  "texture_count": 8,
+  "master_material_count": 1,
+  "material_instance_count": 8,
+  "combine_meshes": false,
+  "auto_generate_collision": false,
+  "maps_unchanged": true,
+  "source_hashes_verified": true,
+  "meshes": [
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1.SM_L1Supp_1",
+      "vertices": 696,
+      "lods": 1,
+      "size_cm": [
+        92.9473876953125,
+        139.86549377441406,
+        124.04867935180664
+      ],
+      "origin_cm": [
+        255.50985717773438,
+        0.5151824951171875,
+        9.125432968139648
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "w2",
+          "texture": "w2.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_w2.MI_L1Supp_w2"
+        },
+        {
+          "slot": 1,
+          "source_material": "M_metal_02",
+          "texture": "m1.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_metal_02.MI_L1Supp_M_metal_02"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "vertices": 31,
+      "lods": 1,
+      "size_cm": [
+        30.77545166015625,
+        33.998046875,
+        116.83045291900635
+      ],
+      "origin_cm": [
+        -48.556941986083984,
+        541.5148315429688,
+        -52.47529172897339
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_05",
+          "texture": "w4.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05"
+        },
+        {
+          "slot": 1,
+          "source_material": "M_wood_detail_01",
+          "texture": "w5.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_002.SM_L1Supp_1_002",
+      "vertices": 162,
+      "lods": 1,
+      "size_cm": [
+        208.81271362304688,
+        41.14799880981445,
+        116.88151168823242
+      ],
+      "origin_cm": [
+        -3.6242523193359375,
+        -3.80078125,
+        -0.2831707000732422
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_05",
+          "texture": "w3.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+        },
+        {
+          "slot": 1,
+          "source_material": "M_wood_05",
+          "texture": "w4.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05"
+        },
+        {
+          "slot": 2,
+          "source_material": "M_wood_detail_01",
+          "texture": "w5.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2.SM_L1Supp_2",
+      "vertices": 251,
+      "lods": 1,
+      "size_cm": [
+        77.05841064453125,
+        74.85694885253906,
+        84.389404296875
+      ],
+      "origin_cm": [
+        2.387237548828125,
+        1.2838363647460938,
+        1.7153129577636719
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "w2",
+          "texture": "w2.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_w2.MI_L1Supp_w2"
+        },
+        {
+          "slot": 1,
+          "source_material": "M_metal_02",
+          "texture": "m1.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_metal_02.MI_L1Supp_M_metal_02"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2_001.SM_L1Supp_2_001",
+      "vertices": 28,
+      "lods": 1,
+      "size_cm": [
+        15.383146286010742,
+        210.78237915039062,
+        41.50505018234253
+      ],
+      "origin_cm": [
+        39.44037342071533,
+        414.5956268310547,
+        22.922165155410767
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_05",
+          "texture": "w3.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2_002.SM_L1Supp_2_002",
+      "vertices": 130,
+      "lods": 1,
+      "size_cm": [
+        41.863258361816406,
+        213.4639768600464,
+        116.88156127929688
+      ],
+      "origin_cm": [
+        129.1043357849121,
+        118.14774179458618,
+        -2.132892608642578
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_05",
+          "texture": "w3.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+        },
+        {
+          "slot": 1,
+          "source_material": "M_wood_05",
+          "texture": "w4.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05"
+        },
+        {
+          "slot": 2,
+          "source_material": "M_wood_detail_01",
+          "texture": "w5.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_3.SM_L1Supp_3",
+      "vertices": 34,
+      "lods": 1,
+      "size_cm": [
+        12.118902206420898,
+        184.83944702148438,
+        53.13224792480469
+      ],
+      "origin_cm": [
+        -9.74361515045166,
+        403.0728302001953,
+        -65.2396011352539
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_05",
+          "texture": "w3.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_3_001.SM_L1Supp_3_001",
+      "vertices": 130,
+      "lods": 1,
+      "size_cm": [
+        206.57177734375,
+        38.838199615478516,
+        116.88156127929688
+      ],
+      "origin_cm": [
+        -220.48330688476562,
+        -4.312522888183594,
+        -1.9663810729980469
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_05",
+          "texture": "w3.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+        },
+        {
+          "slot": 1,
+          "source_material": "M_wood_05",
+          "texture": "w4.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05"
+        },
+        {
+          "slot": 2,
+          "source_material": "M_wood_detail_01",
+          "texture": "w5.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_box1.SM_L1Supp_box1",
+      "vertices": 234,
+      "lods": 1,
+      "size_cm": [
+        98.05488586425781,
+        105.85136413574219,
+        96.58355712890625
+      ],
+      "origin_cm": [
+        0.48427581787109375,
+        -0.6425895690917969,
+        -11.246246337890625
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "w1",
+          "texture": "w1.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_w1.MI_L1Supp_w1"
+        },
+        {
+          "slot": 1,
+          "source_material": "w2",
+          "texture": "w2.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_w2.MI_L1Supp_w2"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_box2.SM_L1Supp_box2",
+      "vertices": 214,
+      "lods": 1,
+      "size_cm": [
+        63.365936279296875,
+        93.2403564453125,
+        49.48863220214844
+      ],
+      "origin_cm": [
+        -141.2806396484375,
+        0.5996665954589844,
+        -6.242023468017578
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "w1",
+          "texture": "w1.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_w1.MI_L1Supp_w1"
+        },
+        {
+          "slot": 1,
+          "source_material": "w2",
+          "texture": "w2.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_w2.MI_L1Supp_w2"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_diji.SM_L1Supp_diji",
+      "vertices": 540,
+      "lods": 1,
+      "size_cm": [
+        390.12794494628906,
+        266.3249816894531,
+        183.87875747680664
+      ],
+      "origin_cm": [
+        -399.16259002685547,
+        -2.0704345703125,
+        -28.035932540893555
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_07",
+          "texture": "diji.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_07.MI_L1Supp_M_wood_planks_07"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_SM_PROP_foundation_wood_02.SM_L1Supp_SM_PROP_foundation_wood_02",
+      "vertices": 364,
+      "lods": 1,
+      "size_cm": [
+        268.08233642578125,
+        266.32537841796875,
+        104.70503807067871
+      ],
+      "origin_cm": [
+        1.438995361328125,
+        -2.62298583984375,
+        -23.89074420928955
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_07",
+          "texture": "diji.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_07.MI_L1Supp_M_wood_planks_07"
+        }
+      ]
+    },
+    {
+      "source": "l1 addition.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_SM_PROP_foundation_wood_05.SM_L1Supp_SM_PROP_foundation_wood_05",
+      "vertices": 856,
+      "lods": 1,
+      "size_cm": [
+        522.4925537109375,
+        518.4700012207031,
+        105.36014556884766
+      ],
+      "origin_cm": [
+        -986.3086547851562,
+        29.008865356445312,
+        -18.097309112548828
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_wood_planks_07",
+          "texture": "diji.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_07.MI_L1Supp_M_wood_planks_07"
+        }
+      ]
+    },
+    {
+      "source": "longwood.fbx",
+      "asset": "/Game/Art/L1/Supplement/Meshes/Longwood/SM_L1Supp_Log.SM_L1Supp_Log",
+      "vertices": 9855,
+      "lods": 1,
+      "size_cm": [
+        230.00001525878906,
+        93.42940902709961,
+        84.68386844656784
+      ],
+      "origin_cm": [
+        0.0,
+        -1.71661376953125e-05,
+        42.3419341849192
+      ],
+      "simple_collision_count": 0,
+      "materials": [
+        {
+          "slot": 0,
+          "source_material": "M_TreeLog",
+          "texture": "long wood.png",
+          "instance": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_TreeLog.MI_L1Supp_M_TreeLog"
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "diji.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_diji.T_L1Supp_diji",
+    "long wood.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_long_wood.T_L1Supp_long_wood",
+    "m1.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_m1.T_L1Supp_m1",
+    "w1.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_w1.T_L1Supp_w1",
+    "w2.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_w2.T_L1Supp_w2",
+    "w3.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_w3.T_L1Supp_w3",
+    "w4.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_w4.T_L1Supp_w4",
+    "w5.png": "/Game/Art/L1/Supplement/Textures/T_L1Supp_w5.T_L1Supp_w5"
+  },
+  "bindings": {
+    "w2": "w2.png",
+    "M_metal_02": "m1.png",
+    "M_wood_planks_05": "w3.png",
+    "M_wood_05": "w4.png",
+    "M_wood_detail_01": "w5.png",
+    "M_wood_planks_07": "diji.png",
+    "w1": "w1.png",
+    "M_TreeLog": "long wood.png"
+  },
+  "roughness": 0.8,
+  "metallic": 0
+}

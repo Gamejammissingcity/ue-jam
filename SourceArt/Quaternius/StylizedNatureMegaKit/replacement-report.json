@@ -1,0 +1,4190 @@
+{
+  "replacements": [
+    {
+      "actor": "StaticMeshActor_756",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "ShoreSample_Trunk0",
+        "ShoreSample_Crown0_0",
+        "ShoreSample_Crown0_1",
+        "ShoreSample_Crown0_2"
+      ],
+      "scale": [
+        0.9056922053017301,
+        0.9056922053017301,
+        0.9056922053017301
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_757",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "ShoreSample_Trunk1",
+        "ShoreSample_Crown1_0",
+        "ShoreSample_Crown1_1",
+        "ShoreSample_Crown1_2"
+      ],
+      "scale": [
+        0.9446557243061822,
+        0.9446557243061822,
+        0.9446557243061822
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_758",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "ShoreSample_Trunk2",
+        "ShoreSample_Crown2_0",
+        "ShoreSample_Crown2_1",
+        "ShoreSample_Crown2_2"
+      ],
+      "scale": [
+        0.7660323283319341,
+        0.7660323283319341,
+        0.7660323283319341
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_759",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "ShoreSample_Trunk3",
+        "ShoreSample_Crown3_0",
+        "ShoreSample_Crown3_1",
+        "ShoreSample_Crown3_2"
+      ],
+      "scale": [
+        0.7649616852921802,
+        0.7649616852921802,
+        0.7649616852921802
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_760",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "ShoreSample_Trunk4",
+        "ShoreSample_Crown4_0",
+        "ShoreSample_Crown4_1",
+        "ShoreSample_Crown4_2"
+      ],
+      "scale": [
+        0.9825458739996887,
+        0.9825458739996887,
+        0.9825458739996887
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_761",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "NaturalBoundary_Trunk0",
+        "NaturalBoundary_Crown0"
+      ],
+      "scale": [
+        1.0003122801054785,
+        1.0003122801054785,
+        1.0003122801054785
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_762",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "NaturalBoundary_Trunk2",
+        "NaturalBoundary_Crown2"
+      ],
+      "scale": [
+        0.8786420825022527,
+        0.8786420825022527,
+        0.8786420825022527
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_763",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "NaturalBoundary_Trunk3",
+        "NaturalBoundary_Crown3"
+      ],
+      "scale": [
+        0.6932214180877682,
+        0.6932214180877682,
+        0.6932214180877682
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_764",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "NaturalBoundary_Trunk5",
+        "NaturalBoundary_Crown5"
+      ],
+      "scale": [
+        0.9715833558133598,
+        0.9715833558133598,
+        0.9715833558133598
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_765",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "NaturalBoundary_Trunk6",
+        "NaturalBoundary_Crown6"
+      ],
+      "scale": [
+        1.264600700394459,
+        1.264600700394459,
+        1.264600700394459
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_766",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "NaturalBoundary_Trunk8",
+        "NaturalBoundary_Crown8"
+      ],
+      "scale": [
+        1.0090497977490978,
+        1.0090497977490978,
+        1.0090497977490978
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_767",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "NaturalBoundary_Trunk9",
+        "NaturalBoundary_Crown9"
+      ],
+      "scale": [
+        1.1058917148778082,
+        1.1058917148778082,
+        1.1058917148778082
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_768",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "NaturalBoundary_Trunk15",
+        "NaturalBoundary_Crown15"
+      ],
+      "scale": [
+        0.770382946675509,
+        0.770382946675509,
+        0.770382946675509
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_769",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "NaturalBoundary_Trunk17",
+        "NaturalBoundary_Crown17"
+      ],
+      "scale": [
+        0.7679696205549159,
+        0.7679696205549159,
+        0.7679696205549159
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_770",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "NaturalBoundary_Trunk18",
+        "NaturalBoundary_Crown18"
+      ],
+      "scale": [
+        1.174532372437044,
+        1.174532372437044,
+        1.174532372437044
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_771",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "NaturalBoundary_Trunk20",
+        "NaturalBoundary_Crown20"
+      ],
+      "scale": [
+        0.7564793457597185,
+        0.7564793457597185,
+        0.7564793457597185
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_772",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "NaturalBoundary_Trunk21",
+        "NaturalBoundary_Crown21"
+      ],
+      "scale": [
+        0.8641066449799951,
+        0.8641066449799951,
+        0.8641066449799951
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_773",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "NaturalBoundary_Trunk23",
+        "NaturalBoundary_Crown23"
+      ],
+      "scale": [
+        0.7214544578665053,
+        0.7214544578665053,
+        0.7214544578665053
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_774",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "NaturalBoundary_Trunk24",
+        "NaturalBoundary_Crown24"
+      ],
+      "scale": [
+        0.7070873015884331,
+        0.7070873015884331,
+        0.7070873015884331
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_775",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "NaturalBoundary_Trunk26",
+        "NaturalBoundary_Crown26"
+      ],
+      "scale": [
+        1.2291174474691038,
+        1.2291174474691038,
+        1.2291174474691038
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_776",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "NaturalBoundary_Trunk27",
+        "NaturalBoundary_Crown27"
+      ],
+      "scale": [
+        1.282481981272324,
+        1.282481981272324,
+        1.282481981272324
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_777",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "NaturalBoundary_Trunk32",
+        "NaturalBoundary_Crown32"
+      ],
+      "scale": [
+        0.9239365397050981,
+        0.9239365397050981,
+        0.9239365397050981
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_778",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "NaturalBoundary_Trunk33",
+        "NaturalBoundary_Crown33"
+      ],
+      "scale": [
+        0.7888549935635493,
+        0.7888549935635493,
+        0.7888549935635493
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_779",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk0",
+        "Background_ForestCrown0"
+      ],
+      "scale": [
+        1.2552589417665707,
+        1.2552589417665707,
+        1.2552589417665707
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_780",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk1",
+        "Background_ForestCrown1"
+      ],
+      "scale": [
+        1.0459629878791352,
+        1.0459629878791352,
+        1.0459629878791352
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_781",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk2",
+        "Background_ForestCrown2"
+      ],
+      "scale": [
+        1.2003081762966994,
+        1.2003081762966994,
+        1.2003081762966994
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_782",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk3",
+        "Background_ForestCrown3"
+      ],
+      "scale": [
+        1.367828456921884,
+        1.367828456921884,
+        1.367828456921884
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_783",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk4",
+        "Background_ForestCrown4"
+      ],
+      "scale": [
+        1.2268359100291635,
+        1.2268359100291635,
+        1.2268359100291635
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_784",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk5",
+        "Background_ForestCrown5"
+      ],
+      "scale": [
+        1.2259114115612935,
+        1.2259114115612935,
+        1.2259114115612935
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_785",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk6",
+        "Background_ForestCrown6"
+      ],
+      "scale": [
+        1.4454452800532134,
+        1.4454452800532134,
+        1.4454452800532134
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_786",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk7",
+        "Background_ForestCrown7"
+      ],
+      "scale": [
+        1.1008637532133922,
+        1.1008637532133922,
+        1.1008637532133922
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_787",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk8",
+        "Background_ForestCrown8"
+      ],
+      "scale": [
+        1.3011279490768808,
+        1.3011279490768808,
+        1.3011279490768808
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_788",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk9",
+        "Background_ForestCrown9"
+      ],
+      "scale": [
+        1.1715898020352769,
+        1.1715898020352769,
+        1.1715898020352769
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_789",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk10",
+        "Background_ForestCrown10"
+      ],
+      "scale": [
+        1.37964245571364,
+        1.37964245571364,
+        1.37964245571364
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_790",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk11",
+        "Background_ForestCrown11"
+      ],
+      "scale": [
+        1.6582258696177312,
+        1.6582258696177312,
+        1.6582258696177312
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_791",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk12",
+        "Background_ForestCrown12"
+      ],
+      "scale": [
+        1.29486302982669,
+        1.29486302982669,
+        1.29486302982669
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_792",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk13",
+        "Background_ForestCrown13"
+      ],
+      "scale": [
+        1.2817723258844225,
+        1.2817723258844225,
+        1.2817723258844225
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_793",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk14",
+        "Background_ForestCrown14"
+      ],
+      "scale": [
+        1.2195932981911297,
+        1.2195932981911297,
+        1.2195932981911297
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_794",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk15",
+        "Background_ForestCrown15"
+      ],
+      "scale": [
+        1.203966027620732,
+        1.203966027620732,
+        1.203966027620732
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_795",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk16",
+        "Background_ForestCrown16"
+      ],
+      "scale": [
+        1.0962622348380988,
+        1.0962622348380988,
+        1.0962622348380988
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_796",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk17",
+        "Background_ForestCrown17"
+      ],
+      "scale": [
+        1.438058266071237,
+        1.438058266071237,
+        1.438058266071237
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_797",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk18",
+        "Background_ForestCrown18"
+      ],
+      "scale": [
+        1.1793763425897037,
+        1.1793763425897037,
+        1.1793763425897037
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_798",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk19",
+        "Background_ForestCrown19"
+      ],
+      "scale": [
+        1.269103378461413,
+        1.269103378461413,
+        1.269103378461413
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_799",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk20",
+        "Background_ForestCrown20"
+      ],
+      "scale": [
+        1.2791467597986026,
+        1.2791467597986026,
+        1.2791467597986026
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_800",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk21",
+        "Background_ForestCrown21"
+      ],
+      "scale": [
+        1.5987124119822615,
+        1.5987124119822615,
+        1.5987124119822615
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_801",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk22",
+        "Background_ForestCrown22"
+      ],
+      "scale": [
+        1.0996489327060799,
+        1.0996489327060799,
+        1.0996489327060799
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_802",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk23",
+        "Background_ForestCrown23"
+      ],
+      "scale": [
+        1.2235070733133009,
+        1.2235070733133009,
+        1.2235070733133009
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_803",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk24",
+        "Background_ForestCrown24"
+      ],
+      "scale": [
+        1.1180164026197,
+        1.1180164026197,
+        1.1180164026197
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_804",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk25",
+        "Background_ForestCrown25"
+      ],
+      "scale": [
+        1.1597729228258327,
+        1.1597729228258327,
+        1.1597729228258327
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_805",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk26",
+        "Background_ForestCrown26"
+      ],
+      "scale": [
+        1.064111373571288,
+        1.064111373571288,
+        1.064111373571288
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_806",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk27",
+        "Background_ForestCrown27"
+      ],
+      "scale": [
+        1.04254371362209,
+        1.04254371362209,
+        1.04254371362209
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_807",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk28",
+        "Background_ForestCrown28"
+      ],
+      "scale": [
+        1.0352997282423122,
+        1.0352997282423122,
+        1.0352997282423122
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_808",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk29",
+        "Background_ForestCrown29"
+      ],
+      "scale": [
+        0.9703555583050778,
+        0.9703555583050778,
+        0.9703555583050778
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_809",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk30",
+        "Background_ForestCrown30"
+      ],
+      "scale": [
+        1.1513887329092696,
+        1.1513887329092696,
+        1.1513887329092696
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_810",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "Background_ForestTrunk31",
+        "Background_ForestCrown31"
+      ],
+      "scale": [
+        1.4024897638337186,
+        1.4024897638337186,
+        1.4024897638337186
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_811",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "Background_ForestTrunk32",
+        "Background_ForestCrown32"
+      ],
+      "scale": [
+        1.441392431517687,
+        1.441392431517687,
+        1.441392431517687
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_812",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "Background_ForestTrunk33",
+        "Background_ForestCrown33"
+      ],
+      "scale": [
+        1.200909018081326,
+        1.200909018081326,
+        1.200909018081326
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_813",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "Background_ForestTrunk34",
+        "Background_ForestCrown34"
+      ],
+      "scale": [
+        1.137252415205055,
+        1.137252415205055,
+        1.137252415205055
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_814",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "Background_ForestTrunk35",
+        "Background_ForestCrown35"
+      ],
+      "scale": [
+        1.3110568770036162,
+        1.3110568770036162,
+        1.3110568770036162
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_815",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "RiverExtension_Trunk-1_2",
+        "RiverExtension_Crown-1_2"
+      ],
+      "scale": [
+        1.1375350312252521,
+        1.1375350312252521,
+        1.1375350312252521
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_816",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "RiverExtension_Trunk-1_4",
+        "RiverExtension_Crown-1_4"
+      ],
+      "scale": [
+        1.0485582793650787,
+        1.0485582793650787,
+        1.0485582793650787
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_817",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "RiverExtension_Trunk-1_6",
+        "RiverExtension_Crown-1_6"
+      ],
+      "scale": [
+        1.12258319521083,
+        1.12258319521083,
+        1.12258319521083
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_818",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "RiverExtension_Trunk-1_8",
+        "RiverExtension_Crown-1_8"
+      ],
+      "scale": [
+        0.9283632787956265,
+        0.9283632787956265,
+        0.9283632787956265
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_819",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "RiverExtension_Trunk-1_10",
+        "RiverExtension_Crown-1_10"
+      ],
+      "scale": [
+        0.927065754336091,
+        0.927065754336091,
+        0.927065754336091
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_820",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "RiverExtension_Trunk-1_12",
+        "RiverExtension_Crown-1_12"
+      ],
+      "scale": [
+        1.1375350312252521,
+        1.1375350312252521,
+        1.1375350312252521
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_821",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "RiverExtension_Trunk-1_14",
+        "RiverExtension_Crown-1_14"
+      ],
+      "scale": [
+        1.0485582793650787,
+        1.0485582793650787,
+        1.0485582793650787
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_822",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "RiverExtension_Trunk1_2",
+        "RiverExtension_Crown1_2"
+      ],
+      "scale": [
+        1.12258319521083,
+        1.12258319521083,
+        1.12258319521083
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_823",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "RiverExtension_Trunk1_4",
+        "RiverExtension_Crown1_4"
+      ],
+      "scale": [
+        0.9283632787956265,
+        0.9283632787956265,
+        0.9283632787956265
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_824",
+      "category": "Trees",
+      "mesh": "CommonTree_4",
+      "replaced": [
+        "RiverExtension_Trunk1_6",
+        "RiverExtension_Crown1_6"
+      ],
+      "scale": [
+        0.927065754336091,
+        0.927065754336091,
+        0.927065754336091
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_825",
+      "category": "Trees",
+      "mesh": "CommonTree_5",
+      "replaced": [
+        "RiverExtension_Trunk1_8",
+        "RiverExtension_Crown1_8"
+      ],
+      "scale": [
+        1.1375350312252521,
+        1.1375350312252521,
+        1.1375350312252521
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_826",
+      "category": "Trees",
+      "mesh": "CommonTree_1",
+      "replaced": [
+        "RiverExtension_Trunk1_10",
+        "RiverExtension_Crown1_10"
+      ],
+      "scale": [
+        1.0485582793650787,
+        1.0485582793650787,
+        1.0485582793650787
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_827",
+      "category": "Trees",
+      "mesh": "CommonTree_2",
+      "replaced": [
+        "RiverExtension_Trunk1_12",
+        "RiverExtension_Crown1_12"
+      ],
+      "scale": [
+        1.12258319521083,
+        1.12258319521083,
+        1.12258319521083
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_828",
+      "category": "Trees",
+      "mesh": "CommonTree_3",
+      "replaced": [
+        "RiverExtension_Trunk1_14",
+        "RiverExtension_Crown1_14"
+      ],
+      "scale": [
+        0.9283632787956265,
+        0.9283632787956265,
+        0.9283632787956265
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_829",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub0"
+      ],
+      "scale": [
+        0.8912945994229163,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_830",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub1"
+      ],
+      "scale": [
+        0.6212646653707111,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_831",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub2"
+      ],
+      "scale": [
+        0.8377806470709334,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_832",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub3"
+      ],
+      "scale": [
+        0.5275425348356972,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_833",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "ShoreSample_Shrub4"
+      ],
+      "scale": [
+        0.6706398051483091,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_834",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub5"
+      ],
+      "scale": [
+        0.6018157724981605,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_835",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub6"
+      ],
+      "scale": [
+        0.6357878860652676,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_836",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub7"
+      ],
+      "scale": [
+        0.963625861776056,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_837",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub8"
+      ],
+      "scale": [
+        0.9914365189113589,
+        0.40709548812879487,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_838",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub9"
+      ],
+      "scale": [
+        0.8943853060445425,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_839",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub10"
+      ],
+      "scale": [
+        0.5488254255420265,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_840",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "ShoreSample_Shrub11"
+      ],
+      "scale": [
+        0.7618851997457846,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_841",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub12"
+      ],
+      "scale": [
+        0.579686689603068,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_842",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub13"
+      ],
+      "scale": [
+        0.9308619481667926,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_843",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub14"
+      ],
+      "scale": [
+        0.6314869835390429,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_844",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub15"
+      ],
+      "scale": [
+        0.9607964587571894,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_845",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub16"
+      ],
+      "scale": [
+        0.9903289501051387,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_846",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub17"
+      ],
+      "scale": [
+        0.8941739321484189,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_847",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "ShoreSample_Shrub18"
+      ],
+      "scale": [
+        0.950455659797558,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_848",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub19"
+      ],
+      "scale": [
+        0.6643843303699907,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_849",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub20"
+      ],
+      "scale": [
+        0.862751322595816,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_850",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "ShoreSample_Shrub21"
+      ],
+      "scale": [
+        0.9710997336913342,
+        0.40709548812879515,
+        0.5057575125653063
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_851",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "ShoreSample_BankStone0"
+      ],
+      "scale": [
+        0.21929281546999455,
+        0.3595973580656015,
+        0.28062209040759706
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_852",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft0_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_853",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft0_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_854",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft0_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_855",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "ShoreSample_BankStone1"
+      ],
+      "scale": [
+        0.23254743384294713,
+        0.4181809796108952,
+        0.28763645330054377
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_856",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft1_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_857",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft1_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_858",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft1_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_859",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "ShoreSample_BankStone2"
+      ],
+      "scale": [
+        0.24600162279390816,
+        0.5042210354343918,
+        0.34229000974044
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_860",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft2_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_861",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft2_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_862",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft2_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_863",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "ShoreSample_BankStone3"
+      ],
+      "scale": [
+        0.21929281546999455,
+        0.3595973580656015,
+        0.28062209040759706
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_864",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft3_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_865",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft3_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_866",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft3_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_867",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "ShoreSample_BankStone4"
+      ],
+      "scale": [
+        0.23254743384294713,
+        0.4181809796108952,
+        0.28763645330054377
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_868",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft4_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_869",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft4_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_870",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft4_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_871",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "ShoreSample_BankStone5"
+      ],
+      "scale": [
+        0.24600162279390816,
+        0.5042210354343918,
+        0.34229000974044
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_872",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft5_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_873",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft5_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_874",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft5_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_875",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "ShoreSample_BankStone6"
+      ],
+      "scale": [
+        0.21929281546999455,
+        0.3595973580656015,
+        0.28062209040759706
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_876",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft6_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_877",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft6_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_878",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft6_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_879",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "ShoreSample_BankStone7"
+      ],
+      "scale": [
+        0.23254743384294713,
+        0.4181809796108952,
+        0.28763645330054377
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_880",
+      "category": "Plants",
+      "mesh": "Grass_Common_Short",
+      "replaced": [
+        "ShoreSample_GrassTuft7_0"
+      ],
+      "scale": [
+        0.3913156304250291,
+        0.3390908829381033,
+        0.4497402021397035
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_881",
+      "category": "Plants",
+      "mesh": "Grass_Common_Tall",
+      "replaced": [
+        "ShoreSample_GrassTuft7_1"
+      ],
+      "scale": [
+        0.2793017524377959,
+        0.25173397446829954,
+        0.3203937729992725
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_882",
+      "category": "Plants",
+      "mesh": "Fern_1",
+      "replaced": [
+        "ShoreSample_GrassTuft7_2"
+      ],
+      "scale": [
+        0.027635948998989628,
+        0.02945534471580572,
+        0.22314967394554666
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_883",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock0"
+      ],
+      "scale": [
+        1.3422496521824854,
+        1.6282817900739057,
+        1.3452044224283484
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_884",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub0_0"
+      ],
+      "scale": [
+        1.5649921241345321,
+        1.4377647913745137,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_885",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub0_1"
+      ],
+      "scale": [
+        1.4373090125805343,
+        1.2793079443757587,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_886",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock1"
+      ],
+      "scale": [
+        1.4784876839501846,
+        1.7118386427949768,
+        1.9867921947903788
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_887",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub1_0"
+      ],
+      "scale": [
+        1.355615168555994,
+        1.1840932704609894,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_888",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub1_1"
+      ],
+      "scale": [
+        1.5067356379413612,
+        1.3634064412968392,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_889",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock2"
+      ],
+      "scale": [
+        1.4694553621663888,
+        1.861545135951325,
+        2.030571878370459
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_890",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub2_0"
+      ],
+      "scale": [
+        1.3253041596993251,
+        1.1495002730740904,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_891",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub2_1"
+      ],
+      "scale": [
+        1.3693766151576627,
+        1.199916269032062,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_892",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock3"
+      ],
+      "scale": [
+        1.661269698202587,
+        2.0565662104236337,
+        1.6108567048785585
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_893",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub3_0"
+      ],
+      "scale": [
+        1.5956342210061663,
+        1.479326330598191,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_894",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub3_1"
+      ],
+      "scale": [
+        1.264940076230778,
+        1.0815338209597365,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_895",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock4"
+      ],
+      "scale": [
+        1.2137829066230355,
+        1.564588149168172,
+        1.561626192175364
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_896",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "NaturalBoundary_Shrub4_0"
+      ],
+      "scale": [
+        1.6320792781605455,
+        1.5333385409343883,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_897",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub4_1"
+      ],
+      "scale": [
+        1.500076161732329,
+        1.3551674442503903,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_898",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock5"
+      ],
+      "scale": [
+        1.0788482643250474,
+        1.229201385760853,
+        1.0742182215497074
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_899",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub5_0"
+      ],
+      "scale": [
+        1.4381319221098166,
+        1.2802847439733613,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_900",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub5_1"
+      ],
+      "scale": [
+        1.6058056653191306,
+        1.4937342081169076,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_901",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock6"
+      ],
+      "scale": [
+        1.3774714104195867,
+        1.1652604757184346,
+        1.303466189967121
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_902",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub6_0"
+      ],
+      "scale": [
+        1.3518140446616378,
+        1.1797361354581892,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_903",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "NaturalBoundary_Shrub6_1"
+      ],
+      "scale": [
+        1.6299613179378025,
+        1.5299662505458775,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_904",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock7"
+      ],
+      "scale": [
+        1.3971674124407216,
+        1.4320375405667747,
+        1.9225392180689629
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_905",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub7_0"
+      ],
+      "scale": [
+        1.3034172713228434,
+        1.1247237589905015,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_906",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub7_1"
+      ],
+      "scale": [
+        1.4190625397033745,
+        1.2577505283427992,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_907",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock8"
+      ],
+      "scale": [
+        0.939003081281676,
+        1.0608794884295993,
+        1.5347223866497224
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_908",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub8_0"
+      ],
+      "scale": [
+        1.5986276878687018,
+        1.4835274608636249,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_909",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub8_1"
+      ],
+      "scale": [
+        1.5853992014152882,
+        1.4651755226314713,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_910",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock9"
+      ],
+      "scale": [
+        1.151386026397169,
+        1.326232236729811,
+        1.606438325448878
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_911",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub9_0"
+      ],
+      "scale": [
+        1.3868263046620215,
+        1.2200954860951605,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_912",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub9_1"
+      ],
+      "scale": [
+        1.6080225909014878,
+        1.4969283113702925,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_913",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "NaturalBoundary_Rock10"
+      ],
+      "scale": [
+        1.0009901636071818,
+        1.4002671484749867,
+        1.8092576228978317
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_914",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub10_0"
+      ],
+      "scale": [
+        1.4315699746861228,
+        1.272506897437468,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_915",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub10_1"
+      ],
+      "scale": [
+        1.5738001326739395,
+        1.4494802073906168,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_916",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub14_0"
+      ],
+      "scale": [
+        1.610491122752503,
+        1.5005104593529128,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_917",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock15"
+      ],
+      "scale": [
+        0.9433226576290258,
+        0.7851620899538458,
+        1.1290461891361947
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_918",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub15_0"
+      ],
+      "scale": [
+        1.3590166711592024,
+        1.1879971801436724,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_919",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub15_1"
+      ],
+      "scale": [
+        1.5979142003648135,
+        1.4825233387910877,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_920",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock16"
+      ],
+      "scale": [
+        1.335437597602789,
+        1.1733008243529945,
+        1.4689849285815517
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_921",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub16_0"
+      ],
+      "scale": [
+        1.3025196423079495,
+        1.123710999832953,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_922",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub16_1"
+      ],
+      "scale": [
+        1.5841938437777288,
+        1.4635287668853485,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_923",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock17"
+      ],
+      "scale": [
+        1.0838548662118501,
+        1.2208885537519338,
+        1.0564355769555764
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_924",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "NaturalBoundary_Shrub17_0"
+      ],
+      "scale": [
+        1.5748444763075087,
+        1.4508802457014296,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_925",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub17_1"
+      ],
+      "scale": [
+        1.5516308407507236,
+        1.420275431195383,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_926",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock18"
+      ],
+      "scale": [
+        1.191310352856265,
+        1.2614982085806443,
+        0.9568024008496376
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_927",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub18_0"
+      ],
+      "scale": [
+        1.2616350922392139,
+        1.0778443070366437,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_928",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub18_1"
+      ],
+      "scale": [
+        1.5911189459994806,
+        1.4730449059067308,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_929",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock19"
+      ],
+      "scale": [
+        1.1098208186689387,
+        1.1578985363650558,
+        1.695173659817191
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_930",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub19_0"
+      ],
+      "scale": [
+        1.519052484001463,
+        1.378764179294119,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_931",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "NaturalBoundary_Shrub19_1"
+      ],
+      "scale": [
+        1.3145933136110421,
+        1.137355243244382,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_932",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock20"
+      ],
+      "scale": [
+        1.3126859181948811,
+        1.3026962938136097,
+        0.9671736785516851
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_933",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub20_0"
+      ],
+      "scale": [
+        1.5000297597165204,
+        1.355110186678752,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_934",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub20_1"
+      ],
+      "scale": [
+        1.616818344951086,
+        1.5098277439273553,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_935",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock21"
+      ],
+      "scale": [
+        0.9342741022079146,
+        1.0149433200085447,
+        0.8850426602134741
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_936",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub21_0"
+      ],
+      "scale": [
+        1.3115428731019885,
+        1.1339034614379664,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_937",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub21_1"
+      ],
+      "scale": [
+        1.631655777807711,
+        1.532660827470232,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_938",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock22"
+      ],
+      "scale": [
+        1.0924179165182675,
+        1.214475473488496,
+        1.6729501092848171
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_939",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub22_0"
+      ],
+      "scale": [
+        1.4904625858732672,
+        1.343347214868327,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_940",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub22_1"
+      ],
+      "scale": [
+        1.5845578685728008,
+        1.4640256875146496,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_941",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock23"
+      ],
+      "scale": [
+        0.921012379707111,
+        0.757321282713241,
+        0.8838359043201098
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_942",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub23_0"
+      ],
+      "scale": [
+        1.4573557762211429,
+        1.3032248923762302,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_943",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub23_1"
+      ],
+      "scale": [
+        1.6283790720708204,
+        1.527473442693356,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_944",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock24"
+      ],
+      "scale": [
+        1.310632482248213,
+        1.267065672227302,
+        1.345991025966745
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_945",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "NaturalBoundary_Shrub24_0"
+      ],
+      "scale": [
+        1.407822204493055,
+        1.2445615937088745,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_946",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub24_1"
+      ],
+      "scale": [
+        1.4495789472571556,
+        1.2939159196971466,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_947",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock25"
+      ],
+      "scale": [
+        0.7555411405377266,
+        0.775139573947706,
+        1.166750130544913
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_948",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub25_0"
+      ],
+      "scale": [
+        1.282515522155103,
+        1.1012067416090319,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_949",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub25_1"
+      ],
+      "scale": [
+        1.4661618551306301,
+        1.3138160422041467,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_950",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock26"
+      ],
+      "scale": [
+        1.2037352754632795,
+        1.3303986915412662,
+        1.5746246033647397
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_951",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub26_0"
+      ],
+      "scale": [
+        1.4170067729148412,
+        1.2553333890567184,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_952",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "NaturalBoundary_Shrub26_1"
+      ],
+      "scale": [
+        1.4162629163374707,
+        1.2544593326627334,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_953",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock27"
+      ],
+      "scale": [
+        1.1249175220751781,
+        1.0818487011562807,
+        1.6072793769889775
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_954",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub27_0"
+      ],
+      "scale": [
+        1.2808467175050138,
+        1.0993348939050922,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_955",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub27_1"
+      ],
+      "scale": [
+        1.5283537918054502,
+        1.3904742852455252,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_956",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock32"
+      ],
+      "scale": [
+        1.3176178969216057,
+        1.310400421418775,
+        1.5883100651295399
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_957",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub32_0"
+      ],
+      "scale": [
+        1.347654753207375,
+        1.1749748910550566,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_958",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub32_1"
+      ],
+      "scale": [
+        1.282134905614469,
+        1.1007797423828174,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_959",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "NaturalBoundary_Rock33"
+      ],
+      "scale": [
+        1.4130812239014812,
+        1.2944295111928001,
+        1.5364531164553525
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_960",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub33_0"
+      ],
+      "scale": [
+        1.333331270780322,
+        1.1586284274994048,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_961",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "NaturalBoundary_Shrub33_1"
+      ],
+      "scale": [
+        1.2675085537654596,
+        1.0844032638361831,
+        1.137954403271939
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_962",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_0"
+      ],
+      "scale": [
+        1.3102601652613057,
+        1.3287153561986609,
+        1.373138389521601
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_963",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_1"
+      ],
+      "scale": [
+        1.180689378657923,
+        1.3231550263089016,
+        1.0852685812198541
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_964",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_2"
+      ],
+      "scale": [
+        1.7319931509511348,
+        2.13090098677382,
+        1.484458969692861
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_965",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_3"
+      ],
+      "scale": [
+        1.379784718017082,
+        1.3920798213460506,
+        1.433221328869693
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_966",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_4"
+      ],
+      "scale": [
+        1.0236164130158312,
+        0.9728394912788768,
+        1.7697042098052636
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_967",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_5"
+      ],
+      "scale": [
+        1.1664486830887337,
+        1.6256667294980607,
+        1.892970030170803
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_968",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "TerrainRelief_RockOutcrop-1_6"
+      ],
+      "scale": [
+        0.918063471612711,
+        1.095808912667095,
+        1.525777393101579
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_969",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_0"
+      ],
+      "scale": [
+        1.404561947524151,
+        1.3334701976658798,
+        1.6626719226652082
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_970",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_1"
+      ],
+      "scale": [
+        1.0377972931504098,
+        1.3833133334558303,
+        1.7737571674305466
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_971",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_2"
+      ],
+      "scale": [
+        0.9003486132727772,
+        0.8638345891154681,
+        1.1225327294921337
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_972",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_3"
+      ],
+      "scale": [
+        0.6926420952415231,
+        1.226120554244567,
+        1.0400629786088316
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_973",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_4"
+      ],
+      "scale": [
+        1.5069272030791874,
+        1.7869642887784865,
+        2.103098349462702
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_974",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_5"
+      ],
+      "scale": [
+        0.7367069102019862,
+        0.7294119515918709,
+        1.4028520405880105
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_975",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "TerrainRelief_RockOutcrop1_6"
+      ],
+      "scale": [
+        1.346575531505528,
+        1.2989769432218992,
+        1.2892211268421485
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_976",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "TerrainRelief_InnShrub0"
+      ],
+      "scale": [
+        0.6789062170980585,
+        0.5597562961770933,
+        0.5689772016359695
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_977",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "TerrainRelief_InnShrub1"
+      ],
+      "scale": [
+        0.8493955229390443,
+        0.7737388165356933,
+        0.5689772016359695
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_978",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "TerrainRelief_InnShrub2"
+      ],
+      "scale": [
+        0.8848391856342701,
+        0.86470437567421,
+        0.5689772016359695
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_979",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock-1_0"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.6622870670935885,
+        3.576412962640492
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_980",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_0"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.476837677005282
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_981",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock-1_1"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.2079955723455265,
+        2.9137969800786037
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_982",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_1"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.4302538110385337
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_983",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock-1_2"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.898674050586376,
+        2.830670888352982
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_984",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_2"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.347646064694959
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_985",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock-1_3"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.662287067093588,
+        3.791912570395777
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_986",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_3"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.3328117817999345
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_987",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock-1_4"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.2079955723455265,
+        2.9645052177050983
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_988",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_4"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.601613545531558
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_989",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock-1_5"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.898674050586376,
+        2.8110395590788073
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_990",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_5"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.38783485425804
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_991",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock-1_6"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.6622870670935885,
+        3.8876363807271757
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_992",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_6"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.180161503864515
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_993",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock-1_7"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.207995572345527,
+        3.247908646308953
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_994",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_7"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.390523143780754
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_995",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock-1_8"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.898674050586376,
+        3.014672223316375
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_996",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_8"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.551504364956699
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_997",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock-1_9"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.6622870670935885,
+        3.54547823528813
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_998",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_9"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.663859393159157,
+        3.169451102641823
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_999",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock-1_10"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.2079955723455265,
+        2.91075051194771
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1000",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket-1_10"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.298476834689842
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1001",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock-1_0"
+      ],
+      "scale": [
+        1.9297767761359519,
+        1.7836028960053834,
+        3.1359947444174523
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1002",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_0"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.212908114555886
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1003",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock-1_1"
+      ],
+      "scale": [
+        2.164814280586392,
+        2.500936335754583,
+        3.8053656933495623
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1004",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_1"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.1713812275569238
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1005",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock-1_2"
+      ],
+      "scale": [
+        2.046417417817935,
+        2.07417765887004,
+        2.9708176914390347
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1006",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_2"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.734383864030309
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1007",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock-1_3"
+      ],
+      "scale": [
+        1.9297767761359519,
+        1.7836028960053834,
+        2.9669643001266746
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1008",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_3"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.689024372549785
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1009",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock-1_4"
+      ],
+      "scale": [
+        1.7318514244691137,
+        2.500936335754583,
+        2.3205382244522266
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1010",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_4"
+      ],
+      "scale": [
+        3.0080767772960133,
+        3.3076508410464607,
+        1.9011007734947125
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1011",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock-1_5"
+      ],
+      "scale": [
+        1.6371339342543476,
+        2.07417765887004,
+        1.979773484441793
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1012",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_5"
+      ],
+      "scale": [
+        3.0080767772960133,
+        3.3076508410464607,
+        2.0623070700216695
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1013",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock-1_6"
+      ],
+      "scale": [
+        1.5438214209087615,
+        1.7836028960053834,
+        1.914855437051964
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1014",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_6"
+      ],
+      "scale": [
+        3.0080767772960133,
+        3.3076508410464607,
+        2.211823394827419
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1015",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock-1_7"
+      ],
+      "scale": [
+        1.7318514244691137,
+        2.500936335754583,
+        2.279648124399919
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1016",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_7"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.394174272417556
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1017",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock-1_8"
+      ],
+      "scale": [
+        2.046417417817935,
+        2.07417765887004,
+        2.9751878557445464
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1018",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_8"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.325392325996442
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1019",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock-1_9"
+      ],
+      "scale": [
+        1.9297767761359519,
+        1.7836028960053834,
+        3.018141626446336
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1020",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_9"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.705762627136751
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1021",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock-1_10"
+      ],
+      "scale": [
+        2.164814280586392,
+        2.500936335754583,
+        3.8061196596957756
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1022",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_10"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.331876854527426
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1023",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock-1_11"
+      ],
+      "scale": [
+        2.046417417817935,
+        2.07417765887004,
+        3.240723112452892
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1024",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket-1_11"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.2656509288678004
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1025",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock1_0"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.898674050586376,
+        2.8089111392379005
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1026",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_0"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.2868799734316085
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1027",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock1_1"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.6622870670935885,
+        3.4872523206559087
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1028",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_1"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.31110879104451
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1029",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock1_2"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.2079955723455265,
+        3.2092769027039756
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1030",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_2"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.785739334379096
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1031",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock1_3"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.8986740505863755,
+        2.943074674096131
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1032",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_3"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.624801714003494
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1033",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock1_4"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.6622870670935885,
+        3.56483236070702
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1034",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_4"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.271017201726317
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1035",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock1_5"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.2079955723455265,
+        3.304196121802626
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1036",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_SideThicket1_5"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.174430931348227
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1037",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock1_6"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.898674050586376,
+        3.1429290614369245
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1038",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_6"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.378955804364676
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1039",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock1_7"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.662287067093589,
+        3.633334959167284
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1040",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_7"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.7526306321641223
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1041",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_SideRock1_8"
+      ],
+      "scale": [
+        1.9223921197683629,
+        2.2079955723455265,
+        3.0758173442758103
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1042",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_8"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.5920745892958843
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1043",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_SideRock1_9"
+      ],
+      "scale": [
+        1.8128206078852882,
+        1.898674050586376,
+        2.883064935904315
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1044",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_9"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.663859393159157,
+        3.7125730022046834
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1045",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_SideRock1_10"
+      ],
+      "scale": [
+        2.0336134150963074,
+        2.6622870670935885,
+        3.6484703985798963
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1046",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_SideThicket1_10"
+      ],
+      "scale": [
+        3.394531085490293,
+        3.6638593931591563,
+        3.289666839169856
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1047",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock1_0"
+      ],
+      "scale": [
+        2.046417417817935,
+        2.07417765887004,
+        3.104815379977108
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1048",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_0"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.5504353936667425
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1049",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock1_1"
+      ],
+      "scale": [
+        1.9297767761359519,
+        1.7836028960053834,
+        3.2373375894577108
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1050",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_EndThicket1_1"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.5938297764909053
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1051",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock1_2"
+      ],
+      "scale": [
+        2.164814280586392,
+        2.500936335754583,
+        3.8413406124192586
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1052",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_2"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.47065686654827
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1053",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock1_3"
+      ],
+      "scale": [
+        2.046417417817935,
+        2.07417765887004,
+        3.287146010977503
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1054",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_3"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.753565993820036
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1055",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock1_4"
+      ],
+      "scale": [
+        1.5438214209087615,
+        1.7836028960053834,
+        1.7536085746630117
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1056",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_4"
+      ],
+      "scale": [
+        3.0080767772960133,
+        3.3076508410464607,
+        2.1254747691822775
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1057",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock1_5"
+      ],
+      "scale": [
+        1.7318514244691137,
+        2.500936335754583,
+        2.368146861194738
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1058",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_5"
+      ],
+      "scale": [
+        3.0080767772960133,
+        3.3076508410464607,
+        2.0705572725310355
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1059",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock1_6"
+      ],
+      "scale": [
+        1.6371339342543476,
+        2.07417765887004,
+        1.8778621104377793
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1060",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_6"
+      ],
+      "scale": [
+        3.0080767772960133,
+        3.3076508410464607,
+        2.1547812916448583
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1061",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock1_7"
+      ],
+      "scale": [
+        1.5438214209087615,
+        1.7836028960053834,
+        1.6897765752444756
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1062",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_7"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.2357675180065693
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1063",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock1_8"
+      ],
+      "scale": [
+        2.164814280586392,
+        2.500936335754583,
+        3.6753674054364875
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1064",
+      "category": "Bushes",
+      "mesh": "Bush_Common_Flowers",
+      "replaced": [
+        "BlockedEdge_EndThicket1_8"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.37892774900484
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1065",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_1",
+      "replaced": [
+        "BlockedEdge_EndRock1_9"
+      ],
+      "scale": [
+        2.046417417817935,
+        2.07417765887004,
+        3.080268723402627
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1066",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_9"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.4109345183638426
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1067",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_3",
+      "replaced": [
+        "BlockedEdge_EndRock1_10"
+      ],
+      "scale": [
+        1.9297767761359519,
+        1.7836028960053834,
+        3.069527177471941
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1068",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_10"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.7488667803148
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1069",
+      "category": "Rocks",
+      "mesh": "Rock_Medium_2",
+      "replaced": [
+        "BlockedEdge_EndRock1_11"
+      ],
+      "scale": [
+        2.164814280586392,
+        2.500936335754583,
+        3.599860949367972
+      ]
+    },
+    {
+      "actor": "StaticMeshActor_1070",
+      "category": "Bushes",
+      "mesh": "Bush_Common",
+      "replaced": [
+        "BlockedEdge_EndThicket1_11"
+      ],
+      "scale": [
+        3.7600959716200166,
+        3.3076508410464607,
+        3.310503532691741
+      ]
+    }
+  ],
+  "counts": {
+    "Trees": 73,
+    "Rocks": 94,
+    "Bushes": 124,
+    "Plants": 24
+  },
+  "protected_actors": 27,
+  "formal_unchanged": true
+}
