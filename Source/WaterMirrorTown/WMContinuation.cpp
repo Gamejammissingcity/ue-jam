@@ -1,4 +1,6 @@
 #include "WMGameplay.h"
+#include "WML2Cloud.h"
+#include "WML3Maze.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "Kismet/GameplayStatics.h"
 #include "EngineUtils.h"
@@ -31,7 +33,7 @@ FName AWMDirector::ResolveRestartMap(int32 Level,FName CurrentMap) {
 
 FString AWMDirector::ProgressSlot() const {
  FString Slot=TEXT("MissingWaterCityProgress");
- if(bTesting) {
+ if(bTesting||bAutomationRun) {
   Slot=TEXT("__WMRuntimeTest");
   FParse::Value(FCommandLine::Get(),TEXT("WMSaveSlot="),Slot);
  }
@@ -48,12 +50,13 @@ bool AWMDirector::CaptureSave(UWMProgressSave* Save) const {
  for(TActorIterator<AActor> It(GetWorld());It;++It)
   if(It->ActorHasTag("Boat")||It->ActorHasTag("Gate")||It->ActorHasTag("WaterLevel")||It->ActorHasTag("Wheel"))
    Save->MechanismTransforms.Add(It->GetFName(),It->GetActorTransform());
+ if(auto* Cloud=AWML2CloudDirector::Get(this))if(!Cloud->CaptureSave(Save))return false;
  return true;
 }
 bool AWMDirector::SaveGame() {
  const bool OK=State()&&!bMainMenu&&State()->SaveProgress(ProgressSlot());
  bHasContinueSave=OK||UGameplayStatics::DoesSaveGameExist(ProgressSlot(),0);
- Notice=OK?TEXT("进度已保存"):TEXT("保存失败：请站稳，并等待水镜切换结束后重试");NoticeTime=5;
+ Notify(OK?TEXT("进度已保存"):TEXT("保存失败：请站稳，并等待水镜切换结束后重试"),5);
  return OK;
 }
 bool AWMDirector::ContinueGame() {
@@ -63,18 +66,20 @@ bool AWMDirector::ContinueGame() {
     Save->PlayerTransform.ContainsNaN()||Save->ViewRotation.ContainsNaN()||
     Save->CheckpointTransform.ContainsNaN()||!FMath::IsFinite(Save->MechanismTime)||
     Save->MechanismTime < -1.f||Save->MechanismTime>3.5f) {
-  Notice=TEXT("存档不存在或不兼容；原存档未删除");NoticeTime=8;return false;
+  Notify(TEXT("存档不存在或不兼容；原存档未删除"),8);return false;
  }
  for(const auto& Pair:Save->MechanismTransforms)if(Pair.Value.ContainsNaN())return false;
  if(Save->HasSceneSnapshot&&ResolveSceneMap(Save->CurrentLevel,Save->SceneMap).IsNone()){
-  Notice=TEXT("存档地图与章节不兼容，原存档保留");NoticeTime=8;return false;
+  Notify(TEXT("存档地图与章节不兼容，原存档保留"),8);return false;
  }
  // 兼容旧版在已完成章节出口保存的记录，继续时进入下一章，避免卡在已完成出口。
  if(!bStandalonePreview&&Save->CurrentLevel<3&&Save->Flags.FindRef(FName(*FString::Printf(TEXT("bL%dCompleted"),Save->CurrentLevel)))) {
   ++Save->CurrentLevel;Save->InMemory=false;Save->HasCheckpoint=false;Save->HasSceneSnapshot=false;
  }
+ if(Save->CurrentLevel==2&&Save->HasSceneSnapshot&&Save->Cloud.Version!=1){Notify(TEXT("此 L2 存档来自旧地图，请从新游戏进入新版 L2；原存档保留"),8);return false;}
+ if(Save->CurrentLevel==3&&Save->HasSceneSnapshot&&Save->Maze.Version!=1){Notify(TEXT("此存档来自旧版 L3 地图，原存档保留，请从新章节开始"),8);return false;}
  const FName Map=Save->HasSceneSnapshot?ResolveSceneMap(Save->CurrentLevel,Save->SceneMap):LevelMap(Save->CurrentLevel);
- if(Map.IsNone()||!FPackageName::DoesPackageExist(Map.ToString())){Notice=TEXT("存档对应地图不可用，原存档保留");NoticeTime=8;return false;}
+ if(Map.IsNone()||!FPackageName::DoesPackageExist(Map.ToString())){Notify(TEXT("存档对应地图不可用，原存档保留"),8);return false;}
  S->PendingRestore=Save;
  UGameplayStatics::SetGamePaused(this,false);
  UGameplayStatics::OpenLevel(this,Map);
@@ -91,8 +96,10 @@ bool AWMDirector::RestoreSavedScene() {
  for(const auto& Pair:Save->MechanismTransforms)if(!Live.Contains(Pair.Key))return false;
  for(const auto& Pair:Save->MechanismTransforms)Live[Pair.Key]->SetActorTransform(Pair.Value);
  MechanismTime=Save->MechanismTime;World=Save->InMemory?EWMWorld::Memory:EWMWorld::Reality;
+ if(auto* Cloud=AWML2CloudDirector::Get(this))if(!Cloud->RestoreSave(Save))return false;
  ApplyWorld();
  Checkpoint=Save->HasCheckpoint?Save->CheckpointTransform.GetLocation():SpawnPoint;
+ CheckpointWorld=Save->Cloud.Version==1?(Save->CheckpointInMemory?EWMWorld::Memory:EWMWorld::Reality):World;
  bCheckpointThird=Save->CheckpointThirdPerson;
  bool Placed=SafeTeleport(Save->PlayerTransform.GetLocation());
  bool Exact=Placed;
@@ -104,11 +111,12 @@ bool AWMDirector::RestoreSavedScene() {
   PC->SetControlRotation(Rotation);PC->bInputModeInitialized=false;
  }
  bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(P->GetActorLocation()))Third=true;
+ if(auto* Cloud=AWML2CloudDirector::Get(this))Third=Cloud->UsesThirdPerson();
  P->CameraMode(Third);S->InMemory=World==EWMWorld::Memory;
  UpdateMemoryLook(0,true);
- bMainMenu=false;bPaused=false;bWon=(bStandalonePreview&&Has("bL1Completed"))||(Chapter==3&&Has("bL3Completed"));
+ bMainMenu=false;bPaused=false;bWon=(bStandalonePreview&&Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter))))||(Chapter==3&&Has("bL3Completed"));
  Dialogue.Empty();DialogueNode=nullptr;bPendingDoctorCompletion=false;bJournal=false;Focus=nullptr;PendingMirror=nullptr;Transition=-1;
- Notice=Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留");NoticeTime=6;
+ Notify(Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留"),6);
  if(bTesting){
   TestIndex=Save->ValidationRouteIndex;bControlProbeDone=true;TestWarmup=1;
   bool TransformsMatch=true;for(const auto& Pair:Save->MechanismTransforms)TransformsMatch&=Live[Pair.Key]->GetActorTransform().Equals(Pair.Value,.01f);
@@ -118,23 +126,30 @@ bool AWMDirector::RestoreSavedScene() {
  return true;
 }
 float AWMDirector::GetMechanismProgress() const {
- if(MechanismTime>=0)return FMath::Clamp(MechanismTime/3.f,0.f,1.f);
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))return Maze->GetFountainProgress();
+ if(MechanismTime>=0)return FMath::Clamp(MechanismTime/WaterRiseDuration,0.f,1.f);
  const FName Complete=Chapter==1?FName("bL1BoatMoved"):Chapter==2?FName("bL2MirrorActive"):Chapter==3?FName("bL3Mirror1Active"):NAME_None;
  return Has(Complete)?1.f:0.f;
 }
 bool AWMDirector::TryCompleteLevel() {
  const FName Key(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
- if(Has(Key))return false;
+ if(Has(Key)||Locked())return false;
  if(!CanCompleteLevel()){
-  Notice=World==EWMWorld::Memory?TEXT("出口未开放：请先通过水镜返回现实"):TEXT("出口未开放：")+Objective();
-  NoticeTime=3;
+  Notify(World==EWMWorld::Memory?TEXT("出口未开放：请先通过水镜返回现实"):TEXT("出口未开放：")+Objective(),3);
   return false;
  }
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))if(!Maze->CanEnterExit()){Notify(TEXT("请在现实出口区域站稳，并结束当前交互后通关"),3);return false;}
  FinishLevel();return Has(Key);
 }
 TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
  TArray<FWMDialogueTopic> Result;
  if(!IsValid(DialogueNode)||Dialogue.IsEmpty())return Result;
+ if(Chapter==3&&DialogueNode->Id=="ArchiveMap") {
+  const FName Ids[]={"ChoiceWest","ChoiceEast","ChoiceMarket"};
+  const TCHAR* Labels[]={TEXT("西岸水渠路"),TEXT("东岸屋顶路"),TEXT("集市近路")};
+  for(int32 I=0;I<3;++I){FWMDialogueTopic Topic;Topic.Id=Ids[I];Topic.Label=Labels[I];Result.Add(Topic);}
+  return Result;
+ }
  for(const auto& Topic:DialogueNode->Topics)
   if(!Topic.Id.IsNone()&&!Topic.Label.IsEmpty()&&(Topic.RequiredFlag.IsNone()||Has(Topic.RequiredFlag)))Result.Add(Topic);
  // 没有正式配置时展示现有任务与线索，不另写剧情；E/D 交付后由节点 Topics 替换。
@@ -150,7 +165,7 @@ void AWMDirector::CloseDialogue(bool Confirmed) {
   World==EWMWorld::Reality&&Has("bL2ClueCollected")&&Has("bL2Returned");
  bPendingDoctorCompletion=false;Dialogue.Empty();DialogueNode=nullptr;EvidenceTitle.Empty();
  if(FinishDoctor){
-  Flag("bL2DoctorFinished");Notice=TEXT("医生对话已完成，旧街出口已开放");NoticeTime=5;
+  Flag("bL2DoctorFinished");Notify(TEXT("医生对话已完成，旧街出口已开放"),5);
   if(bTesting)TestCheck(Has("bL2DoctorFinished")&&CanCompleteLevel(),TEXT("L2 doctor confirmation unlocks exit after dialogue closes"));
  }
 }

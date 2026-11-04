@@ -12,11 +12,39 @@
 
 class UCameraComponent; class USpringArmComponent; class UStaticMeshComponent; class UInputAction; class UInputMappingContext; class AWMDirector;
 UENUM(BlueprintType) enum class EWMWorld : uint8 { Reality, Memory };
+UENUM(BlueprintType) enum class EWMMirrorAvailability : uint8 { Locked, Available, Sealed };
 UENUM(BlueprintType) enum class EWMKind : uint8 { Mirror, Lever, NPC, Readable, Clue, Return, Checkpoint, JumpZone, Route, FinishJump, FarBank, Exit, Fall };
 
 // B 的公共进度数据；不保存关卡 Actor，不生成或替换地图。
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FWMStateChanged, FName, StateName, bool, Value, int32, Revision);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FWMLevelCompleted, int32, CompletedLevel, int32, NextLevel);
+USTRUCT() struct FWMCloudSnapshot {
+ GENERATED_BODY()
+ UPROPERTY() int32 Version=0;
+ UPROPERTY() float Clock=0;
+ UPROPERTY() TMap<FName,float> Activated;
+ UPROPERTY() TMap<FName,float> LastTouches;
+ UPROPERTY() int32 Checkpoint=0;
+ UPROPERTY() int32 PuzzleProgress=0;
+ UPROPERTY() int32 RouteIndex=0;
+ UPROPERTY() int32 DoubleCount=0;
+ UPROPERTY() int32 DashCount=0;
+ UPROPERTY() int32 RechargeCount=0;
+ UPROPERTY() int32 SpringCount=0;
+ UPROPERTY() float GlideSeconds=0;
+ UPROPERTY() float RunSeconds=0;
+};
+USTRUCT() struct FWMMazeSnapshot {
+ GENERATED_BODY()
+ UPROPERTY() int32 Version=0;
+ UPROPERTY() int32 Checkpoint=0;
+ UPROPERTY() int32 StairA=0;
+ UPROPERTY() int32 StairB=0;
+ UPROPERTY() int32 RouteIndex=0;
+ UPROPERTY() float Time=0;
+ UPROPERTY() float MirrorCooldown=0;
+ UPROPERTY() TMap<FName,float> Expiries;
+};
 UCLASS() class WATERMIRRORTOWN_API UWMProgressSave : public USaveGame {
  GENERATED_BODY()
 public:
@@ -29,6 +57,9 @@ public:
  UPROPERTY() bool HasCheckpoint=false;
  UPROPERTY() FTransform CheckpointTransform;
  UPROPERTY() bool CheckpointThirdPerson=false;
+ UPROPERTY() bool CheckpointInMemory=false;
+ UPROPERTY() FWMCloudSnapshot Cloud;
+ UPROPERTY() FWMMazeSnapshot Maze;
  UPROPERTY() TMap<FName,FString> Evidence;
  UPROPERTY() bool HasSceneSnapshot=false;
  // Optional in schema 2: older saves use their chapter's formal map.
@@ -53,10 +84,11 @@ public:
  // 统一查询兼容旧 B 接口的别名，存储仍只使用 A 工程原有的状态。
  UFUNCTION(BlueprintPure,Category="B Public") bool HasState(FName StateName) const;
  UFUNCTION(BlueprintCallable,Category="B Public") void SetState(FName StateName,bool Value);
- UFUNCTION(BlueprintCallable,Category="B Public") void RecordCheckpoint(const FTransform& Transform,bool ThirdPerson);
+ UFUNCTION(BlueprintCallable,Category="B Public") void RecordCheckpoint(const FTransform& Transform,bool ThirdPerson,bool InMemoryWorld=false);
  UFUNCTION(BlueprintCallable,Category="B Public") bool SaveProgress(const FString& SlotName=TEXT("MissingWaterCityProgress"));
  // 数据接口不直接改变活动场景；续玩通过 Director 的 ContinueGame 重新加载并恢复。
  UFUNCTION(BlueprintCallable,Category="B Public") bool LoadProgress(const FString& SlotName=TEXT("MissingWaterCityProgress"));
+ UFUNCTION(BlueprintCallable,Category="B Public") void SetWorldState(bool InMemoryWorld);
  UFUNCTION(BlueprintCallable,Category="B Public") bool AddEvidence(FName Id,const FString& Text);
  void ApplySave(const UWMProgressSave* Save);
  UPROPERTY(BlueprintReadOnly,Category="B Public") TMap<FName,FString> Evidence;
@@ -71,7 +103,9 @@ public:
  UPROPERTY(BlueprintReadOnly,Category="B Public") bool HasCheckpoint=false;
  UPROPERTY(BlueprintReadOnly,Category="B Public") FTransform CheckpointTransform;
  UPROPERTY(BlueprintReadOnly,Category="B Public") bool CheckpointThirdPerson=false;
+ UPROPERTY(BlueprintReadOnly,Category="B Public") bool CheckpointInMemory=false;
  UPROPERTY(BlueprintReadOnly,Category="B Public") bool LastSaveSucceeded=false;
+ bool bProgressDirty=false;
 };
 
 USTRUCT(BlueprintType) struct FWMDialogueTopic {
@@ -102,6 +136,7 @@ public:
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") bool bUseDestinationRotation=false;
  UPROPERTY(EditAnywhere,BlueprintReadWrite,Category="Water Mirror") FRotator DestinationRotation;
  UFUNCTION(BlueprintPure,Category="Water Mirror") bool Active(const AWMDirector* D) const;
+ UFUNCTION(BlueprintPure,Category="Water Mirror") EWMMirrorAvailability MirrorAvailability(const AWMDirector* D) const;
  bool Contains(FVector P) const;
 };
 
@@ -138,13 +173,17 @@ public:
  void CameraMode(bool Third);
 };
 
-UCLASS() class WATERMIRRORTOWN_API AWMController : public APlayerController {
+UCLASS(Config=Game) class WATERMIRRORTOWN_API AWMController : public APlayerController {
  GENERATED_BODY()
 public:
  AWMController();
  virtual void OnPossess(APawn* InPawn) override;
  virtual void PlayerTick(float Delta) override;
  void RefreshInputMode();
+ UPROPERTY(Config,BlueprintReadOnly,Category="Input") FKey InteractionKey=EKeys::E;
+ UPROPERTY(Config,BlueprintReadOnly,Category="Input") FKey NotebookKey=EKeys::J;
+ UFUNCTION(BlueprintCallable,Category="Input") bool RebindUIKey(FName Action,FKey Key);
+ FString KeyHint(bool Notebook=false) const;
  bool bInputModeInitialized=false;
  AWMDirector* Director() const;
 };
@@ -170,6 +209,9 @@ public:
  UPROPERTY(BlueprintReadOnly) FString Dialogue;
  UPROPERTY(BlueprintReadOnly) FString EvidenceTitle;
  UPROPERTY(BlueprintReadOnly) FString Notice;
+ UFUNCTION(BlueprintCallable,Category="UI") void Notify(const FString& Message,float Duration=4.f);
+ void TickNotifications(float DeltaSeconds);
+ TArray<TPair<FString,float>> PendingNotices;
  UPROPERTY(BlueprintReadOnly) bool bJournal=false;
  UPROPERTY(BlueprintReadOnly) float Transition=-1;
  UPROPERTY(BlueprintReadOnly) AWMNode* Focus=nullptr;
@@ -186,6 +228,9 @@ public:
  UFUNCTION(BlueprintCallable) void Interact();
  UFUNCTION(BlueprintCallable,Category="B Public") void CloseDialogue(bool Confirmed=true);
  UFUNCTION(BlueprintCallable) void UseNode(AWMNode* Node);
+ bool HasInteractionLineOfSight(const AWMNode* Node) const;
+ void RunLevelIntegrationTests();
+ bool bIntegrationTestDone=false;
  UFUNCTION(BlueprintCallable) void StartGame();
  UFUNCTION(BlueprintCallable) void Escape();
  UFUNCTION(BlueprintCallable) void Restart();
@@ -198,6 +243,8 @@ public:
  UFUNCTION(BlueprintPure,Category="B Public") bool CanCompleteLevel() const;
  // 同一机关时间轴的归一化进度，供水面/镜面表现查询，不另维护动画时钟。
  UFUNCTION(BlueprintPure,Category="B Public") float GetMechanismProgress() const;
+ static constexpr float WaterRiseDuration=3.f;
+ static constexpr float WaterRiseHeight=70.f;
  UFUNCTION(BlueprintPure,Category="B Public") static FName LevelMap(int32 Level);
  UFUNCTION(BlueprintPure,Category="B Public") TArray<FWMDialogueTopic> AvailableTopics() const;
  UFUNCTION(BlueprintCallable,Category="B Public") void SelectTopic(FName Id);
@@ -227,17 +274,23 @@ public:
  void FinishLevel();
  AWMNode* Find(FName Id) const;
  FVector Checkpoint;
+ EWMWorld CheckpointWorld=EWMWorld::Reality;
  bool bCheckpointThird=false;
  bool bSwitched=false;
  float MechanismTime=-1;
  float NoticeTime=0;
+ float AutosaveRetry=0;
  TMap<TWeakObjectPtr<AActor>,FVector> InitialLocations;
  bool bTesting=false;
+ bool bAutomationRun=false;
  int32 TestIndex=0;
  float StepTime=0;
  bool bJumpSent=false;
  float TestWarmup=0;
  bool bFinalShot=false;
+ float TestAimTime=0;
+ int32 RespawnCount=0;
+ int32 TestFallStart=-1;
  float ControlProbeTime=0;
  bool bControlProbeDone=false;
  FRotator ControlProbeRotation;
@@ -258,7 +311,12 @@ public:
  TSharedPtr<class SWidget> RootWidget;
  TSharedPtr<struct FWMHUDArt> HUDArt;
  void BuildReferenceLayout(const TSharedRef<class SOverlay>& Root);
+ void BuildHandoffHUD(const TSharedRef<class SOverlay>& Root);
+ FString KeyRebindStatus;
  bool CloseLayoutPage();
+ bool IsSelectingKey() const;
+ TSharedPtr<class SInputKeySelector> InteractionSelector;
+ TSharedPtr<class SInputKeySelector> NotebookSelector;
  UFUNCTION() void OpenHistory();
  UFUNCTION() void OpenOptions();
  TSharedPtr<class SVerticalBox> HistoryRows;

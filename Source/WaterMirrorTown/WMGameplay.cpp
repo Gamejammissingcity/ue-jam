@@ -1,4 +1,6 @@
 #include "WMGameplay.h"
+#include "WML2Cloud.h"
+#include "WML3Maze.h"
 #include "Camera/CameraComponent.h"
 #include "Camera/CameraActor.h"
 #include "GameFramework/SpringArmComponent.h"
@@ -39,6 +41,7 @@
 #include "Widgets/SBoxPanel.h"
 #include "Widgets/Text/STextBlock.h"
 #include "Widgets/Input/SButton.h"
+#include "Widgets/Input/SInputKeySelector.h"
 #include "Widgets/Images/SImage.h"
 #include "Brushes/SlateColorBrush.h"
 #include "Brushes/SlateNoResource.h"
@@ -55,6 +58,14 @@
 
 AWMNode::AWMNode(){ RootComponent=CreateDefaultSubobject<USceneComponent>(TEXT("Root")); }
 bool AWMNode::Active(const AWMDirector* D) const { return bEnabled && D && (WorldFilter<0 || WorldFilter==(int32)D->World) && (RequiresFlag.IsNone() || D->Has(RequiresFlag)); }
+EWMMirrorAvailability AWMNode::MirrorAvailability(const AWMDirector* D) const {
+ if(!D||!bEnabled||(WorldFilter>=0&&WorldFilter!=int32(D->World)))return EWMMirrorAvailability::Locked;
+ if(D->Chapter==3&&(Id=="M7"||Id=="M7Return")&&!D->Has("L3_M7Unlocked"))return EWMMirrorAvailability::Sealed;
+ if(!Active(D))return EWMMirrorAvailability::Locked;
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))
+  if(!Maze->IsMirrorAvailable(Id))return EWMMirrorAvailability::Locked;
+ return EWMMirrorAvailability::Available;
+}
 bool AWMNode::Contains(FVector P) const { FVector V=(P-GetActorLocation()).GetAbs(); return V.X<Extent.X && V.Y<Extent.Y && V.Z<Extent.Z; }
 
 AWMCharacter::AWMCharacter(){
@@ -98,23 +109,65 @@ void AWMCharacter::LookPitch(const FInputActionValue& V){auto* PC=Cast<AWMContro
 void AWMCharacter::CameraMode(bool T){bThird=T;Arm->TargetArmLength=T?380:0;Arm->SetRelativeLocation(FVector(0,0,T?90:65));GetMesh()->SetVisibility(T);Body->SetVisibility(T&&!GetMesh()->GetSkeletalMeshAsset());}
 AWMDirector* AWMController::Director() const {for(TActorIterator<AWMDirector> I(GetWorld());I;++I)return *I;return nullptr;}
 AWMController::AWMController(){bShouldPerformFullTickWhenPaused=true;PrimaryActorTick.bTickEvenWhenPaused=true;}
+FString AWMController::KeyHint(bool Notebook) const
+{
+ return (Notebook ? NotebookKey : InteractionKey).GetDisplayName().ToString();
+}
+bool AWMController::RebindUIKey(FName Action,FKey Key)
+{
+ const TArray<FKey> Reserved = {EKeys::W,EKeys::A,EKeys::S,EKeys::D,EKeys::SpaceBar,EKeys::Escape,EKeys::Enter,
+  EKeys::LeftShift,EKeys::RightShift,EKeys::Q,EKeys::LeftMouseButton,EKeys::RightMouseButton};
+ if (!Key.IsValid() || Key.IsModifierKey() || Key.IsGamepadKey() || Key.IsMouseButton() || Key.IsAxis1D() || Key.IsAxis2D() ||
+     Reserved.Contains(Key) || (Action!=TEXT("Interact") && Action!=TEXT("Notebook"))) return false;
+ FKey& Target = Action==TEXT("Notebook") ? NotebookKey : InteractionKey;
+ const FKey Other = Action==TEXT("Notebook") ? InteractionKey : NotebookKey;
+ if (Key==Other) return false;
+ Target=Key;
+ SaveConfig();
+ return true;
+}
 void AWMController::OnPossess(APawn* P){Super::OnPossess(P);if(P)SetControlRotation(FRotator(0,P->GetActorRotation().Yaw,0));ResetIgnoreLookInput();ResetIgnoreMoveInput();bInputModeInitialized=false;}
 void AWMController::RefreshInputMode(){auto* D=Director();if(!D)return;bool UI=D->Modal();if(bInputModeInitialized&&UI==bShowMouseCursor)return;bInputModeInitialized=true;bShowMouseCursor=UI;if(UI){FInputModeGameAndUI Mode;Mode.SetHideCursorDuringCapture(false);SetInputMode(Mode);}else{FInputModeGameOnly Mode;Mode.SetConsumeCaptureMouseDown(false);SetInputMode(Mode);ResetIgnoreLookInput();ResetIgnoreMoveInput();UWidgetBlueprintLibrary::SetFocusToGameViewport();}}
 void AWMController::PlayerTick(float D){
  Super::PlayerTick(D);auto* M=Director();if(!M)return;
  RefreshInputMode();
+ if (const auto* HUD = Cast<AWMHUD>(GetHUD()); HUD && HUD->IsSelectingKey()) return;
  if(WasInputKeyJustPressed(EKeys::Escape)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Escape();}
- if(WasInputKeyJustPressed(EKeys::J)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Journal();}
+ if(WasInputKeyJustPressed(NotebookKey)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Journal();}
  if(WasInputKeyJustPressed(EKeys::Enter)){if(auto* HUD=Cast<AWMHUD>(GetHUD());HUD&&HUD->CloseLayoutPage())return;if(M->bMainMenu)M->StartGame();else if(M->bWon)M->Restart();else{M->CloseDialogue();if(auto* HUD=Cast<AWMHUD>(GetHUD()))HUD->CloseLayoutPage();M->bJournal=false;M->bPaused=false;UGameplayStatics::SetGamePaused(this,false);}}
- if(WasInputKeyJustPressed(EKeys::E)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Interact();}
+ if(WasInputKeyJustPressed(InteractionKey)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Interact();}
  if(!M->Locked()){
   FRotator Rot=GetControlRotation();Rot.Pitch=FMath::ClampAngle(Rot.Pitch,-75,75);Rot.Roll=0;SetControlRotation(Rot);
-  if(WasInputKeyJustPressed(EKeys::SpaceBar))if(auto* C=Cast<AWMCharacter>(GetPawn()))C->Jump();
+  if(auto* Cloud=AWML2CloudDirector::Get(this)){Cloud->Input(D);}else if(WasInputKeyJustPressed(EKeys::SpaceBar))if(auto* C=Cast<AWMCharacter>(GetPawn()))C->Jump();
   if(WasInputKeyJustReleased(EKeys::SpaceBar))if(auto* C=Cast<AWMCharacter>(GetPawn()))C->StopJumping();
  }
 }
 AWMGameMode::AWMGameMode(){DefaultPawnClass=AWMCharacter::StaticClass();PlayerControllerClass=AWMController::StaticClass();HUDClass=AWMHUD::StaticClass();}
 AWMDirector::AWMDirector(){PrimaryActorTick.bCanEverTick=true;}
+void AWMDirector::Notify(const FString& Message,float Duration)
+{
+ if (Message.IsEmpty() || Notice==Message || PendingNotices.ContainsByPredicate(
+  [&Message](const TPair<FString,float>& Item){return Item.Key==Message;})) return;
+ Duration = FMath::Clamp(Duration,1.f,10.f);
+ if (Notice.IsEmpty())
+ {
+  Notice=Message;
+  NoticeTime=Duration;
+ }
+ else PendingNotices.Emplace(Message,Duration);
+}
+void AWMDirector::TickNotifications(float DeltaSeconds)
+{
+ NoticeTime=FMath::Max(0.f,NoticeTime-DeltaSeconds);
+ if (NoticeTime>0.f) return;
+ Notice.Empty();
+ if (!PendingNotices.IsEmpty())
+ {
+  Notice=PendingNotices[0].Key;
+  NoticeTime=PendingNotices[0].Value;
+  PendingNotices.RemoveAt(0);
+ }
+}
 UWMGameInstance* AWMDirector::State()const{return Cast<UWMGameInstance>(GetGameInstance());}
 AWMCharacter* AWMDirector::Player()const{return Cast<AWMCharacter>(UGameplayStatics::GetPlayerCharacter(this,0));}
 bool AWMDirector::Has(FName F)const{return State()&&State()->Has(F);}
@@ -125,13 +178,14 @@ AWMNode* AWMDirector::Find(FName Id)const{for(auto* N:Nodes)if(IsValid(N)&&N->Id
 void AWMDirector::BeginPlay(){
  Super::BeginPlay();
  // 保留地图中的旧独立预览标记；三关开放由运行入口控制，测试可单独运行 L1。
- bStandalonePreview=FParse::Param(FCommandLine::Get(),TEXT("WMTestL1"));
+ bStandalonePreview=FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL1"))||(Chapter==2&&(FParse::Param(FCommandLine::Get(),TEXT("WMTestL2"))||FParse::Param(FCommandLine::Get(),TEXT("WMCloudStandalone"))))||(Chapter==3&&FParse::Param(FCommandLine::Get(),TEXT("WMTestL3")));
  for(TActorIterator<AWMNode>I(GetWorld());I;++I)Nodes.Add(*I);
  if(State()){State()->CurrentLevel=Chapter;State()->InMemory=false;State()->HasCheckpoint=false;}
- Checkpoint=SpawnPoint;bMainMenu=Chapter==1 && State()&&!State()->bGameStarted;
+ Checkpoint=SpawnPoint;CheckpointWorld=EWMWorld::Reality;bMainMenu=(Chapter==1||bStandalonePreview) && State()&&!State()->bGameStarted;
  if(Chapter==1)Flag("bL1Started");if(Chapter==3)Flag("bL3Started");
  for(TActorIterator<AActor>I(GetWorld());I;++I)if(I->ActorHasTag("Boat")||I->ActorHasTag("WaterLevel")||I->ActorHasTag("Gate"))InitialLocations.Add(*I,I->GetActorLocation());
- bTesting=FParse::Param(FCommandLine::Get(),TEXT("WMTest"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL1"));
+ bTesting=FParse::Param(FCommandLine::Get(),TEXT("WMTestUI"))||FParse::Param(FCommandLine::Get(),TEXT("WMTest"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL1"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL2"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL3"))||FParse::Param(FCommandLine::Get(),TEXT("WML3Audit"))||FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"));
+ bAutomationRun=bTesting;
  bHasContinueSave=UGameplayStatics::DoesSaveGameExist(ProgressSlot(),0);
  if(State()&&State()->PendingRestore){State()->ApplySave(State()->PendingRestore);bNeedsRestore=State()->PendingRestore->HasSceneSnapshot;bMainMenu=false;if(!bNeedsRestore){State()->PendingRestore=nullptr;State()->bSaveOnChapterArrival=true;}}
  ApplyWorld();
@@ -140,7 +194,7 @@ void AWMDirector::BeginPlay(){
  if (bMainMenu && !bTesting && TitleMap != LevelMap(1) && CurrentSceneMap() == LevelMap(1))
   UGameplayStatics::OpenLevel(this, TitleMap, true, TEXT("WMTitlePreview"));
  if(State()&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeRead"))&&!State()->bResumeCommandHandled){State()->bResumeCommandHandled=true;TestCheck(ContinueGame(),TEXT("B_RESUME_REQUEST_ACCEPTED"));}
- if(bTesting&&Chapter>1)TestCheck(Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter-1)))&&!State()->Clues.IsEmpty(),TEXT("B chapter transition retains previous completion and evidence"));
+ if(bTesting&&Chapter>1&&!bStandalonePreview&&!FParse::Param(FCommandLine::Get(),TEXT("WMTestL3Chain")))TestCheck(Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter-1)))&&!State()->Clues.IsEmpty(),TEXT("B chapter transition retains previous completion and evidence"));
  UE_LOG(LogTemp,Display,TEXT("WM_LEVEL_READY L%d nodes=%d"),Chapter,Nodes.Num());
 }
 namespace
@@ -226,8 +280,9 @@ void AWMDirector::ReturnToTitle()
  UGameplayStatics::OpenLevel(this, FName(*UGameMapsSettings::GetGameDefaultMap()), true, TEXT("WMTitlePreview"));
 }
 void AWMDirector::Escape(){if(Transition>=0)return;if(!Dialogue.IsEmpty()){CloseDialogue(false);return;}if(bJournal){bJournal=false;return;}if(!bMainMenu&&!bWon){bPaused=!bPaused;UGameplayStatics::SetGamePaused(this,bPaused);}}
-void AWMDirector::Journal(){if(Transition>=0||bMainMenu||bWon)return;bJournal=!bJournal;CloseDialogue(false);}
+void AWMDirector::Journal(){if(Transition>=0||bMainMenu||bWon||bPaused)return;bJournal=!bJournal;CloseDialogue(false);}
 FString AWMDirector::Objective()const{
+ if(auto* Cloud=AWML2CloudDirector::Get(this))return Cloud->Objective();
  if(Chapter==1){
   if(!Has("bL1EnteredMemory"))return TEXT("L1：现实旧桥已断。使用右岸 M1 进入记忆");
   if(!Has("bL1BridgeObserved"))return World==EWMWorld::Memory?TEXT("前往桥头：查看记忆中的完整旧桥与堵路小船"):TEXT("先使用 M1 返回记忆，前往桥头查看完整旧桥");
@@ -236,13 +291,25 @@ FString AWMDirector::Objective()const{
   if(!Has("bL1ReenteredMemory"))return TEXT("小船已驶离。再次使用 M1 进入记忆，走过完整旧桥");
   if(!Has("bL1ReachedFarBank"))return World==EWMWorld::Memory?TEXT("沿记忆中的完整旧桥过河，抵达左岸 M2"):TEXT("现实的桥仍然断裂。使用 M1 回记忆过桥");
   if(!Has("bL1Returned")||World==EWMWorld::Memory)return TEXT("使用左岸 M2 返回现实，寻找远岸线索");
-  if(!Has("bL1ClueCollected"))return TEXT("调查现实远岸的黄色记录点，按 E 收集线索");
-  return TEXT("线索已记入日志 [J]。前往紫色出口完成 L1");
+  if(!Has("bL1ClueCollected"))return TEXT("调查现实远岸的黄色记录点，按交互键收集线索");
+  return TEXT("线索已记入笔记。前往紫色出口完成 L1");
  }
- if(Chapter==2){if(!Has("bL2Started"))return TEXT("L2 井边的花药铺：与庭院中的医生交谈");if(!Has("bL2MirrorActive"))return TEXT("开启旧井旁的拉杆，升高井水");if(!Has("bL2ClueCollected"))return TEXT("进入记忆：木箱 → 花架 → 雨棚 → 阳台 → 屋檐 → 阁楼");if(!Has("bL2Returned"))return TEXT("按 J 查看投递记录；使用阁楼快捷返回点");if(!Has("bL2DoctorFinished"))return TEXT("回到现实，与医生谈谈投递地址");return TEXT("前往紫色旧街出口");}
+ if(Chapter==2){if(!Has("bL2Started"))return TEXT("L2 井边的花药铺：与庭院中的医生交谈");if(!Has("bL2MirrorActive"))return TEXT("开启旧井旁的拉杆，升高井水");if(!Has("bL2ClueCollected"))return TEXT("进入记忆：木箱 → 花架 → 雨棚 → 阳台 → 屋檐 → 阁楼");if(!Has("bL2Returned"))return TEXT("打开笔记查看投递记录；使用阁楼快捷返回点");if(!Has("bL2DoctorFinished"))return TEXT("回到现实，与医生谈谈投递地址");return TEXT("前往紫色旧街出口");}
  if(!Has("bL3Mirror1Active"))return TEXT("L3 记忆迷径：开启喷泉水闸");if(!Has("bL3EnteredMemory"))return TEXT("现实拱门坍塌了：使用 M5 进入记忆");if(!Has("bL3RouteFound"))return TEXT("穿过拱门，路牌指向右侧屋顶；左侧是死胡同");if(!Has("bL3JumpCompleted"))return TEXT("沿橙色平台完成屋顶跳跃，青色平台为检查点");if(!Has("bL3ReturnedToReality"))return TEXT("旧集市挡住出口。使用庭院 M6 返回现实");return TEXT("穿过消失的集市，前往镇中心");
 }
-FString AWMDirector::Prompt()const{if(!Focus)return TEXT("");if(Focus->Kind==EWMKind::Mirror)return World==EWMWorld::Reality?TEXT("[E] 进入记忆"):TEXT("[E] 返回现实");return TEXT("[E] ")+Focus->DisplayName;}
+FString AWMDirector::Prompt() const
+{
+ if (!Focus) return {};
+ const auto* PC = Cast<AWMController>(UGameplayStatics::GetPlayerController(this,0));
+ const FString Key = TEXT("[") + (PC ? PC->KeyHint() : TEXT("E")) + TEXT("] ");
+ if (Focus->Kind==EWMKind::Mirror || Focus->Kind==EWMKind::Return) {
+  const auto Availability=Focus->MirrorAvailability(this);
+  if(Availability==EWMMirrorAvailability::Sealed)return TEXT("水镜已封印 · 解除连接的封印节点后开启");
+  if(Availability==EWMMirrorAvailability::Locked)return TEXT("水镜尚未开启 · 先完成附近机关");
+  return Key + (Focus->Kind==EWMKind::Return||World==EWMWorld::Memory?TEXT("返回现实"):TEXT("进入记忆"));
+ }
+ return Key + Focus->DisplayName;
+}
 void AWMDirector::Interact(){if(!Dialogue.IsEmpty()){CloseDialogue();return;}if(Locked())return;UseNode(Focus);}
 namespace
 {
@@ -251,8 +318,16 @@ FString WMDialogueBody(const AWMDirector& Director);
 }
 
 void AWMDirector::UseNode(AWMNode* N){
- auto* P=Player();if(!IsValid(N)||!P||Locked()||!N->Active(this)||FVector::Dist(P->GetActorLocation(),N->GetActorLocation())>310)return;
+ auto* P=Player();if(!IsValid(N)||!P||Locked()||!N->Active(this)||FVector::Dist(P->GetActorLocation(),N->GetActorLocation())>310||!HasInteractionLineOfSight(N))return;
  EvidenceTitle.Empty();bPendingDoctorCompletion=false;
+ if(auto* Cloud=AWML2CloudDirector::Get(this))if(Cloud->Interact(N)){
+  if(N->Kind==EWMKind::NPC && !Dialogue.IsEmpty() && State()){
+   const FString Entry=WMSpeaker(N)+TEXT("\n")+WMDialogueBody(*this);
+   auto& History=State()->DialogueHistory;
+   if(History.IsEmpty()||History.Last()!=Entry){History.Add(Entry);State()->bProgressDirty=true;}
+  }
+  return;
+ }
  switch(N->Kind){
  case EWMKind::Mirror:case EWMKind::Return:
   if(N->Id=="M2"&&!Has("bL1ReachedFarBank"))return;
@@ -260,20 +335,21 @@ void AWMDirector::UseNode(AWMNode* N){
   if(N->Kind==EWMKind::Return&&!Has("bL2ClueCollected"))return;
   PendingMirror=N;Transition=0;bSwitched=false;P->GetCharacterMovement()->StopMovementImmediately();break;
  case EWMKind::Lever:
+  if(N->Id=="GateL2"&&(World!=EWMWorld::Reality||!Has("bL2Started")))return;
   if(N->Id=="GateL1"&&(World!=EWMWorld::Reality||!Has("bL1BridgeObserved")||!Has("bL1ReturnedForGate"))){Dialogue=TEXT("先进入记忆，到桥头查看完整旧桥，再从 M1 返回现实开启水闸。");break;}
-  if(!Has(N->SetsFlag)){Flag(N->SetsFlag);MechanismTime=0;Notice=TEXT("水闸已开启，水流正在恢复……");NoticeTime=4;}break;
+  if(!Has(N->SetsFlag)){Flag(N->SetsFlag);MechanismTime=0;Notify(TEXT("水闸已开启，水流正在恢复……"),4);}break;
  case EWMKind::NPC:
   DialogueNode=N;
   if(Chapter==1&&N->Id=="Owner"){Dialogue=Has("bL1GateOpened")?TEXT("旅店老板：现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。"):Has("bL1BridgeObserved")?TEXT("旅店老板：你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。"):TEXT("旅店老板：现实的桥已经断了。先去岸边水镜看看旧桥从前的样子，再回来告诉我。");}
-  else if(Chapter==2&&N->Id=="Doctor"){Flag("bL2Started");if(Has("bL2ClueCollected")&&Has("bL2Returned")&&World==EWMWorld::Reality){bPendingDoctorCompletion=!Has("bL2DoctorFinished");Dialogue=TEXT("医生：原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。");}else Dialogue=Has("bL2MirrorActive")?TEXT("医生：记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。"):TEXT("医生：我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。");}else Dialogue=N->Text.IsEmpty()?Objective():N->Text;break;
+  else if(Chapter==2&&N->Id=="Doctor"){Flag("bL2Started");if(Has("bL2ClueCollected")&&Has("bL2Returned")&&World==EWMWorld::Reality){bPendingDoctorCompletion=!Has("bL2DoctorFinished");Dialogue=TEXT("医生：原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。");}else Dialogue=Has("bL2MirrorActive")?TEXT("医生：记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。"):TEXT("医生：我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。");}else Dialogue=N->Text.IsEmpty()?Objective():N->Text;if(N->Id=="Doctor")if(auto* Cloud=AWML2CloudDirector::Get(this))Dialogue=Cloud->DoctorDialogue();break;
  case EWMKind::Clue:
   EvidenceTitle=N->DisplayName;
-  if(Chapter==1){if(World!=EWMWorld::Reality||!Has("bL1Returned")||!Has("bL1ReachedFarBank"))break;if(!Has("bL1ClueCollected")){Flag("bL1ClueCollected");if(State())State()->AddEvidence(FName(*FString::Printf(TEXT("L%d.%s"),Chapter,*N->Id.ToString())),N->Text);Notice=TEXT("已收集线索：远岸渡口记录 [J 查看]");NoticeTime=7;}Dialogue=N->Text;break;}
+  if(Chapter==1){if(World!=EWMWorld::Reality||!Has("bL1Returned")||!Has("bL1ReachedFarBank"))break;if(!Has("bL1ClueCollected")){Flag("bL1ClueCollected");if(State())State()->AddEvidence(FName(*FString::Printf(TEXT("L%d.%s"),Chapter,*N->Id.ToString())),N->Text);Notify(TEXT("已收集线索：远岸渡口记录（可在笔记查看）"),7);}Dialogue=N->Text;break;}
   if(Chapter!=2||World!=EWMWorld::Memory)break;
   if(!Has("bL2ClueCollected")){
    const FName EvidenceId(*FString::Printf(TEXT("L2.%s"),*N->Id.ToString()));
-   if(!State()||(!State()->Evidence.Contains(EvidenceId)&&!State()->AddEvidence(EvidenceId,N->Text))){Notice=TEXT("线索内容不可用，尚未记录进度");NoticeTime=4;break;}
-   Flag("bL2ClueCollected");Notice=TEXT("已获得线索：旧信件投递记录 [J 查看]");NoticeTime=7;
+   if(!State()||(!State()->Evidence.Contains(EvidenceId)&&!State()->AddEvidence(EvidenceId,N->Text))){Notify(TEXT("线索内容不可用，尚未记录进度"),4);break;}
+   Flag("bL2ClueCollected");Notify(TEXT("已获得线索：旧信件投递记录（可在笔记查看）"),7);
   }Dialogue=N->Text;break;
  case EWMKind::Readable:Dialogue=N->Text;break;
  default:break;
@@ -282,15 +358,33 @@ void AWMDirector::UseNode(AWMNode* N){
  {
   const FString Entry = WMSpeaker(N) + TEXT("\n") + WMDialogueBody(*this);
   auto& History = State()->DialogueHistory;
-  if (History.IsEmpty() || History.Last() != Entry) History.Add(Entry);
+  if (History.IsEmpty() || History.Last() != Entry) { History.Add(Entry); State()->bProgressDirty=true; }
  }
 
 }
 void AWMDirector::ApplyWorld(){
- // L1 小船在两世界共用；到位后移除阻挡，切世界和读档不能重新启用。
- if(Chapter==1)for(TActorIterator<AActor> I(GetWorld());I;++I)if(I->ActorHasTag("Boat"))I->SetActorEnableCollision(!Has("bL1BoatMoved")&&!I->ActorHasTag("NoCollision"));
- for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("NoCollision"))I->SetActorEnableCollision(false);bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");if(!R&&!M)continue;bool On=((R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory))&&(!I->ActorHasTag("Flow")||Has("bL1GateOpened"));I->SetActorHiddenInGame(!On);I->SetActorEnableCollision(On&&!I->ActorHasTag("NoCollision"));}
- if(bTesting){bool OK=true;for(TActorIterator<AActor>I(GetWorld());I;++I){bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");if(!R&&!M)continue;bool On=((R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory))&&(!I->ActorHasTag("Flow")||Has("bL1GateOpened"));OK&=(I->IsHidden()!=On)&&I->GetActorEnableCollision()==(On&&!I->ActorHasTag("NoCollision"));}TestCheck(OK,TEXT("World visibility and collision synchronized"));}
+ // Native mechanisms own visibility/collision; world tags must not reopen a locked path.
+ for(TActorIterator<AActor> I(GetWorld());I;++I){
+  if(Cast<AWML2CloudPiece>(*I)||Cast<AWML3Block>(*I))continue;
+  const bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");
+  if(R||M||I->ActorHasTag("L2Mirror")){
+   bool On=(!R&&!M)||(R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory);
+   On&=!I->ActorHasTag("Flow")||Has("bL1GateOpened");
+   On&=Chapter!=2||!I->ActorHasTag("L2Mirror")||Has("bL2MirrorActive");
+   I->SetActorHiddenInGame(!On);I->SetActorEnableCollision(On&&!I->ActorHasTag("NoCollision"));
+  }
+  if(Chapter==1&&I->ActorHasTag("Boat")&&Has("bL1BoatMoved"))I->SetActorEnableCollision(false);
+  if(I->ActorHasTag("NoCollision"))I->SetActorEnableCollision(false);
+ }
+ if(auto* Cloud=AWML2CloudDirector::Get(this))Cloud->RefreshPieces();
+ if(bTesting){bool OK=true;for(TActorIterator<AActor> I(GetWorld());I;++I){
+  if(Cast<AWML2CloudPiece>(*I)||Cast<AWML3Block>(*I))continue;
+  bool R=I->ActorHasTag("Reality"),M=I->ActorHasTag("Memory");if(!R&&!M&&!I->ActorHasTag("L2Mirror"))continue;
+  bool On=(!R&&!M)||(R&&World==EWMWorld::Reality)||(M&&World==EWMWorld::Memory);
+  On&=!I->ActorHasTag("Flow")||Has("bL1GateOpened");On&=Chapter!=2||!I->ActorHasTag("L2Mirror")||Has("bL2MirrorActive");
+  const bool Collide=On&&!I->ActorHasTag("NoCollision")&&!(Chapter==1&&I->ActorHasTag("Boat")&&Has("bL1BoatMoved"));
+  OK&=(I->IsHidden()!=On)&&I->GetActorEnableCollision()==Collide;
+ }TestCheck(OK,TEXT("World visibility and collision synchronized"));}
  if(bUseMemoryLook){UpdateMemoryLook(0,!bMemoryLookInitialized);}
  else{
   for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I)if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent()))Light->SetIntensity(World==EWMWorld::Memory?100000.f:65000.f);
@@ -301,27 +395,29 @@ void AWMDirector::ApplyWorld(){
   if(Chapter==1){bool Bridge=GetWorld()->LineTraceSingleByChannel(H,FVector(0,600,100),FVector(0,600,-80),ECC_Visibility,Q);TestCheck(Bridge==(World==EWMWorld::Memory),TEXT("Reality bridge gap / memory bridge floor collision"));
    if(World==EWMWorld::Memory&&!Has("bL1BoatMoved")){bool Boat=GetWorld()->SweepSingleByChannel(H,FVector(1000,600,90),FVector(0,600,90),FQuat::Identity,ECC_Pawn,FCollisionShape::MakeCapsule(34,87),Q);TestCheck(Boat&&H.GetActor()&&H.GetActor()->ActorHasTag("Boat"),TEXT("Boat physically blocks bridge approach"));}
   }
-  if(Chapter==3){bool Arch=GetWorld()->SweepSingleByChannel(H,FVector(1300,1150,90),FVector(1300,1850,90),FQuat::Identity,ECC_Pawn,FCollisionShape::MakeCapsule(34,87),Q);TestCheck(Arch==(World==EWMWorld::Reality),TEXT("Reality arch blocked / memory arch open"));bool Market=GetWorld()->SweepSingleByChannel(H,FVector(4000,650,90),FVector(4000,80,90),FQuat::Identity,ECC_Pawn,FCollisionShape::MakeCapsule(34,87),Q);TestCheck(Market==(World==EWMWorld::Memory),TEXT("Memory market blocked / reality exit open"));}
+  if(Chapter==3&&!AWML2CloudDirector::Get(this)){bool Arch=GetWorld()->SweepSingleByChannel(H,FVector(1300,1150,90),FVector(1300,1850,90),FQuat::Identity,ECC_Pawn,FCollisionShape::MakeCapsule(34,87),Q);TestCheck(Arch==(World==EWMWorld::Reality),TEXT("Reality arch blocked / memory arch open"));bool Market=GetWorld()->SweepSingleByChannel(H,FVector(4000,650,90),FVector(4000,80,90),FQuat::Identity,ECC_Pawn,FCollisionShape::MakeCapsule(34,87),Q);TestCheck(Market==(World==EWMWorld::Memory),TEXT("Memory market blocked / reality exit open"));}
  }
 }
 bool AWMDirector::SafeTeleport(FVector Target){
  auto* P=Player();if(!P)return false;
  FCollisionQueryParams Params;Params.AddIgnoredActor(P);
  if(GetWorld()->OverlapBlockingTestByChannel(Target,FQuat::Identity,ECC_Pawn,FCollisionShape::MakeCapsule(P->GetCapsuleComponent()->GetScaledCapsuleRadius(),FMath::Max(1.f,P->GetCapsuleComponent()->GetScaledCapsuleHalfHeight()-1)),Params))return false;
- FHitResult Ground;if(!GetWorld()->LineTraceSingleByChannel(Ground,Target,Target-FVector(0,0,200),ECC_Visibility,Params))return false;
+ FHitResult Ground;if(!GetWorld()->LineTraceSingleByChannel(Ground,Target,Target-FVector(0,0,200),ECC_Pawn,Params)||Ground.ImpactNormal.Z<P->GetCharacterMovement()->GetWalkableFloorZ())return false;
  P->GetCharacterMovement()->StopMovementImmediately();bool OK=P->TeleportTo(Target,P->GetActorRotation(),false,false);if(OK){P->GetCharacterMovement()->SetMovementMode(MOVE_Walking);if(auto* C=P->GetController()){FRotator R=C->GetControlRotation();R.Roll=0;C->SetControlRotation(R);}}return OK;
 }
 void AWMDirector::Respawn(){
  if(!Player())return;
+ ++RespawnCount;World=CheckpointWorld;ApplyWorld();
  bool OK=SafeTeleport(Checkpoint);
- if(!OK){World=EWMWorld::Reality;ApplyWorld();OK=SafeTeleport(SpawnPoint);if(OK){Checkpoint=SpawnPoint;bCheckpointThird=false;}}
- if(OK){bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(Player()->GetActorLocation()))Third=true;Player()->CameraMode(Third);if(State()){State()->InMemory=World==EWMWorld::Memory;State()->SetState("bL2InJumpArea",Chapter==2&&Third);}Notice=TEXT("已返回安全点，任务与线索进度保留");NoticeTime=3;UE_LOG(LogTemp,Display,TEXT("WM_RESPAWN %s"),*Player()->GetActorLocation().ToString());}
- else{Notice=TEXT("安全落点不可用，请暂停并重新开始");NoticeTime=8;}
+ if(!OK){World=EWMWorld::Reality;ApplyWorld();OK=SafeTeleport(SpawnPoint);if(OK){Checkpoint=SpawnPoint;CheckpointWorld=EWMWorld::Reality;bCheckpointThird=false;}}
+ if(OK){bool Third=false;for(auto* N:Nodes)if(IsValid(N)&&N->Kind==EWMKind::JumpZone&&N->Active(this)&&N->Contains(Player()->GetActorLocation()))Third=true;if(auto* Cloud=AWML2CloudDirector::Get(this))Third=Cloud->UsesThirdPerson();Player()->CameraMode(Third);if(State()){State()->SetWorldState(World==EWMWorld::Memory);if(Chapter==2)State()->SetState("bL2InJumpArea",Third);else if(Chapter==3)State()->SetState("L3_InJumpArea",Third);}Notify(TEXT("已返回安全点，任务与线索进度保留"),3);UE_LOG(LogTemp,Display,TEXT("WM_RESPAWN %s"),*Player()->GetActorLocation().ToString());}
+ else{Notify(TEXT("安全落点不可用，请暂停并重新开始"),8);}
 }
 bool AWMDirector::CanCompleteLevel() const {
  if(World!=EWMWorld::Reality||!State())return false;
  const FName Completed(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
  if(Has(Completed))return false;
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))return Maze->IsExitReady();
  const bool Ready=Chapter==1?(Has("bL1BridgeObserved")&&Has("bL1ReturnedForGate")&&Has("bL1GateOpened")&&Has("bL1BoatMoved")&&Has("bL1BridgePathOpen")&&Has("bL1ReenteredMemory")&&Has("bL1ReachedFarBank")&&Has("bL1Returned")&&Has("bL1ClueCollected")):
   Chapter==2?(Has("bL2ClueCollected")&&Has("bL2Returned")&&Has("bL2DoctorFinished")):
   Chapter==3&&(Has("bL3EnteredMemory")&&Has("bL3RouteFound")&&Has("bL3JumpCompleted")&&Has("bL3ReturnedToReality"));
@@ -330,8 +426,9 @@ bool AWMDirector::CanCompleteLevel() const {
 void AWMDirector::FinishLevel(){
  if(!CanCompleteLevel())return;
  const FName Completed(*FString::Printf(TEXT("bL%dCompleted"),Chapter));
- if(Chapter<3&&!bStandalonePreview&&!FPackageName::DoesPackageExist(LevelMap(Chapter+1).ToString())){Notice=TEXT("下一章地图未安装，当前进度保留");NoticeTime=8;return;}
+ if(Chapter<3&&!bStandalonePreview&&!FPackageName::DoesPackageExist(LevelMap(Chapter+1).ToString())){Notify(TEXT("下一章地图未安装，当前进度保留"),8);return;}
  if(bTesting&&Chapter==2&&!bL2CompletionTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety"))){bL2CompletionTestDone=true;RunL2CompletionTests();}
+ if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this))){Flag("L3_Completed");Maze->Refresh();}
  Flag(Completed);
  if(bTesting&&Chapter==1&&!bStandalonePreview&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety")))RunMirrorPrefabTests();
  if(bTesting)TestCheck(true,TEXT("B public completion API accepted authored conditions"));
@@ -341,6 +438,7 @@ void AWMDirector::FinishLevel(){
 }
 void AWMDirector::Tick(float Dt){
  Super::Tick(Dt);auto* P=Player();if(!P)return;
+ if(!bIntegrationTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"))){bIntegrationTestDone=true;StartGame();RunLevelIntegrationTests();return;}
  UpdateMemoryLook(Dt);
  if(bNeedsRestore){bNeedsRestore=false;if(!RestoreSavedScene()){UE_LOG(LogTemp,Error,TEXT("WM_RESTORE_FAILED: scene or safe spawn changed"));if(bTesting){TestCheck(false,TEXT("B resume safe scene restore"));return;}State()->ResetRun();State()->bGameStarted=false;UGameplayStatics::OpenLevel(this,TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"));}return;}
  if(State()&&State()->bSaveOnChapterArrival&&!bNeedsRestore&&!bMainMenu&&!P->GetCharacterMovement()->IsFalling()){State()->RecordCheckpoint(P->GetActorTransform(),P->bThird);if(State()->SaveProgress(ProgressSlot())){State()->bSaveOnChapterArrival=false;bHasContinueSave=true;if(bTesting)TestCheck(true,TEXT("B new chapter autosave created"));}}
@@ -348,19 +446,24 @@ void AWMDirector::Tick(float Dt){
  {
   if (auto* PC = Cast<APlayerController>(P->GetController())) UpdateTitleCamera(Dt, *PC);
  }
- if(bTesting)TestTick(Dt);
+ if(bTesting&&!FParse::Param(FCommandLine::Get(),TEXT("WMTestUI"))&&!AWML2CloudDirector::Get(this))TestTick(Dt);
  if(bPaused||bMainMenu||bWon){P->GetCharacterMovement()->StopMovementImmediately();return;}
- if(NoticeTime>0){NoticeTime-=Dt;if(NoticeTime<=0)Notice.Empty();}
+ if (!Modal()) TickNotifications(Dt);
+ AutosaveRetry=FMath::Max(0.f,AutosaveRetry-Dt);
+ if (State() && State()->bProgressDirty && !bAutomationRun && AutosaveRetry<=0 && Transition<0 && !P->GetCharacterMovement()->IsFalling()) {
+  bHasContinueSave = State()->SaveProgress(ProgressSlot()) || bHasContinueSave;
+  AutosaveRetry=1.f;
+ }
  if(Transition>=0){
-  if(!IsValid(PendingMirror)){Transition=-1;PendingMirror=nullptr;Notice=TEXT("水镜已失效，本次切换已取消");NoticeTime=4;return;}
+  if(!IsValid(PendingMirror)){Transition=-1;PendingMirror=nullptr;Notify(TEXT("水镜已失效，本次切换已取消"),4);return;}
   Transition+=Dt;
   if(Transition>=.6f&&!bSwitched){
    bSwitched=true;EWMWorld Old=World;World=PendingMirror->Kind==EWMKind::Return?EWMWorld::Reality:(World==EWMWorld::Reality?EWMWorld::Memory:EWMWorld::Reality);ApplyWorld();
-   if(!SafeTeleport(PendingMirror->SafePoint)){World=Old;ApplyWorld();Notice=TEXT("目标落点受阻，本次切换已取消");NoticeTime=4;}
+   if(!SafeTeleport(PendingMirror->SafePoint)){World=Old;ApplyWorld();Notify(TEXT("目标落点受阻，本次切换已取消"),4);}
    else{
     if(PendingMirror->bUseDestinationRotation&&P->GetController()){FRotator R=PendingMirror->DestinationRotation;R.Roll=0;P->GetController()->SetControlRotation(R);}
-    P->CameraMode(false);Checkpoint=PendingMirror->SafePoint;bCheckpointThird=false;
-    if(State()){State()->InMemory=World==EWMWorld::Memory;State()->RecordCheckpoint(P->GetActorTransform(),false);}
+    P->CameraMode(false);Checkpoint=PendingMirror->SafePoint;CheckpointWorld=World;bCheckpointThird=false;
+    if(State()){State()->SetWorldState(World==EWMWorld::Memory);State()->RecordCheckpoint(P->GetActorTransform(),false,World==EWMWorld::Memory);}
     if(Chapter==1&&World==EWMWorld::Memory)Flag("bL1EnteredMemory");
     if(Chapter==1&&PendingMirror->Id=="M1"&&World==EWMWorld::Reality&&Has("bL1BridgeObserved"))Flag("bL1ReturnedForGate");
     if(Chapter==1&&PendingMirror->Id=="M1"&&World==EWMWorld::Memory&&Has("bL1BoatMoved"))Flag("bL1ReenteredMemory");
@@ -368,11 +471,12 @@ void AWMDirector::Tick(float Dt){
     if(Chapter==2&&World==EWMWorld::Reality&&Has("bL2ClueCollected"))Flag("bL2Returned");
     if(Chapter==3&&World==EWMWorld::Memory)Flag("bL3EnteredMemory");
     if(PendingMirror->Id=="M6"&&World==EWMWorld::Reality)Flag("bL3ReturnedToReality");
+    if(auto* Cloud=AWML2CloudDirector::Get(this))Cloud->AfterMirror(PendingMirror);
    }
   }
   if(Transition>=1.2f){Transition=-1;PendingMirror=nullptr;}return;
  }
- if(MechanismTime>=0){
+ if(MechanismTime>=0&&!Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this))){
   if(bTesting&&Chapter==2&&!bWaterMechanismTestDone&&MechanismTime>.5f){
    bWaterMechanismTestDone=true;
    auto* Mirror=Find("M3");auto* Lever=Find("GateL2");
@@ -384,25 +488,28 @@ void AWMDirector::Tick(float Dt){
    auto* Snapshot=NewObject<UWMProgressSave>();
    TestCheck(CaptureSave(Snapshot)&&FMath::IsNearlyEqual(Snapshot->MechanismTime,Before),TEXT("L2 mid-animation snapshot retains mechanism time"));
   }
-  MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/3.f,0.f,1.f);
-  for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,70*A));}
-  if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2)Flag("bL2MirrorActive");else Flag("bL3Mirror1Active");MechanismTime=-1;}
+  MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/WaterRiseDuration,0.f,1.f);
+  for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,WaterRiseHeight*A));}
+  if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2){Flag("bL2MirrorActive");ApplyWorld();}else Flag("bL3Mirror1Active");MechanismTime=-1;}
  }
  if(Has("bL1GateOpened")&&Chapter==1){for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("Wheel"))I->AddActorLocalRotation(FRotator(0,0,Dt*45));if(I->ActorHasTag("Flow")){I->SetActorHiddenInGame(World!=EWMWorld::Reality);}}}
  Focus=nullptr;float Best=310;bool JumpArea=false;FVector Pos=P->GetActorLocation();
- for(auto* N:Nodes){if(!IsValid(N)||!N->Active(this))continue;
-  if((uint8)N->Kind<=(uint8)EWMKind::Return){float Dist=FVector::Dist(Pos,N->GetActorLocation());FVector View=P->Camera->GetForwardVector();FVector Dir=(N->GetActorLocation()-P->Camera->GetComponentLocation()).GetSafeNormal();if(Dist<Best&&(FVector::DotProduct(View,Dir)>0.1f||Dist<155)){FCollisionQueryParams Q;Q.AddIgnoredActor(P);FHitResult Hit;bool Block=GetWorld()->LineTraceSingleByChannel(Hit,P->Camera->GetComponentLocation(),N->GetActorLocation(),ECC_Visibility,Q);if(!Block||Hit.Distance>FVector::Dist(P->Camera->GetComponentLocation(),N->GetActorLocation())-90){Focus=N;Best=Dist;}}continue;}
-  if(!N->Contains(Pos))continue;
+ for(auto* N:Nodes){if(!IsValid(N))continue;
+  const bool MirrorHint=(N->Kind==EWMKind::Mirror||N->Kind==EWMKind::Return)&&(N->WorldFilter<0||N->WorldFilter==int32(World));
+  if(!N->Active(this)&&!MirrorHint)continue;
+  if((uint8)N->Kind<=(uint8)EWMKind::Return){float Dist=FVector::Dist(Pos,N->GetActorLocation());FVector View=P->Camera->GetForwardVector();FVector Dir=(N->GetActorLocation()-P->Camera->GetComponentLocation()).GetSafeNormal();if(Dist<Best&&(FVector::DotProduct(View,Dir)>0.1f||Dist<155)){if(HasInteractionLineOfSight(N)){Focus=N;Best=Dist;}}continue;}
+  if(Cast<AWML3Point>(N))continue;
+  if(Modal()||!N->Contains(Pos))continue;
   if(N->Kind==EWMKind::JumpZone){JumpArea=true;}
   else if(N->Kind==EWMKind::Fall){Respawn();return;}
   else if(!P->GetCharacterMovement()->IsFalling()){
-   if(N->Kind==EWMKind::Checkpoint){Checkpoint=N->SafePoint;bCheckpointThird=true;if(State())State()->RecordCheckpoint(FTransform(P->GetActorRotation(),Checkpoint),true);if(!Has(N->SetsFlag)){Flag(N->SetsFlag);Notice=TEXT("检查点已记录");NoticeTime=3;}}
+   if(N->Kind==EWMKind::Checkpoint){Checkpoint=N->SafePoint;CheckpointWorld=World;bCheckpointThird=true;if(State())State()->RecordCheckpoint(FTransform(P->GetActorRotation(),Checkpoint),true,World==EWMWorld::Memory);if(!Has(N->SetsFlag)){Flag(N->SetsFlag);Notify(TEXT("检查点已记录"),3);}}
    else if(N->Kind==EWMKind::FarBank||N->Kind==EWMKind::Route||N->Kind==EWMKind::FinishJump){if(!Has(N->SetsFlag))Flag(N->SetsFlag);}
    else if(N->Kind==EWMKind::Exit)TryCompleteLevel();
   }
  }
- if(P->bThird!=JumpArea)P->CameraMode(JumpArea);
- if(State()){State()->InMemory=World==EWMWorld::Memory;if(Chapter==2)State()->SetState("bL2InJumpArea",JumpArea);}
+ if(!AWML2CloudDirector::Get(this)&&P->bThird!=JumpArea)P->CameraMode(JumpArea);
+ if(State()){State()->SetWorldState(World==EWMWorld::Memory);if(Chapter==2&&!AWML2CloudDirector::Get(this))State()->SetState("bL2InJumpArea",JumpArea);}
  if(Pos.Z<-350)Respawn();
 }
 
@@ -537,6 +644,8 @@ void AWMDirector::SelectTopic(FName Id)
  {
   if (Topic.Id != Id) continue;
   Dialogue = Topic.Text;
+  if(Chapter==3&&IsValid(DialogueNode)&&DialogueNode->Id=="ArchiveMap")
+   if(auto* Maze=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))Dialogue=Maze->ChooseArchiveRoute(Id);
   if (auto* Progress = State(); Progress && !Dialogue.IsEmpty() && IsValid(DialogueNode))
   {
    const FString Selection = TEXT("YOU\n") + Topic.Label;
@@ -546,6 +655,7 @@ void AWMDirector::SelectTopic(FName Id)
    {
     History.Add(Selection);
     History.Add(Reply);
+   State()->bProgressDirty=true;
    }
   }
   return;
@@ -607,7 +717,7 @@ void AWMHUD::BeginPlay(){
  [SNew(SBorder).Visibility_Lambda([this](){const auto* D=Director();return D&&!D->bMainMenu&&!D->bWon&&!D->bPaused&&!D->bJournal?EVisibility::HitTestInvisible:EVisibility::Collapsed;}).BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush")).BorderBackgroundColor(FLinearColor(.02,.04,.06,.85)).Padding(14)
  [SNew(STextBlock).Font(WMInterfaceFont(18)).ColorAndOpacity(FLinearColor::White).Text_Lambda([this](){auto* D=Director();return FText::FromString(D&&!D->bMainMenu?((D->World==EWMWorld::Reality?FString(TEXT("现实  |  ")):FString(TEXT("记忆  |  ")))+D->Objective()):FString(TEXT("水镜小镇 | Blockout MVP")));})]]
  +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(20,20,20,40)
- [SNew(STextBlock).Font(WMInterfaceFont(20)).ColorAndOpacity(FLinearColor(1,.9,.5)).Text_Lambda([this](){auto* D=Director();return FText::FromString(D&&!D->Modal()?D->Notice+TEXT("\n")+D->Prompt()+TEXT("\nWASD · E 交互 · Space 跳跃 · J 线索 · Esc 暂停"):TEXT(""));})]
+ [SNew(STextBlock).Font(WMInterfaceFont(20)).ColorAndOpacity(FLinearColor(1,.9,.5)).Text_Lambda([this](){auto* D=Director();return FText::FromString(D&&!D->Modal()?D->Prompt()+TEXT("\nWASD · ")+CastChecked<AWMController>(GetOwningPlayerController())->KeyHint()+TEXT(" 交互 · Space 跳跃 · ")+CastChecked<AWMController>(GetOwningPlayerController())->KeyHint(true)+TEXT(" 笔记 · Esc 暂停"):TEXT(""));})]
  +SOverlay::Slot().HAlign(HAlign_Right).VAlign(VAlign_Bottom).Padding(24)
  [SNew(SBox).WidthOverride(138).HeightOverride(100)
   .Visibility_Lambda([this](){const auto* D=Director();return D&&!D->Modal()&&HUDArt->NoteIcon.GetResourceObject()?EVisibility::HitTestInvisible:EVisibility::Collapsed;})
@@ -615,9 +725,10 @@ void AWMHUD::BeginPlay(){
    +SOverlay::Slot()[SNew(SImage).Image(&HUDArt->NoteIcon)]
    +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Top).Padding(2,46,0,0)
    [SNew(SBox).WidthOverride(27).HeightOverride(25)
-    [SNew(STextBlock).Text(FText::FromString(TEXT("J"))).Justification(ETextJustify::Center)
+    [SNew(STextBlock).Text_Lambda([this](){const auto* PC=Cast<AWMController>(GetOwningPlayerController());return FText::FromString(PC?PC->KeyHint(true):TEXT("J"));}).Justification(ETextJustify::Center)
      .Font(WMInterfaceFont(17)).ColorAndOpacity(FLinearColor::White)]]]];
  BuildReferenceLayout(StaticCastSharedPtr<SOverlay>(RootWidget).ToSharedRef());
+ BuildHandoffHUD(StaticCastSharedPtr<SOverlay>(RootWidget).ToSharedRef());
  GEngine->GameViewport->AddViewportWidgetContent(RootWidget.ToSharedRef(),10);
  CreateMemoryLookReview();
 }
@@ -631,6 +742,12 @@ bool AWMHUD::CloseLayoutPage()
  }
  LayoutPage = ELayoutPage::Main;
  return true;
+}
+
+bool AWMHUD::IsSelectingKey() const
+{
+ return (InteractionSelector.IsValid() && InteractionSelector->GetIsSelectingKey()) ||
+        (NotebookSelector.IsValid() && NotebookSelector->GetIsSelectingKey());
 }
 
 void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
@@ -747,7 +864,11 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
   +SScrollBox::Slot()[SNew(STextBlock).WrapTextAt(1140)
    .Font(WMInterfaceFont(34)).ColorAndOpacity(FLinearColor::Black)
    .Text_Lambda([this](){const auto* D=Director();return D?FText::FromString(WMDialogueBody(*D)):FText::GetEmpty();})]);
- Place(Dialog,1484,942,294,85,Button(TEXT("继续 [E]"),[this](){if(auto* D=Director())D->CloseDialogue();},&HUDArt->Next));
+ Place(Dialog,1484,942,294,85,SNew(SOverlay)
+  +SOverlay::Slot()[Button(TEXT(""),[this](){if(auto* D=Director())D->CloseDialogue();},&HUDArt->Next)]
+  +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Center)
+  [SNew(STextBlock).Visibility(EVisibility::HitTestInvisible).Font(WMInterfaceFont(33)).ColorAndOpacity(FLinearColor::Black)
+   .Text_Lambda([this](){const auto* PC=Cast<AWMController>(GetOwningPlayerController());return FText::FromString(TEXT("继续 [")+(PC?PC->KeyHint():TEXT("E"))+TEXT("]"));})]);
  Place(Dialog,1484,830,294,75,Button(TEXT("历史"),[this](){OpenHistory();},&HUDArt->Next));
  static const FTextBlockStyle TopicText = FTextBlockStyle()
      .SetFont(WMInterfaceFont(28))
@@ -814,13 +935,14 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
  Place(Save,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush"))
   .ColorAndOpacity(FLinearColor(FColor(81,108,249))));
  Place(Save,108,61,650,210,Label(TEXT("SAVE"),150,FLinearColor::White));
- Place(Save,233,414,1133,245,Button(TEXT("保存当前进度"),[this](){if(auto* D=Director())D->SaveGame();},&HUDArt->SaveTab));
- auto LoadButton=Button(TEXT("读取存档"),[this](){if(auto* D=Director())D->ContinueGame();},&HUDArt->SaveTab);
+ const auto SaveStatus=MakeShared<FString>();
+ Place(Save,233,414,1133,245,Button(TEXT("保存当前进度"),[this,SaveStatus](){if(auto* D=Director())*SaveStatus=D->SaveGame()?TEXT("进度已保存"):TEXT("暂时无法保存：请站稳并等待切换结束");},&HUDArt->SaveTab));
+ auto LoadButton=Button(TEXT("读取存档"),[this,SaveStatus](){if(auto* D=Director())if(!D->ContinueGame())*SaveStatus=TEXT("存档不可用或与当前地图不兼容，原存档保留");},&HUDArt->SaveTab);
  LoadButton->SetEnabled(TAttribute<bool>::CreateLambda([this](){const auto* D=Director();return D&&D->bHasContinueSave;}));
  Place(Save,650,743,1133,245,LoadButton);
  Place(Save,235,670,750,68,SNew(STextBlock).WrapTextAt(710)
   .Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::White)
-  .Text_Lambda([this](){const auto* D=Director();return D?FText::FromString(D->Notice):FText::GetEmpty();}));
+  .Text_Lambda([SaveStatus](){return FText::FromString(*SaveStatus);}));
  Place(Save,33,930,268,143,Button(TEXT("返回"),[this](){CloseLayoutPage();},&HUDArt->Back));
 
  auto Options = Screen([this](const AWMDirector& D){return (D.bMainMenu||D.bPaused)&&LayoutPage==ELayoutPage::Options;},true);
@@ -852,6 +974,35 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
   .OnValueChanged_Lambda([this](float Value)
    {MasterVolume=Value;if(GetWorld())if(auto* Audio=GetWorld()->GetAudioDeviceRaw())Audio->SetTransientPrimaryVolume(Value);}));
 
+ // 在原稿音量区下方补交互/笔记改键，所有实际输入和提示共用控制器配置。
+ Place(Options,1250,800,280,55,Label(TEXT("交互 / 对话"),28));
+ Place(Options,1250,875,280,55,Label(TEXT("笔记"),28));
+ static const FTextBlockStyle KeySelectorText=FTextBlockStyle()
+  .SetFont(WMInterfaceFont(30)).SetColorAndOpacity(FLinearColor::White);
+ const auto MakeKeySelector = [this](bool Notebook)
+ {
+  const auto Updating=MakeShared<bool>(false);
+  auto Selector=SNew(SInputKeySelector).TextStyle(&KeySelectorText)
+   .AllowModifierKeys(false).AllowGamepadKeys(false)
+   .KeySelectionText(FText::FromString(TEXT("请按一个键")))
+   .SelectedKey_Lambda([this,Notebook](){const auto* PC=Cast<AWMController>(GetOwningPlayerController());return FInputChord(PC?(Notebook?PC->NotebookKey:PC->InteractionKey):EKeys::Invalid);})
+   .OnKeySelected_Lambda([this,Notebook,Updating](const FInputChord& Chord)
+   {
+    if(*Updating)return;
+    TGuardValue<bool> Guard(*Updating,true);
+    auto* PC=Cast<AWMController>(GetOwningPlayerController());
+    const bool OK=PC&&PC->RebindUIKey(Notebook?TEXT("Notebook"):TEXT("Interact"),Chord.Key);
+    KeyRebindStatus=OK?TEXT("已保存；游戏中的按键提示同步更新"):TEXT("此按键已被占用，请换一个键");
+    const auto Selector=Notebook?NotebookSelector:InteractionSelector;
+    if(Selector.IsValid()&&PC)Selector->SetSelectedKey(FInputChord(Notebook?PC->NotebookKey:PC->InteractionKey));
+   });
+  if(Notebook)NotebookSelector=Selector;else InteractionSelector=Selector;
+  return Selector;
+ };
+ Place(Options,1570,800,260,55,MakeKeySelector(false));
+ Place(Options,1570,875,260,55,MakeKeySelector(true));
+ Place(Options,1250,955,620,100,SNew(STextBlock).AutoWrapText(true).Font(WMInterfaceFont(23)).ColorAndOpacity(FLinearColor::Black)
+  .Text_Lambda([this](){return FText::FromString(KeyRebindStatus.IsEmpty()?TEXT("点击按键修改，Esc 取消；移动与技能键保持不变"):KeyRebindStatus);}));
 }
 
 void AWMHUD::OpenOptions()
@@ -880,7 +1031,7 @@ void AWMHUD::OpenHistory()
      [SNew(STextBlock).Text(FText::FromString(Speaker)).Font(WMInterfaceFont(28)).ColorAndOpacity(FLinearColor::Black)]]
     +SVerticalBox::Slot().AutoHeight().Padding(80,8,36,0)
     [SNew(SBorder).BorderImage(bPlayer?&HUDArt->HistoryWhite:&HUDArt->HistoryGrey).Padding(16)
-     [SNew(STextBlock).Text(FText::FromString(Body)).AutoWrapText(true).Font(WMInterfaceFont(25)).ColorAndOpacity(FLinearColor::Black)]]];
+     [SNew(STextBlock).Text(FText::FromString(Body)).WrapTextAt(690).AutoWrapText(true).Font(WMInterfaceFont(25)).ColorAndOpacity(FLinearColor::Black)]]];
   }
  }
  else
@@ -891,7 +1042,6 @@ void AWMHUD::OpenHistory()
 
 void AWMHUD::EndPlay(const EEndPlayReason::Type R){if(GEngine&&GEngine->GameViewport){if(RootWidget.IsValid())GEngine->GameViewport->RemoveViewportWidgetContent(RootWidget.ToSharedRef());if(MemoryLookReviewWidget.IsValid())GEngine->GameViewport->RemoveViewportWidgetContent(MemoryLookReviewWidget.ToSharedRef());}RootWidget.Reset();MemoryLookReviewWidget.Reset();Super::EndPlay(R);}
 void AWMHUD::DrawHUD(){Super::DrawHUD();auto* D=Director();if(!D||!Canvas)return;
- if(!D->Modal())DrawRect(FLinearColor::White,Canvas->SizeX*.5f-2,Canvas->SizeY*.5f-2,4,4);
  if(D->Transition>=0){float T=D->Transition;float A=FMath::Clamp(1-FMath::Abs(T-.6f)/.3f,0.f,1.f);DrawRect(FLinearColor(.015,.08,.14,A),0,0,Canvas->SizeX,Canvas->SizeY);for(int R=0;R<4;++R){float Radius=FMath::Fmod(T*700+R*180,1000.f);for(int I=0;I<64;++I){float X=I*2*PI/64,Y=(I+1)*2*PI/64;Canvas->K2_DrawLine(FVector2D(Canvas->SizeX*.5f+FMath::Cos(X)*Radius,Canvas->SizeY*.5f+FMath::Sin(X)*Radius),FVector2D(Canvas->SizeX*.5f+FMath::Cos(Y)*Radius,Canvas->SizeY*.5f+FMath::Sin(Y)*Radius),2,FLinearColor(.3,.8,1,A*.5));}}}
 }
 

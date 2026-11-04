@@ -14,23 +14,27 @@ FName CanonicalState(FName Name) {
 }
 }
 
-bool UWMGameInstance::HasState(FName Name) const {return Has(CanonicalState(Name));}
+bool UWMGameInstance::HasState(FName Name) const {return Name=="InMemory"?InMemory:Has(CanonicalState(Name));}
+void UWMGameInstance::SetWorldState(bool Value) {if(InMemory==Value)return;InMemory=Value;bProgressDirty=true;OnStateChanged.Broadcast("InMemory",Value,++Revision);}
 void UWMGameInstance::Set(FName Name) {SetState(Name,true);}
 void UWMGameInstance::SetState(FName Name,bool Value) {
+ if(Name=="InMemory"){SetWorldState(Value);return;}
  Name=CanonicalState(Name);
  if(Name.IsNone()||Has(Name)==Value)return;
  Flags.Add(Name,Value);
+ bProgressDirty=true;
  OnStateChanged.Broadcast(Name,Value,++Revision);
 }
 void UWMGameInstance::ResetRun() {
  Flags.Empty();Clues.Empty();DialogueHistory.Empty();Evidence.Empty();PendingRestore=nullptr;bSaveOnChapterArrival=false;bGameStarted=true;CurrentLevel=1;InMemory=false;
- HasCheckpoint=false;CheckpointTransform=FTransform::Identity;CheckpointThirdPerson=false;LastSaveSucceeded=false;
+ HasCheckpoint=false;CheckpointTransform=FTransform::Identity;CheckpointThirdPerson=false;CheckpointInMemory=false;LastSaveSucceeded=false;bProgressDirty=false;
  OnStateChanged.Broadcast("ProgressReset",false,++Revision);
 }
-void UWMGameInstance::RecordCheckpoint(const FTransform& Transform,bool ThirdPerson) {
+void UWMGameInstance::RecordCheckpoint(const FTransform& Transform,bool ThirdPerson,bool InMemoryWorld) {
  if(Transform.ContainsNaN())return;
- if(HasCheckpoint&&CheckpointTransform.Equals(Transform)&&CheckpointThirdPerson==ThirdPerson)return;
- HasCheckpoint=true;CheckpointTransform=Transform;CheckpointThirdPerson=ThirdPerson;
+ if(HasCheckpoint&&CheckpointTransform.Equals(Transform)&&CheckpointThirdPerson==ThirdPerson&&CheckpointInMemory==InMemoryWorld)return;
+ HasCheckpoint=true;CheckpointTransform=Transform;CheckpointThirdPerson=ThirdPerson;CheckpointInMemory=InMemoryWorld;
+ bProgressDirty=true;
  OnStateChanged.Broadcast("CheckpointRecorded",true,++Revision);
 }
 bool UWMGameInstance::SaveProgress(const FString& Slot) {
@@ -43,8 +47,9 @@ bool UWMGameInstance::SaveProgress(const FString& Slot) {
  Save->DialogueHistory=DialogueHistory;
  Save->Flags=Flags;Save->Flags.Remove("bL2InJumpArea");Save->Clues=Clues;
  Save->CurrentLevel=CurrentLevel;Save->InMemory=InMemory;
- Save->HasCheckpoint=HasCheckpoint;Save->CheckpointTransform=CheckpointTransform;Save->CheckpointThirdPerson=CheckpointThirdPerson;
+ Save->HasCheckpoint=HasCheckpoint;Save->CheckpointTransform=CheckpointTransform;Save->CheckpointThirdPerson=CheckpointThirdPerson;Save->CheckpointInMemory=CheckpointInMemory;
  LastSaveSucceeded=UGameplayStatics::SaveGameToSlot(Save,Slot,0);
+ if (LastSaveSucceeded) bProgressDirty=false;
  return LastSaveSucceeded;
 }
 bool UWMGameInstance::LoadProgress(const FString& Slot) {
@@ -60,13 +65,15 @@ void UWMGameInstance::ApplySave(const UWMProgressSave* Save) {
  Flags=Save->Flags;Flags.Remove("bL2InJumpArea");Clues=Save->Clues;Evidence=Save->Evidence;
  DialogueHistory=Save->DialogueHistory;
  CurrentLevel=Save->CurrentLevel;InMemory=Save->InMemory;HasCheckpoint=Save->HasCheckpoint;
- CheckpointTransform=Save->CheckpointTransform;CheckpointThirdPerson=Save->CheckpointThirdPerson;
+ CheckpointTransform=Save->CheckpointTransform;CheckpointThirdPerson=Save->CheckpointThirdPerson;CheckpointInMemory=Save->CheckpointInMemory;
  bGameStarted=true;
+ bProgressDirty=false;
  OnStateChanged.Broadcast("ProgressLoaded",true,++Revision);
 }
 bool UWMGameInstance::AddEvidence(FName Id,const FString& Text) {
  if(Id.IsNone()||Text.IsEmpty()||Evidence.Contains(Id))return false;
  Evidence.Add(Id,Text);Clues.AddUnique(Text);
+ bProgressDirty=true;
  OnStateChanged.Broadcast("EvidenceAdded",true,++Revision);
  return true;
 }
