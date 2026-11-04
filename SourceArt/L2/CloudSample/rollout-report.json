@@ -1,0 +1,74 @@
+{
+  "platform_count": 7,
+  "platforms": [
+    {
+      "id": "DoubleJumpLesson",
+      "size": [
+        500.0,
+        500.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_DoubleJumpLesson"
+    },
+    {
+      "id": "GlideLesson",
+      "size": [
+        600.0,
+        600.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_GlideLesson"
+    },
+    {
+      "id": "DashLanding_7500",
+      "size": [
+        500.0,
+        500.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_DashLanding_7500"
+    },
+    {
+      "id": "DashLanding_9800",
+      "size": [
+        500.0,
+        500.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_DashLanding_9800"
+    },
+    {
+      "id": "GlideRest",
+      "size": [
+        650.0,
+        650.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_GlideRest"
+    },
+    {
+      "id": "SpringLanding3",
+      "size": [
+        650.0,
+        650.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_SpringLanding3"
+    },
+    {
+      "id": "SpringLanding4",
+      "size": [
+        650.0,
+        650.0,
+        60.0
+      ],
+      "visual": "CloudPlatform_SpringLanding4"
+    }
+  ],
+  "all_gameplay_pieces_preserved": 89,
+  "collision_and_gameplay_unchanged": true,
+  "conditional_platforms_unchanged": [
+    "RuneBridge"
+  ],
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-cloud-rollout.umap"
+}

@@ -1,0 +1,8 @@
+{
+  "instances": 331,
+  "wall_ray_tests": 3822,
+  "gable_ray_tests": 1072,
+  "wall_ray_misses": [],
+  "door_clear": true,
+  "protected_gameplay_unchanged": true
+}

@@ -1,0 +1,10 @@
+{
+  "samples": [
+    "Charge4",
+    "SpringTarget1"
+  ],
+  "gameplay_and_collision_unchanged": true,
+  "preserved_pieces": 89,
+  "charge_visual_attached_to_original_motion": true,
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-mechanism-samples.umap"
+}

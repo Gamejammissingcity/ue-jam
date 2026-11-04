@@ -1,0 +1,162 @@
+{
+  "cloud_surfaces": 28,
+  "timed_surfaces": 11,
+  "surface_noise": "removed",
+  "cream_top": [
+    0.3,
+    0.285,
+    0.255
+  ],
+  "cool_underside": [
+    0.22,
+    0.28,
+    0.35
+  ],
+  "roughness": 0.94,
+  "specular": 0.18,
+  "geometry_and_collision_unchanged": true,
+  "local_mechanism_accents_unchanged": true,
+  "changed": [
+    {
+      "actor": "CP1",
+      "component": "CheckpointCloud",
+      "timed": false
+    },
+    {
+      "actor": "DashRecoveryCloud",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "CP2",
+      "component": "CheckpointCloud",
+      "timed": false
+    },
+    {
+      "actor": "TimedA1",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "TimedA2",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "TimedA3",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "TimedA4",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "CP3",
+      "component": "CheckpointCloud",
+      "timed": false
+    },
+    {
+      "actor": "CP4",
+      "component": "CheckpointCloud",
+      "timed": false
+    },
+    {
+      "actor": "Spring1",
+      "component": "SpringCloud",
+      "timed": false
+    },
+    {
+      "actor": "SpringLanding1",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "Spring2",
+      "component": "SpringCloud",
+      "timed": false
+    },
+    {
+      "actor": "SpringLanding2",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "Spring3",
+      "component": "SpringCloud",
+      "timed": false
+    },
+    {
+      "actor": "Spring4",
+      "component": "SpringCloud",
+      "timed": false
+    },
+    {
+      "actor": "CP5",
+      "component": "CheckpointCloud",
+      "timed": false
+    },
+    {
+      "actor": "CP6",
+      "component": "CheckpointCloud",
+      "timed": false
+    },
+    {
+      "actor": "TimedB1",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "TimedB2",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "TimedB3",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "TimedB4",
+      "component": "TimedMistCloud",
+      "timed": true
+    },
+    {
+      "actor": "CloudPlatform_DoubleJumpLesson",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    },
+    {
+      "actor": "CloudPlatform_GlideLesson",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    },
+    {
+      "actor": "CloudPlatform_DashLanding_7500",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    },
+    {
+      "actor": "CloudPlatform_DashLanding_9800",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    },
+    {
+      "actor": "CloudPlatform_GlideRest",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    },
+    {
+      "actor": "CloudPlatform_SpringLanding3",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    },
+    {
+      "actor": "CloudPlatform_SpringLanding4",
+      "component": "StaticMeshComponent0",
+      "timed": false
+    }
+  ],
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-cream-clouds.umap"
+}

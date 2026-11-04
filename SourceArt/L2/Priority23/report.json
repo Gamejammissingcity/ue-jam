@@ -1,0 +1,26 @@
+{
+  "terraces_cm": [
+    45,
+    65,
+    80
+  ],
+  "grouped_prop_actors": 80,
+  "vegetation_variants": 3,
+  "vegetation_instances": 4244,
+  "updated_foliage_materials": [
+    "/Game/Art/L2/PCGBuildings/Edges/M_Edge_grass.M_Edge_grass",
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves"
+  ],
+  "patina_materials": [
+    "/Game/Art/L2/Town/Materials/M_Town_StoneMass",
+    "/Game/Art/L2/Town/Materials/M_Town_Plaster0",
+    "/Game/Art/L2/Town/Materials/M_Town_Plaster1",
+    "/Game/Art/L2/Town/Materials/M_Town_Plaster2",
+    "/Game/Art/L2/Town/Materials/M_Town_Plaster3",
+    "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim",
+    "/Game/Art/L2/Quaternius/Materials/M_Village_MI_RoundTiles"
+  ],
+  "gameplay_collision_unchanged": true,
+  "original_l1_materials_unchanged": true
+}

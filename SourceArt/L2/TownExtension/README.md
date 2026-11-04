@@ -38,3 +38,9 @@ L1美术版实际使用SkyAtmosphere，不是另加一层天空球贴片。L2采
 - 最终L2 Clean完整通关复验通过：L2_STANDALONE_COMPLETE；102.4秒，二段跳19次、冲刺6次、充电4次、弹簧4次。
 - 最终预览已核对玩家高度、街区整体和屋顶/远山层次，属于编辑器视图；未将其当作PIE截图。
 - 本轮没有再次执行跨进程续玩或打包，也未做性能专项签收。
+## 最新 L1 天空复用（2026-11-03）
+L2 直接引用 L1_ArtIntegration 中的 M_L1_PaintedSky，不另建天空材质副本。天空球位置、缩放，以及实际地图中的光照、曝光、远景雾均由 Scripts/SyncL2SkyFromL1.py 同步。天空球无碰撞、无阴影，现实与记忆世界共用。
+重新执行 ExtendL2Town.py 后，最后执行 SyncL2SkyFromL1.py，以保留最新 L1 天空与雾色。同步报告：Artifacts/L2-latest-L1-sky-report.json。原有 1143 个非灯光物件变换、网格、碰撞核对通过，L1 源地图未修改。
+## 主区域附近建筑加密
+Scripts/DensifyL2Buildings.py 将近处 22 栋简单房屋替换为多立面细节建筑，另加 10 栋填充街巷，共 32 栋：阳台住宅、沿街商铺、窄高楼、石塔各 8 栋。保留更远的 6 栋背景楼。高度约 8.3–17.2 米，使用现有 Quaternius 墙体、瓦顶、门窗、阳台、支撑与藤蔓模块，新增建筑均为不可进入的无碰撞景观。
+原玩法节点、天空和地面衔接保持原状；报告 Artifacts/L2-dense-buildings-report.json。原布局尺寸保存于 dense-building-layout.json；若重建外围场景，依次执行 ExtendL2Town.py、DensifyL2Buildings.py、SoftenL2TownEdges.py、SyncL2SkyFromL1.py。

@@ -1,0 +1,18 @@
+{
+  "raised_buildings": 3,
+  "gable_alignment": true,
+  "pcg_buildings": 64,
+  "gable_instances": 269,
+  "road_verge_instances": 4228,
+  "decorations": 71,
+  "new_collision": false,
+  "foliage_materials": [
+    "MI_Verge_Flowers",
+    "MI_Verge_Grass",
+    "MI_Verge_Grass_Dry",
+    "MI_Verge_Grass_GrayGreen",
+    "MI_Verge_Leaves",
+    "MI_Verge_PathRocks",
+    "MI_Verge_Rocks"
+  ]
+}

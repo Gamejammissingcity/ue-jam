@@ -1,0 +1,55 @@
+{
+  "memory_sun_lux": 52000,
+  "memory_sun_color": [
+    0.86,
+    0.91,
+    1
+  ],
+  "memory_fill_lux": 26000,
+  "memory_fill_color": [
+    0.78,
+    0.72,
+    1
+  ],
+  "memory_skylight_intensity": 2.4,
+  "memory_fog_density": 0.0045,
+  "memory_fog_start_cm": 4000,
+  "memory_fog_opacity": 0.38,
+  "memory_saturation": 0.9,
+  "memory_shadow_gamma": 1.04,
+  "memory_gain": [
+    0.94,
+    0.97,
+    1.08
+  ],
+  "memory_contrast": 0.97,
+  "side_fills": [
+    {
+      "name": "L2Memory_SoftSideFill_1",
+      "lumens": 4000000,
+      "color_linear": [
+        0.81,
+        0.85,
+        1
+      ],
+      "memory_only": true
+    },
+    {
+      "name": "L2Memory_SoftSideFill_2",
+      "lumens": 4000000,
+      "color_linear": [
+        0.81,
+        0.85,
+        1
+      ],
+      "memory_only": true
+    }
+  ],
+  "reality_profile_preserved": true,
+  "other_chapters_unchanged": true,
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-memory-lighting.umap",
+  "gameplay_geometry_and_collision_unchanged": true,
+  "cloud_sea_visual_mesh": "one-sided horizontal plane",
+  "cloud_sea_cast_shadows": false,
+  "memory_courtyard_black_ceiling_removed": true
+}

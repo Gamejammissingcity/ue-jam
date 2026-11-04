@@ -1,0 +1,14 @@
+{
+  "palette_count": 6,
+  "slots": 799,
+  "style_component_instance_counts": {
+    "Ivory": 766,
+    "Sage": 125,
+    "Ochre": 115,
+    "Rose": 91,
+    "Mist": 141,
+    "Chalk": 35
+  },
+  "shader_matches_l1": true,
+  "geometry_and_collision_unchanged": true
+}

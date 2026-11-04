@@ -1,0 +1,20 @@
+{
+  "near_houses": 8,
+  "stair_houses": 3,
+  "asset_counts": {
+    "StoneDoorJamb": 16,
+    "StoneDoorLintel": 8,
+    "WindowLintel": 16,
+    "TimberSupport": 16,
+    "AssetStoneStair": 3,
+    "StairCheek": 6,
+    "StepFern": 16,
+    "StepGrass": 40,
+    "StepPebble": 21,
+    "WallVine": 3
+  },
+  "instances": 145,
+  "road_clear": true,
+  "indoor_plants": 0,
+  "collision": false
+}

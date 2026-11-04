@@ -1,0 +1,135 @@
+{
+  "order": [
+    "vine_restraints",
+    "flower_springs",
+    "compass_checkpoints",
+    "timed_mist_clouds",
+    "rune_bridge"
+  ],
+  "items": [
+    {
+      "id": "CP1",
+      "group": "compass_checkpoints"
+    },
+    {
+      "id": "DashRecoveryCloud",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "DashSeal",
+      "group": "vine_restraints"
+    },
+    {
+      "id": "CP2",
+      "group": "compass_checkpoints"
+    },
+    {
+      "id": "TimedA1",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "TimedA2",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "TimedA3",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "TimedA4",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "CP3",
+      "group": "compass_checkpoints"
+    },
+    {
+      "id": "CP4",
+      "group": "compass_checkpoints"
+    },
+    {
+      "id": "Spring1",
+      "group": "flower_springs"
+    },
+    {
+      "id": "SpringBinding1",
+      "group": "vine_restraints"
+    },
+    {
+      "id": "SpringLanding1",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "Spring2",
+      "group": "flower_springs"
+    },
+    {
+      "id": "SpringBinding2",
+      "group": "vine_restraints"
+    },
+    {
+      "id": "SpringLanding2",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "Spring3",
+      "group": "flower_springs"
+    },
+    {
+      "id": "SpringBinding3",
+      "group": "vine_restraints"
+    },
+    {
+      "id": "Spring4",
+      "group": "flower_springs"
+    },
+    {
+      "id": "SpringBinding4",
+      "group": "vine_restraints"
+    },
+    {
+      "id": "CP5",
+      "group": "compass_checkpoints"
+    },
+    {
+      "id": "PuzzleBarrier",
+      "group": "vine_restraints"
+    },
+    {
+      "id": "RuneBridge",
+      "group": "rune_bridge"
+    },
+    {
+      "id": "CP6",
+      "group": "compass_checkpoints"
+    },
+    {
+      "id": "TimedB1",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "TimedB2",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "TimedB3",
+      "group": "timed_mist_clouds"
+    },
+    {
+      "id": "TimedB4",
+      "group": "timed_mist_clouds"
+    }
+  ],
+  "counts": {
+    "rune_bridge": 1,
+    "flower_springs": 4,
+    "vine_restraints": 6,
+    "compass_checkpoints": 6,
+    "timed_mist_clouds": 11
+  },
+  "preserved_gameplay_pieces": 89,
+  "collision_unchanged": true,
+  "instance_components_reload_verified": true,
+  "visibility_follows_original_actor": true,
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-remaining-props.umap"
+}

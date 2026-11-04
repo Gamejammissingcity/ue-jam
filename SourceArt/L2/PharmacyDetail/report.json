@@ -1,0 +1,6858 @@
+{
+  "instances": 331,
+  "replaced_wall_modules": 62,
+  "door_clear_width_cm": 240,
+  "door_clear_height_cm": 305,
+  "wall_thickness_cm": 40,
+  "coverage_samples": 64554,
+  "unintended_wall_gaps": 0,
+  "parts": [
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -792.5,
+        60.0
+      ],
+      "size": [
+        40,
+        256,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -792.5,
+        210.0
+      ],
+      "size": [
+        40,
+        256,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -792.5,
+        297.5
+      ],
+      "size": [
+        40,
+        256,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -792.5,
+        462.5
+      ],
+      "size": [
+        40,
+        256,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -792.5,
+        700.0
+      ],
+      "size": [
+        40,
+        256,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -792.5,
+        823.0
+      ],
+      "size": [
+        40,
+        256,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -600.0,
+        60.0
+      ],
+      "size": [
+        40,
+        131,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -600.0,
+        210.0
+      ],
+      "size": [
+        40,
+        131,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -600.0,
+        297.5
+      ],
+      "size": [
+        40,
+        131,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -600.0,
+        462.5
+      ],
+      "size": [
+        40,
+        131,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        190,
+        -600.0,
+        700.0
+      ],
+      "size": [
+        40,
+        131,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -600.0,
+        823.0
+      ],
+      "size": [
+        40,
+        131,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -472.5,
+        60.0
+      ],
+      "size": [
+        40,
+        126,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -472.5,
+        210.0
+      ],
+      "size": [
+        40,
+        126,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -472.5,
+        297.5
+      ],
+      "size": [
+        40,
+        126,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -472.5,
+        462.5
+      ],
+      "size": [
+        40,
+        126,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -472.5,
+        700.0
+      ],
+      "size": [
+        40,
+        126,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -472.5,
+        823.0
+      ],
+      "size": [
+        40,
+        126,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -300.0,
+        60.0
+      ],
+      "size": [
+        40,
+        221,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        190,
+        -300.0,
+        210.0
+      ],
+      "size": [
+        40,
+        221,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -300.0,
+        297.5
+      ],
+      "size": [
+        40,
+        221,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -300.0,
+        462.5
+      ],
+      "size": [
+        40,
+        221,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -300.0,
+        700.0
+      ],
+      "size": [
+        40,
+        221,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -300.0,
+        823.0
+      ],
+      "size": [
+        40,
+        221,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -127.5,
+        60.0
+      ],
+      "size": [
+        40,
+        126,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -127.5,
+        210.0
+      ],
+      "size": [
+        40,
+        126,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -127.5,
+        297.5
+      ],
+      "size": [
+        40,
+        126,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -127.5,
+        462.5
+      ],
+      "size": [
+        40,
+        126,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -127.5,
+        700.0
+      ],
+      "size": [
+        40,
+        126,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        -127.5,
+        823.0
+      ],
+      "size": [
+        40,
+        126,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        0.0,
+        60.0
+      ],
+      "size": [
+        40,
+        131,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        0.0,
+        210.0
+      ],
+      "size": [
+        40,
+        131,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        0.0,
+        297.5
+      ],
+      "size": [
+        40,
+        131,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        0.0,
+        462.5
+      ],
+      "size": [
+        40,
+        131,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        190,
+        0.0,
+        700.0
+      ],
+      "size": [
+        40,
+        131,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        0.0,
+        823.0
+      ],
+      "size": [
+        40,
+        131,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        222.5,
+        60.0
+      ],
+      "size": [
+        40,
+        316,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        222.5,
+        210.0
+      ],
+      "size": [
+        40,
+        316,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        222.5,
+        297.5
+      ],
+      "size": [
+        40,
+        316,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        222.5,
+        462.5
+      ],
+      "size": [
+        40,
+        316,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        222.5,
+        700.0
+      ],
+      "size": [
+        40,
+        316,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        222.5,
+        823.0
+      ],
+      "size": [
+        40,
+        316,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        500.0,
+        462.5
+      ],
+      "size": [
+        40,
+        241,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        500.0,
+        700.0
+      ],
+      "size": [
+        40,
+        241,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        500.0,
+        823.0
+      ],
+      "size": [
+        40,
+        241,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        777.5,
+        60.0
+      ],
+      "size": [
+        40,
+        316,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        777.5,
+        210.0
+      ],
+      "size": [
+        40,
+        316,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        777.5,
+        297.5
+      ],
+      "size": [
+        40,
+        316,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        777.5,
+        462.5
+      ],
+      "size": [
+        40,
+        316,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        777.5,
+        700.0
+      ],
+      "size": [
+        40,
+        316,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        777.5,
+        823.0
+      ],
+      "size": [
+        40,
+        316,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1000.0,
+        60.0
+      ],
+      "size": [
+        40,
+        131,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1000.0,
+        210.0
+      ],
+      "size": [
+        40,
+        131,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1000.0,
+        297.5
+      ],
+      "size": [
+        40,
+        131,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1000.0,
+        462.5
+      ],
+      "size": [
+        40,
+        131,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        190,
+        1000.0,
+        700.0
+      ],
+      "size": [
+        40,
+        131,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1000.0,
+        823.0
+      ],
+      "size": [
+        40,
+        131,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1142.5,
+        60.0
+      ],
+      "size": [
+        40,
+        156,
+        141
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1142.5,
+        210.0
+      ],
+      "size": [
+        40,
+        156,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1142.5,
+        297.5
+      ],
+      "size": [
+        40,
+        156,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1142.5,
+        462.5
+      ],
+      "size": [
+        40,
+        156,
+        316
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1142.5,
+        700.0
+      ],
+      "size": [
+        40,
+        156,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        190,
+        1142.5,
+        823.0
+      ],
+      "size": [
+        40,
+        156,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -747.5,
+        65.0
+      ],
+      "size": [
+        40,
+        346,
+        151
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -747.5,
+        220.0
+      ],
+      "size": [
+        40,
+        346,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -747.5,
+        460.0
+      ],
+      "size": [
+        40,
+        346,
+        321
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -747.5,
+        700.0
+      ],
+      "size": [
+        40,
+        346,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -747.5,
+        823.0
+      ],
+      "size": [
+        40,
+        346,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -500.0,
+        65.0
+      ],
+      "size": [
+        40,
+        151,
+        151
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        1760,
+        -500.0,
+        220.0
+      ],
+      "size": [
+        40,
+        151,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -500.0,
+        460.0
+      ],
+      "size": [
+        40,
+        151,
+        321
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        1760,
+        -500.0,
+        700.0
+      ],
+      "size": [
+        40,
+        151,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -500.0,
+        823.0
+      ],
+      "size": [
+        40,
+        151,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -200.0,
+        65.0
+      ],
+      "size": [
+        40,
+        451,
+        151
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -200.0,
+        220.0
+      ],
+      "size": [
+        40,
+        451,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -200.0,
+        460.0
+      ],
+      "size": [
+        40,
+        451,
+        321
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -200.0,
+        700.0
+      ],
+      "size": [
+        40,
+        451,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        -200.0,
+        823.0
+      ],
+      "size": [
+        40,
+        451,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        100.0,
+        65.0
+      ],
+      "size": [
+        40,
+        151,
+        151
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        1760,
+        100.0,
+        220.0
+      ],
+      "size": [
+        40,
+        151,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        100.0,
+        460.0
+      ],
+      "size": [
+        40,
+        151,
+        321
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        1760,
+        100.0,
+        700.0
+      ],
+      "size": [
+        40,
+        151,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        100.0,
+        823.0
+      ],
+      "size": [
+        40,
+        151,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        697.5,
+        65.0
+      ],
+      "size": [
+        40,
+        1046,
+        151
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        697.5,
+        220.0
+      ],
+      "size": [
+        40,
+        1046,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        697.5,
+        460.0
+      ],
+      "size": [
+        40,
+        1046,
+        321
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        697.5,
+        700.0
+      ],
+      "size": [
+        40,
+        1046,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1760,
+        697.5,
+        823.0
+      ],
+      "size": [
+        40,
+        1046,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        975.0,
+        -920,
+        428.0
+      ],
+      "size": [
+        1571,
+        40,
+        877
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        330.0,
+        1220,
+        305.0
+      ],
+      "size": [
+        281,
+        40,
+        631
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        330.0,
+        1220,
+        700.0
+      ],
+      "size": [
+        281,
+        40,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        330.0,
+        1220,
+        823.0
+      ],
+      "size": [
+        281,
+        40,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        550.0,
+        1220,
+        305.0
+      ],
+      "size": [
+        161,
+        40,
+        631
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        550.0,
+        1220,
+        700.0
+      ],
+      "size": [
+        161,
+        40,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        550.0,
+        1220,
+        823.0
+      ],
+      "size": [
+        161,
+        40,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        850.0,
+        1220,
+        305.0
+      ],
+      "size": [
+        441,
+        40,
+        631
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        850.0,
+        1220,
+        700.0
+      ],
+      "size": [
+        441,
+        40,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        850.0,
+        1220,
+        823.0
+      ],
+      "size": [
+        441,
+        40,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1150.0,
+        1220,
+        305.0
+      ],
+      "size": [
+        161,
+        40,
+        631
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "WindowPane",
+      "pos": [
+        1150.0,
+        1220,
+        700.0
+      ],
+      "size": [
+        161,
+        40,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1150.0,
+        1220,
+        823.0
+      ],
+      "size": [
+        161,
+        40,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1495.0,
+        1220,
+        305.0
+      ],
+      "size": [
+        531,
+        40,
+        631
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1495.0,
+        1220,
+        700.0
+      ],
+      "size": [
+        531,
+        40,
+        161
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "Envelope",
+      "pos": [
+        1495.0,
+        1220,
+        823.0
+      ],
+      "size": [
+        531,
+        40,
+        87
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GroundFloorSeal",
+      "pos": [
+        975,
+        150,
+        -8
+      ],
+      "size": [
+        1570,
+        2140,
+        12
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "AtticEastEdge",
+      "pos": [
+        1680,
+        650,
+        532
+      ],
+      "size": [
+        160,
+        1100,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "AtticNorthEdge",
+      "pos": [
+        900,
+        1160,
+        532
+      ],
+      "size": [
+        1400,
+        120,
+        16
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        209.625,
+        -920,
+        903.1
+      ],
+      "size": [
+        40.25,
+        36,
+        106.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        248.875,
+        -920,
+        914.2
+      ],
+      "size": [
+        40.25,
+        36,
+        128.39999999999998
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        288.125,
+        -920,
+        925.3
+      ],
+      "size": [
+        40.25,
+        36,
+        150.60000000000002
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        327.375,
+        -920,
+        936.4
+      ],
+      "size": [
+        40.25,
+        36,
+        172.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        366.625,
+        -920,
+        947.5
+      ],
+      "size": [
+        40.25,
+        36,
+        195.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        405.875,
+        -920,
+        958.6
+      ],
+      "size": [
+        40.25,
+        36,
+        217.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        445.125,
+        -920,
+        969.7
+      ],
+      "size": [
+        40.25,
+        36,
+        239.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        484.375,
+        -920,
+        980.8
+      ],
+      "size": [
+        40.25,
+        36,
+        261.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        523.625,
+        -920,
+        991.9
+      ],
+      "size": [
+        40.25,
+        36,
+        283.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        562.875,
+        -920,
+        1003.0
+      ],
+      "size": [
+        40.25,
+        36,
+        306.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        602.125,
+        -920,
+        1014.1
+      ],
+      "size": [
+        40.25,
+        36,
+        328.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        641.375,
+        -920,
+        1025.2
+      ],
+      "size": [
+        40.25,
+        36,
+        350.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        680.625,
+        -920,
+        1036.3
+      ],
+      "size": [
+        40.25,
+        36,
+        372.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        719.875,
+        -920,
+        1047.4
+      ],
+      "size": [
+        40.25,
+        36,
+        394.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        759.125,
+        -920,
+        1058.5
+      ],
+      "size": [
+        40.25,
+        36,
+        417.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        798.375,
+        -920,
+        1069.6
+      ],
+      "size": [
+        40.25,
+        36,
+        439.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        837.625,
+        -920,
+        1080.7
+      ],
+      "size": [
+        40.25,
+        36,
+        461.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        876.875,
+        -920,
+        1091.8
+      ],
+      "size": [
+        40.25,
+        36,
+        483.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        916.125,
+        -920,
+        1102.9
+      ],
+      "size": [
+        40.25,
+        36,
+        505.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        955.375,
+        -920,
+        1114.0
+      ],
+      "size": [
+        40.25,
+        36,
+        528.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        994.625,
+        -920,
+        1114.0
+      ],
+      "size": [
+        40.25,
+        36,
+        528.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1033.875,
+        -920,
+        1102.9
+      ],
+      "size": [
+        40.25,
+        36,
+        505.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1073.125,
+        -920,
+        1091.8
+      ],
+      "size": [
+        40.25,
+        36,
+        483.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1112.375,
+        -920,
+        1080.7
+      ],
+      "size": [
+        40.25,
+        36,
+        461.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1151.625,
+        -920,
+        1069.6
+      ],
+      "size": [
+        40.25,
+        36,
+        439.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1190.875,
+        -920,
+        1058.5
+      ],
+      "size": [
+        40.25,
+        36,
+        417.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1230.125,
+        -920,
+        1047.4
+      ],
+      "size": [
+        40.25,
+        36,
+        394.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1269.375,
+        -920,
+        1036.3
+      ],
+      "size": [
+        40.25,
+        36,
+        372.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1308.625,
+        -920,
+        1025.2
+      ],
+      "size": [
+        40.25,
+        36,
+        350.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1347.875,
+        -920,
+        1014.1
+      ],
+      "size": [
+        40.25,
+        36,
+        328.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1387.125,
+        -920,
+        1003.0
+      ],
+      "size": [
+        40.25,
+        36,
+        306.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1426.375,
+        -920,
+        991.9
+      ],
+      "size": [
+        40.25,
+        36,
+        283.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1465.625,
+        -920,
+        980.8
+      ],
+      "size": [
+        40.25,
+        36,
+        261.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1504.875,
+        -920,
+        969.7
+      ],
+      "size": [
+        40.25,
+        36,
+        239.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1544.125,
+        -920,
+        958.6
+      ],
+      "size": [
+        40.25,
+        36,
+        217.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1583.375,
+        -920,
+        947.5
+      ],
+      "size": [
+        40.25,
+        36,
+        195.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1622.625,
+        -920,
+        936.4
+      ],
+      "size": [
+        40.25,
+        36,
+        172.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1661.875,
+        -920,
+        925.3
+      ],
+      "size": [
+        40.25,
+        36,
+        150.60000000000002
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1701.125,
+        -920,
+        914.2
+      ],
+      "size": [
+        40.25,
+        36,
+        128.39999999999998
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1740.375,
+        -920,
+        903.1
+      ],
+      "size": [
+        40.25,
+        36,
+        106.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        209.625,
+        1220,
+        903.1
+      ],
+      "size": [
+        40.25,
+        36,
+        106.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        248.875,
+        1220,
+        914.2
+      ],
+      "size": [
+        40.25,
+        36,
+        128.39999999999998
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        288.125,
+        1220,
+        925.3
+      ],
+      "size": [
+        40.25,
+        36,
+        150.60000000000002
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        327.375,
+        1220,
+        936.4
+      ],
+      "size": [
+        40.25,
+        36,
+        172.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        366.625,
+        1220,
+        947.5
+      ],
+      "size": [
+        40.25,
+        36,
+        195.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        405.875,
+        1220,
+        958.6
+      ],
+      "size": [
+        40.25,
+        36,
+        217.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        445.125,
+        1220,
+        969.7
+      ],
+      "size": [
+        40.25,
+        36,
+        239.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        484.375,
+        1220,
+        980.8
+      ],
+      "size": [
+        40.25,
+        36,
+        261.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        523.625,
+        1220,
+        991.9
+      ],
+      "size": [
+        40.25,
+        36,
+        283.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        562.875,
+        1220,
+        1003.0
+      ],
+      "size": [
+        40.25,
+        36,
+        306.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        602.125,
+        1220,
+        1014.1
+      ],
+      "size": [
+        40.25,
+        36,
+        328.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        641.375,
+        1220,
+        1025.2
+      ],
+      "size": [
+        40.25,
+        36,
+        350.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        680.625,
+        1220,
+        1036.3
+      ],
+      "size": [
+        40.25,
+        36,
+        372.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        719.875,
+        1220,
+        1047.4
+      ],
+      "size": [
+        40.25,
+        36,
+        394.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        759.125,
+        1220,
+        1058.5
+      ],
+      "size": [
+        40.25,
+        36,
+        417.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        798.375,
+        1220,
+        1069.6
+      ],
+      "size": [
+        40.25,
+        36,
+        439.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        837.625,
+        1220,
+        1080.7
+      ],
+      "size": [
+        40.25,
+        36,
+        461.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        876.875,
+        1220,
+        1091.8
+      ],
+      "size": [
+        40.25,
+        36,
+        483.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        916.125,
+        1220,
+        1102.9
+      ],
+      "size": [
+        40.25,
+        36,
+        505.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        955.375,
+        1220,
+        1114.0
+      ],
+      "size": [
+        40.25,
+        36,
+        528.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        994.625,
+        1220,
+        1114.0
+      ],
+      "size": [
+        40.25,
+        36,
+        528.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1033.875,
+        1220,
+        1102.9
+      ],
+      "size": [
+        40.25,
+        36,
+        505.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1073.125,
+        1220,
+        1091.8
+      ],
+      "size": [
+        40.25,
+        36,
+        483.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1112.375,
+        1220,
+        1080.7
+      ],
+      "size": [
+        40.25,
+        36,
+        461.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1151.625,
+        1220,
+        1069.6
+      ],
+      "size": [
+        40.25,
+        36,
+        439.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1190.875,
+        1220,
+        1058.5
+      ],
+      "size": [
+        40.25,
+        36,
+        417.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1230.125,
+        1220,
+        1047.4
+      ],
+      "size": [
+        40.25,
+        36,
+        394.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1269.375,
+        1220,
+        1036.3
+      ],
+      "size": [
+        40.25,
+        36,
+        372.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1308.625,
+        1220,
+        1025.2
+      ],
+      "size": [
+        40.25,
+        36,
+        350.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1347.875,
+        1220,
+        1014.1
+      ],
+      "size": [
+        40.25,
+        36,
+        328.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1387.125,
+        1220,
+        1003.0
+      ],
+      "size": [
+        40.25,
+        36,
+        306.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1426.375,
+        1220,
+        991.9
+      ],
+      "size": [
+        40.25,
+        36,
+        283.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1465.625,
+        1220,
+        980.8
+      ],
+      "size": [
+        40.25,
+        36,
+        261.5999999999999
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1504.875,
+        1220,
+        969.7
+      ],
+      "size": [
+        40.25,
+        36,
+        239.4000000000001
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1544.125,
+        1220,
+        958.6
+      ],
+      "size": [
+        40.25,
+        36,
+        217.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1583.375,
+        1220,
+        947.5
+      ],
+      "size": [
+        40.25,
+        36,
+        195.0
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1622.625,
+        1220,
+        936.4
+      ],
+      "size": [
+        40.25,
+        36,
+        172.79999999999995
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1661.875,
+        1220,
+        925.3
+      ],
+      "size": [
+        40.25,
+        36,
+        150.60000000000002
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1701.125,
+        1220,
+        914.2
+      ],
+      "size": [
+        40.25,
+        36,
+        128.39999999999998
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "GableCollisionBacking",
+      "pos": [
+        1740.375,
+        1220,
+        903.1
+      ],
+      "size": [
+        40.25,
+        36,
+        106.20000000000005
+      ],
+      "yaw": 0,
+      "collision": true
+    },
+    {
+      "kind": "CornerPost",
+      "pos": [
+        190,
+        -920,
+        435
+      ],
+      "size": [
+        58,
+        58,
+        878
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerPost",
+      "pos": [
+        190,
+        1220,
+        435
+      ],
+      "size": [
+        58,
+        58,
+        878
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerPost",
+      "pos": [
+        1760,
+        -920,
+        435
+      ],
+      "size": [
+        58,
+        58,
+        878
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerPost",
+      "pos": [
+        1760,
+        1220,
+        435
+      ],
+      "size": [
+        58,
+        58,
+        878
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "BeltBeam",
+      "pos": [
+        190,
+        150,
+        540
+      ],
+      "size": [
+        54,
+        2180,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "BeltBeam",
+      "pos": [
+        190,
+        150,
+        850
+      ],
+      "size": [
+        54,
+        2180,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        190,
+        -600,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        190,
+        -100,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        190,
+        280,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        190,
+        750,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        190,
+        1000,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "BeltBeam",
+      "pos": [
+        1760,
+        150,
+        540
+      ],
+      "size": [
+        54,
+        2180,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "BeltBeam",
+      "pos": [
+        1760,
+        150,
+        850
+      ],
+      "size": [
+        54,
+        2180,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        1760,
+        -600,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        1760,
+        -100,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        1760,
+        280,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        1760,
+        750,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "FacadePost",
+      "pos": [
+        1760,
+        1000,
+        430
+      ],
+      "size": [
+        48,
+        22,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndBeltBeam",
+      "pos": [
+        975,
+        -920,
+        540
+      ],
+      "size": [
+        1605,
+        54,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndBeltBeam",
+      "pos": [
+        975,
+        -920,
+        850
+      ],
+      "size": [
+        1605,
+        54,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndPost",
+      "pos": [
+        580,
+        -920,
+        430
+      ],
+      "size": [
+        26,
+        48,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndPost",
+      "pos": [
+        975,
+        -920,
+        430
+      ],
+      "size": [
+        26,
+        48,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndPost",
+      "pos": [
+        1370,
+        -920,
+        430
+      ],
+      "size": [
+        26,
+        48,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndBeltBeam",
+      "pos": [
+        975,
+        1220,
+        540
+      ],
+      "size": [
+        1605,
+        54,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndBeltBeam",
+      "pos": [
+        975,
+        1220,
+        850
+      ],
+      "size": [
+        1605,
+        54,
+        26
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndPost",
+      "pos": [
+        580,
+        1220,
+        430
+      ],
+      "size": [
+        26,
+        48,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndPost",
+      "pos": [
+        975,
+        1220,
+        430
+      ],
+      "size": [
+        26,
+        48,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EndPost",
+      "pos": [
+        1370,
+        1220,
+        430
+      ],
+      "size": [
+        26,
+        48,
+        850
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "StonePlinth",
+      "pos": [
+        190,
+        -275.0,
+        38
+      ],
+      "size": [
+        60,
+        1290,
+        76
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "StonePlinth",
+      "pos": [
+        190,
+        925.0,
+        38
+      ],
+      "size": [
+        60,
+        590,
+        76
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "StonePlinth",
+      "pos": [
+        1760,
+        150.0,
+        38
+      ],
+      "size": [
+        60,
+        2140,
+        76
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "StonePlinth",
+      "pos": [
+        975,
+        -920,
+        38
+      ],
+      "size": [
+        1620,
+        60,
+        76
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "StonePlinth",
+      "pos": [
+        975,
+        1220,
+        38
+      ],
+      "size": [
+        1620,
+        60,
+        76
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DoorFrame",
+      "pos": [
+        165,
+        374,
+        147.5
+      ],
+      "size": [
+        24,
+        16,
+        340
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DoorFrame",
+      "pos": [
+        165,
+        626,
+        147.5
+      ],
+      "size": [
+        24,
+        16,
+        340
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        500.0,
+        311
+      ],
+      "size": [
+        28,
+        280,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -671,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -529,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -600.0,
+        786
+      ],
+      "size": [
+        28,
+        170,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -600.0,
+        614
+      ],
+      "size": [
+        40,
+        178,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -600.0,
+        700.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -600.0,
+        700.0
+      ],
+      "size": [
+        28,
+        130,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -71,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        71,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        0.0,
+        786
+      ],
+      "size": [
+        28,
+        170,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        0.0,
+        614
+      ],
+      "size": [
+        40,
+        178,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        0.0,
+        700.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        0.0,
+        700.0
+      ],
+      "size": [
+        28,
+        130,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        929,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        1071,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        1000.0,
+        786
+      ],
+      "size": [
+        28,
+        170,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        1000.0,
+        614
+      ],
+      "size": [
+        40,
+        178,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        1000.0,
+        700.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        1000.0,
+        700.0
+      ],
+      "size": [
+        28,
+        130,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -416,
+        210.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -184,
+        210.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -300.0,
+        296
+      ],
+      "size": [
+        28,
+        260,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -300.0,
+        124
+      ],
+      "size": [
+        40,
+        268,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -300.0,
+        210.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        165,
+        -300.0,
+        210.0
+      ],
+      "size": [
+        28,
+        220,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -581,
+        220.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -419,
+        220.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        306
+      ],
+      "size": [
+        28,
+        190,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        134
+      ],
+      "size": [
+        40,
+        198,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        220.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        220.0
+      ],
+      "size": [
+        28,
+        150,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -581,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -419,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        786
+      ],
+      "size": [
+        28,
+        190,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        614
+      ],
+      "size": [
+        40,
+        198,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        700.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        -500.0,
+        700.0
+      ],
+      "size": [
+        28,
+        150,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        19,
+        220.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        181,
+        220.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        306
+      ],
+      "size": [
+        28,
+        190,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        134
+      ],
+      "size": [
+        40,
+        198,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        220.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        220.0
+      ],
+      "size": [
+        28,
+        150,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        19,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        181,
+        700.0
+      ],
+      "size": [
+        24,
+        16,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        786
+      ],
+      "size": [
+        28,
+        190,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        614
+      ],
+      "size": [
+        40,
+        198,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        700.0
+      ],
+      "size": [
+        28,
+        7,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1785,
+        100.0,
+        700.0
+      ],
+      "size": [
+        28,
+        150,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        464,
+        1245,
+        700.0
+      ],
+      "size": [
+        16,
+        24,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        636,
+        1245,
+        700.0
+      ],
+      "size": [
+        16,
+        24,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        550.0,
+        1245,
+        786
+      ],
+      "size": [
+        200,
+        28,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        550.0,
+        1245,
+        614
+      ],
+      "size": [
+        208,
+        40,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        550.0,
+        1245,
+        700.0
+      ],
+      "size": [
+        7,
+        28,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        550.0,
+        1245,
+        700.0
+      ],
+      "size": [
+        160,
+        28,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1064,
+        1245,
+        700.0
+      ],
+      "size": [
+        16,
+        24,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1236,
+        1245,
+        700.0
+      ],
+      "size": [
+        16,
+        24,
+        185
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1150.0,
+        1245,
+        786
+      ],
+      "size": [
+        200,
+        28,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1150.0,
+        1245,
+        614
+      ],
+      "size": [
+        208,
+        40,
+        18
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1150.0,
+        1245,
+        700.0
+      ],
+      "size": [
+        7,
+        28,
+        160
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "WindowFrame",
+      "pos": [
+        1150.0,
+        1245,
+        700.0
+      ],
+      "size": [
+        160,
+        28,
+        7
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        -920,
+        45
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        -920,
+        103
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        -920,
+        161
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        -920,
+        219
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        -920,
+        277
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        1220,
+        45
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        1220,
+        103
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        1220,
+        161
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        1220,
+        219
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        190,
+        1220,
+        277
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        -920,
+        45
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        -920,
+        103
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        -920,
+        161
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        -920,
+        219
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        -920,
+        277
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        1220,
+        45
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        1220,
+        103
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        1220,
+        161
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        1220,
+        219
+      ],
+      "size": [
+        70,
+        95,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "CornerStone",
+      "pos": [
+        1760,
+        1220,
+        277
+      ],
+      "size": [
+        95,
+        70,
+        45
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EntranceThreshold",
+      "pos": [
+        180,
+        500,
+        3
+      ],
+      "size": [
+        100,
+        245,
+        6
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayShelf",
+      "pos": [
+        125,
+        -300,
+        110
+      ],
+      "size": [
+        100,
+        220,
+        16
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        -375,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        -325,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        -275,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        -225,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayShelf",
+      "pos": [
+        125,
+        100,
+        110
+      ],
+      "size": [
+        100,
+        220,
+        16
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        25,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        75,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        125,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "DisplayMedicine",
+      "pos": [
+        120,
+        175,
+        140
+      ],
+      "size": [
+        24,
+        24,
+        44
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorShelf",
+      "pos": [
+        1680,
+        -600,
+        160
+      ],
+      "size": [
+        105,
+        430,
+        16
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -760,
+        189
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -685,
+        189
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -610,
+        189
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -535,
+        189
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -460,
+        189
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorShelf",
+      "pos": [
+        1680,
+        -600,
+        300
+      ],
+      "size": [
+        105,
+        430,
+        16
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -760,
+        329
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -685,
+        329
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -610,
+        329
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -535,
+        329
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "InteriorBottle",
+      "pos": [
+        1680,
+        -460,
+        329
+      ],
+      "size": [
+        24,
+        24,
+        42
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EntranceHerbPot",
+      "pos": [
+        90,
+        -750,
+        45
+      ],
+      "size": [
+        70,
+        70,
+        90
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EntranceHerbPot",
+      "pos": [
+        90,
+        1070,
+        45
+      ],
+      "size": [
+        70,
+        70,
+        90
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EntranceStoneJamb",
+      "pos": [
+        170,
+        350,
+        125
+      ],
+      "size": [
+        70,
+        38,
+        250
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EntranceStoneJamb",
+      "pos": [
+        170,
+        650,
+        125
+      ],
+      "size": [
+        70,
+        38,
+        250
+      ],
+      "yaw": 0,
+      "collision": false
+    },
+    {
+      "kind": "EntranceLintel",
+      "pos": [
+        170,
+        500,
+        315
+      ],
+      "size": [
+        70,
+        340,
+        28
+      ],
+      "yaw": 0,
+      "collision": false
+    }
+  ],
+  "walls": [
+    {
+      "name": "West",
+      "axis": "x",
+      "fixed": 190,
+      "lo": -920,
+      "hi": 1220,
+      "holes": [
+        [
+          380,
+          620,
+          -10,
+          305,
+          "door"
+        ],
+        [
+          -665,
+          -535,
+          620,
+          780,
+          "window"
+        ],
+        [
+          -65,
+          65,
+          620,
+          780,
+          "window"
+        ],
+        [
+          935,
+          1065,
+          620,
+          780,
+          "window"
+        ],
+        [
+          -410,
+          -190,
+          130,
+          290,
+          "window"
+        ]
+      ],
+      "cells": [
+        [
+          -920,
+          -665,
+          -10,
+          130
+        ],
+        [
+          -920,
+          -665,
+          130,
+          290
+        ],
+        [
+          -920,
+          -665,
+          290,
+          305
+        ],
+        [
+          -920,
+          -665,
+          305,
+          620
+        ],
+        [
+          -920,
+          -665,
+          620,
+          780
+        ],
+        [
+          -920,
+          -665,
+          780,
+          866
+        ],
+        [
+          -665,
+          -535,
+          -10,
+          130
+        ],
+        [
+          -665,
+          -535,
+          130,
+          290
+        ],
+        [
+          -665,
+          -535,
+          290,
+          305
+        ],
+        [
+          -665,
+          -535,
+          305,
+          620
+        ],
+        [
+          -665,
+          -535,
+          620,
+          780
+        ],
+        [
+          -665,
+          -535,
+          780,
+          866
+        ],
+        [
+          -535,
+          -410,
+          -10,
+          130
+        ],
+        [
+          -535,
+          -410,
+          130,
+          290
+        ],
+        [
+          -535,
+          -410,
+          290,
+          305
+        ],
+        [
+          -535,
+          -410,
+          305,
+          620
+        ],
+        [
+          -535,
+          -410,
+          620,
+          780
+        ],
+        [
+          -535,
+          -410,
+          780,
+          866
+        ],
+        [
+          -410,
+          -190,
+          -10,
+          130
+        ],
+        [
+          -410,
+          -190,
+          130,
+          290
+        ],
+        [
+          -410,
+          -190,
+          290,
+          305
+        ],
+        [
+          -410,
+          -190,
+          305,
+          620
+        ],
+        [
+          -410,
+          -190,
+          620,
+          780
+        ],
+        [
+          -410,
+          -190,
+          780,
+          866
+        ],
+        [
+          -190,
+          -65,
+          -10,
+          130
+        ],
+        [
+          -190,
+          -65,
+          130,
+          290
+        ],
+        [
+          -190,
+          -65,
+          290,
+          305
+        ],
+        [
+          -190,
+          -65,
+          305,
+          620
+        ],
+        [
+          -190,
+          -65,
+          620,
+          780
+        ],
+        [
+          -190,
+          -65,
+          780,
+          866
+        ],
+        [
+          -65,
+          65,
+          -10,
+          130
+        ],
+        [
+          -65,
+          65,
+          130,
+          290
+        ],
+        [
+          -65,
+          65,
+          290,
+          305
+        ],
+        [
+          -65,
+          65,
+          305,
+          620
+        ],
+        [
+          -65,
+          65,
+          620,
+          780
+        ],
+        [
+          -65,
+          65,
+          780,
+          866
+        ],
+        [
+          65,
+          380,
+          -10,
+          130
+        ],
+        [
+          65,
+          380,
+          130,
+          290
+        ],
+        [
+          65,
+          380,
+          290,
+          305
+        ],
+        [
+          65,
+          380,
+          305,
+          620
+        ],
+        [
+          65,
+          380,
+          620,
+          780
+        ],
+        [
+          65,
+          380,
+          780,
+          866
+        ],
+        [
+          380,
+          620,
+          305,
+          620
+        ],
+        [
+          380,
+          620,
+          620,
+          780
+        ],
+        [
+          380,
+          620,
+          780,
+          866
+        ],
+        [
+          620,
+          935,
+          -10,
+          130
+        ],
+        [
+          620,
+          935,
+          130,
+          290
+        ],
+        [
+          620,
+          935,
+          290,
+          305
+        ],
+        [
+          620,
+          935,
+          305,
+          620
+        ],
+        [
+          620,
+          935,
+          620,
+          780
+        ],
+        [
+          620,
+          935,
+          780,
+          866
+        ],
+        [
+          935,
+          1065,
+          -10,
+          130
+        ],
+        [
+          935,
+          1065,
+          130,
+          290
+        ],
+        [
+          935,
+          1065,
+          290,
+          305
+        ],
+        [
+          935,
+          1065,
+          305,
+          620
+        ],
+        [
+          935,
+          1065,
+          620,
+          780
+        ],
+        [
+          935,
+          1065,
+          780,
+          866
+        ],
+        [
+          1065,
+          1220,
+          -10,
+          130
+        ],
+        [
+          1065,
+          1220,
+          130,
+          290
+        ],
+        [
+          1065,
+          1220,
+          290,
+          305
+        ],
+        [
+          1065,
+          1220,
+          305,
+          620
+        ],
+        [
+          1065,
+          1220,
+          620,
+          780
+        ],
+        [
+          1065,
+          1220,
+          780,
+          866
+        ]
+      ]
+    },
+    {
+      "name": "East",
+      "axis": "x",
+      "fixed": 1760,
+      "lo": -920,
+      "hi": 1220,
+      "holes": [
+        [
+          -575,
+          -425,
+          140,
+          300,
+          "window"
+        ],
+        [
+          -575,
+          -425,
+          620,
+          780,
+          "window"
+        ],
+        [
+          25,
+          175,
+          140,
+          300,
+          "window"
+        ],
+        [
+          25,
+          175,
+          620,
+          780,
+          "window"
+        ]
+      ],
+      "cells": [
+        [
+          -920,
+          -575,
+          -10,
+          140
+        ],
+        [
+          -920,
+          -575,
+          140,
+          300
+        ],
+        [
+          -920,
+          -575,
+          300,
+          620
+        ],
+        [
+          -920,
+          -575,
+          620,
+          780
+        ],
+        [
+          -920,
+          -575,
+          780,
+          866
+        ],
+        [
+          -575,
+          -425,
+          -10,
+          140
+        ],
+        [
+          -575,
+          -425,
+          140,
+          300
+        ],
+        [
+          -575,
+          -425,
+          300,
+          620
+        ],
+        [
+          -575,
+          -425,
+          620,
+          780
+        ],
+        [
+          -575,
+          -425,
+          780,
+          866
+        ],
+        [
+          -425,
+          25,
+          -10,
+          140
+        ],
+        [
+          -425,
+          25,
+          140,
+          300
+        ],
+        [
+          -425,
+          25,
+          300,
+          620
+        ],
+        [
+          -425,
+          25,
+          620,
+          780
+        ],
+        [
+          -425,
+          25,
+          780,
+          866
+        ],
+        [
+          25,
+          175,
+          -10,
+          140
+        ],
+        [
+          25,
+          175,
+          140,
+          300
+        ],
+        [
+          25,
+          175,
+          300,
+          620
+        ],
+        [
+          25,
+          175,
+          620,
+          780
+        ],
+        [
+          25,
+          175,
+          780,
+          866
+        ],
+        [
+          175,
+          1220,
+          -10,
+          140
+        ],
+        [
+          175,
+          1220,
+          140,
+          300
+        ],
+        [
+          175,
+          1220,
+          300,
+          620
+        ],
+        [
+          175,
+          1220,
+          620,
+          780
+        ],
+        [
+          175,
+          1220,
+          780,
+          866
+        ]
+      ]
+    },
+    {
+      "name": "South",
+      "axis": "y",
+      "fixed": -920,
+      "lo": 190,
+      "hi": 1760,
+      "holes": [],
+      "cells": [
+        [
+          190,
+          1760,
+          -10,
+          866
+        ]
+      ]
+    },
+    {
+      "name": "North",
+      "axis": "y",
+      "fixed": 1220,
+      "lo": 190,
+      "hi": 1760,
+      "holes": [
+        [
+          470,
+          630,
+          620,
+          780,
+          "window"
+        ],
+        [
+          1070,
+          1230,
+          620,
+          780,
+          "window"
+        ]
+      ],
+      "cells": [
+        [
+          190,
+          470,
+          -10,
+          620
+        ],
+        [
+          190,
+          470,
+          620,
+          780
+        ],
+        [
+          190,
+          470,
+          780,
+          866
+        ],
+        [
+          470,
+          630,
+          -10,
+          620
+        ],
+        [
+          470,
+          630,
+          620,
+          780
+        ],
+        [
+          470,
+          630,
+          780,
+          866
+        ],
+        [
+          630,
+          1070,
+          -10,
+          620
+        ],
+        [
+          630,
+          1070,
+          620,
+          780
+        ],
+        [
+          630,
+          1070,
+          780,
+          866
+        ],
+        [
+          1070,
+          1230,
+          -10,
+          620
+        ],
+        [
+          1070,
+          1230,
+          620,
+          780
+        ],
+        [
+          1070,
+          1230,
+          780,
+          866
+        ],
+        [
+          1230,
+          1760,
+          -10,
+          620
+        ],
+        [
+          1230,
+          1760,
+          620,
+          780
+        ],
+        [
+          1230,
+          1760,
+          780,
+          866
+        ]
+      ]
+    }
+  ],
+  "protected": {
+    "WMDirector_0": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudDirector_1": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_0": [
+      -750.0,
+      -850.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_1": [
+      -650.0,
+      550.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_2": [
+      -1200.0,
+      560.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_3": [
+      500.0,
+      -1300.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_4": [
+      -1550.0,
+      650.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_5": [
+      750.0,
+      750.0,
+      630.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_6": [
+      430.0,
+      750.0,
+      630.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_7": [
+      -1450.0,
+      -1450.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_85": [
+      4000.0,
+      -1400.0,
+      2170.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_86": [
+      4500.0,
+      -1400.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      5.0,
+      0.6
+    ],
+    "WML2CloudPiece_87": [
+      5200.0,
+      -1400.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      6.0,
+      6.0,
+      0.6
+    ],
+    "WML2CloudPiece_88": [
+      7500.0,
+      -1400.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      5.0,
+      0.6
+    ],
+    "WML2CloudPiece_89": [
+      9800.0,
+      -1400.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      5.0,
+      0.6
+    ],
+    "WML2CloudPiece_90": [
+      10345.0,
+      -1285.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      5.0,
+      0.6
+    ],
+    "WML2CloudPiece_91": [
+      5250.0,
+      -1150.0,
+      2620.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_92": [
+      5570.0,
+      -1400.0,
+      2650.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8,
+      6.5,
+      5.0
+    ],
+    "WML2CloudPiece_93": [
+      11000.0,
+      -1400.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_94": [
+      11100.0,
+      -1120.0,
+      2620.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_95": [
+      10945.0,
+      -765.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      4.2,
+      4.2,
+      0.6
+    ],
+    "WML2CloudPiece_96": [
+      11055.0,
+      -235.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      4.2,
+      4.2,
+      0.6
+    ],
+    "WML2CloudPiece_97": [
+      10945.0,
+      365.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      4.2,
+      4.2,
+      0.6
+    ],
+    "WML2CloudPiece_98": [
+      11000.0,
+      1035.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      4.2,
+      4.2,
+      0.6
+    ],
+    "WML2CloudPiece_99": [
+      11000.0,
+      1600.0,
+      2410.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_100": [
+      13400.0,
+      1600.0,
+      2210.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_101": [
+      11800.0,
+      1600.0,
+      2590.0,
+      0.0,
+      0.0,
+      0.0,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "WML2CloudPiece_102": [
+      12600.0,
+      1600.0,
+      2500.0,
+      0.0,
+      0.0,
+      0.0,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "WML2CloudPiece_103": [
+      14200.0,
+      1600.0,
+      2390.0,
+      0.0,
+      0.0,
+      0.0,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "WML2CloudPiece_104": [
+      15000.0,
+      1600.0,
+      2300.0,
+      0.0,
+      0.0,
+      0.0,
+      1.8,
+      1.8,
+      1.8
+    ],
+    "WML2CloudPiece_105": [
+      15800.0,
+      1600.0,
+      2010.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_106": [
+      15845.0,
+      1900.0,
+      2010.0,
+      0.0,
+      0.0,
+      0.0,
+      3.6,
+      3.6,
+      0.6
+    ],
+    "WML2CloudPiece_107": [
+      15800.0,
+      1900.0,
+      2115.0,
+      0.0,
+      0.0,
+      0.0,
+      3.7,
+      0.35,
+      1.5
+    ],
+    "WML2CloudPiece_108": [
+      16000.0,
+      1700.0,
+      2220.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_109": [
+      15800.0,
+      2435.0,
+      2360.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_110": [
+      15755.0,
+      2700.0,
+      2360.0,
+      0.0,
+      0.0,
+      0.0,
+      3.6,
+      3.6,
+      0.6
+    ],
+    "WML2CloudPiece_111": [
+      15800.0,
+      2700.0,
+      2465.0,
+      0.0,
+      0.0,
+      0.0,
+      3.7,
+      0.35,
+      1.5
+    ],
+    "WML2CloudPiece_112": [
+      16000.0,
+      2500.0,
+      2570.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_113": [
+      15800.0,
+      3200.0,
+      2710.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_114": [
+      15755.0,
+      3500.0,
+      2710.0,
+      0.0,
+      0.0,
+      0.0,
+      3.6,
+      3.6,
+      0.6
+    ],
+    "WML2CloudPiece_115": [
+      15800.0,
+      3500.0,
+      2815.0,
+      0.0,
+      0.0,
+      0.0,
+      3.7,
+      0.35,
+      1.5
+    ],
+    "WML2CloudPiece_116": [
+      16000.0,
+      3300.0,
+      2920.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_117": [
+      15800.0,
+      4000.0,
+      3060.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_118": [
+      15755.0,
+      4300.0,
+      3060.0,
+      0.0,
+      0.0,
+      0.0,
+      3.6,
+      3.6,
+      0.6
+    ],
+    "WML2CloudPiece_119": [
+      15800.0,
+      4300.0,
+      3165.0,
+      0.0,
+      0.0,
+      0.0,
+      3.7,
+      0.35,
+      1.5
+    ],
+    "WML2CloudPiece_120": [
+      16000.0,
+      4100.0,
+      3270.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_121": [
+      15800.0,
+      4800.0,
+      3410.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_122": [
+      15800.0,
+      5200.0,
+      3410.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WMNode_8": [
+      15800.0,
+      5350.0,
+      3530.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_9": [
+      -1100.0,
+      -100.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WMNode_10": [
+      -850.0,
+      100.0,
+      90.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_123": [
+      15450.0,
+      5620.0,
+      3650.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_124": [
+      15800.0,
+      5620.0,
+      3650.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_125": [
+      16150.0,
+      5620.0,
+      3650.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_126": [
+      15800.0,
+      5750.0,
+      3650.0,
+      0.0,
+      0.0,
+      0.0,
+      11.0,
+      1.0,
+      5.0
+    ],
+    "WML2CloudPiece_127": [
+      15800.0,
+      5800.0,
+      3410.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WMNode_23": [
+      15800.0,
+      5800.0,
+      3530.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_128": [
+      3000.0,
+      750.0,
+      1570.0,
+      0.0,
+      0.0,
+      0.0,
+      6.5,
+      6.5,
+      0.6
+    ],
+    "WML2CloudPiece_129": [
+      3000.0,
+      1000.0,
+      1780.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "WML2CloudPiece_130": [
+      2445.0,
+      750.0,
+      1370.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      4.0,
+      0.6
+    ],
+    "WML2CloudPiece_131": [
+      2000.0,
+      750.0,
+      1170.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      4.0,
+      0.6
+    ],
+    "WML2CloudPiece_132": [
+      1555.0,
+      785.0,
+      970.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      4.0,
+      0.6
+    ],
+    "WML2CloudPiece_133": [
+      1000.0,
+      785.0,
+      770.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      4.0,
+      0.6
+    ],
+    "WML2CloudPiece_134": [
+      3500.0,
+      -3300.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_135": [
+      5400.0,
+      -3300.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_136": [
+      7300.0,
+      -3300.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_137": [
+      9200.0,
+      -3300.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_138": [
+      11100.0,
+      -3300.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_139": [
+      13000.0,
+      -3300.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_140": [
+      14900.0,
+      -3300.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_141": [
+      3500.0,
+      -300.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_142": [
+      5400.0,
+      -300.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_143": [
+      7300.0,
+      -300.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_144": [
+      9200.0,
+      -300.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_145": [
+      11100.0,
+      -300.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_146": [
+      13000.0,
+      -300.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_147": [
+      14900.0,
+      -300.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_148": [
+      3500.0,
+      2700.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_149": [
+      5400.0,
+      2700.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_150": [
+      7300.0,
+      2700.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_151": [
+      9200.0,
+      2700.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_152": [
+      11100.0,
+      2700.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_153": [
+      13000.0,
+      2700.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_154": [
+      14900.0,
+      2700.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_155": [
+      3500.0,
+      5700.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_156": [
+      5400.0,
+      5700.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_157": [
+      7300.0,
+      5700.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_158": [
+      9200.0,
+      5700.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_159": [
+      11100.0,
+      5700.0,
+      1200.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_160": [
+      13000.0,
+      5700.0,
+      1300.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_161": [
+      14900.0,
+      5700.0,
+      1100.0,
+      0.0,
+      0.0,
+      0.0,
+      14.0,
+      10.0,
+      1.8
+    ],
+    "WML2CloudPiece_162": [
+      3000.0,
+      8500.0,
+      2470.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_163": [
+      4400.0,
+      9200.0,
+      2630.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_164": [
+      5800.0,
+      9900.0,
+      2790.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_165": [
+      7200.0,
+      8500.0,
+      2950.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_166": [
+      8600.0,
+      9200.0,
+      2470.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_167": [
+      10000.0,
+      9900.0,
+      2630.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_168": [
+      11400.0,
+      8500.0,
+      2790.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_169": [
+      12800.0,
+      9200.0,
+      2950.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_170": [
+      14200.0,
+      9900.0,
+      2470.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_171": [
+      15600.0,
+      8500.0,
+      2630.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_172": [
+      17000.0,
+      9200.0,
+      2790.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ],
+    "WML2CloudPiece_173": [
+      18400.0,
+      9900.0,
+      2950.0,
+      0.0,
+      0.0,
+      0.0,
+      2.6,
+      2.6,
+      0.6
+    ]
+  },
+  "cloud_route_unchanged": true
+}

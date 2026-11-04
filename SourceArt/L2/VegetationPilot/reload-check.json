@@ -1,0 +1,12 @@
+{
+  "reloaded_instances": 1240,
+  "trees": 4,
+  "collision_ray_tests": 151,
+  "collision_misses": [],
+  "max_sampled_slope_degrees": 18.422111667450437,
+  "center_unchanged": true,
+  "doorway_clear": true,
+  "protected_gameplay_unchanged": true,
+  "vegetation_collision": false,
+  "max_rise_cm": 51.99573603041505
+}

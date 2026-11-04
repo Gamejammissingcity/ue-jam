@@ -1,0 +1,12 @@
+{
+  "background_materials": 11,
+  "updated_instance_material_slots": 153,
+  "fade_start_cm": 3500,
+  "fade_end_cm": 14500,
+  "fog_density": 0.0085,
+  "fog_start_cm": 2800,
+  "cloud_contours": "asymmetric lobes and subtle edge modulation",
+  "sun_and_center_lights_unchanged": true,
+  "exposure_unchanged": true,
+  "gameplay_unchanged": true
+}

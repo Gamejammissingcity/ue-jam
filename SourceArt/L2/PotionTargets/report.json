@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "ClearDashSeal",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.SM_Potion_1",
+      "height_cm": 112
+    },
+    {
+      "id": "TimerA",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+      "height_cm": 112
+    },
+    {
+      "id": "SpringTarget1",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.SM_Potion_1",
+      "height_cm": 112
+    },
+    {
+      "id": "SpringTarget2",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+      "height_cm": 112
+    },
+    {
+      "id": "SpringTarget3",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.SM_Potion_1",
+      "height_cm": 112
+    },
+    {
+      "id": "SpringTarget4",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+      "height_cm": 112
+    },
+    {
+      "id": "TimerB",
+      "source": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+      "height_cm": 112
+    }
+  ],
+  "replaced_targets": 7,
+  "runes_preserved": 3,
+  "charging_lamps_preserved": 4,
+  "source": "Quaternius Fantasy Props MegaKit Standard, existing local assets",
+  "license": "CC0 1.0 (local License_Standard.txt)",
+  "paid_pack_purchased": false,
+  "gameplay_and_collision_unchanged": true,
+  "components_reload_verified": true,
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-potion-targets.umap"
+}

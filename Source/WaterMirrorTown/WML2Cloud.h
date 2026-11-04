@@ -30,7 +30,7 @@ public:
 
 USTRUCT() struct FL2CloudTestStep {
  GENERATED_BODY()
- UPROPERTY(EditAnywhere) FVector Position;
+ UPROPERTY(EditAnywhere) FVector Position=FVector::ZeroVector;
  UPROPERTY(EditAnywhere) FString Action;
  UPROPERTY(EditAnywhere) FName Target;
  UPROPERTY(EditAnywhere) float SecondJump=.34f;
@@ -87,3 +87,4 @@ public:
  bool TestJump1=false,TestJump2=false,TestDash=false;
  EWMWorld LastWorld=EWMWorld::Reality;
 };
+

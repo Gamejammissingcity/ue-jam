@@ -1,0 +1,14 @@
+{
+  "reloaded_material_slots": 799,
+  "actors_changed": 83,
+  "template_meshes": 22,
+  "pcg_graphs": 8,
+  "l1_shader_identical": true,
+  "l1_originals_unchanged": true,
+  "all_actor_transforms_and_collision_unchanged": true,
+  "bands": [
+    0.62,
+    0.82,
+    1.0
+  ]
+}

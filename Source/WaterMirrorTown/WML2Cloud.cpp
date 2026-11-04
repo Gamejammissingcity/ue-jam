@@ -153,7 +153,12 @@ void AWML2CloudDirector::TestTick(float Dt){
  TestTime+=Dt;if(TestTime>40){Check(false,FString::Printf(TEXT("Route %d timeout: %s target %s action %s"),TestIndex,*P->GetActorLocation().ToString(),*Route[TestIndex].Position.ToString(),*Route[TestIndex].Action));return;}
  if(Quest->Transition>=0)return;if(!Quest->Dialogue.IsEmpty()){Quest->Interact();return;}
  const auto& S=Route[TestIndex];FVector Delta=S.Position-P->GetActorLocation(),Flat=FVector(Delta.X,Delta.Y,0);
- auto Next=[&](){Check(true,FString::Printf(TEXT("Physical cloud route %d %s"),TestIndex,*S.Action));++TestIndex;TestTime=0;TestPhase=0;TestJump1=TestJump2=TestDash=false;AirTime=0;bHoldGlide=false;P->StopJumping();};
+ auto Next=[&](){
+  if(S.Action.IsEmpty()&&CurrentCP==0&&Quest->World==EWMWorld::Memory&&Has("bL2EnteredMemory")){
+   FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/TEXT("WaterMirrorBuild/L2_Memory_Courtyard.png"),true,false);
+   Check(true,TEXT("Memory courtyard lighting review captured after actual mirror transition"));
+  }
+  Check(true,FString::Printf(TEXT("Physical cloud route %d %s"),TestIndex,*S.Action));++TestIndex;TestTime=0;TestPhase=0;TestJump1=TestJump2=TestDash=false;AirTime=0;bHoldGlide=false;P->StopJumping();};
  if((S.Action==TEXT("fall")||S.Action==TEXT("expired"))&&FParse::Param(FCommandLine::Get(),TEXT("WMCloudClean"))){Next();return;}
  if(S.Action==TEXT("fall")){
   if(TestPhase==0){TestRespawnStart=Quest->RespawnCount;TestPhase=1;}
@@ -170,7 +175,13 @@ void AWML2CloudDirector::TestTick(float Dt){
  if(S.Action==TEXT("use")){auto* N=Quest->Find(S.Target);if(!N){Check(false,TEXT("Missing interaction node"));return;}PC->SetControlRotation((N->GetActorLocation()-P->Camera->GetComponentLocation()).Rotation());if(TestPhase++<12)return;Check(Quest->Focus==N,TEXT("Normal interaction focus: ")+S.Target.ToString());Quest->Interact();}
  if(S.Action==TEXT("pulse")||S.Action==TEXT("wrong_rune")){auto* A=Find(S.Target);if(!A){Check(false,TEXT("Missing pulse target"));return;}PC->SetControlRotation((A->GetActorLocation()-P->Arm->GetComponentLocation()).Rotation());if(TestPhase++<15||PulseCooldown>0)return;Pulse();if(A->Index==0)Check(Has(A->SetsFlag),TEXT("Echo ray hit: ")+S.Target.ToString());if(S.Action==TEXT("wrong_rune"))Check(PuzzleProgress==0&&!Has("bL2PuzzleSolved"),TEXT("Wrong rune resets puzzle without locking route"));}
  if(S.Action==TEXT("wait")&&!Has(S.Target))return;
- if(S.Action==TEXT("assert")){Check(Has(S.Target),S.Target.ToString());FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/FString::Printf(TEXT("WaterMirrorBuild/Cloud_CP%d.png"),CurrentCP),true,false);}
+ if(S.Action==TEXT("assert")){
+  Check(Has(S.Target),S.Target.ToString());
+  const bool RealityReturn=S.Target=="bL2ReturnedToRealityMidway";
+  const FString Shot=RealityReturn?TEXT("WaterMirrorBuild/L2_Reality_Return.png"):FString::Printf(TEXT("WaterMirrorBuild/Cloud_CP%d.png"),CurrentCP);
+  FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/Shot,true,false);
+  if(RealityReturn)Check(Quest->World==EWMWorld::Reality,TEXT("Reality return lighting review captured after actual mirror transition"));
+ }
  if(S.Action==TEXT("expired")){if(TestTime<16)return;bool Hidden=true;for(auto* A:Pieces)if(A->Kind==EL2CloudKind::Timed&&A->RequiresFlag==S.Target)Hidden&=!A->bEnabled;Check(Hidden,TEXT("Timed group disappears after fixed lifetime"));}
  if(S.Action==TEXT("negative_exit")){Quest->FinishLevel();Check(!Has("bL2Completed"),TEXT("Cannot exit before quest completion"));}
  if(S.Action==TEXT("clue_repeat")){int32 Before=Quest->State()->Clues.Num();Quest->UseNode(Quest->Find("Clue"));Check(Quest->State()->Clues.Num()==Before,TEXT("Clue remains unique"));}

@@ -1,0 +1,19 @@
+{
+  "graph": "/Game/Art/L2/PCGBuildings/PCG_L2_ClusteredBuildings",
+  "seed": 20261104,
+  "pcg_building_instances": 48,
+  "template_count": 8,
+  "near_buildings_before": 32,
+  "near_buildings_after": 48,
+  "retained_far_buildings": 6,
+  "road_mask_count": 11,
+  "road_and_building_overlap_checks_pass": true,
+  "nearest_center_distance_cm": [
+    812.9346561581506,
+    3004.125030722823
+  ],
+  "preserved_actors": 798,
+  "gameplay_and_sky_unchanged": true,
+  "generated_collision": false,
+  "method": "Seeded Gaussian clusters with oriented whole-building footprints; CPU PCG CreatePoints -> StaticMeshSpawner"
+}

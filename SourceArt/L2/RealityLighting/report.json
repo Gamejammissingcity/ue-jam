@@ -1,0 +1,44 @@
+{
+  "reality_sun_lux": 45000,
+  "reality_fill_lux": 18000,
+  "reality_sky_intensity": 2.2,
+  "reality_fog_density": 0.0035,
+  "reality_fog_start_cm": 5000,
+  "reality_fog_max_opacity": 0.35,
+  "reality_saturation": 0.92,
+  "reality_shadow_gamma": 1.06,
+  "memory_lighting_restored_on_transition": true,
+  "other_chapters_unchanged": true,
+  "geometry_and_collision_unchanged": true,
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-reality-lighting.umap",
+  "reality_only_soft_side_fills": [
+    {
+      "name": "East",
+      "position": [
+        1700,
+        -1300,
+        1300
+      ],
+      "look_at": [
+        -500,
+        -1300,
+        450
+      ],
+      "lumens": 6000000
+    },
+    {
+      "name": "West",
+      "position": [
+        -3000,
+        -500,
+        1400
+      ],
+      "look_at": [
+        -500,
+        -1000,
+        450
+      ],
+      "lumens": 6000000
+    }
+  ]
+}

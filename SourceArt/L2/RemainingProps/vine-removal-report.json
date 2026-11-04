@@ -1,0 +1,14 @@
+{
+  "removed": [
+    "DashSeal",
+    "SpringBinding1",
+    "SpringBinding2",
+    "SpringBinding3",
+    "SpringBinding4",
+    "PuzzleBarrier"
+  ],
+  "removed_count": 6,
+  "original_gameplay_and_collision_unchanged": true,
+  "reload_verified": true,
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-vine-removal.umap"
+}

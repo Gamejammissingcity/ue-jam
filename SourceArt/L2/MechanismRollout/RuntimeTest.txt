@@ -1,0 +1,1454 @@
+
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 101.0 seconds; double=20 dash=6 recharge=4 spring=4 glide=26.2
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+FAIL | L2 | Wrong landing at step 70: X=1015.549 Y=750.000 Z=630.150
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 106.0 seconds; double=19 dash=6 recharge=4 spring=4 glide=26.6
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 100.4 seconds; double=20 dash=6 recharge=4 spring=4 glide=26.2
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 100.7 seconds; double=20 dash=6 recharge=4 spring=4 glide=26.2
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 100.1 seconds; double=20 dash=6 recharge=4 spring=4 glide=26.2
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Timed group disappears after fixed lifetime
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Timed group disappears after fixed lifetime
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 146.2 seconds; double=20 dash=6 recharge=5 spring=4 glide=26.5
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 100.2 seconds; double=20 dash=6 recharge=4 spring=4 glide=26.2
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Timed group disappears after fixed lifetime
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Timed group disappears after fixed lifetime
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 144.9 seconds; double=20 dash=6 recharge=5 spring=4 glide=26.5
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 99.8 seconds; double=20 dash=6 recharge=4 spring=4 glide=26.2
+PASS | L2 | L2_STANDALONE_COMPLETE
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 0 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 1 use
+PASS | L2 | Normal interaction focus: GateL2
+PASS | L2 | Physical cloud route 2 use
+PASS | L2 | L2 rising water keeps mirror disabled
+PASS | L2 | L2 repeated lever does not restart water or broadcast again
+PASS | L2 | L2 visual progress follows running water mechanism
+PASS | L2 | L2 mid-animation snapshot retains mechanism time
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 3 wait
+PASS | L2 | Normal interaction focus: M3
+PASS | L2 | Physical cloud route 4 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Physical cloud route 5 
+PASS | L2 | Normal interaction focus: CloudEntry
+PASS | L2 | Physical cloud route 6 use
+PASS | L2 | bL2CP1
+PASS | L2 | Physical cloud route 7 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 8 fall
+PASS | L2 | Physical cloud route 9 jump
+PASS | L2 | Physical cloud route 10 glide
+PASS | L2 | Echo ray hit: ClearDashSeal
+PASS | L2 | Physical cloud route 11 pulse
+PASS | L2 | Physical cloud route 12 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 13 dash
+PASS | L2 | Physical cloud route 14 
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 15 dash
+PASS | L2 | Physical cloud route 16 jump
+PASS | L2 | Physical cloud route 17 jump
+PASS | L2 | bL2CP2
+PASS | L2 | Physical cloud route 18 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 19 fall
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 20 pulse
+PASS | L2 | Timed group disappears after fixed lifetime
+PASS | L2 | Physical cloud route 21 expired
+PASS | L2 | Echo ray hit: TimerA
+PASS | L2 | Physical cloud route 22 pulse
+PASS | L2 | Physical cloud route 23 jump
+PASS | L2 | Repeated dash rejected until landing or recharge
+PASS | L2 | Physical cloud route 24 dash
+PASS | L2 | Physical cloud route 25 jump
+PASS | L2 | Physical cloud route 26 jump
+PASS | L2 | Physical cloud route 27 jump
+PASS | L2 | bL2CP3
+PASS | L2 | Physical cloud route 28 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 29 fall
+PASS | L2 | Physical cloud route 30 
+PASS | L2 | Physical cloud route 31 glide
+PASS | L2 | Physical cloud route 32 
+PASS | L2 | Physical cloud route 33 glide
+PASS | L2 | bL2CP4
+PASS | L2 | Physical cloud route 34 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 35 fall
+PASS | L2 | Echo ray hit: SpringTarget1
+PASS | L2 | Physical cloud route 36 pulse
+PASS | L2 | Physical cloud route 37 spring
+PASS | L2 | Echo ray hit: SpringTarget2
+PASS | L2 | Physical cloud route 38 pulse
+PASS | L2 | Physical cloud route 39 spring
+PASS | L2 | Echo ray hit: SpringTarget3
+PASS | L2 | Physical cloud route 40 pulse
+PASS | L2 | Physical cloud route 41 spring
+PASS | L2 | Echo ray hit: SpringTarget4
+PASS | L2 | Physical cloud route 42 pulse
+PASS | L2 | Physical cloud route 43 spring
+PASS | L2 | Physical cloud route 44 jump
+PASS | L2 | bL2CP5
+PASS | L2 | Physical cloud route 45 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 46 fall
+PASS | L2 | Normal interaction focus: CloudMidReturn
+PASS | L2 | Physical cloud route 47 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReturnedToRealityMidway
+PASS | L2 | Physical cloud route 48 assert
+PASS | L2 | Normal interaction focus: RealitySeal
+PASS | L2 | Physical cloud route 49 use
+PASS | L2 | Normal interaction focus: CloudMidReenter
+PASS | L2 | Physical cloud route 50 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | bL2ReenteredMemory
+PASS | L2 | Physical cloud route 51 assert
+PASS | L2 | Wrong rune resets puzzle without locking route
+PASS | L2 | Physical cloud route 52 wrong_rune
+PASS | L2 | Physical cloud route 53 pulse
+PASS | L2 | Physical cloud route 54 pulse
+PASS | L2 | Physical cloud route 55 pulse
+PASS | L2 | Physical cloud route 56 pulse
+PASS | L2 | Physical cloud route 57 pulse
+PASS | L2 | Physical cloud route 58 pulse
+PASS | L2 | bL2PuzzleSolved
+PASS | L2 | Physical cloud route 59 assert
+PASS | L2 | Physical cloud route 60 jump
+PASS | L2 | Normal interaction focus: CloudFold
+PASS | L2 | Physical cloud route 61 use
+PASS | L2 | bL2CP6
+PASS | L2 | Physical cloud route 62 assert
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Real fall restores checkpoint/world/abilities and retains progress
+PASS | L2 | Physical cloud route 63 fall
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 64 pulse
+PASS | L2 | Timed group disappears after fixed lifetime
+PASS | L2 | Physical cloud route 65 expired
+PASS | L2 | Echo ray hit: TimerB
+PASS | L2 | Physical cloud route 66 pulse
+PASS | L2 | Physical cloud route 67 jump
+PASS | L2 | Physical cloud route 68 jump
+PASS | L2 | Physical cloud route 69 jump
+PASS | L2 | Physical cloud route 70 jump
+PASS | L2 | Physical cloud route 71 jump
+PASS | L2 | Normal interaction focus: Clue
+PASS | L2 | Physical cloud route 72 use
+PASS | L2 | Clue remains unique
+PASS | L2 | Physical cloud route 73 clue_repeat
+PASS | L2 | Normal interaction focus: ReturnL2
+PASS | L2 | Physical cloud route 74 use
+PASS | L2 | World visibility and collision synchronized
+PASS | L2 | Cannot exit before quest completion
+PASS | L2 | Physical cloud route 75 negative_exit
+PASS | L2 | Normal interaction focus: Doctor
+PASS | L2 | Physical cloud route 76 use
+PASS | L2 | L2 doctor confirmation unlocks exit after dialogue closes
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | Physical cloud route 77 
+PASS | L2 | B public completion API accepted authored conditions
+PASS | L2 | L2_CLOUD_COMPLETE abilities, six checkpoints, four recharge and spring uses
+PASS | L2 | L2 duration 146.2 seconds; double=20 dash=6 recharge=5 spring=4 glide=26.6
+PASS | L2 | L2_STANDALONE_COMPLETE

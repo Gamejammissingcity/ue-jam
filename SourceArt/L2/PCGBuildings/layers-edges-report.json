@@ -1,0 +1,24 @@
+{
+  "buildings": 64,
+  "front_row": 17,
+  "second_row": 23,
+  "type_counts": {
+    "residential": 32,
+    "merchant": 19,
+    "narrow": 10,
+    "tower": 3
+  },
+  "edge_counts": {
+    "grass": 181,
+    "pebble": 185,
+    "soil": 61,
+    "step": 61
+  },
+  "edge_instances": 488,
+  "road_overlap": 0,
+  "preserved_actors": 804,
+  "pcg_graphs": [
+    "/Game/Art/L2/PCGBuildings/PCG_L2_ClusteredBuildings",
+    "/Game/Art/L2/PCGBuildings/PCG_L2_FacadeEdges"
+  ]
+}

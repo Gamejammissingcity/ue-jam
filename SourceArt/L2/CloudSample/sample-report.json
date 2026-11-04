@@ -1,0 +1,34 @@
+{
+  "target": "DoubleJumpLesson",
+  "original_collision": {
+    "location": [
+      4500.0,
+      -1400.0,
+      2410.0
+    ],
+    "scale": [
+      5.0,
+      5.0,
+      0.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size": [
+      500.0,
+      500.0,
+      60.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "profile": "BlockAll",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "kind": "<L2CloudKind.PLATFORM: 0>",
+    "duration": 12.0,
+    "delay": 0.0
+  },
+  "collision_unchanged": true,
+  "visual_mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-cloud-sample.umap"
+}

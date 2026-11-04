@@ -1,0 +1,8 @@
+{
+  "gable_instances": 269,
+  "near_houses": 6,
+  "detail_actors": 84,
+  "pharmacy_enriched": true,
+  "road_edge_material": "/Game/Art/L2/Detail/Materials/M_RoadEdge_MudMoss",
+  "gameplay_collision_unchanged": true
+}

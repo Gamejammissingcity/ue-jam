@@ -10,6 +10,10 @@
 #include "Animation/AnimInstance.h"
 #include "Components/DirectionalLightComponent.h"
 #include "Engine/DirectionalLight.h"
+#include "Engine/SkyLight.h"
+#include "Engine/ExponentialHeightFog.h"
+#include "Components/SkyLightComponent.h"
+#include "Components/ExponentialHeightFogComponent.h"
 #include "Engine/PostProcessVolume.h"
 #include "Engine/StaticMeshActor.h"
 #include "Engine/World.h"
@@ -188,6 +192,37 @@ void AWMDirector::ApplyWorld(){
  else{
   for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I)if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent()))Light->SetIntensity(World==EWMWorld::Memory?100000.f:65000.f);
   for(TActorIterator<APostProcessVolume>I(GetWorld());I;++I){I->Settings.bOverride_ColorSaturation=true;I->Settings.ColorSaturation=FVector4(1,1,1,World==EWMWorld::Memory?1.1f:.65f);}
+ }
+ // Opt-in L2 lighting: warm readable reality and softly cool readable memory.
+ if(Chapter==2&&ActorHasTag("L2RealityDaylight")){
+  const bool InReality=World==EWMWorld::Reality;
+  for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I){
+   if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent())){
+    if(I->ActorHasTag("L2RealitySun")){
+     Light->SetIntensity(InReality?45000.f:52000.f);
+     Light->SetLightColor(InReality?FLinearColor(1.f,.94f,.83f):FLinearColor(.86f,.91f,1.f));
+    }else if(I->ActorHasTag("L2RealityFill")){
+     Light->SetIntensity(InReality?18000.f:26000.f);
+     Light->SetLightColor(InReality?FLinearColor(.79f,.88f,1.f):FLinearColor(.78f,.72f,1.f));
+    }
+   }
+  }
+  for(TActorIterator<ASkyLight>I(GetWorld());I;++I)if(I->ActorHasTag("L2RealityAmbient"))
+   if(auto* Light=Cast<USkyLightComponent>(I->GetLightComponent()))Light->SetIntensity(InReality?2.2f:2.4f);
+  for(TActorIterator<AExponentialHeightFog>I(GetWorld());I;++I)if(I->ActorHasTag("L2RealityFog")){
+   if(auto* Fog=I->FindComponentByClass<UExponentialHeightFogComponent>()){
+    Fog->SetFogDensity(InReality?.0035f:.0045f);
+    Fog->SetStartDistance(InReality?5000.f:4000.f);
+    Fog->SetFogMaxOpacity(InReality?.35f:.38f);
+   }
+  }
+  for(TActorIterator<APostProcessVolume>I(GetWorld());I;++I)if(I->ActorHasTag("L2RealityGrade")){
+   auto& Settings=I->Settings;
+   Settings.bOverride_ColorSaturation=true;Settings.ColorSaturation=FVector4(1,1,1,InReality?.92f:.90f);
+   Settings.bOverride_ColorGamma=true;Settings.ColorGamma=FVector4(1,1,1,InReality?1.06f:1.04f);
+   Settings.bOverride_ColorGain=true;Settings.ColorGain=InReality?FVector4(1,1,1,1):FVector4(.94f,.97f,1.08f,1);
+   Settings.bOverride_ColorContrast=true;Settings.ColorContrast=FVector4(1,1,1,InReality?1.f:.97f);
+  }
  }
  if(bTesting){
   FCollisionQueryParams Q;Q.AddIgnoredActor(Player());FHitResult H;

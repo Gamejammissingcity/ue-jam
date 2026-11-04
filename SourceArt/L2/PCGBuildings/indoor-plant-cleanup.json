@@ -1,0 +1,13 @@
+{
+  "removed_pcg_plants": {
+    "RoadVerges": 266,
+    "FacadeEdges": 0
+  },
+  "removed_static_plants": [],
+  "remaining_indoor_plants": 0,
+  "room_masks": 269,
+  "pcg_instances_after": {
+    "PCGVolume_3": 4244,
+    "PCGVolume_2": 488
+  }
+}

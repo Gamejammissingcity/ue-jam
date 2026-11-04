@@ -1,0 +1,91 @@
+{
+  "items": [
+    {
+      "id": "ClearDashSeal",
+      "kind": "charm",
+      "rune_index": 0
+    },
+    {
+      "id": "TimerA",
+      "kind": "charm",
+      "rune_index": 0
+    },
+    {
+      "id": "Charge1",
+      "kind": "lantern",
+      "rune_index": 0
+    },
+    {
+      "id": "Charge2",
+      "kind": "lantern",
+      "rune_index": 0
+    },
+    {
+      "id": "Charge3",
+      "kind": "lantern",
+      "rune_index": 0
+    },
+    {
+      "id": "Charge4",
+      "kind": "lantern",
+      "rune_index": 0
+    },
+    {
+      "id": "SpringTarget1",
+      "kind": "charm",
+      "rune_index": 0
+    },
+    {
+      "id": "SpringTarget2",
+      "kind": "charm",
+      "rune_index": 0
+    },
+    {
+      "id": "SpringTarget3",
+      "kind": "charm",
+      "rune_index": 0
+    },
+    {
+      "id": "SpringTarget4",
+      "kind": "charm",
+      "rune_index": 0
+    },
+    {
+      "id": "Rune1",
+      "kind": "rune",
+      "rune_index": 1
+    },
+    {
+      "id": "Rune2",
+      "kind": "rune",
+      "rune_index": 2
+    },
+    {
+      "id": "Rune3",
+      "kind": "rune",
+      "rune_index": 3
+    },
+    {
+      "id": "TimerB",
+      "kind": "charm",
+      "rune_index": 0
+    }
+  ],
+  "counts": {
+    "charm": 7,
+    "rune": 3,
+    "lantern": 4
+  },
+  "preserved_pieces": 89,
+  "original_collision_and_motion_unchanged": true,
+  "components_reload_verified": true,
+  "rune_order_unchanged": [
+    2,
+    1,
+    3,
+    2,
+    1,
+    3
+  ],
+  "backup": "C:\\Users\\tiany\\ue-gj\\Artifacts\\L2CloudArtBackup\\L2_Apothecary.before-mechanism-rollout.umap"
+}

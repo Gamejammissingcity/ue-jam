@@ -1,0 +1,7 @@
+{
+  "trees": 28,
+  "shrubs_and_ferns": 97,
+  "reloaded_instances": 125,
+  "new_vegetation_collision": false,
+  "existing_transforms_and_collision_preserved": true
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ClearDashSeal",
+    "imported_label_center": [
+      47.64131546020508,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -101.30993247402021
+  },
+  {
+    "id": "TimerA",
+    "imported_label_center": [
+      27.97592067718506,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -109.6538240580533
+  },
+  {
+    "id": "SpringTarget1",
+    "imported_label_center": [
+      47.64131546020508,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -153.434948822922
+  },
+  {
+    "id": "SpringTarget2",
+    "imported_label_center": [
+      43.20210266113281,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -153.434948822922
+  },
+  {
+    "id": "SpringTarget3",
+    "imported_label_center": [
+      47.64131546020508,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -153.434948822922
+  },
+  {
+    "id": "SpringTarget4",
+    "imported_label_center": [
+      43.20210266113281,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -153.434948822922
+  },
+  {
+    "id": "TimerB",
+    "imported_label_center": [
+      27.97592067718506,
+      0.0,
+      -17.0
+    ],
+    "label_yaw": -90.0
+  }
+]
