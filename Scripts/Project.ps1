@@ -1,7 +1,8 @@
 ﻿param(
     [ValidateSet('Build','Open','Validate','TestL1','TestPublic','TestResume','TestCampaign','TestCampaignResume','PackageL1','PackageCampaign','Package')][string]$Action='Open',
     [string]$EngineRoot='D:\UE\UE_5.8',
-    [ValidateRange(1,3)][int]$ResumeChapter=2
+    [ValidateRange(1,3)][int]$ResumeChapter=2,
+    [string[]]$DisablePlugins=@()
 )
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path $PSScriptRoot -Parent
@@ -23,7 +24,8 @@ if($Action -eq 'Validate'){
     exit 0
 }
 if($Action -eq 'Build'){
-    & (Join-Path $EngineRoot 'Engine/Build/BatchFiles/Build.bat') WaterMirrorTownEditor Win64 Development "-Project=$projectFile" -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=4
+    $pluginArgs=@($DisablePlugins | ForEach-Object { '-DisablePlugin='+$_ })
+    & (Join-Path $EngineRoot 'Engine/Build/BatchFiles/Build.bat') WaterMirrorTownEditor Win64 Development "-Project=$projectFile" -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=4 @pluginArgs
     exit $LASTEXITCODE
 }
 if($Action -eq 'PackageL1' -or $Action -eq 'PackageCampaign'){

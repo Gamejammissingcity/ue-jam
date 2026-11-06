@@ -1,0 +1,1 @@
+PASS | L2 exit opened L3_MemoryMaze and reached BeginPlay
