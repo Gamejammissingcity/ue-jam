@@ -1,0 +1,23 @@
+{
+  "terraces_and_caps": [
+    "L2P23_StoneTerrace",
+    "L2P23_TerraceCap",
+    "L2P23_StoneTerrace",
+    "L2P23_TerraceCap",
+    "L2P23_StoneTerrace",
+    "L2P23_TerraceCap"
+  ],
+  "graph_meshes": [
+    "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001F32D585800) Class 'StaticMesh'>",
+    "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001F32D585800) Class 'StaticMesh'>",
+    "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001F32D585800) Class 'StaticMesh'>",
+    "<Object '/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support.SM_Prop_Support' (0x000001F362B3E800) Class 'StaticMesh'>",
+    "<Object '/Game/Art/L2/Detail/Meshes/SM_TerraceStairBeveled.SM_TerraceStairBeveled' (0x000001F34DEE8800) Class 'StaticMesh'>",
+    "<Object '/Engine/BasicShapes/Cube.Cube' (0x000001F32D585800) Class 'StaticMesh'>",
+    "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Fern_1.SM_Fern_1' (0x000001F350E14000) Class 'StaticMesh'>",
+    "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short.SM_Grass_Common_Short' (0x000001F350E19800) Class 'StaticMesh'>",
+    "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_1.SM_Pebble_Round_1' (0x000001F350E1B000) Class 'StaticMesh'>",
+    "<Object '/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Vine1.SM_Prop_Vine1' (0x000001F2D6FBB000) Class 'StaticMesh'>"
+  ],
+  "saved": true
+}

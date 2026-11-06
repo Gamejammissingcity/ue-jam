@@ -1,0 +1,2 @@
+import unreal as u
+m=u.load_asset('/Game/Art/L2/Detail/Meshes/SM_PharmacyClosedPanel');ss=u.get_editor_subsystem(u.StaticMeshEditorSubsystem);ss.remove_collisions(m);ss.add_simple_collisions(m,u.ScriptingCollisionShapeType.BOX);m.get_editor_property('body_setup').set_editor_property('collision_trace_flag',u.CollisionTraceFlag.CTF_USE_SIMPLE_AND_COMPLEX);assert u.EditorAssetLibrary.save_loaded_asset(m);u.log('PANEL_BOX_COLLISION_OK')

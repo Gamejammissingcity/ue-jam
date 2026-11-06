@@ -1,0 +1,198 @@
+[
+  {
+    "name": "TextRenderActor_2",
+    "text": "Well Lever",
+    "file": "TextRenderActor_2.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_3",
+    "text": "M3 / Well Mirror",
+    "file": "TextRenderActor_3.png",
+    "width_cm": 160,
+    "height_cm": 40.0
+  },
+  {
+    "name": "TextRenderActor_4",
+    "text": "Cloud Rift [E]",
+    "file": "TextRenderActor_4.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_5",
+    "text": "Well Guide",
+    "file": "TextRenderActor_5.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_6",
+    "text": "Return to Courtyard",
+    "file": "TextRenderActor_6.png",
+    "width_cm": 190,
+    "height_cm": 47.5
+  },
+  {
+    "name": "TextRenderActor_7",
+    "text": "Delivery Record",
+    "file": "TextRenderActor_7.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_8",
+    "text": "Exit / Old Street",
+    "file": "TextRenderActor_8.png",
+    "width_cm": 170,
+    "height_cm": 42.5
+  },
+  {
+    "name": "TextRenderActor_9",
+    "text": "CP1 / SAFE",
+    "file": "TextRenderActor_9.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_10",
+    "text": "SPACE x2 > HOLD SPACE > SHIFT",
+    "file": "TextRenderActor_10.png",
+    "width_cm": 290,
+    "height_cm": 72.5
+  },
+  {
+    "name": "TextRenderActor_11",
+    "text": "CP2 / SAFE",
+    "file": "TextRenderActor_11.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_12",
+    "text": "CP3 / SAFE",
+    "file": "TextRenderActor_12.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_13",
+    "text": "Q > 4 CLOUDS / 12 SECONDS",
+    "file": "TextRenderActor_13.png",
+    "width_cm": 250,
+    "height_cm": 62.5
+  },
+  {
+    "name": "TextRenderActor_14",
+    "text": "CP4 / SAFE",
+    "file": "TextRenderActor_14.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_15",
+    "text": "HOLD SPACE / CYAN RESTORES DASH",
+    "file": "TextRenderActor_15.png",
+    "width_cm": 300,
+    "height_cm": 75.0
+  },
+  {
+    "name": "TextRenderActor_46",
+    "text": "Q > GREEN SPRING 1",
+    "file": "TextRenderActor_46.png",
+    "width_cm": 180,
+    "height_cm": 45.0
+  },
+  {
+    "name": "TextRenderActor_47",
+    "text": "Q > GREEN SPRING 2",
+    "file": "TextRenderActor_47.png",
+    "width_cm": 180,
+    "height_cm": 45.0
+  },
+  {
+    "name": "TextRenderActor_48",
+    "text": "Q > GREEN SPRING 3",
+    "file": "TextRenderActor_48.png",
+    "width_cm": 180,
+    "height_cm": 45.0
+  },
+  {
+    "name": "TextRenderActor_49",
+    "text": "Q > GREEN SPRING 4",
+    "file": "TextRenderActor_49.png",
+    "width_cm": 180,
+    "height_cm": 45.0
+  },
+  {
+    "name": "TextRenderActor_50",
+    "text": "CP5 / SAFE",
+    "file": "TextRenderActor_50.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_51",
+    "text": "Return to Reality",
+    "file": "TextRenderActor_51.png",
+    "width_cm": 170,
+    "height_cm": 42.5
+  },
+  {
+    "name": "TextRenderActor_52",
+    "text": "Release Seal / Read Runes",
+    "file": "TextRenderActor_52.png",
+    "width_cm": 250,
+    "height_cm": 62.5
+  },
+  {
+    "name": "TextRenderActor_53",
+    "text": "Return to Cloud CP5",
+    "file": "TextRenderActor_53.png",
+    "width_cm": 190,
+    "height_cm": 47.5
+  },
+  {
+    "name": "TextRenderActor_54",
+    "text": "1 FLOWER",
+    "file": "TextRenderActor_54.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_55",
+    "text": "2 MOON",
+    "file": "TextRenderActor_55.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_56",
+    "text": "3 WATER",
+    "file": "TextRenderActor_56.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_57",
+    "text": "Fold Mirror / To Attic",
+    "file": "TextRenderActor_57.png",
+    "width_cm": 220,
+    "height_cm": 55.0
+  },
+  {
+    "name": "TextRenderActor_58",
+    "text": "CP6 / SAFE",
+    "file": "TextRenderActor_58.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  },
+  {
+    "name": "TextRenderActor_59",
+    "text": "GOLD ATTIC <",
+    "file": "TextRenderActor_59.png",
+    "width_cm": 150,
+    "height_cm": 37.5
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "fixed": [
+    "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture",
+    "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim",
+    "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine",
+    "/Game/Art/L2/Atmosphere/M_Haze_M_Village_MI_Vine",
+    "/Game/Art/L2/UserPack/Materials/M_WellAtlas"
+  ],
+  "input_connections_verified": true
+}

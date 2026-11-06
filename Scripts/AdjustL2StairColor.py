@@ -1,0 +1,10 @@
+import unreal as u,json,shutil
+from pathlib import Path
+r=Path(u.Paths.project_dir()).resolve();out=r/'SourceArt/L2/UserPack/StairColor';out.mkdir(parents=True,exist_ok=True);ed=u.get_editor_subsystem(u.LevelEditorSubsystem);sc=u.get_editor_subsystem(u.EditorActorSubsystem);assert ed.load_level('/Game/WaterMirrorTown/Levels/L2/L2_Apothecary');a=next(a for a in sc.get_all_level_actors() if a.get_actor_label()=='L2Pack_InteriorStairs');c=a.static_mesh_component
+if not (out/'before.umap').exists():shutil.copy2(r/'Content/WaterMirrorTown/Levels/L2/L2_Apothecary.umap',out/'before.umap')
+def sig(a):
+ p=a.get_actor_location();s=a.get_actor_scale3d();q=a.get_actor_rotation();c=a.static_mesh_component;return dict(mesh=c.static_mesh.get_path_name(),position=list(p.to_tuple()),scale=list(s.to_tuple()),rotation=[q.pitch,q.yaw,q.roll],collision=a.get_actor_enable_collision(),profile=str(c.get_collision_profile_name()))
+before=sig(a);old=c.get_material(0).get_path_name();ae=u.get_editor_subsystem(u.EditorAssetSubsystem);path='/Game/Art/L2/UserPack/Materials/MI_StairWarmWood';m=u.load_asset(path) if ae.does_asset_exist(path) else ae.duplicate_asset('/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood',path);assert m
+lib=u.MaterialEditingLibrary;lib.set_material_instance_vector_parameter_value(m,'Tint',u.LinearColor(.24,.135,.065,1));lib.update_material_instance(m);assert ae.save_loaded_asset(m)
+for i in range(c.get_num_materials()):c.set_material(i,m)
+assert sig(a)==before;assert ed.save_current_level();assert ed.load_level('/Engine/Maps/Entry');assert ed.load_level('/Game/WaterMirrorTown/Levels/L2/L2_Apothecary');a=next(a for a in sc.get_all_level_actors() if a.get_actor_label()=='L2Pack_InteriorStairs');assert sig(a)==before;assert a.static_mesh_component.get_material(0).get_path_name()==path+'.MI_StairWarmWood';(out/'report.json').write_text(json.dumps(dict(before=old,after=path+'.MI_StairWarmWood',tint=[.24,.135,.065],wall_reference='/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood',geometry_and_collision_unchanged=True,reload_verified=True),indent=2));u.log('STAIR_COLOR_ADJUSTED_OK')

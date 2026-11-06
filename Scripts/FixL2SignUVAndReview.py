@@ -1,0 +1,5 @@
+import unreal as u,json
+from pathlib import Path
+r=Path(u.Paths.project_dir()).resolve();o=r/'SourceArt/L2/MechanismSigns';t=u.AssetImportTask();t.filename=str(o/'L2PaintedSign.obj');t.destination_path='/Game/Art/L2/MechanismSigns';t.destination_name='SM_L2PaintedSign';t.automated=True;t.save=True;t.replace_existing=True;opt=u.FbxImportUI();opt.import_materials=False;opt.import_textures=False;opt.automated_import_should_detect_type=False;opt.mesh_type_to_import=u.FBXImportType.FBXIT_STATIC_MESH;opt.static_mesh_import_data.normal_import_method=u.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS;opt.static_mesh_import_data.combine_meshes=True;opt.static_mesh_import_data.auto_generate_collision=False;t.options=opt;u.AssetToolsHelpers.get_asset_tools().import_asset_tasks([t]);assert t.imported_object_paths
+p=o/'report.json';d=json.loads(p.read_text(encoding='utf8'));d['uv_vertical_orientation_corrected']=True;p.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf8')
+exec((r/'Scripts/CaptureL2MechanismSigns.py').read_text(encoding='utf-8-sig'))

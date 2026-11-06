@@ -1,0 +1,15 @@
+{
+  "source_commit": "e89fd60069076b91d0522cfe54fb74c00397d491",
+  "mirrors": [
+    "L2Final_ReturnMirrorGlass",
+    "L2Outside_Visual_M3_Glass",
+    "L2Outside_Visual_CloudEntry_Glass",
+    "L2Outside_Visual_CloudMidReturn_Glass",
+    "L2Outside_Visual_CloudMidReenter_Glass",
+    "L2Outside_Visual_CloudFold_Glass"
+  ],
+  "reload_verified": true,
+  "two_sided": true,
+  "exposure": 4096.0,
+  "fixed_time": 0.0
+}

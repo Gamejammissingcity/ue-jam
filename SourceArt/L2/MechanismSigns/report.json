@@ -1,0 +1,345 @@
+{
+  "count": 28,
+  "signs": [
+    {
+      "text": "Well Lever",
+      "original": "TextRenderActor_2",
+      "face": "StaticMeshActor_646",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_2.MI_TextRenderActor_2",
+      "location": [
+        -650.0,
+        550.0,
+        220.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "M3 / Well Mirror",
+      "original": "TextRenderActor_3",
+      "face": "StaticMeshActor_818",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_3.MI_TextRenderActor_3",
+      "location": [
+        -1200.0,
+        560.0,
+        220.0
+      ],
+      "width_cm": 160
+    },
+    {
+      "text": "Cloud Rift [E]",
+      "original": "TextRenderActor_4",
+      "face": "StaticMeshActor_819",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_4.MI_TextRenderActor_4",
+      "location": [
+        500.0,
+        -1300.0,
+        220.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "Well Guide",
+      "original": "TextRenderActor_5",
+      "face": "StaticMeshActor_820",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_5.MI_TextRenderActor_5",
+      "location": [
+        -1550.0,
+        650.0,
+        220.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "Return to Courtyard",
+      "original": "TextRenderActor_6",
+      "face": "StaticMeshActor_821",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_6.MI_TextRenderActor_6",
+      "location": [
+        750.0,
+        750.0,
+        760.0
+      ],
+      "width_cm": 190
+    },
+    {
+      "text": "Delivery Record",
+      "original": "TextRenderActor_7",
+      "face": "StaticMeshActor_822",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_7.MI_TextRenderActor_7",
+      "location": [
+        430.0,
+        750.0,
+        760.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "Exit / Old Street",
+      "original": "TextRenderActor_8",
+      "face": "StaticMeshActor_823",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_8.MI_TextRenderActor_8",
+      "location": [
+        -1450.0,
+        -1450.0,
+        220.0
+      ],
+      "width_cm": 170
+    },
+    {
+      "text": "CP1 / SAFE",
+      "original": "TextRenderActor_9",
+      "face": "StaticMeshActor_824",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_9.MI_TextRenderActor_9",
+      "location": [
+        4000.0,
+        -1180.0,
+        2400.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "SPACE x2 > HOLD SPACE > SHIFT",
+      "original": "TextRenderActor_10",
+      "face": "StaticMeshActor_825",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_10.MI_TextRenderActor_10",
+      "location": [
+        4200.0,
+        -1100.0,
+        2700.0
+      ],
+      "width_cm": 290
+    },
+    {
+      "text": "CP2 / SAFE",
+      "original": "TextRenderActor_11",
+      "face": "StaticMeshActor_826",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_11.MI_TextRenderActor_11",
+      "location": [
+        11000.0,
+        -1180.0,
+        2640.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "CP3 / SAFE",
+      "original": "TextRenderActor_12",
+      "face": "StaticMeshActor_827",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_12.MI_TextRenderActor_12",
+      "location": [
+        11000.0,
+        1820.0,
+        2640.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "Q > 4 CLOUDS / 12 SECONDS",
+      "original": "TextRenderActor_13",
+      "face": "StaticMeshActor_828",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_13.MI_TextRenderActor_13",
+      "location": [
+        11300.0,
+        -1300.0,
+        2800.0
+      ],
+      "width_cm": 250
+    },
+    {
+      "text": "CP4 / SAFE",
+      "original": "TextRenderActor_14",
+      "face": "StaticMeshActor_829",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_14.MI_TextRenderActor_14",
+      "location": [
+        15800.0,
+        1820.0,
+        2240.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "HOLD SPACE / CYAN RESTORES DASH",
+      "original": "TextRenderActor_15",
+      "face": "StaticMeshActor_830",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_15.MI_TextRenderActor_15",
+      "location": [
+        11300.0,
+        1250.0,
+        2780.0
+      ],
+      "width_cm": 300
+    },
+    {
+      "text": "Q > GREEN SPRING 1",
+      "original": "TextRenderActor_46",
+      "face": "StaticMeshActor_831",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_46.MI_TextRenderActor_46",
+      "location": [
+        15500.0,
+        1900.0,
+        2240.0
+      ],
+      "width_cm": 180
+    },
+    {
+      "text": "Q > GREEN SPRING 2",
+      "original": "TextRenderActor_47",
+      "face": "StaticMeshActor_832",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_47.MI_TextRenderActor_47",
+      "location": [
+        15500.0,
+        2700.0,
+        2590.0
+      ],
+      "width_cm": 180
+    },
+    {
+      "text": "Q > GREEN SPRING 3",
+      "original": "TextRenderActor_48",
+      "face": "StaticMeshActor_833",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_48.MI_TextRenderActor_48",
+      "location": [
+        15500.0,
+        3500.0,
+        2940.0
+      ],
+      "width_cm": 180
+    },
+    {
+      "text": "Q > GREEN SPRING 4",
+      "original": "TextRenderActor_49",
+      "face": "StaticMeshActor_834",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_49.MI_TextRenderActor_49",
+      "location": [
+        15500.0,
+        4300.0,
+        3290.0
+      ],
+      "width_cm": 180
+    },
+    {
+      "text": "CP5 / SAFE",
+      "original": "TextRenderActor_50",
+      "face": "StaticMeshActor_835",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_50.MI_TextRenderActor_50",
+      "location": [
+        15800.0,
+        5420.0,
+        3640.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "Return to Reality",
+      "original": "TextRenderActor_51",
+      "face": "StaticMeshActor_836",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_51.MI_TextRenderActor_51",
+      "location": [
+        15800.0,
+        5350.0,
+        3660.0
+      ],
+      "width_cm": 170
+    },
+    {
+      "text": "Release Seal / Read Runes",
+      "original": "TextRenderActor_52",
+      "face": "StaticMeshActor_837",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_52.MI_TextRenderActor_52",
+      "location": [
+        -1100.0,
+        -100.0,
+        220.0
+      ],
+      "width_cm": 250
+    },
+    {
+      "text": "Return to Cloud CP5",
+      "original": "TextRenderActor_53",
+      "face": "StaticMeshActor_838",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_53.MI_TextRenderActor_53",
+      "location": [
+        -850.0,
+        100.0,
+        220.0
+      ],
+      "width_cm": 190
+    },
+    {
+      "text": "1 FLOWER",
+      "original": "TextRenderActor_54",
+      "face": "StaticMeshActor_839",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_54.MI_TextRenderActor_54",
+      "location": [
+        15450.0,
+        5620.0,
+        3800.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "2 MOON",
+      "original": "TextRenderActor_55",
+      "face": "StaticMeshActor_840",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_55.MI_TextRenderActor_55",
+      "location": [
+        15800.0,
+        5620.0,
+        3800.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "3 WATER",
+      "original": "TextRenderActor_56",
+      "face": "StaticMeshActor_841",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_56.MI_TextRenderActor_56",
+      "location": [
+        16150.0,
+        5620.0,
+        3800.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "Fold Mirror / To Attic",
+      "original": "TextRenderActor_57",
+      "face": "StaticMeshActor_842",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_57.MI_TextRenderActor_57",
+      "location": [
+        15800.0,
+        5800.0,
+        3660.0
+      ],
+      "width_cm": 220
+    },
+    {
+      "text": "CP6 / SAFE",
+      "original": "TextRenderActor_58",
+      "face": "StaticMeshActor_843",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_58.MI_TextRenderActor_58",
+      "location": [
+        3000.0,
+        970.0,
+        1800.0
+      ],
+      "width_cm": 150
+    },
+    {
+      "text": "GOLD ATTIC <",
+      "original": "TextRenderActor_59",
+      "face": "StaticMeshActor_844",
+      "material": "/Game/Art/L2/MechanismSigns/Materials/MI_TextRenderActor_59.MI_TextRenderActor_59",
+      "location": [
+        2800.0,
+        500.0,
+        1900.0
+      ],
+      "width_cm": 150
+    }
+  ],
+  "reload_verified": true,
+  "original_actors_preserved": true,
+  "doctor_placeholder_annotation_preserved": true,
+  "uv_vertical_orientation_corrected": true
+}

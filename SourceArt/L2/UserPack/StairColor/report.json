@@ -1,0 +1,12 @@
+{
+  "before": "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood",
+  "after": "/Game/Art/L2/UserPack/Materials/MI_StairWarmWood.MI_StairWarmWood",
+  "tint": [
+    0.24,
+    0.135,
+    0.065
+  ],
+  "wall_reference": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood",
+  "geometry_and_collision_unchanged": true,
+  "reload_verified": true
+}

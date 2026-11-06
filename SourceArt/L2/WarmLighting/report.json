@@ -1,0 +1,16 @@
+{
+  "sun_kelvin": 5000,
+  "interior_kelvin": 3200,
+  "reality_fill_lux": 11000,
+  "reality_side_lumens": 3500000,
+  "actors": [
+    "DirectionalLight",
+    "L2Art_InteriorFill0",
+    "L2Art_InteriorFill1",
+    "L2_L1MatchedSoftFill",
+    "L2Reality_SoftSideFill_East",
+    "L2Reality_SoftSideFill_West",
+    "L2Interior_WarmFill0",
+    "L2Interior_WarmFill1"
+  ]
+}

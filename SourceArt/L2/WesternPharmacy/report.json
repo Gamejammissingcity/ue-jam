@@ -1,0 +1,5764 @@
+{
+  "source": "https://quaternius.com/packs/fantasypropsmegakit.html",
+  "edition": "Standard CC0",
+  "archive_reused": true,
+  "sha256": "8b6f7e806d222e585478f0e1bdc6b271bbc7bc6f84dd6af8ca703a7c64f0cb1e",
+  "imports": [
+    "Shelf_Arch",
+    "Workbench",
+    "BookStand",
+    "Cauldron",
+    "CandleStick_Triple",
+    "Chalice",
+    "SmallBottle",
+    "Book_7",
+    "Scroll_2",
+    "Book_Stack_2"
+  ],
+  "replaced": [
+    {
+      "label": "L2Art_Interior_Counter",
+      "before": {
+        "p": [
+          357.3318,
+          -346.0108,
+          -401.3279
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          5.6723,
+          3.0098,
+          4.5391
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Workbench_Drawers.SM_Workbench_Drawers",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          650.0,
+          -449.7651,
+          -0.0215
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.1887,
+          0.8787,
+          1.2295
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Workbench.SM_Workbench",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_PreparationTable",
+      "before": {
+        "p": [
+          1060.0,
+          -550.5208,
+          -0.149
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.5968,
+          0.8207,
+          1.1802
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Table_Large.SM_Table_Large",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          1060.0,
+          -549.7651,
+          -0.0187
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.842,
+          0.8787,
+          1.0731
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Workbench.SM_Workbench",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_DispensaryBack",
+      "before": {
+        "p": [
+          650.0,
+          -829.9999,
+          1.9126
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.9427,
+          1.3987,
+          1.1003
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.SM_Bookcase_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          650.0,
+          -859.0663,
+          108.2659
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          3.4534,
+          1.9255,
+          1.7619
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Arch.SM_Shelf_Arch",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_DispensarySide",
+      "before": {
+        "p": [
+          329.6332,
+          -580.0,
+          -0.0357
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.1015,
+          1.8204,
+          1.9049
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cabinet.SM_Cabinet",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          361.4885,
+          -580.0,
+          73.4662
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.2047,
+          2.0859,
+          1.1956
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Arch.SM_Shelf_Arch",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_NorthCabinet",
+      "before": {
+        "p": [
+          1130.0,
+          1110.3668,
+          -0.0357
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.6155,
+          1.8204,
+          1.9049
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cabinet.SM_Cabinet",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          1130.0,
+          1141.4885,
+          85.0661
+        ],
+        "q": [
+          0.0,
+          180.0,
+          -0.0
+        ],
+        "s": [
+          1.7669,
+          2.0859,
+          1.3844
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Arch.SM_Shelf_Arch",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Art_Interior_Cabinet",
+      "before": {
+        "p": [
+          1599.6332,
+          -650.0,
+          -0.0357
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.1015,
+          1.8204,
+          1.9049
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cabinet.SM_Cabinet",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          1624.0967,
+          -649.9891,
+          102.6575
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.3191,
+          1.5813,
+          1.3902
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Art_Interior_Cabinet",
+      "before": {
+        "p": [
+          1599.6332,
+          150.0,
+          -0.0357
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.1015,
+          1.8204,
+          1.9049
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cabinet.SM_Cabinet",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          1624.0967,
+          150.0109,
+          102.6575
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.3191,
+          1.5813,
+          1.3902
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Art_Interior_Cabinet",
+      "before": {
+        "p": [
+          1599.6332,
+          750.0,
+          -0.0357
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.1015,
+          1.8204,
+          1.9049
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cabinet.SM_Cabinet",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      },
+      "after": {
+        "p": [
+          1624.0967,
+          750.0109,
+          102.6575
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          1.3191,
+          1.5813,
+          1.3902
+        ],
+        "tags": [
+          "L2Art20261102",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_BackStock0",
+      "before": {
+        "p": [
+          484.8685,
+          -825.0,
+          281.8099
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.2174,
+          2.2146,
+          1.2066
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bottle_1.SM_Bottle_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      },
+      "after": {
+        "p": [
+          486.1231,
+          -825.0,
+          279.7316
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.0925,
+          2.8684,
+          2.0634
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_SmallBottles_1.SM_SmallBottles_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_BackStock1",
+      "before": {
+        "p": [
+          549.0,
+          -825.0,
+          282.0296
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.9618,
+          1.9618,
+          1.6825
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      },
+      "after": {
+        "p": [
+          549.0,
+          -825.0,
+          280.0263
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.6247,
+          1.6247,
+          1.4958
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_BackStock2",
+      "before": {
+        "p": [
+          612.8685,
+          -825.0,
+          281.8099
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.2174,
+          2.2146,
+          1.2066
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bottle_1.SM_Bottle_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      },
+      "after": {
+        "p": [
+          614.1231,
+          -825.0,
+          279.7316
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.0925,
+          2.8684,
+          2.0634
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_SmallBottles_1.SM_SmallBottles_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_BackStock3",
+      "before": {
+        "p": [
+          677.0,
+          -825.0,
+          282.0296
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.9618,
+          1.9618,
+          1.6825
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      },
+      "after": {
+        "p": [
+          677.0,
+          -825.0,
+          280.0263
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.6247,
+          1.6247,
+          1.4958
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_BackStock4",
+      "before": {
+        "p": [
+          740.8685,
+          -825.0,
+          281.8099
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.2174,
+          2.2146,
+          1.2066
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bottle_1.SM_Bottle_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      },
+      "after": {
+        "p": [
+          742.1231,
+          -825.0,
+          279.7316
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.0925,
+          2.8684,
+          2.0634
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_SmallBottles_1.SM_SmallBottles_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Interior_BackStock5",
+      "before": {
+        "p": [
+          805.0,
+          -825.0,
+          282.0296
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.9618,
+          1.9618,
+          1.6825
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      },
+      "after": {
+        "p": [
+          805.0,
+          -825.0,
+          280.0263
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.6247,
+          1.6247,
+          1.4958
+        ],
+        "tags": [
+          "L2InteriorRepair",
+          "NoCollision",
+          "L2WesternPharmacy"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    }
+  ],
+  "added": [
+    {
+      "label": "L2Western_CounterBottleTray",
+      "key": "SmallBottles_1",
+      "after": {
+        "p": [
+          651.7969,
+          -420.0,
+          109.7138
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          3.348,
+          3.5854,
+          2.201
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_SmallBottles_1.SM_SmallBottles_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_CounterPharmacopoeia",
+      "key": "Book_7",
+      "after": {
+        "p": [
+          751.2954,
+          -445.2754,
+          120.0
+        ],
+        "q": [
+          0.0,
+          -12.0,
+          0.0
+        ],
+        "s": [
+          1.7004,
+          0.9602,
+          2.9462
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_7.SM_Book_7",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_CounterCandelabrum",
+      "key": "CandleStick_Triple",
+      "after": {
+        "p": [
+          549.7715,
+          -465.3871,
+          110.1204
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.7687,
+          1.7601,
+          1.4247
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_CandleStick_Triple.SM_CandleStick_Triple",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props.M_Props_MI_Trim_Props"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_MixingCauldron",
+      "key": "Cauldron",
+      "after": {
+        "p": [
+          1010.0,
+          -520.0,
+          96.1389
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.3842,
+          0.4026,
+          0.4905
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cauldron.SM_Cauldron",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_MeasureCup",
+      "key": "Chalice",
+      "after": {
+        "p": [
+          1115.0,
+          -520.0,
+          96.1091
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          1.4355,
+          1.3653,
+          1.1688
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Chalice.SM_Chalice",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_RecipeScroll",
+      "key": "Scroll_2",
+      "after": {
+        "p": [
+          1059.7578,
+          -567.6724,
+          95.9155
+        ],
+        "q": [
+          0.0,
+          8.000000000000004,
+          -0.0
+        ],
+        "s": [
+          1.6313,
+          4.083,
+          2.044
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Scroll_2.SM_Scroll_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Page_Empty.M_Props_MI_Page_Empty",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_BackBottleShelf_0_0",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          515.008,
+          -809.9935,
+          58.8307
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_BackBottleShelf_0_1",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          650.008,
+          -809.9935,
+          58.8307
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_BackBottleShelf_0_2",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          785.008,
+          -809.9935,
+          58.8307
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_BackBottleShelf_1_0",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          515.008,
+          -809.9935,
+          146.8307
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_BackBottleShelf_1_1",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          650.008,
+          -809.9935,
+          146.8307
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_BackBottleShelf_1_2",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          785.008,
+          -809.9935,
+          146.8307
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_NorthBottleShelf",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          1129.9873,
+          1084.0644,
+          82.6575
+        ],
+        "q": [
+          0.0,
+          180.0,
+          -0.0
+        ],
+        "s": [
+          1.539,
+          1.0542,
+          1.3902
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_NorthReferenceBooks",
+      "key": "Book_Stack_2",
+      "after": {
+        "p": [
+          1080.5926,
+          1097.9256,
+          174.2011
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.0038,
+          1.672,
+          1.4113
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_2.SM_Book_Stack_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_NorthTincture",
+      "key": "Potion_1",
+      "after": {
+        "p": [
+          1180.0,
+          1100.0,
+          174.124
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "s": [
+          2.459,
+          2.459,
+          3.1343
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.SM_Potion_1",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_SideBottleShelf",
+      "key": "Shelf_Small_Bottles",
+      "after": {
+        "p": [
+          384.9935,
+          -579.992,
+          80.8307
+        ],
+        "q": [
+          0.0,
+          89.99999999999999,
+          -0.0
+        ],
+        "s": [
+          0.9673,
+          0.9839,
+          0.9577
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Shelf_Small_Bottles.SM_Shelf_Small_Bottles",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        ]
+      }
+    },
+    {
+      "label": "L2Western_AtticMedicineBooks",
+      "key": "Book_Stack_2",
+      "after": {
+        "p": [
+          1499.3535,
+          1081.9107,
+          760.1867
+        ],
+        "q": [
+          0.0,
+          180.0,
+          -0.0
+        ],
+        "s": [
+          2.1859,
+          1.54,
+          1.3105
+        ],
+        "tags": [
+          "L2WesternPharmacy",
+          "NoCollision"
+        ],
+        "collision": false,
+        "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_2.SM_Book_Stack_2",
+        "materials": [
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex",
+          "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        ]
+      }
+    }
+  ],
+  "protected": {
+    "DirectionalLight_0": {
+      "p": [
+        0.0,
+        0.0,
+        2500.0
+      ],
+      "q": [
+        -57.99999999999998,
+        22.0,
+        -0.0
+      ],
+      "s": [
+        2.5,
+        2.5,
+        2.5
+      ],
+      "tags": [
+        "L2RealitySun"
+      ],
+      "collision": true
+    },
+    "WMDirector_0": {
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2RealityDaylight"
+      ],
+      "collision": true
+    },
+    "WML2CloudDirector_1": {
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_0": {
+      "p": [
+        -750.0,
+        -850.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_1": {
+      "p": [
+        -650.0,
+        550.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_2": {
+      "p": [
+        -1200.0,
+        560.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_3": {
+      "p": [
+        500.0,
+        -1300.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_4": {
+      "p": [
+        -1550.0,
+        650.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_5": {
+      "p": [
+        750.0,
+        750.0,
+        630.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_6": {
+      "p": [
+        430.0,
+        750.0,
+        630.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_7": {
+      "p": [
+        -1450.0,
+        -1450.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_85": {
+      "p": [
+        4000.0,
+        -1400.0,
+        2170.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_86": {
+      "p": [
+        4500.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        5.0,
+        5.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_87": {
+      "p": [
+        5200.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.0,
+        6.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_88": {
+      "p": [
+        7500.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        5.0,
+        5.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_89": {
+      "p": [
+        9800.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        5.0,
+        5.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_90": {
+      "p": [
+        10345.0,
+        -1285.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        5.0,
+        5.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_91": {
+      "p": [
+        5250.0,
+        -1150.0,
+        2620.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_92": {
+      "p": [
+        5570.0,
+        -1400.0,
+        2650.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.8,
+        6.5,
+        5.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_93": {
+      "p": [
+        11000.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_94": {
+      "p": [
+        11100.0,
+        -1120.0,
+        2620.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_95": {
+      "p": [
+        10945.0,
+        -765.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.2,
+        4.2,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_96": {
+      "p": [
+        11055.0,
+        -235.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.2,
+        4.2,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_97": {
+      "p": [
+        10945.0,
+        365.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.2,
+        4.2,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_98": {
+      "p": [
+        11000.0,
+        1035.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.2,
+        4.2,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_99": {
+      "p": [
+        11000.0,
+        1600.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_100": {
+      "p": [
+        13400.0,
+        1600.0,
+        2210.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_101": {
+      "p": [
+        11800.0,
+        1600.0,
+        2590.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        1.8,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_102": {
+      "p": [
+        12600.0,
+        1600.0,
+        2500.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        1.8,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_103": {
+      "p": [
+        14200.0,
+        1600.0,
+        2390.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        1.8,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_104": {
+      "p": [
+        15000.0,
+        1600.0,
+        2300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        1.8,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_105": {
+      "p": [
+        15800.0,
+        1600.0,
+        2010.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_106": {
+      "p": [
+        15845.0,
+        1900.0,
+        2010.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.6,
+        3.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_107": {
+      "p": [
+        15800.0,
+        1900.0,
+        2115.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.7,
+        0.35,
+        1.5
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_108": {
+      "p": [
+        16000.0,
+        1700.0,
+        2220.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_109": {
+      "p": [
+        15800.0,
+        2435.0,
+        2360.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_110": {
+      "p": [
+        15755.0,
+        2700.0,
+        2360.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.6,
+        3.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_111": {
+      "p": [
+        15800.0,
+        2700.0,
+        2465.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.7,
+        0.35,
+        1.5
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_112": {
+      "p": [
+        16000.0,
+        2500.0,
+        2570.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_113": {
+      "p": [
+        15800.0,
+        3200.0,
+        2710.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_114": {
+      "p": [
+        15755.0,
+        3500.0,
+        2710.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.6,
+        3.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_115": {
+      "p": [
+        15800.0,
+        3500.0,
+        2815.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.7,
+        0.35,
+        1.5
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_116": {
+      "p": [
+        16000.0,
+        3300.0,
+        2920.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_117": {
+      "p": [
+        15800.0,
+        4000.0,
+        3060.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_118": {
+      "p": [
+        15755.0,
+        4300.0,
+        3060.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.6,
+        3.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_119": {
+      "p": [
+        15800.0,
+        4300.0,
+        3165.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        3.7,
+        0.35,
+        1.5
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_120": {
+      "p": [
+        16000.0,
+        4100.0,
+        3270.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_121": {
+      "p": [
+        15800.0,
+        4800.0,
+        3410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_122": {
+      "p": [
+        15800.0,
+        5200.0,
+        3410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_8": {
+      "p": [
+        15800.0,
+        5350.0,
+        3530.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_9": {
+      "p": [
+        -1100.0,
+        -100.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_10": {
+      "p": [
+        -850.0,
+        100.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_123": {
+      "p": [
+        15450.0,
+        5620.0,
+        3650.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_124": {
+      "p": [
+        15800.0,
+        5620.0,
+        3650.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_125": {
+      "p": [
+        16150.0,
+        5620.0,
+        3650.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_126": {
+      "p": [
+        15800.0,
+        5750.0,
+        3650.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        11.0,
+        1.0,
+        5.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_127": {
+      "p": [
+        15800.0,
+        5800.0,
+        3410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WMNode_23": {
+      "p": [
+        15800.0,
+        5800.0,
+        3530.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_128": {
+      "p": [
+        3000.0,
+        750.0,
+        1570.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        6.5,
+        6.5,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_129": {
+      "p": [
+        3000.0,
+        1000.0,
+        1780.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_130": {
+      "p": [
+        2445.0,
+        750.0,
+        1370.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.0,
+        4.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_131": {
+      "p": [
+        2000.0,
+        750.0,
+        1170.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.0,
+        4.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_132": {
+      "p": [
+        1555.0,
+        785.0,
+        970.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.0,
+        4.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_133": {
+      "p": [
+        1000.0,
+        785.0,
+        770.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        4.0,
+        4.0,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_134": {
+      "p": [
+        3500.0,
+        -3300.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_135": {
+      "p": [
+        5400.0,
+        -3300.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_136": {
+      "p": [
+        7300.0,
+        -3300.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_137": {
+      "p": [
+        9200.0,
+        -3300.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_138": {
+      "p": [
+        11100.0,
+        -3300.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_139": {
+      "p": [
+        13000.0,
+        -3300.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_140": {
+      "p": [
+        14900.0,
+        -3300.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_141": {
+      "p": [
+        3500.0,
+        -300.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_142": {
+      "p": [
+        5400.0,
+        -300.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_143": {
+      "p": [
+        7300.0,
+        -300.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_144": {
+      "p": [
+        9200.0,
+        -300.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_145": {
+      "p": [
+        11100.0,
+        -300.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_146": {
+      "p": [
+        13000.0,
+        -300.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_147": {
+      "p": [
+        14900.0,
+        -300.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_148": {
+      "p": [
+        3500.0,
+        2700.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_149": {
+      "p": [
+        5400.0,
+        2700.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_150": {
+      "p": [
+        7300.0,
+        2700.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_151": {
+      "p": [
+        9200.0,
+        2700.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_152": {
+      "p": [
+        11100.0,
+        2700.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_153": {
+      "p": [
+        13000.0,
+        2700.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_154": {
+      "p": [
+        14900.0,
+        2700.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_155": {
+      "p": [
+        3500.0,
+        5700.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_156": {
+      "p": [
+        5400.0,
+        5700.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_157": {
+      "p": [
+        7300.0,
+        5700.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_158": {
+      "p": [
+        9200.0,
+        5700.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_159": {
+      "p": [
+        11100.0,
+        5700.0,
+        1200.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_160": {
+      "p": [
+        13000.0,
+        5700.0,
+        1300.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_161": {
+      "p": [
+        14900.0,
+        5700.0,
+        1100.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        14.0,
+        10.0,
+        1.8
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_162": {
+      "p": [
+        3000.0,
+        8500.0,
+        2470.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_163": {
+      "p": [
+        4400.0,
+        9200.0,
+        2630.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_164": {
+      "p": [
+        5800.0,
+        9900.0,
+        2790.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_165": {
+      "p": [
+        7200.0,
+        8500.0,
+        2950.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_166": {
+      "p": [
+        8600.0,
+        9200.0,
+        2470.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_167": {
+      "p": [
+        10000.0,
+        9900.0,
+        2630.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_168": {
+      "p": [
+        11400.0,
+        8500.0,
+        2790.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_169": {
+      "p": [
+        12800.0,
+        9200.0,
+        2950.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_170": {
+      "p": [
+        14200.0,
+        9900.0,
+        2470.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_171": {
+      "p": [
+        15600.0,
+        8500.0,
+        2630.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_172": {
+      "p": [
+        17000.0,
+        9200.0,
+        2790.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "WML2CloudPiece_173": {
+      "p": [
+        18400.0,
+        9900.0,
+        2950.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.6,
+        2.6,
+        0.6
+      ],
+      "tags": [],
+      "collision": true
+    },
+    "StaticMeshActor_1181": {
+      "p": [
+        1500.0,
+        1079.9999,
+        541.5027
+      ],
+      "q": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "s": [
+        1.2318,
+        1.3987,
+        0.8645
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.SM_Bookcase_2",
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+      ]
+    },
+    "StaticMeshActor_1182": {
+      "p": [
+        430.0,
+        779.4792,
+        539.8603
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.5968,
+        0.8207,
+        1.1064
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision",
+        "Memory"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Table_Large.SM_Table_Large",
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+      ]
+    },
+    "StaticMeshActor_1183": {
+      "p": [
+        429.6921,
+        746.1227,
+        629.8645
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        2.4601,
+        6.3375,
+        1.3608
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision",
+        "Memory"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Scroll_1.SM_Scroll_1",
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Page_Empty.M_Props_MI_Page_Empty",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+      ]
+    },
+    "StaticMeshActor_1184": {
+      "p": [
+        485.5266,
+        789.061,
+        629.8378
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.5793,
+        1.5467,
+        1.4038
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision",
+        "Memory"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+      ]
+    },
+    "StaticMeshActor_1185": {
+      "p": [
+        430.0,
+        921.8667,
+        540.2168
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0336,
+        1.093,
+        0.8012
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision",
+        "Memory"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Chair_1.SM_Chair_1",
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+      ]
+    },
+    "PointLight_0": {
+      "p": [
+        750.0,
+        -300.0,
+        250.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision"
+      ],
+      "collision": true
+    },
+    "PointLight_1": {
+      "p": [
+        1100.0,
+        800.0,
+        770.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2Art20261102",
+        "NoCollision"
+      ],
+      "collision": true
+    },
+    "DirectionalLight_1": {
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q": [
+        -45.000000000000014,
+        -155.0,
+        -2.2489917831974725e-15
+      ],
+      "s": [
+        2.5,
+        2.5,
+        2.5
+      ],
+      "tags": [
+        "L2TownExtension",
+        "L2RealityFill"
+      ],
+      "collision": true
+    },
+    "RectLight_2": {
+      "p": [
+        -850.0,
+        -250.0,
+        1900.0
+      ],
+      "q": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2CenterLighting"
+      ],
+      "collision": true
+    },
+    "RectLight_3": {
+      "p": [
+        -150.0,
+        600.0,
+        1450.0
+      ],
+      "q": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2CenterLighting"
+      ],
+      "collision": true
+    },
+    "PCGVolume_9": {
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        25.0,
+        25.0,
+        10.0
+      ],
+      "tags": [
+        "L2PCGStairDetail"
+      ],
+      "collision": true
+    },
+    "StaticMeshActor_322": {
+      "p": [
+        7500.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2CloudRollout",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "materials": [
+        "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+      ]
+    },
+    "StaticMeshActor_339": {
+      "p": [
+        9800.0,
+        -1400.0,
+        2410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2CloudRollout",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "materials": [
+        "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+      ]
+    },
+    "StaticMeshActor_341": {
+      "p": [
+        15800.0,
+        4000.0,
+        3060.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.3,
+        1.3,
+        1.0
+      ],
+      "tags": [
+        "L2CloudRollout",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "materials": [
+        "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+      ]
+    },
+    "StaticMeshActor_376": {
+      "p": [
+        15800.0,
+        4800.0,
+        3410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.3,
+        1.3,
+        1.0
+      ],
+      "tags": [
+        "L2CloudRollout",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "materials": [
+        "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+      ]
+    },
+    "RectLight_0": {
+      "p": [
+        1700.0,
+        -1300.0,
+        1300.0
+      ],
+      "q": [
+        -21.124719146072486,
+        180.0,
+        5.025213003403732e-07
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2RealitySideFill",
+        "Reality",
+        "NoCollision"
+      ],
+      "collision": false
+    },
+    "RectLight_1": {
+      "p": [
+        -3000.0,
+        -500.0,
+        1400.0
+      ],
+      "q": [
+        -20.436432856143536,
+        -11.309932474020226,
+        -3.059091079637208e-08
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2RealitySideFill",
+        "Reality",
+        "NoCollision"
+      ],
+      "collision": false
+    },
+    "RectLight_4": {
+      "p": [
+        1700.0,
+        -1300.0,
+        1300.0
+      ],
+      "q": [
+        -21.124719146072486,
+        180.0,
+        5.025213003403734e-07
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2MemorySideFill",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false
+    },
+    "RectLight_5": {
+      "p": [
+        -3000.0,
+        -500.0,
+        1400.0
+      ],
+      "q": [
+        -20.436432856143536,
+        -11.309932474020226,
+        -3.059091079637208e-08
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2MemorySideFill",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false
+    },
+    "StaticMeshActor_298": {
+      "p": [
+        1430.0,
+        -754.0,
+        10.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_377": {
+      "p": [
+        1533.0,
+        -754.0,
+        68.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_378": {
+      "p": [
+        1533.0,
+        -754.0,
+        118.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_379": {
+      "p": [
+        1430.0,
+        -722.0,
+        30.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_380": {
+      "p": [
+        1533.0,
+        -722.0,
+        138.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_381": {
+      "p": [
+        1430.0,
+        -690.0,
+        50.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_382": {
+      "p": [
+        1533.0,
+        -690.0,
+        158.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_383": {
+      "p": [
+        1430.0,
+        -658.0,
+        70.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_384": {
+      "p": [
+        1533.0,
+        -658.0,
+        128.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_385": {
+      "p": [
+        1533.0,
+        -658.0,
+        178.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_386": {
+      "p": [
+        1430.0,
+        -626.0,
+        90.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_387": {
+      "p": [
+        1533.0,
+        -626.0,
+        198.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_388": {
+      "p": [
+        1430.0,
+        -594.0,
+        110.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_389": {
+      "p": [
+        1533.0,
+        -594.0,
+        218.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_390": {
+      "p": [
+        1430.0,
+        -562.0,
+        130.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_391": {
+      "p": [
+        1533.0,
+        -562.0,
+        188.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_392": {
+      "p": [
+        1533.0,
+        -562.0,
+        238.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_393": {
+      "p": [
+        1430.0,
+        -530.0,
+        150.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_394": {
+      "p": [
+        1533.0,
+        -530.0,
+        258.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_395": {
+      "p": [
+        1430.0,
+        -498.0,
+        170.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_396": {
+      "p": [
+        1533.0,
+        -498.0,
+        278.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_397": {
+      "p": [
+        1430.0,
+        -466.0,
+        190.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_398": {
+      "p": [
+        1533.0,
+        -466.0,
+        248.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_399": {
+      "p": [
+        1533.0,
+        -466.0,
+        298.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_400": {
+      "p": [
+        1430.0,
+        -434.0,
+        210.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_401": {
+      "p": [
+        1533.0,
+        -434.0,
+        318.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_402": {
+      "p": [
+        1430.0,
+        -402.0,
+        230.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_403": {
+      "p": [
+        1533.0,
+        -402.0,
+        338.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_404": {
+      "p": [
+        1430.0,
+        -370.0,
+        250.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_405": {
+      "p": [
+        1533.0,
+        -370.0,
+        308.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_406": {
+      "p": [
+        1533.0,
+        -370.0,
+        358.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_407": {
+      "p": [
+        1430.0,
+        -338.0,
+        270.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_408": {
+      "p": [
+        1533.0,
+        -338.0,
+        378.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_409": {
+      "p": [
+        1430.0,
+        -306.0,
+        290.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_410": {
+      "p": [
+        1533.0,
+        -306.0,
+        398.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_411": {
+      "p": [
+        1430.0,
+        -274.0,
+        310.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_412": {
+      "p": [
+        1533.0,
+        -274.0,
+        368.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_413": {
+      "p": [
+        1533.0,
+        -274.0,
+        418.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_414": {
+      "p": [
+        1430.0,
+        -242.0,
+        330.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_415": {
+      "p": [
+        1533.0,
+        -242.0,
+        438.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_416": {
+      "p": [
+        1430.0,
+        -210.0,
+        350.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_417": {
+      "p": [
+        1533.0,
+        -210.0,
+        458.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_418": {
+      "p": [
+        1430.0,
+        -178.0,
+        370.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_419": {
+      "p": [
+        1533.0,
+        -178.0,
+        428.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_420": {
+      "p": [
+        1533.0,
+        -178.0,
+        478.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_421": {
+      "p": [
+        1430.0,
+        -146.0,
+        390.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_422": {
+      "p": [
+        1533.0,
+        -146.0,
+        498.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_423": {
+      "p": [
+        1430.0,
+        -114.0,
+        410.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_424": {
+      "p": [
+        1533.0,
+        -114.0,
+        518.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_425": {
+      "p": [
+        1430.0,
+        -82.0,
+        430.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_426": {
+      "p": [
+        1533.0,
+        -82.0,
+        488.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_427": {
+      "p": [
+        1533.0,
+        -82.0,
+        538.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_428": {
+      "p": [
+        1430.0,
+        -50.0,
+        450.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_429": {
+      "p": [
+        1533.0,
+        -50.0,
+        558.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_430": {
+      "p": [
+        1430.0,
+        -18.0,
+        470.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_431": {
+      "p": [
+        1533.0,
+        -18.0,
+        578.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_432": {
+      "p": [
+        1430.0,
+        14.0,
+        490.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_433": {
+      "p": [
+        1533.0,
+        14.0,
+        548.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        0.09,
+        0.09,
+        0.96
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_434": {
+      "p": [
+        1533.0,
+        14.0,
+        598.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_435": {
+      "p": [
+        1430.0,
+        46.0,
+        510.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_436": {
+      "p": [
+        1533.0,
+        46.0,
+        618.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_437": {
+      "p": [
+        1430.0,
+        78.0,
+        530.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.322,
+        0.2
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Pharmacy/M_Pharmacy_CollisionOnly.M_Pharmacy_CollisionOnly"
+      ]
+    },
+    "StaticMeshActor_438": {
+      "p": [
+        1533.0,
+        78.0,
+        638.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -32.005382537841804
+      ],
+      "s": [
+        0.1,
+        0.39,
+        0.09
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Detail/Materials/M_Detail_DarkWood.M_Detail_DarkWood"
+      ]
+    },
+    "StaticMeshActor_439": {
+      "p": [
+        1430.0,
+        112.0,
+        532.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.8,
+        0.4,
+        0.16
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "Reality"
+      ],
+      "collision": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/Materials/M_L2_WarmWood.M_L2_WarmWood"
+      ]
+    },
+    "PointLight_2": {
+      "p": [
+        700.0,
+        -350.0,
+        440.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "NoCollision"
+      ],
+      "collision": true
+    },
+    "PointLight_3": {
+      "p": [
+        1100.0,
+        800.0,
+        830.0
+      ],
+      "q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2InteriorRepair",
+        "NoCollision"
+      ],
+      "collision": true
+    },
+    "StaticMeshActor_575": {
+      "p": [
+        1430.0,
+        -770.0,
+        0.0
+      ],
+      "q": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "s": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tags": [
+        "L2UserPackArt",
+        "Reality",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Game/Art/L2/UserPack/Stairs/SM_L2AuthoredTreads27.SM_L2AuthoredTreads27",
+      "materials": [
+        "/Game/Art/L2/UserPack/Materials/MI_StairWarmWood.MI_StairWarmWood"
+      ]
+    },
+    "StaticMeshActor_530": {
+      "p": [
+        7482.0,
+        -1418.0,
+        2441.0
+      ],
+      "q": [
+        35.0,
+        0.0,
+        -0.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_531": {
+      "p": [
+        7482.0,
+        -1382.0,
+        2441.0
+      ],
+      "q": [
+        -35.0,
+        0.0,
+        -0.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_539": {
+      "p": [
+        9786.9031,
+        -1421.8282,
+        2441.0
+      ],
+      "q": [
+        49.03624343872071,
+        0.0,
+        -0.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_540": {
+      "p": [
+        9778.1718,
+        -1386.9031,
+        2441.0
+      ],
+      "q": [
+        -20.9637565612793,
+        0.0,
+        -0.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_590": {
+      "p": [
+        15818.0,
+        3982.0,
+        3091.0
+      ],
+      "q": [
+        54.99999999999996,
+        180.0,
+        180.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_591": {
+      "p": [
+        15782.0,
+        3982.0,
+        3091.0
+      ],
+      "q": [
+        55.0,
+        0.0,
+        -0.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_599": {
+      "p": [
+        15818.0,
+        4782.0,
+        3441.0
+      ],
+      "q": [
+        54.99999999999996,
+        180.0,
+        180.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    },
+    "StaticMeshActor_600": {
+      "p": [
+        15782.0,
+        4782.0,
+        3441.0
+      ],
+      "q": [
+        55.0,
+        0.0,
+        -0.0
+      ],
+      "s": [
+        0.65,
+        0.13,
+        0.02
+      ],
+      "tags": [
+        "L2CloudArtTrim",
+        "Memory",
+        "NoCollision"
+      ],
+      "collision": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "materials": [
+        "/Game/Art/L2/CloudTrim/M_V4_Gold.M_V4_Gold"
+      ]
+    }
+  },
+  "backup": "C:\\Users\\tiany\\ue-gj\\SourceArt\\L2\\WesternPharmacy\\before.umap",
+  "reload_verified": true,
+  "placement_finish": "Back stock rests on actual upper shelf (221.4cm), north books and potion on 174cm shelf, side cabinet faces room",
+  "protected_actor_count": 198,
+  "decor_prop_count": 31,
+  "stair_lane_clear": true,
+  "new_collision_count": 0,
+  "final_placement_verified": true
+}

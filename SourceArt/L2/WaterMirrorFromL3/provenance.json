@@ -1,0 +1,26 @@
+{
+  "branch": "origin/integration/l3-public-interfaces",
+  "commit": "e89fd60069076b91d0522cfe54fb74c00397d491",
+  "files": [
+    {
+      "path": "Content/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.uasset",
+      "sha256": "36d08a33d48cfae0794a773eee7ecd4be0c5d3225e56c95c3b99a20392872747"
+    },
+    {
+      "path": "Content/Art/L3/WaterMirrorPrototype/Materials/M_C_StylizedOpaque.uasset",
+      "sha256": "5c1092c4e431ec315c7942612ef339071edd50c01d9ef5f5560bc9ecf6965d18"
+    },
+    {
+      "path": "Content/Art/L3/WaterMirrorPrototype/Textures/T_RippleBroad.uasset",
+      "sha256": "2615a844988d9c367a3109a4c031f7e34646556bc90d2344faad190022f5f55e"
+    },
+    {
+      "path": "Content/Art/L3/WaterMirrorPrototype/Textures/T_RippleFine.uasset",
+      "sha256": "ea9c52cb40d2d31d405d5a1b607b8456d79bf17686152df768ebb1e9034fd9a3"
+    },
+    {
+      "path": "Content/Art/L3/WaterMirrorPrototype/Textures/T_WaterReference1K.uasset",
+      "sha256": "600c605598f0c96d286589cc80064f3f822ab8aeb868e3831b98494b777ed3e4"
+    }
+  ]
+}

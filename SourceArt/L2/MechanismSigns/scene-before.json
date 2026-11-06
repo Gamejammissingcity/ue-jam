@@ -1,0 +1,692 @@
+[
+  {
+    "name": "TextRenderActor_0",
+    "label": "Sign_APOTHECARY / ATTIC",
+    "text": "APOTHECARY / ATTIC",
+    "location": [
+      500.0,
+      1000.0,
+      780.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_1",
+    "label": "Sign_Doctor_PLACEHOLDER_医生占位待替换",
+    "text": "Doctor [PLACEHOLDER]\nAsset pending replacement",
+    "location": [
+      -750.0,
+      -850.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 22.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_2",
+    "label": "Sign_井水拉杆",
+    "text": "Well Lever",
+    "location": [
+      -650.0,
+      550.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_3",
+    "label": "Sign_M3 / 旧井水镜",
+    "text": "M3 / Well Mirror",
+    "location": [
+      -1200.0,
+      560.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_4",
+    "label": "Sign_云端裂隙 [E]",
+    "text": "Cloud Rift [E]",
+    "location": [
+      500.0,
+      -1300.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_5",
+    "label": "Sign_旧井说明",
+    "text": "Well Guide",
+    "location": [
+      -1550.0,
+      650.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_6",
+    "label": "Sign_返回现实庭院",
+    "text": "Return to Courtyard",
+    "location": [
+      750.0,
+      750.0,
+      760.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_7",
+    "label": "Sign_投递记录",
+    "text": "Delivery Record",
+    "location": [
+      430.0,
+      750.0,
+      760.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_8",
+    "label": "Sign_完成关卡 / 旧街入口",
+    "text": "Exit / Old Street",
+    "location": [
+      -1450.0,
+      -1450.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_9",
+    "label": "Sign_CP1 / SAFE",
+    "text": "CP1 / SAFE",
+    "location": [
+      4000.0,
+      -1180.0,
+      2400.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_10",
+    "label": "Sign_SPACE x2 > HOLD SPACE > SHIFT",
+    "text": "SPACE x2 > HOLD SPACE > SHIFT",
+    "location": [
+      4200.0,
+      -1100.0,
+      2700.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_11",
+    "label": "Sign_CP2 / SAFE",
+    "text": "CP2 / SAFE",
+    "location": [
+      11000.0,
+      -1180.0,
+      2640.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_12",
+    "label": "Sign_CP3 / SAFE",
+    "text": "CP3 / SAFE",
+    "location": [
+      11000.0,
+      1820.0,
+      2640.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_13",
+    "label": "Sign_Q > 4 CLOUDS / 12 SECONDS",
+    "text": "Q > 4 CLOUDS / 12 SECONDS",
+    "location": [
+      11300.0,
+      -1300.0,
+      2800.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_14",
+    "label": "Sign_CP4 / SAFE",
+    "text": "CP4 / SAFE",
+    "location": [
+      15800.0,
+      1820.0,
+      2240.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_15",
+    "label": "Sign_HOLD SPACE / CYAN RESTORES DASH",
+    "text": "HOLD SPACE / CYAN RESTORES DASH",
+    "location": [
+      11300.0,
+      1250.0,
+      2780.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_46",
+    "label": "Sign_Q > GREEN SPRING 1",
+    "text": "Q > GREEN SPRING 1",
+    "location": [
+      15500.0,
+      1900.0,
+      2240.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_47",
+    "label": "Sign_Q > GREEN SPRING 2",
+    "text": "Q > GREEN SPRING 2",
+    "location": [
+      15500.0,
+      2700.0,
+      2590.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_48",
+    "label": "Sign_Q > GREEN SPRING 3",
+    "text": "Q > GREEN SPRING 3",
+    "location": [
+      15500.0,
+      3500.0,
+      2940.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_49",
+    "label": "Sign_Q > GREEN SPRING 4",
+    "text": "Q > GREEN SPRING 4",
+    "location": [
+      15500.0,
+      4300.0,
+      3290.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_50",
+    "label": "Sign_CP5 / SAFE",
+    "text": "CP5 / SAFE",
+    "location": [
+      15800.0,
+      5420.0,
+      3640.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_51",
+    "label": "Sign_回现实解开封印",
+    "text": "Return to Reality",
+    "location": [
+      15800.0,
+      5350.0,
+      3660.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_52",
+    "label": "Sign_解除封印 / 读取碑文",
+    "text": "Release Seal / Read Runes",
+    "location": [
+      -1100.0,
+      -100.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_53",
+    "label": "Sign_返回云端 CP5",
+    "text": "Return to Cloud CP5",
+    "location": [
+      -850.0,
+      100.0,
+      220.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_54",
+    "label": "Sign_1 FLOWER",
+    "text": "1 FLOWER",
+    "location": [
+      15450.0,
+      5620.0,
+      3800.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_55",
+    "label": "Sign_2 MOON",
+    "text": "2 MOON",
+    "location": [
+      15800.0,
+      5620.0,
+      3800.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_56",
+    "label": "Sign_3 WATER",
+    "text": "3 WATER",
+    "location": [
+      16150.0,
+      5620.0,
+      3800.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_57",
+    "label": "Sign_折叠水镜：阁楼方向",
+    "text": "Fold Mirror / To Attic",
+    "location": [
+      15800.0,
+      5800.0,
+      3660.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_58",
+    "label": "Sign_CP6 / SAFE",
+    "text": "CP6 / SAFE",
+    "location": [
+      3000.0,
+      970.0,
+      1800.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  },
+  {
+    "name": "TextRenderActor_59",
+    "label": "Sign_GOLD ATTIC <",
+    "text": "GOLD ATTIC <",
+    "location": [
+      2800.0,
+      500.0,
+      1900.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 32.0,
+    "tags": [],
+    "visible": true
+  }
+]

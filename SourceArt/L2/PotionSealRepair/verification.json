@@ -1,0 +1,14 @@
+{
+  "reload_verified": true,
+  "targets": [
+    "ClearDashSeal",
+    "TimerA",
+    "SpringTarget1",
+    "SpringTarget2",
+    "SpringTarget3",
+    "SpringTarget4",
+    "TimerB"
+  ],
+  "components": 21,
+  "no_collision": true
+}

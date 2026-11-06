@@ -1,0 +1,25 @@
+{
+  "commit": "26f4d3854f55a96a372e3427f0ddf14ad43e1947",
+  "references": [
+    {
+      "path": "Content/Art/L1/Materials/MixedForest/MI_Common_Cool.uasset",
+      "sha256": "f510d457985fc11a5e05a415fc904a32b54760a84eac9b59b8321115a897b78f",
+      "matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/MixedForest/MI_Common_Pine.uasset",
+      "sha256": "9c2af3f9764c293a69b58de52142be83c0edc8315d0cdeddd5b4df7fbf67449c",
+      "matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.uasset",
+      "sha256": "33bdac0bdb5ac4133a6740230fb35469a4b18e9e2c9c270c0b35b3aeef36cac4",
+      "matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/M_L1_NatureCel.uasset",
+      "sha256": "f5b4ff83af827ca04dd8519f18b21045bd21ff182fad6bdde9b1bd2f241b1f69",
+      "matches_main": true
+    }
+  ]
+}

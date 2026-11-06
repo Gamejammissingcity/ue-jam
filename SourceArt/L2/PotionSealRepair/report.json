@@ -1,0 +1,12 @@
+{
+  "targets": [
+    "ClearDashSeal",
+    "TimerA",
+    "SpringTarget1",
+    "SpringTarget2",
+    "SpringTarget3",
+    "SpringTarget4",
+    "TimerB"
+  ],
+  "parts_per_target": 3
+}

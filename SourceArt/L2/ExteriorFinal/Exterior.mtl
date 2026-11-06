@@ -1,0 +1,10 @@
+newmtl Surface
+Kd .5 .5 .5
+newmtl Coat
+Kd .5 .5 .5
+newmtl Leather
+Kd .5 .5 .5
+newmtl Ivory
+Kd .5 .5 .5
+newmtl Brass
+Kd .5 .5 .5

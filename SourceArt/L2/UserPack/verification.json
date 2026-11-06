@@ -1,0 +1,8 @@
+{
+  "reload_verified": true,
+  "display_parts": 5,
+  "stair_treads": 27,
+  "stair_headroom": 27,
+  "door_clear": true,
+  "stair_mesh": "/Game/Art/L2/UserPack/Stairs/SM_L2AuthoredTreads27.SM_L2AuthoredTreads27"
+}

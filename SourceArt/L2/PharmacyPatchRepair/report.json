@@ -1,0 +1,26 @@
+{
+  "branches": [
+    {
+      "materials": [
+        "MI_Ivory_Plaster"
+      ],
+      "collision": true,
+      "mesh": "Cube"
+    },
+    {
+      "materials": [
+        "MI_Ivory_Windows"
+      ],
+      "collision": true,
+      "mesh": "Cube"
+    },
+    {
+      "materials": [
+        "MI_Ivory_Wood_Light"
+      ],
+      "collision": true,
+      "mesh": "Cube"
+    }
+  ],
+  "instances": 331
+}
