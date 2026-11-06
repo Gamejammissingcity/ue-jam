@@ -208,8 +208,8 @@ void AWML3MazeDirector::MazeTest(float Dt){
   Verify(Preserved&&Quest->World==PreFallWorld&&FVector::Dist(P->GetActorLocation(),Quest->Checkpoint)<60,TEXT("Physical fall preserves flags and restores matching world checkpoint"));Next();return;
  }
  const bool Jump=S.Action==TEXT("jump")||S.Action==TEXT("dash")||S.Action==TEXT("glide");
- if(Jump&&!bJump1){JumpPressed();bJump1=true;MazeAirTime=0;}
- if(Jump){MazeAirTime+=Dt;bHoldGlide=true;if(MazeAirTime>=S.SecondJump&&!bJump2){P->StopJumping();JumpPressed();bJump2=true;}if(S.Action==TEXT("dash")&&MazeAirTime>S.DashAt&&!bDashSent){Dash();bDashSent=true;}}
+ if(Jump&&!bJump1){UE_LOG(LogTemp,Display,TEXT("L3_JUMP_START step=%d pos=%s speed=%.1f jump=%.1f count=%d falling=%d"),MazeStep,*P->GetActorLocation().ToString(),M->MaxWalkSpeed,M->JumpZVelocity,P->JumpCurrentCount,M->IsFalling());JumpPressed();bJump1=true;MazeAirTime=0;}
+ if(Jump){MazeAirTime+=Dt;bHoldGlide=true;if(MazeAirTime>=S.SecondJump&&!bJump2&&M->IsFalling()&&P->JumpCurrentCount>0&&P->CanJump()){UE_LOG(LogTemp,Display,TEXT("L3_JUMP_SECOND step=%d pos=%s velocity=%s count=%d dt=%.3f"),MazeStep,*P->GetActorLocation().ToString(),*M->Velocity.ToString(),P->JumpCurrentCount,Dt);P->StopJumping();JumpPressed();bJump2=true;}if(S.Action==TEXT("dash")&&MazeAirTime>S.DashAt&&!bDashSent){Dash();bDashSent=true;}}
  if(Flat.Size()>25){PC->SetControlRotation(Flat.Rotation());P->AddMovementInput(Flat.GetSafeNormal(),FMath::Min(1.f,Flat.Size()/100));return;}
  if(M->IsFalling())return;M->StopMovementImmediately();if(FMath::Abs(Delta.Z)>80){Verify(false,FString::Printf(TEXT("L3 wrong landing step %d at %s"),MazeStep,*P->GetActorLocation().ToString()));return;}
  if(S.Action==TEXT("use")||S.Action==TEXT("reject")){

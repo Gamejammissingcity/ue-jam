@@ -8,7 +8,7 @@
 #include "Misc/PackageName.h"
 
 FName AWMDirector::LevelMap(int32 Level) {
- static const FName Maps[]={TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"),TEXT("/Game/WaterMirrorTown/Levels/L2/L2_Apothecary"),TEXT("/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze")};
+ static const FName Maps[]={TEXT("/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration"),TEXT("/Game/WaterMirrorTown/Levels/L2/L2_Apothecary"),TEXT("/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze")};
  return Level>=1&&Level<=3?Maps[Level-1]:NAME_None;
 }
 
@@ -16,8 +16,8 @@ FName AWMDirector::ResolveSceneMap(int32 Level,FName SavedMap) {
  const FName Formal=LevelMap(Level);
  if(Formal.IsNone())return NAME_None;
  if(SavedMap.IsNone()||SavedMap==Formal)return Formal;
- static const FName ArtTest=TEXT("/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration");
- return Level==1&&SavedMap==ArtTest?ArtTest:NAME_None;
+ // Do not apply old greybox positions or mechanism transforms to the art scene.
+ return NAME_None;
 }
 FName AWMDirector::CurrentSceneMap() const {
  if(!GetWorld())return NAME_None;

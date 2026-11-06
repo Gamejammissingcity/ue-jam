@@ -1,4 +1,4 @@
-#include "WMGameplay.h"
+﻿#include "WMGameplay.h"
 #include "WML2Cloud.h"
 #include "Engine/Texture2D.h"
 #include "EngineUtils.h"
@@ -24,7 +24,7 @@ FSlateFontInfo HandoffFont(float Size)
  static const TSharedRef<const FCompositeFont> Family = []()
  {
   const FString Dir = FPaths::ProjectContentDir() / TEXT("Slate/Fonts");
-  auto Font = MakeShared<FStandaloneCompositeFont>(NAME_None, Dir / TEXT("ShareTechMono-Regular.ttf"),
+  auto Font = MakeShared<FStandaloneCompositeFont>(NAME_None, Dir / TEXT("ZCOOLQingKeHuangYou-Regular_webfix.ttf"),
    EFontHinting::Default, EFontLoadingPolicy::LazyLoad);
   Font->FallbackTypeface.Typeface = FTypeface(NAME_None, Dir / TEXT("NotoSansCJKsc-Regular.otf"),
    EFontHinting::Default, EFontLoadingPolicy::LazyLoad);
@@ -45,6 +45,9 @@ public:
  {
   HUD = InArgs._HUD;
   SetCanTick(true);
+  const TCHAR* Names[]={TEXT("DoubleJump"),TEXT("Glide"),TEXT("AirDash"),TEXT("EchoPulse")};
+  for(int32 I=0;I<4;++I){const FString Name=FString(TEXT("T_UI_HUD_Ability_"))+Names[I];if(auto* T=LoadObject<UTexture2D>(nullptr,*FString::Printf(TEXT("/Game/UI/Textures/HUD/%s.%s"),*Name,*Name))){AbilityTextures.Emplace(T);AbilityBrush[I].SetResourceObject(T);AbilityBrush[I].ImageSize=FVector2D(64,64);AbilityBrush[I].DrawAs=ESlateBrushDrawType::Image;}}
+
   CrosshairMaterial.Reset(LoadObject<UMaterialInterface>(nullptr,
    TEXT("/Game/UI/Materials/M_UI_Crosshair.M_UI_Crosshair")));
   if (CrosshairMaterial.IsValid())
@@ -142,6 +145,12 @@ public:
       [SNew(STextBlock).Font(HandoffFont(13)).ColorAndOpacity(FLinearColor(.7f,.8f,.8f))
        .Text_Lambda([this](){const auto* D=Director();const auto* P=D?D->Player():nullptr;
         return FText::FromString(FString::Printf(TEXT("跳跃 · 剩余 %d/2 [空格] / 按住滑翔"),P?FMath::Clamp(2-P->JumpCurrentCount,0,2):0));})]]]]
+   +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(24,0,0,300)
+   [SNew(SHorizontalBox)
+    +SHorizontalBox::Slot().AutoWidth()[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[0]).ColorAndOpacity_Lambda([this](){const auto* D=Director();return FLinearColor(1,1,1,D&&D->Player()&&D->Player()->JumpCurrentCount<2?1.f:.35f);})]]
+    +SHorizontalBox::Slot().AutoWidth().Padding(8,0)[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[1]).ColorAndOpacity_Lambda([this](){const auto* C=Cloud();return FLinearColor(1,1,1,C&&C->GlideEnergy>0?1.f:.35f);})]]
+    +SHorizontalBox::Slot().AutoWidth()[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[2]).ColorAndOpacity_Lambda([this](){const auto* C=Cloud();return FLinearColor(1,1,1,C&&C->bDashReady?1.f:.35f);})]]
+    +SHorizontalBox::Slot().AutoWidth().Padding(8,0)[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[3]).ColorAndOpacity_Lambda([this](){const auto* C=Cloud();return FLinearColor(1,1,1,C&&C->PulseCooldown<=0?1.f:.35f);})]]]
    +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Center)
    [SNew(SBox).WidthOverride(92).HeightOverride(92)
     .Visibility_Lambda([this](){return CloudRingMaterial.IsValid()&&ShowCloudTimer()?
@@ -212,6 +221,8 @@ private:
  TStrongObjectPtr<UTexture2D> StickyTexture;
  TStrongObjectPtr<UMaterialInterface> CrosshairMaterial;
  TStrongObjectPtr<UMaterialInstanceDynamic> CloudRingMaterial;
+ FSlateBrush AbilityBrush[4];
+ TArray<TStrongObjectPtr<UTexture2D>> AbilityTextures;
  FSlateBrush StickyBrush;
  FSlateBrush CrosshairBrush,CloudRingBrush;
 };

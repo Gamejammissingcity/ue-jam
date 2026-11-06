@@ -168,7 +168,7 @@ void AWML2CloudDirector::TestTick(float Dt){
  TestTime+=Dt;if(TestTime>40){Check(false,FString::Printf(TEXT("Route %d timeout: %s target %s action %s"),TestIndex,*P->GetActorLocation().ToString(),*Route[TestIndex].Position.ToString(),*Route[TestIndex].Action));return;}
  if(Quest->Transition>=0)return;if(!Quest->Dialogue.IsEmpty()){Quest->Interact();return;}
  const auto& S=Route[TestIndex];FVector Delta=S.Position-P->GetActorLocation(),Flat=FVector(Delta.X,Delta.Y,0);
- auto Next=[&](){Check(true,FString::Printf(TEXT("Physical cloud route %d %s"),TestIndex,*S.Action));++TestIndex;TestTime=0;TestPhase=0;TestJump1=TestJump2=TestDash=false;AirTime=0;bHoldGlide=false;P->StopJumping();};
+ auto Next=[&](){if(S.Action.IsEmpty()&&CurrentCP==0&&Quest->World==EWMWorld::Memory&&Has("bL2EnteredMemory"))FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/TEXT("WaterMirrorBuild/L2_Memory_Courtyard.png"),true,false);Check(true,FString::Printf(TEXT("Physical cloud route %d %s"),TestIndex,*S.Action));++TestIndex;TestTime=0;TestPhase=0;TestJump1=TestJump2=TestDash=false;AirTime=0;bHoldGlide=false;P->StopJumping();};
  if((S.Action==TEXT("fall")||S.Action==TEXT("expired"))&&FParse::Param(FCommandLine::Get(),TEXT("WMCloudClean"))){Next();return;}
  if(S.Action==TEXT("fall")){
   if(TestPhase==0){TestRespawnStart=Quest->RespawnCount;TestPhase=1;}
@@ -177,7 +177,7 @@ void AWML2CloudDirector::TestTick(float Dt){
  }
  bool Fly=S.Action==TEXT("fly"),Jump=S.Action==TEXT("jump")||S.Action==TEXT("dash")||S.Action==TEXT("glide"),Spring=S.Action==TEXT("spring");
  if(Jump&&!TestJump1){JumpPressed();TestJump1=true;AirTime=0;}
- if(Jump||Fly||Spring){AirTime+=Dt;if(bTest&&AirTime<3&&S.Action==TEXT("dash")&&FMath::FloorToInt(AirTime*4)!=FMath::FloorToInt((AirTime-Dt)*4))UE_LOG(LogTemp,Display,TEXT("DASH_PROBE step=%d t=%.2f pos=%s vel=%s energy=%.2f dash=%.2f"),TestIndex,AirTime,*P->GetActorLocation().ToString(),*M->Velocity.ToString(),GlideEnergy,DashLeft);bHoldGlide=true;if(Jump&&AirTime>=S.SecondJump&&!TestJump2){P->StopJumping();JumpPressed();TestJump2=true;}if((S.Action==TEXT("dash")||Fly||S.Action==TEXT("glide"))&&AirTime>=S.DashAt&&!TestDash){Dash();TestDash=true;}}
+ if(Jump||Fly||Spring){AirTime+=Dt;if(bTest&&AirTime<3&&S.Action==TEXT("dash")&&FMath::FloorToInt(AirTime*4)!=FMath::FloorToInt((AirTime-Dt)*4))UE_LOG(LogTemp,Display,TEXT("DASH_PROBE step=%d t=%.2f pos=%s vel=%s energy=%.2f dash=%.2f"),TestIndex,AirTime,*P->GetActorLocation().ToString(),*M->Velocity.ToString(),GlideEnergy,DashLeft);bHoldGlide=true;if(Jump&&AirTime>=S.SecondJump&&!TestJump2&&M->IsFalling()&&P->JumpCurrentCount>0&&P->CanJump()){P->StopJumping();JumpPressed();TestJump2=true;}if((S.Action==TEXT("dash")||Fly||S.Action==TEXT("glide"))&&AirTime>=S.DashAt&&!TestDash){Dash();TestDash=true;}}
  if(S.Action==TEXT("dash")&&TestDash&&TestPhase==0&&AirTime>S.DashAt+.1f){int32 Before=DashCount;Dash();Check(DashCount==Before,TEXT("Repeated dash rejected until landing or recharge"));TestPhase=1;}
  if(Flat.Size()>25){PC->SetControlRotation(Flat.Rotation());P->AddMovementInput(Flat.GetSafeNormal(),FMath::Min(1.f,Flat.Size()/100));return;}
  if(Fly){Next();return;}
@@ -185,7 +185,7 @@ void AWML2CloudDirector::TestTick(float Dt){
  if(S.Action==TEXT("use")){auto* N=Quest->Find(S.Target);if(!N){Check(false,TEXT("Missing interaction node"));return;}PC->SetControlRotation((N->GetActorLocation()-P->Camera->GetComponentLocation()).Rotation());if(TestPhase++<12)return;Check(Quest->Focus==N,TEXT("Normal interaction focus: ")+S.Target.ToString());Quest->Interact();}
  if(S.Action==TEXT("pulse")||S.Action==TEXT("wrong_rune")){auto* A=Find(S.Target);if(!A){Check(false,TEXT("Missing pulse target"));return;}PC->SetControlRotation((A->GetActorLocation()-P->Arm->GetComponentLocation()).Rotation());if(TestPhase++<15||PulseCooldown>0)return;Pulse();if(A->Index==0)Check(Has(A->SetsFlag),TEXT("Echo ray hit: ")+S.Target.ToString());if(S.Action==TEXT("wrong_rune"))Check(PuzzleProgress==0&&!Has("bL2PuzzleSolved"),TEXT("Wrong rune resets puzzle without locking route"));}
  if(S.Action==TEXT("wait")&&!Has(S.Target))return;
- if(S.Action==TEXT("assert")){Check(Has(S.Target),S.Target.ToString());FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/FString::Printf(TEXT("WaterMirrorBuild/Cloud_CP%d.png"),CurrentCP),true,false);}
+ if(S.Action==TEXT("assert")){Check(Has(S.Target),S.Target.ToString());const FString Shot=S.Target=="bL2ReturnedToRealityMidway"?TEXT("WaterMirrorBuild/L2_Reality_Return.png"):FString::Printf(TEXT("WaterMirrorBuild/Cloud_CP%d.png"),CurrentCP);FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/Shot,true,false);}
  if(S.Action==TEXT("expired")){if(TestTime<16)return;bool Hidden=true;for(auto* A:Pieces)if(A->Kind==EL2CloudKind::Timed&&A->RequiresFlag==S.Target)Hidden&=!A->bEnabled;Check(Hidden,TEXT("Timed group disappears after fixed lifetime"));}
  if(S.Action==TEXT("negative_exit")){Quest->FinishLevel();Check(!Has("bL2Completed"),TEXT("Cannot exit before quest completion"));}
  if(S.Action==TEXT("clue_repeat")){int32 Before=Quest->State()->Clues.Num();Quest->UseNode(Quest->Find("Clue"));Check(Quest->State()->Clues.Num()==Before,TEXT("Clue remains unique"));}

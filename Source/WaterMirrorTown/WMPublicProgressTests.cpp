@@ -34,6 +34,8 @@ bool FWMPublicProgressTest::RunTest(const FString&) {
  TestTrue(TEXT("World and checkpoint retained"),Restored->InMemory&&Restored->HasCheckpoint&&Restored->CheckpointTransform.Equals(Checkpoint)&&Restored->CheckpointThirdPerson);
  TestFalse(TEXT("Transient jump area cleared"),Restored->HasState("bL2InJumpArea"));
  const FName ArtMap=TEXT("/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration");
+ TestEqual(TEXT("Campaign L1 uses the existing boat art scene"),AWMDirector::LevelMap(1),ArtMap);
+ TestTrue(TEXT("Greybox snapshot cannot reopen old L1 or apply its transforms to art"),AWMDirector::ResolveSceneMap(1,TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge")).IsNone());
  for(int32 Level=1;Level<=3;++Level){
   TestEqual(TEXT("Legacy saves retain formal chapter map"),AWMDirector::ResolveSceneMap(Level),AWMDirector::LevelMap(Level));
   TestEqual(TEXT("Formal scene round trips"),AWMDirector::ResolveSceneMap(Level,AWMDirector::LevelMap(Level)),AWMDirector::LevelMap(Level));

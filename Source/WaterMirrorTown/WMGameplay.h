@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "CoreMinimal.h"
 #include "Engine/GameInstance.h"
 #include "GameFramework/SaveGame.h"
@@ -311,6 +311,13 @@ public:
  TSharedPtr<class SWidget> RootWidget;
  TSharedPtr<struct FWMHUDArt> HUDArt;
  void BuildReferenceLayout(const TSharedRef<class SOverlay>& Root);
+ void BuildArchiveUI(const TSharedRef<class SOverlay>& Root);
+ UFUNCTION(BlueprintPure) bool IsArchiveUIOpen() const;
+ UFUNCTION(BlueprintCallable) void SelectArchiveRoute(int32 Index);
+ UFUNCTION(BlueprintCallable) void ConfirmArchiveRoute();
+ int32 ArchiveRoute=0;
+ int32 ArchiveAttempt=-1;
+ bool ArchiveShowRange=true, ArchiveShowLinks=true;
  void BuildHandoffHUD(const TSharedRef<class SOverlay>& Root);
  FString KeyRebindStatus;
  bool CloseLayoutPage();

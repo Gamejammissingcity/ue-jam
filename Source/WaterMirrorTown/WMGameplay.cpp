@@ -1,4 +1,4 @@
-#include "WMGameplay.h"
+﻿#include "WMGameplay.h"
 #include "WML2Cloud.h"
 #include "WML3Maze.h"
 #include "Camera/CameraComponent.h"
@@ -12,6 +12,10 @@
 #include "Animation/AnimInstance.h"
 #include "Components/DirectionalLightComponent.h"
 #include "Engine/DirectionalLight.h"
+#include "Engine/SkyLight.h"
+#include "Engine/ExponentialHeightFog.h"
+#include "Components/SkyLightComponent.h"
+#include "Components/ExponentialHeightFogComponent.h"
 #include "Engine/PostProcessVolume.h"
 #include "Engine/StaticMeshActor.h"
 #include "Engine/TextRenderActor.h"
@@ -132,6 +136,13 @@ void AWMController::PlayerTick(float D){
  Super::PlayerTick(D);auto* M=Director();if(!M)return;
  RefreshInputMode();
  if (const auto* HUD = Cast<AWMHUD>(GetHUD()); HUD && HUD->IsSelectingKey()) return;
+ if(auto* HUD=Cast<AWMHUD>(GetHUD());HUD&&HUD->IsArchiveUIOpen()){
+  if(WasInputKeyJustPressed(EKeys::Up))HUD->SelectArchiveRoute((HUD->ArchiveRoute+2)%3);
+  if(WasInputKeyJustPressed(EKeys::Down))HUD->SelectArchiveRoute((HUD->ArchiveRoute+1)%3);
+  if(WasInputKeyJustPressed(EKeys::Enter))HUD->ConfirmArchiveRoute();
+  if(WasInputKeyJustPressed(EKeys::Escape))M->CloseDialogue(false);
+  return;
+ }
  if(WasInputKeyJustPressed(EKeys::Escape)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Escape();}
  if(WasInputKeyJustPressed(NotebookKey)){auto* HUD=Cast<AWMHUD>(GetHUD());if(!HUD||!HUD->CloseLayoutPage())M->Journal();}
  if(WasInputKeyJustPressed(EKeys::Enter)){if(auto* HUD=Cast<AWMHUD>(GetHUD());HUD&&HUD->CloseLayoutPage())return;if(M->bMainMenu)M->StartGame();else if(M->bWon)M->Restart();else{M->CloseDialogue();if(auto* HUD=Cast<AWMHUD>(GetHUD()))HUD->CloseLayoutPage();M->bJournal=false;M->bPaused=false;UGameplayStatics::SetGamePaused(this,false);}}
@@ -186,12 +197,16 @@ void AWMDirector::BeginPlay(){
  for(TActorIterator<AActor>I(GetWorld());I;++I)if(I->ActorHasTag("Boat")||I->ActorHasTag("WaterLevel")||I->ActorHasTag("Gate"))InitialLocations.Add(*I,I->GetActorLocation());
  bTesting=FParse::Param(FCommandLine::Get(),TEXT("WMTestUI"))||FParse::Param(FCommandLine::Get(),TEXT("WMTest"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL1"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL2"))||FParse::Param(FCommandLine::Get(),TEXT("WMTestL3"))||FParse::Param(FCommandLine::Get(),TEXT("WML3Audit"))||FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"));
  bAutomationRun=bTesting;
+ // The L2 art delivery retains greybox Sign_* TextRender actors. Keep authoring
+ // labels in the editor; gameplay uses the shared Chinese HUD and focus prompts.
+ if(Chapter==2&&ActorHasTag("L2RealityDaylight")&&!FParse::Param(FCommandLine::Get(),TEXT("WMShowL2AuthoringLabels")))
+  for(TActorIterator<ATextRenderActor> Label(GetWorld());Label;++Label)Label->SetActorHiddenInGame(true);
  bHasContinueSave=UGameplayStatics::DoesSaveGameExist(ProgressSlot(),0);
  if(State()&&State()->PendingRestore){State()->ApplySave(State()->PendingRestore);bNeedsRestore=State()->PendingRestore->HasSceneSnapshot;bMainMenu=false;if(!bNeedsRestore){State()->PendingRestore=nullptr;State()->bSaveOnChapterArrival=true;}}
  ApplyWorld();
  // Play In Editor starts from the open map. A fresh run still needs the title scene.
  const FName TitleMap(*UGameMapsSettings::GetGameDefaultMap());
- if (bMainMenu && !bTesting && TitleMap != LevelMap(1) && CurrentSceneMap() == LevelMap(1))
+ if (bMainMenu && !bTesting && CurrentSceneMap() != TitleMap)
   UGameplayStatics::OpenLevel(this, TitleMap, true, TEXT("WMTitlePreview"));
  if(State()&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeRead"))&&!State()->bResumeCommandHandled){State()->bResumeCommandHandled=true;TestCheck(ContinueGame(),TEXT("B_RESUME_REQUEST_ACCEPTED"));}
  if(bTesting&&Chapter>1&&!bStandalonePreview&&!FParse::Param(FCommandLine::Get(),TEXT("WMTestL3Chain")))TestCheck(Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter-1)))&&!State()->Clues.IsEmpty(),TEXT("B chapter transition retains previous completion and evidence"));
@@ -390,6 +405,37 @@ void AWMDirector::ApplyWorld(){
   for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I)if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent()))Light->SetIntensity(World==EWMWorld::Memory?100000.f:65000.f);
   for(TActorIterator<APostProcessVolume>I(GetWorld());I;++I){I->Settings.bOverride_ColorSaturation=true;I->Settings.ColorSaturation=FVector4(1,1,1,World==EWMWorld::Memory?1.1f:.65f);}
  }
+ // Opt-in L2 lighting: warm readable reality and softly cool readable memory.
+ if(Chapter==2&&ActorHasTag("L2RealityDaylight")){
+  const bool InReality=World==EWMWorld::Reality;
+  for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I){
+   if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent())){
+    if(I->ActorHasTag("L2RealitySun")){
+     Light->SetIntensity(InReality?45000.f:52000.f);
+     Light->SetLightColor(InReality?FLinearColor(1.f,.94f,.83f):FLinearColor(.86f,.91f,1.f));
+    }else if(I->ActorHasTag("L2RealityFill")){
+     Light->SetIntensity(InReality?18000.f:26000.f);
+     Light->SetLightColor(InReality?FLinearColor(.79f,.88f,1.f):FLinearColor(.78f,.72f,1.f));
+    }
+   }
+  }
+  for(TActorIterator<ASkyLight>I(GetWorld());I;++I)if(I->ActorHasTag("L2RealityAmbient"))
+   if(auto* Light=Cast<USkyLightComponent>(I->GetLightComponent()))Light->SetIntensity(InReality?2.2f:2.4f);
+  for(TActorIterator<AExponentialHeightFog>I(GetWorld());I;++I)if(I->ActorHasTag("L2RealityFog")){
+   if(auto* Fog=I->FindComponentByClass<UExponentialHeightFogComponent>()){
+    Fog->SetFogDensity(InReality?.0035f:.0045f);
+    Fog->SetStartDistance(InReality?5000.f:4000.f);
+    Fog->SetFogMaxOpacity(InReality?.35f:.38f);
+   }
+  }
+  for(TActorIterator<APostProcessVolume>I(GetWorld());I;++I)if(I->ActorHasTag("L2RealityGrade")){
+   auto& Settings=I->Settings;
+   Settings.bOverride_ColorSaturation=true;Settings.ColorSaturation=FVector4(1,1,1,InReality?.92f:.90f);
+   Settings.bOverride_ColorGamma=true;Settings.ColorGamma=FVector4(1,1,1,InReality?1.06f:1.04f);
+   Settings.bOverride_ColorGain=true;Settings.ColorGain=InReality?FVector4(1,1,1,1):FVector4(.94f,.97f,1.08f,1);
+   Settings.bOverride_ColorContrast=true;Settings.ColorContrast=FVector4(1,1,1,InReality?1.f:.97f);
+  }
+ }
  if(bTesting){
   FCollisionQueryParams Q;Q.AddIgnoredActor(Player());FHitResult H;
   if(Chapter==1){bool Bridge=GetWorld()->LineTraceSingleByChannel(H,FVector(0,600,100),FVector(0,600,-80),ECC_Visibility,Q);TestCheck(Bridge==(World==EWMWorld::Memory),TEXT("Reality bridge gap / memory bridge floor collision"));
@@ -440,7 +486,7 @@ void AWMDirector::Tick(float Dt){
  Super::Tick(Dt);auto* P=Player();if(!P)return;
  if(!bIntegrationTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"))){bIntegrationTestDone=true;StartGame();RunLevelIntegrationTests();return;}
  UpdateMemoryLook(Dt);
- if(bNeedsRestore){bNeedsRestore=false;if(!RestoreSavedScene()){UE_LOG(LogTemp,Error,TEXT("WM_RESTORE_FAILED: scene or safe spawn changed"));if(bTesting){TestCheck(false,TEXT("B resume safe scene restore"));return;}State()->ResetRun();State()->bGameStarted=false;UGameplayStatics::OpenLevel(this,TEXT("/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge"));}return;}
+ if(bNeedsRestore){bNeedsRestore=false;if(!RestoreSavedScene()){UE_LOG(LogTemp,Error,TEXT("WM_RESTORE_FAILED: scene or safe spawn changed"));if(bTesting){TestCheck(false,TEXT("B resume safe scene restore"));return;}State()->ResetRun();State()->bGameStarted=false;UGameplayStatics::OpenLevel(this,LevelMap(1));}return;}
  if(State()&&State()->bSaveOnChapterArrival&&!bNeedsRestore&&!bMainMenu&&!P->GetCharacterMovement()->IsFalling()){State()->RecordCheckpoint(P->GetActorTransform(),P->bThird);if(State()->SaveProgress(ProgressSlot())){State()->bSaveOnChapterArrival=false;bHasContinueSave=true;if(bTesting)TestCheck(true,TEXT("B new chapter autosave created"));}}
  if (bMainMenu)
  {
@@ -602,13 +648,13 @@ FSlateFontInfo WMInterfaceFont(float Size)
  static const TSharedRef<const FCompositeFont> Family = []()
  {
   const FString Dir = FPaths::ProjectContentDir() / TEXT("Slate/Fonts");
-  auto Font = MakeShared<FStandaloneCompositeFont>(NAME_None, Dir / TEXT("ShareTechMono-Regular.ttf"),
+  auto Font = MakeShared<FStandaloneCompositeFont>(NAME_None, Dir / TEXT("ZCOOLQingKeHuangYou-Regular_webfix.ttf"),
       EFontHinting::Default, EFontLoadingPolicy::LazyLoad);
   Font->FallbackTypeface.Typeface = FTypeface(NAME_None, Dir / TEXT("NotoSansCJKsc-Regular.otf"),
       EFontHinting::Default, EFontLoadingPolicy::LazyLoad);
   return StaticCastSharedRef<const FCompositeFont>(Font);
  }();
- return FSlateFontInfo(Family, Size);
+ return Size<=32?FSlateFontInfo(FPaths::ProjectContentDir()/TEXT("Slate/Fonts/NotoSansCJKsc-Regular.otf"),Size):FSlateFontInfo(Family, Size);
 }
 
 FString WMSpeaker(const AWMNode* Node)
@@ -666,6 +712,9 @@ struct FWMHUDArt
 {
  FSlateBrush Dialogue, Notebook, NameTag, NoteIcon, Next, Bubble, Sticky, Girl, Doctor, Paper, Back, Blue, Orange, Yellow, Grey, SaveTab, OriginalPause, OriginalOptions, HistoryGrey, HistoryWhite, HistoryName, HistoryYou;
  TArray<TStrongObjectPtr<UTexture2D>> Textures;
+ TMap<FString,TSharedPtr<FSlateBrush>> Extras;
+ const FSlateBrush* Extra(const FString& Name){if(auto* Found=Extras.Find(Name))return Found->Get();TArray<FString> Parts;Name.ParseIntoArray(Parts,TEXT("_"));auto Brush=MakeShared<FSlateBrush>();Load(*Brush,*Parts[2],*Name,FVector2D(1920,1080));if(Name==TEXT("T_UI_Menu_Button_Base")){Brush->DrawAs=ESlateBrushDrawType::Box;Brush->Margin=FMargin(28.f/Brush->ImageSize.X,28.f/Brush->ImageSize.Y);}Extras.Add(Name,Brush);return &Brush.Get();}
+
 
  void Load(FSlateBrush& Brush, const TCHAR* Module, const TCHAR* Name,
            FVector2D Size, FMargin Margin = FMargin(0))
@@ -675,7 +724,7 @@ struct FWMHUDArt
   {
    Textures.Emplace(Texture);
    Brush.SetResourceObject(Texture);
-   Brush.ImageSize = Size;
+   Brush.ImageSize = FVector2D(Texture->GetSizeX(),Texture->GetSizeY());
    Brush.Margin = Margin;
    Brush.DrawAs = Margin == FMargin(0) ? ESlateBrushDrawType::Image : ESlateBrushDrawType::Box;
   }
@@ -714,7 +763,7 @@ void AWMHUD::BeginPlay(){
  if (auto* Audio = GetWorld()->GetAudioDeviceRaw()) Audio->SetTransientPrimaryVolume(MasterVolume);
  RootWidget=SNew(SOverlay).Visibility_Lambda([this](){return IsMemoryDialogueReview()?EVisibility::Collapsed:EVisibility::SelfHitTestInvisible;})
  +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Top).Padding(24)
- [SNew(SBorder).Visibility_Lambda([this](){const auto* D=Director();return D&&!D->bMainMenu&&!D->bWon&&!D->bPaused&&!D->bJournal?EVisibility::HitTestInvisible:EVisibility::Collapsed;}).BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush")).BorderBackgroundColor(FLinearColor(.02,.04,.06,.85)).Padding(14)
+ [SNew(SBorder).Visibility_Lambda([this](){const auto* D=Director();return D&&!D->Modal()?EVisibility::HitTestInvisible:EVisibility::Collapsed;}).BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush")).BorderBackgroundColor(FLinearColor(.02,.04,.06,.85)).Padding(14)
  [SNew(STextBlock).Font(WMInterfaceFont(18)).ColorAndOpacity(FLinearColor::White).Text_Lambda([this](){auto* D=Director();return FText::FromString(D&&!D->bMainMenu?((D->World==EWMWorld::Reality?FString(TEXT("现实  |  ")):FString(TEXT("记忆  |  ")))+D->Objective()):FString(TEXT("水镜小镇 | Blockout MVP")));})]]
  +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(20,20,20,40)
  [SNew(STextBlock).Font(WMInterfaceFont(20)).ColorAndOpacity(FLinearColor(1,.9,.5)).Text_Lambda([this](){auto* D=Director();return FText::FromString(D&&!D->Modal()?D->Prompt()+TEXT("\nWASD · ")+CastChecked<AWMController>(GetOwningPlayerController())->KeyHint()+TEXT(" 交互 · Space 跳跃 · ")+CastChecked<AWMController>(GetOwningPlayerController())->KeyHint(true)+TEXT(" 笔记 · Esc 暂停"):TEXT(""));})]
@@ -729,6 +778,7 @@ void AWMHUD::BeginPlay(){
      .Font(WMInterfaceFont(17)).ColorAndOpacity(FLinearColor::White)]]]];
  BuildReferenceLayout(StaticCastSharedPtr<SOverlay>(RootWidget).ToSharedRef());
  BuildHandoffHUD(StaticCastSharedPtr<SOverlay>(RootWidget).ToSharedRef());
+ BuildArchiveUI(StaticCastSharedPtr<SOverlay>(RootWidget).ToSharedRef());
  GEngine->GameViewport->AddViewportWidgetContent(RootWidget.ToSharedRef(),10);
  CreateMemoryLookReview();
 }
@@ -782,15 +832,11 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
   auto LayoutCanvas = SNew(SConstraintCanvas);
   LayoutCanvas->SetVisibility(TAttribute<EVisibility>::CreateLambda([this,Visible=MoveTemp(Visible)]()
    {const auto* D=Director();return D&&Visible(*D)?EVisibility::SelfHitTestInvisible:EVisibility::Collapsed;}));
-  if (Backdrop)
-  {
-   Root->AddSlot()[LayoutCanvas];
-   Place(LayoutCanvas,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush"))
-       .ColorAndOpacity(FLinearColor(.98f,.98f,.97f)));
-  }
-  else
-   Root->AddSlot()[SNew(SScaleBox).Stretch(EStretch::ScaleToFit).Visibility(EVisibility::SelfHitTestInvisible)
-    [SNew(SBox).Visibility(EVisibility::SelfHitTestInvisible).WidthOverride(1920).HeightOverride(1080)[LayoutCanvas]]];
+  if(Backdrop)Root->AddSlot()[SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(FColor(110,128,110)))
+   .Visibility_Lambda([LayoutCanvas](){return LayoutCanvas->GetVisibility()==EVisibility::Collapsed?EVisibility::Collapsed:EVisibility::HitTestInvisible;})];
+  Root->AddSlot()[SNew(SScaleBox).Stretch(EStretch::ScaleToFit).Visibility(EVisibility::SelfHitTestInvisible)
+   [SNew(SBox).Visibility(EVisibility::SelfHitTestInvisible).WidthOverride(1920).HeightOverride(1080)[LayoutCanvas]]];
+  if(Backdrop)Place(LayoutCanvas,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(.98f,.98f,.97f)));
   return LayoutCanvas;
  };
 
@@ -804,55 +850,83 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
   {return D.bMainMenu && LayoutPage==ELayoutPage::Main;},false);
  const FLinearColor Ivory(.98f,.96f,.88f);
  const FLinearColor Gold(1.f,.78f,.41f);
- FSlateFontInfo TitleKickerFont = WMInterfaceFont(34);
- TitleKickerFont.LetterSpacing = 180;
- Place(Title,140,247,620,48,SNew(STextBlock).Text(FText::FromString(TEXT("WATER MIRROR TOWN")))
-  .Font(TitleKickerFont).ColorAndOpacity(Gold)
-  .ShadowOffset(FVector2D(1,2)).ShadowColorAndOpacity(FLinearColor::Black));
- Place(Title,130,309,830,175,SNew(STextBlock).Text(FText::FromString(TEXT("水镜小镇")))
-  .Font(WMInterfaceFont(124)).ColorAndOpacity(Ivory)
-  .ShadowOffset(FVector2D(2,4)).ShadowColorAndOpacity(FLinearColor(0,0,0,.75f)));
- Place(Title,141,504,70,3,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush"))
-  .ColorAndOpacity(Gold));
-
+ const double LogoStarted=FPlatformTime::Seconds();
+ Place(Title,161.325,90.000,343.713,315.818,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Halftone01"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,float(FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.0)/0.8,0.0,1.0)));})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.8,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.0)/0.8,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,551.530,339.330,228.312,205.282,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Halftone03"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,float(FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.12)/0.8,0.0,1.0)));})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.8,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.12)/0.8,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,70.000,480.617,266.502,229.383,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Halftone06"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,float(FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.24)/0.8,0.0,1.0)));})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.8,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.24)/0.8,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,617.948,189.732,100.457,93.083,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Halftone02"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,float(FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.36)/0.8000000000000002,0.0,1.0)));})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.8,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.36)/0.8000000000000002,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,667.761,555.416,78.871,79.786,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Halftone05"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,float(FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.48)/0.8,0.0,1.0)));})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.8,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.48)/0.8,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,393.787,555.416,78.871,80.617,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Halftone04"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,float(FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.6)/0.7999999999999999,0.0,1.0)));})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.8,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-0.6)/0.7999999999999999,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,98.228,136.542,774.599,559.330,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_ZH_Letters"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,1.f);})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(1.f),FQuat2D(FMath::DegreesToRadians(0.f)))));}));
+ Place(Title,501.716,264.531,56.455,53.190,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_InkSpiral01"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,1.f);})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.0,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-1.4)/0.5,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(float(FMath::Fmod((FPlatformTime::Seconds()-LogoStarted)*22.5,360.0)))))));}));
+ Place(Title,846.259,555.416,35.700,40.724,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_InkSpiral03"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,1.f);})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.0,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-1.5)/0.5,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(float(FMath::Fmod((FPlatformTime::Seconds()-LogoStarted)*-18.0,360.0)))))));}));
+ Place(Title,904.375,621.903,55.625,54.021,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Spiral02"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,1.f);})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.0,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-1.5999999999999999)/0.4999999999999998,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(float(FMath::Fmod((FPlatformTime::Seconds()-LogoStarted)*15.0,360.0)))))));}));
+ Place(Title,128.116,580.349,97.966,118.016,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Title_EN_Spiral01"))).Visibility(EVisibility::HitTestInvisible)
+  .ColorAndOpacity_Lambda([LogoStarted](){return FLinearColor(1,1,1,1.f);})
+  .RenderTransformPivot(FVector2D(.5,.5)).RenderTransform_Lambda([LogoStarted](){return TOptional<FSlateRenderTransform>(FSlateRenderTransform(Concatenate(FScale2D(float(FMath::Lerp(0.0,1.0,FMath::Clamp((FPlatformTime::Seconds()-LogoStarted-1.7)/0.5000000000000002,0.0,1.0)))),FQuat2D(FMath::DegreesToRadians(float(FMath::Fmod((FPlatformTime::Seconds()-LogoStarted)*-22.5,360.0)))))));}));
  static const FButtonStyle TitleButtonStyle = FButtonStyle()
   .SetNormal(FSlateNoResource())
   .SetHovered(FSlateColorBrush(FLinearColor(.01f,.025f,.025f,.65f)))
   .SetPressed(FSlateColorBrush(FLinearColor(.01f,.025f,.025f,.85f)));
  const auto TitleButton = [&](const TCHAR* Text, TFunction<void()> Action, bool bPrimary = false)
  {
-  return SNew(SButton).ButtonStyle(&TitleButtonStyle).HAlign(HAlign_Left).VAlign(VAlign_Center)
-   .ContentPadding(FMargin(14,0))
+  return SNew(SButton).ButtonStyle(&TitleButtonStyle).HAlign(HAlign_Fill).VAlign(VAlign_Fill)
+   .ContentPadding(0)
    .OnClicked_Lambda([Action=MoveTemp(Action)](){Action();return FReply::Handled();})
-   [SNew(STextBlock).Text(FText::FromString(Text)).Font(WMInterfaceFont(bPrimary?39:32))
-    .ColorAndOpacity(bPrimary?Gold:Ivory)
-    .ShadowOffset(FVector2D(1,2)).ShadowColorAndOpacity(FLinearColor::Black)];
+   [SNew(SOverlay)
+    +SOverlay::Slot()[SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))).ColorAndOpacity(bPrimary?FLinearColor(FColor(81,112,255)):FLinearColor(FColor(245,243,235))).Visibility(EVisibility::HitTestInvisible)]
+    +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Center)[SNew(STextBlock).Text(FText::FromString(Text)).Font(WMInterfaceFont(38)).ColorAndOpacity(bPrimary?Ivory:FLinearColor(FColor(59,42,26)))]];
+
  };
- Place(Title,127,546,280,72,TitleButton(TEXT("开始游戏"),[this](){if(auto* D=Director())D->StartGame();},true));
+ Place(Title,1260,360,560,88,TitleButton(TEXT("开始游戏"),[this](){if(auto* D=Director())D->StartGame();},true));
  auto TitleLoad = TitleButton(TEXT("继续游戏"),[this](){if(auto* D=Director())D->ContinueGame();});
  TitleLoad->SetEnabled(TAttribute<bool>::CreateLambda([this](){const auto* D=Director();return D&&D->bHasContinueSave;}));
- Place(Title,127,627,280,68,TitleLoad);
- Place(Title,127,704,280,68,TitleButton(TEXT("设置"),[this](){OpenOptions();}));
- Place(Title,127,781,280,68,TitleButton(TEXT("退出游戏"),[this](){if(auto* PC=GetOwningPlayerController())PC->ConsoleCommand(TEXT("quit"));}));
+ Place(Title,1260,468,560,88,TitleLoad);
+ Place(Title,1260,576,560,88,TitleButton(TEXT("设置"),[this](){OpenOptions();}));
+ Place(Title,1260,684,560,88,TitleButton(TEXT("退出游戏"),[this](){if(auto* PC=GetOwningPlayerController())PC->ConsoleCommand(TEXT("quit"));}));
  Place(Title,141,891,680,84,SNew(STextBlock).AutoWrapText(true)
   .Font(WMInterfaceFont(26)).ColorAndOpacity(Ivory)
   .ShadowOffset(FVector2D(1,2)).ShadowColorAndOpacity(FLinearColor::Black)
   .Text_Lambda([this](){const auto* D=Director();return D?FText::FromString(D->Notice):FText::GetEmpty();}));
 
  auto Ending = Screen([](const AWMDirector& D){return D.bWon;},true);
- Place(Ending,410,220,1100,635,Art(HUDArt->Dialogue));
- Place(Ending,520,325,880,130,Label(TEXT("旅程完成"),82));
- Place(Ending,525,500,820,65,SNew(STextBlock).Font(WMInterfaceFont(38))
-  .ColorAndOpacity(FLinearColor::Black)
-  .Text_Lambda([this](){const auto* D=Director();return FText::FromString(D&&D->bStandalonePreview
-    ?TEXT("L1 · 断桥与旅店"):TEXT("水镜小镇 · 三关已完成"));}));
- Place(Ending,520,650,415,95,Button(TEXT("重新开始"),[this](){if(auto* D=Director())D->Restart();},&HUDArt->Next));
- Place(Ending,975,650,415,95,Button(TEXT("退出游戏"),[this](){if(auto* PC=GetOwningPlayerController())PC->ConsoleCommand(TEXT("quit"));},&HUDArt->Next));
+ Place(Ending,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(FColor(110,128,110))));
+ Place(Ending,0,0,1920,1080,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Menu_BG_Ripple"))));
+ Place(Ending,460,92,1000,104,Label(TEXT("旅程完成"),82,Ivory));
+ Place(Ending,528,260,864,544,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Ending_BG"))));
+ Place(Ending,70,420,420,389,Art(HUDArt->Sticky));
+ Place(Ending,115,480,310,230,SNew(STextBlock).Font(WMInterfaceFont(30)).AutoWrapText(true).ColorAndOpacity(FLinearColor::Black)
+  .Text_Lambda([this](){const auto* D=Director();return FText::FromString(D&&D->bStandalonePreview?TEXT("第一关验证完成"):TEXT("记忆与现实终于重新相连。感谢游玩水镜小镇。"));}));
+ Place(Ending,1430,430,420,268,Art(HUDArt->Paper));
+ Place(Ending,1470,485,330,150,SNew(STextBlock).Font(WMInterfaceFont(30)).AutoWrapText(true).ColorAndOpacity(FLinearColor::Black).Text_Lambda([this](){const auto* D=Director();return FText::FromString(D&&D->State()?FString::Printf(TEXT("旅途记录\n已收集 %d 份证据"),D->State()->Evidence.Num()):TEXT("旅途记录"));}));
+ Place(Ending,1460,680,190,220,Art(HUDArt->Girl));Place(Ending,1650,650,190,220,Art(HUDArt->Doctor));
+ Place(Ending,440,892,480,88,Button(TEXT("重新开始"),[this](){if(auto* D=Director())D->Restart();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Ending,1000,892,480,88,Button(TEXT("返回标题"),[this](){if(auto* D=Director())D->ReturnToTitle();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
 
- auto Dialog = Screen([this](const AWMDirector& D){return LayoutPage==ELayoutPage::Main&&!D.bMainMenu&&!D.bWon&&!D.bPaused&&!D.bJournal&&!D.Dialogue.IsEmpty();},false);
- Place(Dialog,137,710,1692,334,Art(HUDArt->Dialogue));
- Place(Dialog,204,618,450,161,Art(HUDArt->NameTag));
- Place(Dialog,240,665,380,60,SNew(STextBlock)
+ auto Dialog = Screen([this](const AWMDirector& D){return LayoutPage==ELayoutPage::Main&&!D.bMainMenu&&!D.bWon&&!D.bPaused&&!D.bJournal&&!D.Dialogue.IsEmpty()&&!IsArchiveUIOpen();},false);
+ Place(Dialog,114,710,1692,334,Art(HUDArt->Dialogue));
+ Place(Dialog,180,618,450,161,Art(HUDArt->NameTag));
+ Place(Dialog,220,665,380,60,SNew(STextBlock)
   .Font(WMInterfaceFont(36)).ColorAndOpacity(FLinearColor::Black)
   .Text_Lambda([this](){const auto* D=Director();if(!D)return FText::GetEmpty();
    if(!D->EvidenceTitle.IsEmpty())return FText::FromString(TEXT("获得线索"));
@@ -884,18 +958,19 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
  }
 
  auto Note = Screen([this](const AWMDirector& D){return LayoutPage==ELayoutPage::Main&&D.bJournal&&!D.bPaused&&!D.bMainMenu&&!D.bWon;},true);
- Place(Note,92,36,550,210,Label(TEXT("NOTE"),128));
- Place(Note,73,443,285,338,Art(HUDArt->Girl));
- Place(Note,464,250,304,343,Art(HUDArt->Doctor));
+ Place(Note,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(FColor(110,128,110))));
+ Place(Note,0,0,1920,1080,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Menu_BG_Ripple"))));
+ Place(Note,60,30,550,110,Label(TEXT("笔记"),82,Ivory));
+ Place(Note,73,443,285,338,Art(HUDArt->Girl));Place(Note,464,250,304,343,Art(HUDArt->Doctor));
  Place(Note,555,753,473,302,Art(HUDArt->Paper));
- Place(Note,1004,93,886,766,Art(HUDArt->Sticky));
- Place(Note,1138,100,600,80,Label(TEXT("TARGET LIST"),44));
- Place(Note,1110,215,640,480,SNew(SScrollBox)
-  +SScrollBox::Slot()[SNew(STextBlock).AutoWrapText(true)
-   .Font(WMInterfaceFont(32)).ColorAndOpacity(FLinearColor::Black)
-   .Text_Lambda([this](){const auto* D=Director();if(!D)return FText::GetEmpty();
-    const auto* State=D->State();
-    return FText::FromString(D->Objective()+TEXT("\n\n")+(State&&State->Clues.Num()?FString::Join(State->Clues,TEXT("\n\n")):TEXT("尚未收集线索")));})]);
+ Place(Note,1042,7,861,1073,Art(HUDArt->Notebook));
+ Place(Note,1080,60,760,600,Art(HUDArt->Sticky));
+ Place(Note,1210,100,560,80,Label(TEXT("当前目标"),44));
+ Place(Note,1160,220,590,330,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).AutoWrapText(true).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).Text_Lambda([this](){auto* D=Director();return D?FText::FromString(D->Objective()):FText::GetEmpty();})]);
+ Place(Note,1350,620,420,400,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Note_Page_Lined"))));
+ Place(Note,1380,660,350,310,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).AutoWrapText(true).Font(WMInterfaceFont(25)).ColorAndOpacity(FLinearColor::Black).Text_Lambda([this](){auto* D=Director();return FText::FromString(D&&D->State()&&!D->State()->Clues.IsEmpty()?FString::Join(D->State()->Clues,TEXT("\n\n")):TEXT("尚未收集线索"));})]);
+ Place(Note,1110,700,230,184,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Note_Page_Grid"))));
+ Place(Note,1140,750,170,100,SNew(STextBlock).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).Text_Lambda([this](){auto* D=Director();return FText::FromString(FString::Printf(TEXT("证据 %d"),D&&D->State()?D->State()->Evidence.Num():0));}));
  Place(Note,33,930,268,143,Button(TEXT("返回"),[this](){if(auto* D=Director())D->Journal();},&HUDArt->Back));
 
  Place(Note,580,835,420,100,Button(TEXT("对话历史"),[this](){OpenHistory();}));
@@ -909,71 +984,50 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
  Place(History,33,930,268,143,Button(TEXT("BACK"),[this](){CloseLayoutPage();},&HUDArt->Back));
 
  auto Pause = Screen([this](const AWMDirector& D){return D.bPaused&&LayoutPage==ELayoutPage::Main;},true);
- // The original pause artwork already contains the lettering and overlapping cards.
- if (HUDArt->OriginalPause.GetResourceObject())
- {
-  Place(Pause,0,0,1920,1080,Art(HUDArt->OriginalPause));
-  Place(Pause,970,90,820,360,Button(TEXT(""),[this](){OpenOptions();}));
-  Place(Pause,985,555,865,465,Button(TEXT(""),[this](){LayoutPage=ELayoutPage::Save;}));
-  Place(Pause,20,493,710,177,Button(TEXT(""),[this](){if(auto* D=Director())D->ReturnToTitle();}));
-  Place(Pause,160,732,810,348,Button(TEXT(""),[this](){if(auto* D=Director())D->Escape();}));
- }
- else
- {
-  Place(Pause,22,78,759,700,Art(HUDArt->Blue));
-  Place(Pause,340,383,718,662,Art(HUDArt->Orange));
-  Place(Pause,752,239,779,718,Art(HUDArt->Yellow));
-  Place(Pause,1105,187,779,718,Art(HUDArt->Grey));
-  Place(Pause,80,95,630,92,Label(TEXT("PAUSE"),65));
-  Place(Pause,80,220,610,130,Button(TEXT("保存 / 读取"),[this](){LayoutPage=ELayoutPage::Save;},&HUDArt->Next));
-  Place(Pause,390,810,310,130,Button(TEXT("设置"),[this](){OpenOptions();},&HUDArt->Next));
-  Place(Pause,777,500,290,130,Button(TEXT("返回标题"),[this](){if(auto* D=Director())D->ReturnToTitle();},&HUDArt->Next));
-  Place(Pause,1230,450,500,140,Button(TEXT("继续游戏"),[this](){if(auto* D=Director())D->Escape();},&HUDArt->Next));
- }
+ Place(Pause,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(FColor(110,128,110))));
+ Place(Pause,0,0,1920,1080,SNew(SImage).Image(HUDArt->Extra(TEXT("T_UI_Menu_BG_Ripple"))));
+ Place(Pause,84,40,560,40,Label(TEXT("WATER MIRROR TOWN"),26,Ivory));
+ Place(Pause,80,80,320,100,Art(HUDArt->NameTag));
+ Place(Pause,120,115,250,50,SNew(STextBlock).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).Text_Lambda([this](){auto* D=Director();return FText::FromString(FString::Printf(TEXT("第 %d 关"),D?D->Chapter:1));}));
+ Place(Pause,80,200,580,120,Label(TEXT("暂停"),92,Ivory));
+ Place(Pause,690,40,1180,1000,Art(HUDArt->Notebook));
+ Place(Pause,1050,100,760,82,Label(TEXT("旅途进度"),52));
+ Place(Pause,1040,210,420,389,Art(HUDArt->Sticky));Place(Pause,1445,240,420,268,Art(HUDArt->Paper));
+ Place(Pause,1085,290,325,240,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).Font(WMInterfaceFont(28)).ColorAndOpacity(FLinearColor::Black).AutoWrapText(true).Text_Lambda([this](){auto* D=Director();return D?FText::FromString(D->Objective()):FText::GetEmpty();})]);
+ Place(Pause,1490,310,300,140,SNew(STextBlock).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).AutoWrapText(true).Text_Lambda([this](){auto* D=Director();return FText::FromString(FString::Printf(TEXT("已收集 %d 份证据"),D&&D->State()?D->State()->Evidence.Num():0));}));
+ Place(Pause,1480,560,185,220,Art(HUDArt->Girl));Place(Pause,1665,560,185,220,Art(HUDArt->Doctor));
+ Place(Pause,330,330,560,80,Button(TEXT("继续游戏"),[this](){if(auto* D=Director())D->Escape();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,330,428,560,80,Button(TEXT("笔记"),[this](){if(auto* D=Director()){D->Escape();D->Journal();}},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,330,526,560,80,Button(TEXT("对话记录"),[this](){if(auto* D=Director()){D->Escape();D->Journal();OpenHistory();}},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,330,624,560,80,Button(TEXT("保存 / 读取"),[this](){LayoutPage=ELayoutPage::Save;},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,330,722,560,80,Button(TEXT("设置"),[this](){OpenOptions();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,330,820,560,80,Button(TEXT("返回标题"),[this](){if(auto* D=Director())D->ReturnToTitle();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
 
  auto Save = Screen([this](const AWMDirector& D){return D.bPaused&&LayoutPage==ELayoutPage::Save;},true);
  Place(Save,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush"))
   .ColorAndOpacity(FLinearColor(FColor(81,108,249))));
  Place(Save,108,61,650,210,Label(TEXT("SAVE"),150,FLinearColor::White));
  const auto SaveStatus=MakeShared<FString>();
- Place(Save,233,414,1133,245,Button(TEXT("保存当前进度"),[this,SaveStatus](){if(auto* D=Director())*SaveStatus=D->SaveGame()?TEXT("进度已保存"):TEXT("暂时无法保存：请站稳并等待切换结束");},&HUDArt->SaveTab));
+ Place(Save,268,330,1080,201,Button(TEXT("保存当前进度"),[this,SaveStatus](){if(auto* D=Director())*SaveStatus=D->SaveGame()?TEXT("进度已保存"):TEXT("暂时无法保存：请站稳并等待切换结束");},&HUDArt->SaveTab));
  auto LoadButton=Button(TEXT("读取存档"),[this,SaveStatus](){if(auto* D=Director())if(!D->ContinueGame())*SaveStatus=TEXT("存档不可用或与当前地图不兼容，原存档保留");},&HUDArt->SaveTab);
  LoadButton->SetEnabled(TAttribute<bool>::CreateLambda([this](){const auto* D=Director();return D&&D->bHasContinueSave;}));
- Place(Save,650,743,1133,245,LoadButton);
- Place(Save,235,670,750,68,SNew(STextBlock).WrapTextAt(710)
+ Place(Save,640,660,1080,201,LoadButton);
+ Place(Save,268,550,1080,90,SNew(STextBlock).WrapTextAt(710)
   .Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::White)
   .Text_Lambda([SaveStatus](){return FText::FromString(*SaveStatus);}));
  Place(Save,33,930,268,143,Button(TEXT("返回"),[this](){CloseLayoutPage();},&HUDArt->Back));
 
  auto Options = Screen([this](const AWMDirector& D){return (D.bMainMenu||D.bPaused)&&LayoutPage==ELayoutPage::Options;},true);
- if (HUDArt->OriginalOptions.GetResourceObject())
- {
-  Place(Options,0,0,1920,1080,Art(HUDArt->OriginalOptions));
-  Place(Options,37,951,218,120,Button(TEXT(""),[this](){CloseLayoutPage();}));
- }
- else
- {
-  Place(Options,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush"))
-   .ColorAndOpacity(FLinearColor(.53f,.105f,.01f)));
-  Place(Options,210,150,760,110,Label(TEXT("OPTIONS"),96));
-  Place(Options,330,493,360,80,Label(TEXT("VOLUME"),44));
-  Place(Options,33,930,268,143,Button(TEXT("BACK"),[this](){CloseLayoutPage();},&HUDArt->Back));
- }
- Place(Options,752,518,755,48,SNew(SSlider)
-  .RenderTransformPivot(FVector2D(0,.5f))
-  .RenderTransform_Lambda([this]()
-   {
-    FVector2D Size(1920,1080);
-    int32 ViewportWidth=0, ViewportHeight=0;
-    if (GetOwningPlayerController()) GetOwningPlayerController()->GetViewportSize(ViewportWidth,ViewportHeight);
-    if (ViewportWidth>0&&ViewportHeight>0) Size=FVector2D(ViewportWidth,ViewportHeight);
-    return TOptional<FSlateRenderTransform>(FSlateRenderTransform(FQuat2D(FMath::Atan2(-260.f*Size.Y/1080.f,715.f*Size.X/1920.f))));
-   })
-  .SliderBarColor(FLinearColor::Transparent).SliderHandleColor(FLinearColor::Black)
+ Place(Options,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(FColor(204,78,0))));
+ auto OptionsPanel=SNew(SConstraintCanvas).RenderTransformPivot(FVector2D(.5,.5)).RenderTransform(FSlateRenderTransform(FQuat2D(FMath::DegreesToRadians(-22.f))));
+ Place(Options,150,40,1500,760,OptionsPanel);
+ Place(OptionsPanel,40,30,1300,230,Label(TEXT("OPTIONS"),150));
+ Place(OptionsPanel,40,430,340,90,Label(TEXT("总音量"),44));
+ Place(OptionsPanel,420,440,960,60,SNew(SSlider).SliderBarColor(FLinearColor::Black).SliderHandleColor(FLinearColor::Black)
   .Value_Lambda([this](){return MasterVolume;})
-  .OnValueChanged_Lambda([this](float Value)
-   {MasterVolume=Value;if(GetWorld())if(auto* Audio=GetWorld()->GetAudioDeviceRaw())Audio->SetTransientPrimaryVolume(Value);}));
-
+  .OnValueChanged_Lambda([this](float Value){MasterVolume=Value;if(GetWorld())if(auto* Audio=GetWorld()->GetAudioDeviceRaw())Audio->SetTransientPrimaryVolume(Value);}));
+ Place(OptionsPanel,1420,430,210,90,SNew(STextBlock).Font(WMInterfaceFont(40)).ColorAndOpacity(FLinearColor::Black).Text_Lambda([this](){return FText::FromString(FString::Printf(TEXT("%d%%"),FMath::RoundToInt(MasterVolume*100)));}));
+ Place(Options,30,930,230,122,Button(TEXT("返回"),[this](){CloseLayoutPage();},&HUDArt->Back));
  // 在原稿音量区下方补交互/笔记改键，所有实际输入和提示共用控制器配置。
  Place(Options,1250,800,280,55,Label(TEXT("交互 / 对话"),28));
  Place(Options,1250,875,280,55,Label(TEXT("笔记"),28));

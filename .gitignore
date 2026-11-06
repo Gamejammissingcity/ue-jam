@@ -38,3 +38,8 @@ node_modules/
 # Local asset-import logs and Windows folder metadata.
 /SourceArt/**/*.log
 /SourceArt/**/desktop.ini
+
+# Local art delivery packages (runtime imports are tracked).
+/UI_Handoff_v9.zip
+/UI_Handoff_v9/
+/npc.zip

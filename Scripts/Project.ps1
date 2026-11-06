@@ -43,7 +43,7 @@ if($Action -eq 'PackageL1' -or $Action -eq 'PackageCampaign'){
     exit 0
 }
 if($Action -eq 'Open'){
-    & (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge'
+    & (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration'
     exit $LASTEXITCODE
 }
 $testOutput=Join-Path $projectRoot 'Saved/WaterMirrorBuild'
@@ -66,7 +66,7 @@ if($Action -eq 'TestResume' -or $Action -eq 'TestCampaignResume'){
     if(Test-Path -LiteralPath $resultFile){Copy-Item -LiteralPath $resultFile -Destination (Join-Path $testOutput ('before-resume-'+[guid]::NewGuid().ToString('N')+'.txt'))}
     Set-Content -LiteralPath $resultFile -Value ''
     foreach($phase in @('Write','Read')){
-        & (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge' -game $testMode -WMCoreSafety "-WMResumeChapter=$chapter" "-WMSaveResume$phase" "-WMSaveSlot=$slot" -RenderOffscreen -ResX=1280 -ResY=720 -windowed -nosound -unattended -NoLiveCoding '-ExecCmds=t.MaxFPS 60' "-abslog=$testOutput/resume-$phase.log"
+        & (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration' -game $testMode -WMCoreSafety "-WMResumeChapter=$chapter" "-WMSaveResume$phase" "-WMSaveSlot=$slot" -RenderOffscreen -ResX=1280 -ResY=720 -windowed -nosound -unattended -NoLiveCoding '-ExecCmds=t.MaxFPS 60' "-abslog=$testOutput/resume-$phase.log"
         if($LASTEXITCODE -ne 0){throw "Resume $phase process failed."}
         $results=Get-Content -LiteralPath $resultFile -Raw
         $marker=if($phase -eq 'Write'){'B_RESUME_SNAPSHOT_WRITTEN'}elseif($Action -eq 'TestResume'){'L1_STANDALONE_COMPLETE'}else{'MAIN_MENU_TO_END_COMPLETE'}
@@ -80,7 +80,7 @@ $resultFile=Join-Path $testOutput 'runtime-tests.txt'
 if(Test-Path -LiteralPath $resultFile){Copy-Item -LiteralPath $resultFile -Destination (Join-Path $testOutput ('previous-tests-'+(Get-Date -Format 'yyyyMMdd-HHmmss')+'.txt'))}
 Set-Content -LiteralPath $resultFile -Value ''
 $testMode=if($Action -eq 'TestCampaign'){'-WMTest'}else{'-WMTestL1'}
-& (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/L1_BrokenBridge' -game $testMode -WMCoreSafety -RenderOffscreen -ResX=1280 -ResY=720 -windowed -nosound -unattended -NoLiveCoding '-ExecCmds=t.MaxFPS 60' "-abslog=$testOutput/l1-runtime.log"
+& (Join-Path $EngineRoot 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile '/Game/WaterMirrorTown/Levels/L1/Tests/L1_ArtIntegration' -game $testMode -WMCoreSafety -RenderOffscreen -ResX=1280 -ResY=720 -windowed -nosound -unattended -NoLiveCoding '-ExecCmds=t.MaxFPS 60' "-abslog=$testOutput/l1-runtime.log"
 $engineExitCode=$LASTEXITCODE
 if($engineExitCode -ne 0){exit $engineExitCode}
 $results=Get-Content -LiteralPath $resultFile -Raw
