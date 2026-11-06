@@ -1,0 +1,158 @@
+{
+  "gpu": "RTX 4060 Laptop",
+  "context": "Same editor window and realtime invalidation as first A/B; 1 pool is now a close overhead high-coverage camera, not the old distant single-pool camera. No other GPU test was run in parallel.",
+  "captured_frames": 300,
+  "discarded_frames": 30,
+  "rounds": 2,
+  "runs": [
+    {
+      "mode": "B",
+      "count": 16,
+      "round": 1,
+      "gpu_median_ms": 2.7658500000000004,
+      "p95_ms": 2.8421,
+      "water_pass_ms": 0.2088,
+      "translucency_pass_ms": 0.022,
+      "draw_calls": 237.0,
+      "raw": "WaterMirrorStyleSolo_B_16_R1.csv"
+    },
+    {
+      "mode": "B",
+      "count": 16,
+      "round": 2,
+      "gpu_median_ms": 2.7569,
+      "p95_ms": 2.83463,
+      "water_pass_ms": 0.2068,
+      "translucency_pass_ms": 0.0219,
+      "draw_calls": 237.0,
+      "raw": "WaterMirrorStyleSolo_B_16_R2.csv"
+    },
+    {
+      "mode": "B",
+      "count": 1,
+      "round": 1,
+      "gpu_median_ms": 2.7887500000000003,
+      "p95_ms": 2.946315,
+      "water_pass_ms": 0.3907,
+      "translucency_pass_ms": 0.018349999999999998,
+      "draw_calls": 205.0,
+      "raw": "WaterMirrorStyleSolo_B_1_R1.csv"
+    },
+    {
+      "mode": "B",
+      "count": 1,
+      "round": 2,
+      "gpu_median_ms": 2.89425,
+      "p95_ms": 2.97442,
+      "water_pass_ms": 0.40085,
+      "translucency_pass_ms": 0.0216,
+      "draw_calls": 205.0,
+      "raw": "WaterMirrorStyleSolo_B_1_R2.csv"
+    },
+    {
+      "mode": "C",
+      "count": 16,
+      "round": 1,
+      "gpu_median_ms": 2.7243500000000003,
+      "p95_ms": 2.784925,
+      "water_pass_ms": 0,
+      "translucency_pass_ms": 0.0219,
+      "draw_calls": 233.0,
+      "raw": "WaterMirrorStyleSolo_C_16_R1.csv"
+    },
+    {
+      "mode": "C",
+      "count": 16,
+      "round": 2,
+      "gpu_median_ms": 2.69565,
+      "p95_ms": 2.76302,
+      "water_pass_ms": 0,
+      "translucency_pass_ms": 0.0217,
+      "draw_calls": 232.0,
+      "raw": "WaterMirrorStyleSolo_C_16_R2.csv"
+    },
+    {
+      "mode": "C",
+      "count": 1,
+      "round": 1,
+      "gpu_median_ms": 2.71005,
+      "p95_ms": 2.770585,
+      "water_pass_ms": 0,
+      "translucency_pass_ms": 0.0225,
+      "draw_calls": 199.0,
+      "raw": "WaterMirrorStyleSolo_C_1_R1.csv"
+    },
+    {
+      "mode": "C",
+      "count": 1,
+      "round": 2,
+      "gpu_median_ms": 2.67585,
+      "p95_ms": 2.745165,
+      "water_pass_ms": 0,
+      "translucency_pass_ms": 0.0223,
+      "draw_calls": 199.0,
+      "raw": "WaterMirrorStyleSolo_C_1_R2.csv"
+    }
+  ],
+  "summary": [
+    {
+      "mode": "C",
+      "scenario": "close overhead high coverage",
+      "count": 1,
+      "gpu_median_ms": 2.6929499999999997,
+      "p95_ms": 2.7578750000000003,
+      "water_pass_ms": 0.0,
+      "translucency_pass_ms": 0.0224,
+      "draw_calls": 199.0,
+      "round_medians_ms": [
+        2.71005,
+        2.67585
+      ]
+    },
+    {
+      "mode": "B",
+      "scenario": "close overhead high coverage",
+      "count": 1,
+      "gpu_median_ms": 2.8415,
+      "p95_ms": 2.9603675,
+      "water_pass_ms": 0.395775,
+      "translucency_pass_ms": 0.019975,
+      "draw_calls": 205.0,
+      "round_medians_ms": [
+        2.7887500000000003,
+        2.89425
+      ]
+    },
+    {
+      "mode": "C",
+      "scenario": "16 pools wide fixed view",
+      "count": 16,
+      "gpu_median_ms": 2.71,
+      "p95_ms": 2.7739725,
+      "water_pass_ms": 0.0,
+      "translucency_pass_ms": 0.0218,
+      "draw_calls": 232.5,
+      "round_medians_ms": [
+        2.7243500000000003,
+        2.69565
+      ]
+    },
+    {
+      "mode": "B",
+      "scenario": "16 pools wide fixed view",
+      "count": 16,
+      "gpu_median_ms": 2.761375,
+      "p95_ms": 2.838365,
+      "water_pass_ms": 0.2078,
+      "translucency_pass_ms": 0.021949999999999997,
+      "draw_calls": 237.0,
+      "round_medians_ms": [
+        2.7658500000000004,
+        2.7569
+      ]
+    }
+  ],
+  "no_campaign_changes": true,
+  "recommended_candidate": "C stylized opaque water for current L3 art/exposure; B remains a physical-water alternative",
+  "tradeoff": "C has no physical transparency, refraction or reflected scene. Uses two moving ripple textures and emissive shading."
+}

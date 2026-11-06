@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "well_count": 16,
+  "stair_support_count": 2,
+  "mesh_defaults": 6,
+  "normal_texture_nodes": 0,
+  "saved_material_bindings_verified": true
+}

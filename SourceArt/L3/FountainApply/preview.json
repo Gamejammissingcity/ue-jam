@@ -1,0 +1,9 @@
+{
+  "map_unchanged": true,
+  "views": [
+    "01_L3_full",
+    "02_L3_close",
+    "03_L3_rising",
+    "04_L3_idle"
+  ]
+}

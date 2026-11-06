@@ -1,0 +1,74 @@
+[
+  {
+    "name": "ArrowSign",
+    "triangles": 120,
+    "materials": 2,
+    "embedded_images": 0,
+    "raw_transformed_size": [
+      1.8601677380502224,
+      0.3632221766344054,
+      2.052365020474092
+    ],
+    "units_note": "GLB transforms measured; rescale against L3 sign face before import"
+  },
+  {
+    "name": "InfoSign",
+    "triangles": 116,
+    "materials": 1,
+    "embedded_images": 0,
+    "raw_transformed_size": [
+      1.1006206506863236,
+      0.27459789702673415,
+      1.3000201616162088
+    ],
+    "units_note": "GLB transforms measured; rescale against L3 sign face before import"
+  },
+  {
+    "name": "BlankSign",
+    "triangles": 228,
+    "materials": 1,
+    "embedded_images": 0,
+    "raw_transformed_size": [
+      1.3026155065745115,
+      0.27459801579497717,
+      3.0112381057179736
+    ],
+    "units_note": "GLB transforms measured; rescale against L3 sign face before import"
+  },
+  {
+    "name": "WoodenSignCore",
+    "triangles": 92,
+    "materials": 2,
+    "embedded_images": 0,
+    "raw_transformed_size": [
+      1.4392000623047352,
+      0.05931664541483694,
+      2.14970447234266
+    ],
+    "units_note": "GLB transforms measured; rescale against L3 sign face before import"
+  },
+  {
+    "name": "MultiSignpost",
+    "triangles": 84,
+    "materials": 1,
+    "embedded_images": 0,
+    "raw_transformed_size": [
+      0.21412190049886703,
+      0.042977798730134964,
+      0.46007999777793884
+    ],
+    "units_note": "GLB transforms measured; rescale against L3 sign face before import"
+  },
+  {
+    "name": "TownSign",
+    "triangles": 1397,
+    "materials": 1,
+    "embedded_images": 1,
+    "raw_transformed_size": [
+      5.984769342467189,
+      1.7352018522034744,
+      5.351679326043611
+    ],
+    "units_note": "GLB transforms measured; rescale against L3 sign face before import"
+  }
+]

@@ -1,0 +1,673 @@
+{
+  "/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze": {
+    "changes": [
+      {
+        "kind": "mirror",
+        "id": "M5",
+        "frame_center": [
+          5500.0,
+          8000.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_8_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M7",
+        "frame_center": [
+          8500.0,
+          7700.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_9_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M8b",
+        "frame_center": [
+          7700.0,
+          4600.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_15_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M8c",
+        "frame_center": [
+          8300.0,
+          4600.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_16_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M5Return",
+        "frame_center": [
+          19400.0,
+          8000.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_19_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M6",
+        "frame_center": [
+          16100.0,
+          4400.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_23_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M7Return",
+        "frame_center": [
+          22600.0,
+          8000.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_25_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "CloudGate",
+        "frame_center": [
+          22400.0,
+          8500.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_26_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M10",
+        "frame_center": [
+          22800.0,
+          1700.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_40_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "CloudReturn",
+        "frame_center": [
+          29400.0,
+          8000.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_42_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "M8",
+        "frame_center": [
+          38000.0,
+          4800.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_49_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "Shortcut",
+        "frame_center": [
+          38300.0,
+          5200.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_50_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "ShortcutBack",
+        "frame_center": [
+          29700.0,
+          8200.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_51_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "TimedReturn",
+        "frame_center": [
+          34600.0,
+          10200.0
+        ],
+        "nameplate": "L3Signs_TextRenderActor_52_Board",
+        "old_standalone_post_hidden": true
+      },
+      {
+        "kind": "mirror",
+        "id": "ArchiveReturn",
+        "frame_center": [
+          23200.0,
+          4200.0
+        ],
+        "nameplate": "L3ArchiveInterior_ArchiveReturn_Board",
+        "old_standalone_post_hidden": false
+      },
+      {
+        "kind": "mirror",
+        "id": "M9",
+        "frame_center": [
+          22600.0,
+          3800.0
+        ],
+        "nameplate": "L3ArchiveInterior_M9_Board",
+        "old_standalone_post_hidden": false
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP1",
+        "center": [
+          5020.0,
+          7860.0,
+          230.0
+        ],
+        "native_center": [
+          5200.0,
+          8000.0,
+          90.0
+        ],
+        "nearest_mirror_cm": 500.0
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP4",
+        "center": [
+          8320.0,
+          7260.0,
+          330.0
+        ],
+        "native_center": [
+          8500.0,
+          7400.0,
+          190.0
+        ],
+        "nearest_mirror_cm": 475.3945729601885
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP2",
+        "center": [
+          19020.0,
+          7860.0,
+          230.0
+        ],
+        "native_center": [
+          19200.0,
+          8000.0,
+          90.0
+        ],
+        "nearest_mirror_cm": 404.96913462633177
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP3",
+        "center": [
+          15920.0,
+          4060.0,
+          1180.0
+        ],
+        "native_center": [
+          16100.0,
+          4200.0,
+          1040.0
+        ],
+        "nearest_mirror_cm": 384.7076812334269
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP5",
+        "center": [
+          22220.0,
+          7860.0,
+          530.0
+        ],
+        "native_center": [
+          22400.0,
+          8000.0,
+          390.0
+        ],
+        "nearest_mirror_cm": 404.96913462633177
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP5",
+        "center": [
+          29880.0,
+          7860.0,
+          1630.0
+        ],
+        "native_center": [
+          29700.0,
+          8000.0,
+          1490.0
+        ],
+        "nearest_mirror_cm": 384.7076812334269
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP6",
+        "center": [
+          34820.0,
+          7860.0,
+          2630.0
+        ],
+        "native_center": [
+          35000.0,
+          8000.0,
+          2490.0
+        ],
+        "nearest_mirror_cm": 99999
+      },
+      {
+        "kind": "checkpoint",
+        "id": "CP7",
+        "center": [
+          37700,
+          5300,
+          3035
+        ],
+        "native_center": [
+          38000.0,
+          5000.0,
+          2890.0
+        ],
+        "nearest_mirror_cm": 447.21359549995793
+      },
+      {
+        "kind": "target_label",
+        "id": "N3"
+      },
+      {
+        "kind": "target_label",
+        "id": "N1"
+      },
+      {
+        "kind": "target_label",
+        "id": "N2"
+      },
+      {
+        "kind": "target_label",
+        "id": "StairA"
+      },
+      {
+        "kind": "target_label",
+        "id": "StairB"
+      },
+      {
+        "kind": "target_label",
+        "id": "AnchorA"
+      },
+      {
+        "kind": "target_label",
+        "id": "AnchorB"
+      },
+      {
+        "kind": "other_sign",
+        "id": "FountainLever"
+      },
+      {
+        "kind": "other_sign",
+        "id": "TerraceGuide"
+      },
+      {
+        "kind": "other_sign",
+        "id": "R5Exit"
+      },
+      {
+        "kind": "other_sign",
+        "id": "WrongWay"
+      },
+      {
+        "kind": "other_sign",
+        "id": "RouteIntel"
+      },
+      {
+        "kind": "other_sign",
+        "id": "R0 OLD STREET"
+      },
+      {
+        "kind": "other_sign",
+        "id": "R1 FOUNTAIN"
+      },
+      {
+        "kind": "other_sign",
+        "id": "R2 TERRACE / N3"
+      },
+      {
+        "kind": "other_sign",
+        "id": "R3 CANAL SEALS"
+      },
+      {
+        "kind": "other_sign",
+        "id": "R4 UPPER DECK"
+      },
+      {
+        "kind": "other_sign",
+        "id": "M1 MEMORY HUB"
+      },
+      {
+        "kind": "other_sign",
+        "id": "M2 MIRROR ALLEYS"
+      },
+      {
+        "kind": "other_sign",
+        "id": "M3 ROOFTOPS"
+      },
+      {
+        "kind": "other_sign",
+        "id": "M4 CANAL INNER"
+      },
+      {
+        "kind": "other_sign",
+        "id": "C0 CLOUD ENTRY"
+      },
+      {
+        "kind": "other_sign",
+        "id": "C1 STAIR A: EAST / NORTH"
+      },
+      {
+        "kind": "other_sign",
+        "id": "C2 STAIR B: UP / ACROSS"
+      },
+      {
+        "kind": "other_sign",
+        "id": "C3 ANCHORS / M8"
+      },
+      {
+        "kind": "archive_choice",
+        "id": "ChoiceWest",
+        "offset": [
+          -250,
+          -120
+        ]
+      },
+      {
+        "kind": "archive_choice",
+        "id": "ChoiceEast",
+        "offset": [
+          250,
+          -120
+        ]
+      },
+      {
+        "kind": "archive_choice",
+        "id": "ChoiceMarket",
+        "offset": [
+          220,
+          0
+        ]
+      },
+      {
+        "kind": "close_mirror_pair",
+        "id": "M8",
+        "visual_offset": [
+          -100,
+          100
+        ],
+        "native_interaction_unchanged": true,
+        "new_visual_center": [
+          37900.0,
+          4900.0
+        ],
+        "within_original_interaction_extent": true,
+        "visual_center_horizontal_distance_to_native_cm": 141.4213562373095,
+        "within_near_focus_radius_155cm": true
+      },
+      {
+        "kind": "close_mirror_pair",
+        "id": "Shortcut",
+        "visual_offset": [
+          100,
+          -100
+        ],
+        "native_interaction_unchanged": true,
+        "new_visual_center": [
+          38400.0,
+          5100.0
+        ],
+        "within_original_interaction_extent": true,
+        "visual_center_horizontal_distance_to_native_cm": 141.4213562373095,
+        "within_near_focus_radius_155cm": true
+      }
+    ],
+    "checks": [
+      {
+        "label": "L3_Sign_M5",
+        "text_width": 46.76923370361328,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M7",
+        "text_width": 46.76923370361328,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M8b",
+        "text_width": 64.30769348144531,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M8c",
+        "text_width": 62.84615707397461,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M5Return",
+        "text_width": 143.2307891845703,
+        "board_width": 179.2307891845703,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M6",
+        "text_width": 46.76923370361328,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M7Return",
+        "text_width": 143.2307891845703,
+        "board_width": 179.2307891845703,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CloudGate",
+        "text_width": 150.53848266601562,
+        "board_width": 186.53848266601562,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M10",
+        "text_width": 65.76923370361328,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CloudReturn",
+        "text_width": 178.30770874023438,
+        "board_width": 213.6541796647216,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_M8",
+        "text_width": 46.76923370361328,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_Shortcut",
+        "text_width": 124.23077392578125,
+        "board_width": 160.23077392578125,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_ShortcutBack",
+        "text_width": 191.65415954589844,
+        "board_width": 213.6541796647216,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_TimedReturn",
+        "text_width": 185.6154022216797,
+        "board_width": 213.6541796647216,
+        "centered": true
+      },
+      {
+        "label": "L3ArchiveInterior_Text_ArchiveReturn",
+        "text_width": 63.84615707397461,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3ArchiveInterior_Text_M9",
+        "text_width": 105.38461303710938,
+        "board_width": 150,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP1",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP4",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP2",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP3",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP5",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP5",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP6",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_CP7",
+        "text_width": 59.92308044433594,
+        "board_width": 140,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_N3",
+        "text_width": 42.384620666503906,
+        "board_width": 120,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_N1",
+        "text_width": 42.384620666503906,
+        "board_width": 120,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_N2",
+        "text_width": 42.384620666503906,
+        "board_width": 120,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_StairA",
+        "text_width": 90.61538696289062,
+        "board_width": 126.61538696289062,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_StairB",
+        "text_width": 90.61538696289062,
+        "board_width": 126.61538696289062,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_AnchorA",
+        "text_width": 121.30770111083984,
+        "board_width": 157.30770111083984,
+        "centered": true
+      },
+      {
+        "label": "L3_Sign_AnchorB",
+        "text_width": 121.30770111083984,
+        "board_width": 157.30770111083984,
+        "centered": true
+      }
+    ],
+    "moved_visual_actors": 198,
+    "protected_original_actors": 4072,
+    "map_sha256": "ef0dfadaf50e1c8696aec0a6830f82b30e74a08abcb0b9579c8f9164868dec83",
+    "native_collision_interaction_text_and_instances_preserved": true,
+    "cloud_pair_refined": true,
+    "cloud_pair_focus_safe": true,
+    "archive_choice_reach_checked": true
+  },
+  "/Game/WaterMirrorTown/Levels/Tests/L3_SoftLighting_Baseline": {
+    "applied_visual_actors": [
+      "L3_Sign_CP2",
+      "L3_Sign_M5Return",
+      "L3_Sign_M1 MEMORY HUB",
+      "L3_Sign_M4 CANAL INNER",
+      "L3Signs_TextRenderActor_18_Board",
+      "L3Signs_TextRenderActor_18_Post",
+      "L3Signs_TextRenderActor_19_Board",
+      "L3Signs_TextRenderActor_19_Post",
+      "L3Signs_TextRenderActor_58_Board",
+      "L3Signs_TextRenderActor_58_Post",
+      "L3Signs_TextRenderActor_61_Board",
+      "L3Signs_TextRenderActor_61_Post",
+      "L3ReuseProps_M5Return_Rune"
+    ],
+    "map_sha256": "cceab5f2f665f80276465e281c99289138f525c23b390a58340a3cf04015c471"
+  },
+  "/Game/WaterMirrorTown/Levels/Tests/L3_SoftLighting_Animation": {
+    "applied_visual_actors": [
+      "L3_Sign_CP2",
+      "L3_Sign_M5Return",
+      "L3_Sign_M1 MEMORY HUB",
+      "L3_Sign_M4 CANAL INNER",
+      "L3Signs_TextRenderActor_18_Board",
+      "L3Signs_TextRenderActor_18_Post",
+      "L3Signs_TextRenderActor_19_Board",
+      "L3Signs_TextRenderActor_19_Post",
+      "L3Signs_TextRenderActor_58_Board",
+      "L3Signs_TextRenderActor_58_Post",
+      "L3Signs_TextRenderActor_61_Board",
+      "L3Signs_TextRenderActor_61_Post",
+      "L3ReuseProps_M5Return_Rune"
+    ],
+    "map_sha256": "212335503f019a037c2583a45d9ef21f15d8749abce1ad1983d8b6707512a2d2"
+  }
+}

@@ -1,0 +1,2583 @@
+[
+  {
+    "path": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available",
+    "base": "/Game/Art/L3/WaterMirrorPrototype/Materials/M_C_StylizedOpaque.M_C_StylizedOpaque",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.3499999940395355"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "FixedTime",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "NormalFine"
+      },
+      {
+        "type": "MaterialExpressionConstant2Vector",
+        "r": "0.5"
+      },
+      {
+        "type": "MaterialExpressionSaturate"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "SurfaceTint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A47A478) {r: 0.018000, g: 0.160000, b: 0.200000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionTime"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionPanner"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.44999998807907104"
+      },
+      {
+        "type": "MaterialExpressionOneMinus"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015D8A8EA8C8) {r: 0.100000, g: 0.700000, b: 0.520000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "SurfaceTint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A479578) {r: 0.018000, g: 0.160000, b: 0.200000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.5"
+      },
+      {
+        "type": "MaterialExpressionTime"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "UseFixedTime",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "NormalBroad"
+      },
+      {
+        "type": "MaterialExpressionPanner"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionDistance"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.44999998807907104"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      },
+      {
+        "type": "MaterialExpressionOneMinus"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "EdgeIntensity",
+        "default_value": "0.44999998807907104"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015D8A8EA5C8) {r: 0.100000, g: 0.700000, b: 0.520000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.02500000037252903"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "SurfaceTint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A47A5F8) {r: 0.018000, g: 0.160000, b: 0.200000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.5"
+      },
+      {
+        "type": "MaterialExpressionTime"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "FixedTime",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "UseFixedTime",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionPanner"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "NormalBroad"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionPanner"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "NormalFine"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.3499999940395355"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015D4ABB30E8) {r: 0.000000, g: 0.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNormalize"
+      },
+      {
+        "type": "MaterialExpressionTextureCoordinate"
+      },
+      {
+        "type": "MaterialExpressionConstant2Vector",
+        "r": "0.5"
+      },
+      {
+        "type": "MaterialExpressionDistance"
+      },
+      {
+        "type": "MaterialExpressionSubtract"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.44999998807907104"
+      },
+      {
+        "type": "MaterialExpressionAbs"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.02500000037252903"
+      },
+      {
+        "type": "MaterialExpressionOneMinus"
+      },
+      {
+        "type": "MaterialExpressionSaturate"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "EdgeIntensity",
+        "default_value": "0.44999998807907104"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015D8A8EAAC8) {r: 0.100000, g: 0.700000, b: 0.520000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.02500000037252903"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionAdd"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.6499999761581421"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.3499999940395355"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionAdd"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "1.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "RippleContrast",
+        "default_value": "0.2199999988079071"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionAdd"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionAdd"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "ExposureScale",
+        "default_value": "1.0"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm",
+    "base": "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionWorldPosition"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionTextureObject"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.9599999785423279"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+    "base": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionWorldPosition"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "LightDirection",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A470278) {r: -0.671010, g: 0.469846, b: 0.573576, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "GrassColor",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A470578) {r: 0.160000, g: 0.280000, b: 0.045000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "SoilColor",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A4706F8) {r: 0.360000, g: 0.235000, b: 0.105000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "WetColor",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A470878) {r: 0.150000, g: 0.105000, b: 0.055000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "GroundMode",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "PatchSizeCm",
+        "default_value": "250.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "PathHalfWidthCm",
+        "default_value": "145.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "WetWidthCm",
+        "default_value": "115.0"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "GrassMain",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A4709F8) {r: 0.160000, g: 0.280000, b: 0.045000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "GrassSun",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A470B78) {r: 0.260000, g: 0.360000, b: 0.055000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "GrassDeep",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A470CF8) {r: 0.065000, g: 0.170000, b: 0.045000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "GrassDry",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A470E78) {r: 0.300000, g: 0.260000, b: 0.075000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "GrassMacroScale",
+        "default_value": "650.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "GrassMesoScale",
+        "default_value": "220.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "GrassVariation",
+        "default_value": "0.6499999761581421"
+      },
+      {
+        "type": "MaterialExpressionWorldPosition"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureObject"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "OutwardX",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "OutwardY",
+        "default_value": "1.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "InnerEdgeCoordinate",
+        "default_value": "0.0"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "BlendWidthCm",
+        "default_value": "75.0"
+      },
+      {
+        "type": "MaterialExpressionOneMinus"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.9599999785423279"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.5"
+      },
+      {
+        "type": "MaterialExpressionMultiply"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine",
+    "base": "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionTextureSample"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.949999988079071"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/Signposts/Materials/MI_L3Sign_DarkWood.MI_L3Sign_DarkWood",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/Signposts/Materials/MI_L3Sign_Timber.MI_L3Sign_Timber",
+    "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471EF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A472078) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+    "base": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionTextureSample"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.949999988079071"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+    "base": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionTextureSample"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.949999988079071"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05",
+    "base": "/Game/Art/L1/Supplement/Materials/M_L1Supp_BaseColor.M_L1Supp_BaseColor",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseColorTexture"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseColorTexture"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "Roughness",
+        "default_value": "0.800000011920929"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "Metallic",
+        "default_value": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01",
+    "base": "/Game/Art/L1/Supplement/Materials/M_L1Supp_BaseColor.M_L1Supp_BaseColor",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseColorTexture"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseColorTexture"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "Roughness",
+        "default_value": "0.800000011920929"
+      },
+      {
+        "type": "MaterialExpressionScalarParameter",
+        "parameter_name": "Metallic",
+        "default_value": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/MechanismSamples/M_FrostedMint.M_FrostedMint",
+    "base": "/Game/Art/L2/MechanismSamples/M_FrostedMint.M_FrostedMint",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC46AA8) {r: 0.158400, g: 0.422400, b: 0.316800, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC469C8) {r: 0.194400, g: 0.518400, b: 0.388800, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC46B88) {r: 720.000000, g: 1920.000000, b: 1440.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.7799999713897705"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.029999999329447746"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+    "base": "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CE62CCCA8) {r: 0.246400, g: 0.123200, b: 0.052800, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015D8965D2C8) {r: 0.302400, g: 0.151200, b: 0.064800, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015D8965D3C8) {r: 1120.000000, g: 560.000000, b: 240.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.6399999856948853"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.3499999940395355"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/MechanismSamples/M_WarmLampCore.M_WarmLampCore",
+    "base": "/Game/Art/L2/MechanismSamples/M_WarmLampCore.M_WarmLampCore",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC42E48) {r: 0.748000, g: 0.572000, b: 0.281600, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC453E8) {r: 0.918000, g: 0.702000, b: 0.345600, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC44F88) {r: 11900.000000, g: 9100.000000, b: 4480.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.8999999761581421"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay",
+    "base": "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAA999E8) {r: 0.572000, g: 0.404800, b: 0.167200, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAA98328) {r: 0.702000, g: 0.496800, b: 0.205200, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAA98088) {r: 2600.000000, g: 1840.000000, b: 760.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.6200000047683716"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone",
+    "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+    "shading": "<MaterialShadingModel.MSM_UNLIT: 0>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471BF8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionTextureSampleParameter2D",
+        "parameter_name": "BaseTexture"
+      },
+      {
+        "type": "MaterialExpressionVectorParameter",
+        "parameter_name": "Tint",
+        "default_value": "<Struct 'LinearColor' (0x0000015D8A471D78) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionVertexNormalWS"
+      },
+      {
+        "type": "MaterialExpressionCustom"
+      },
+      {
+        "type": "MaterialExpressionEyeAdaptation"
+      },
+      {
+        "type": "MaterialExpressionDivide"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+    "base": "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAA94F88) {r: 0.272800, g: 0.193600, b: 0.316800, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAA99908) {r: 0.334800, g: 0.237600, b: 0.388800, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAA96AA8) {r: 1240.000000, g: 880.000000, b: 1440.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.5400000214576721"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/RemainingProps/M_WeatheredCreamStone.M_WeatheredCreamStone",
+    "base": "/Game/Art/L2/RemainingProps/M_WeatheredCreamStone.M_WeatheredCreamStone",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC44C08) {r: 0.378400, g: 0.352000, b: 0.281600, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC40B48) {r: 0.464400, g: 0.432000, b: 0.345600, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC40448) {r: 1720.000000, g: 1600.000000, b: 1280.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.9599999785423279"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.0"
+      }
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/RemainingProps/M_GentleRune.M_GentleRune",
+    "base": "/Game/Art/L2/RemainingProps/M_GentleRune.M_GentleRune",
+    "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+    "expressions": [
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC42128) {r: 0.167200, g: 0.396000, b: 0.325600, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC41CC8) {r: 0.205200, g: 0.486000, b: 0.399600, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionNoise"
+      },
+      {
+        "type": "MaterialExpressionLinearInterpolate"
+      },
+      {
+        "type": "MaterialExpressionConstant3Vector",
+        "constant": "<Struct 'LinearColor' (0x0000015CFAC41DA8) {r: 1235.000000, g: 2925.000000, b: 2405.000000, a: 1.000000}>"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.8500000238418579"
+      },
+      {
+        "type": "MaterialExpressionConstant",
+        "r": "0.0"
+      }
+    ]
+  }
+]

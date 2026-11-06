@@ -1,0 +1,439 @@
+{
+  "created": [
+    {
+      "label": "L3Furniture_Bench0",
+      "object": "StaticMeshActor_2335",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost0",
+      "object": "StaticMeshActor_2336",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern0",
+      "object": "StaticMeshActor_2337",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 347.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    },
+    {
+      "label": "L3Furniture_Bench1",
+      "object": "StaticMeshActor_2338",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost1",
+      "object": "StaticMeshActor_2339",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern1",
+      "object": "StaticMeshActor_2340",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 347.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    },
+    {
+      "label": "L3Furniture_Bench2",
+      "object": "StaticMeshActor_2341",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost2",
+      "object": "StaticMeshActor_2342",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern2",
+      "object": "StaticMeshActor_2343",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 347.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    },
+    {
+      "label": "L3Furniture_Bench3",
+      "object": "StaticMeshActor_2344",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": 100.0,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost3",
+      "object": "StaticMeshActor_2345",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": 100.0,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern3",
+      "object": "StaticMeshActor_2346",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 447.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    },
+    {
+      "label": "L3Furniture_Bench4",
+      "object": "StaticMeshActor_2347",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost4",
+      "object": "StaticMeshActor_2348",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern4",
+      "object": "StaticMeshActor_2349",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 347.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    },
+    {
+      "label": "L3Furniture_Bench5",
+      "object": "StaticMeshActor_2350",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost5",
+      "object": "StaticMeshActor_2351",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": -2.842170943040401e-14,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern5",
+      "object": "StaticMeshActor_2352",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 347.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    },
+    {
+      "label": "L3Furniture_Bench6",
+      "object": "StaticMeshActor_2353",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "bottom": 300.0,
+      "size": [
+        240,
+        65,
+        55
+      ]
+    },
+    {
+      "label": "L3Furniture_LampPost6",
+      "object": "StaticMeshActor_2354",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "bottom": 300.0,
+      "size": [
+        30,
+        33,
+        350
+      ]
+    },
+    {
+      "label": "L3Furniture_Lantern6",
+      "object": "StaticMeshActor_2355",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "bottom": 647.0,
+      "size": [
+        128,
+        128,
+        175.5
+      ]
+    }
+  ],
+  "hidden": [
+    {
+      "object": "StaticMeshActor_3482",
+      "label": "L3Art_BenchSeat0"
+    },
+    {
+      "object": "StaticMeshActor_3483",
+      "label": "L3Art_BenchBack0"
+    },
+    {
+      "object": "StaticMeshActor_3484",
+      "label": "L3Art_BenchLeg0_100"
+    },
+    {
+      "object": "StaticMeshActor_3485",
+      "label": "L3Art_BenchLeg0_260"
+    },
+    {
+      "object": "StaticMeshActor_3479",
+      "label": "L3Art_LanternPost0"
+    },
+    {
+      "object": "StaticMeshActor_3480",
+      "label": "L3Art_LanternBox0"
+    },
+    {
+      "object": "StaticMeshActor_3481",
+      "label": "L3Art_LanternRoof0"
+    },
+    {
+      "object": "StaticMeshActor_3489",
+      "label": "L3Art_BenchSeat1"
+    },
+    {
+      "object": "StaticMeshActor_3490",
+      "label": "L3Art_BenchBack1"
+    },
+    {
+      "object": "StaticMeshActor_3491",
+      "label": "L3Art_BenchLeg1_100"
+    },
+    {
+      "object": "StaticMeshActor_3492",
+      "label": "L3Art_BenchLeg1_260"
+    },
+    {
+      "object": "StaticMeshActor_3486",
+      "label": "L3Art_LanternPost1"
+    },
+    {
+      "object": "StaticMeshActor_3487",
+      "label": "L3Art_LanternBox1"
+    },
+    {
+      "object": "StaticMeshActor_3488",
+      "label": "L3Art_LanternRoof1"
+    },
+    {
+      "object": "StaticMeshActor_3496",
+      "label": "L3Art_BenchSeat2"
+    },
+    {
+      "object": "StaticMeshActor_3497",
+      "label": "L3Art_BenchBack2"
+    },
+    {
+      "object": "StaticMeshActor_3498",
+      "label": "L3Art_BenchLeg2_100"
+    },
+    {
+      "object": "StaticMeshActor_3499",
+      "label": "L3Art_BenchLeg2_260"
+    },
+    {
+      "object": "StaticMeshActor_3493",
+      "label": "L3Art_LanternPost2"
+    },
+    {
+      "object": "StaticMeshActor_3494",
+      "label": "L3Art_LanternBox2"
+    },
+    {
+      "object": "StaticMeshActor_3495",
+      "label": "L3Art_LanternRoof2"
+    },
+    {
+      "object": "StaticMeshActor_3503",
+      "label": "L3Art_BenchSeat3"
+    },
+    {
+      "object": "StaticMeshActor_3504",
+      "label": "L3Art_BenchBack3"
+    },
+    {
+      "object": "StaticMeshActor_3505",
+      "label": "L3Art_BenchLeg3_100"
+    },
+    {
+      "object": "StaticMeshActor_3506",
+      "label": "L3Art_BenchLeg3_260"
+    },
+    {
+      "object": "StaticMeshActor_3500",
+      "label": "L3Art_LanternPost3"
+    },
+    {
+      "object": "StaticMeshActor_3501",
+      "label": "L3Art_LanternBox3"
+    },
+    {
+      "object": "StaticMeshActor_3502",
+      "label": "L3Art_LanternRoof3"
+    },
+    {
+      "object": "StaticMeshActor_3510",
+      "label": "L3Art_BenchSeat4"
+    },
+    {
+      "object": "StaticMeshActor_3511",
+      "label": "L3Art_BenchBack4"
+    },
+    {
+      "object": "StaticMeshActor_3512",
+      "label": "L3Art_BenchLeg4_100"
+    },
+    {
+      "object": "StaticMeshActor_3513",
+      "label": "L3Art_BenchLeg4_260"
+    },
+    {
+      "object": "StaticMeshActor_3507",
+      "label": "L3Art_LanternPost4"
+    },
+    {
+      "object": "StaticMeshActor_3508",
+      "label": "L3Art_LanternBox4"
+    },
+    {
+      "object": "StaticMeshActor_3509",
+      "label": "L3Art_LanternRoof4"
+    },
+    {
+      "object": "StaticMeshActor_3517",
+      "label": "L3Art_BenchSeat5"
+    },
+    {
+      "object": "StaticMeshActor_3518",
+      "label": "L3Art_BenchBack5"
+    },
+    {
+      "object": "StaticMeshActor_3519",
+      "label": "L3Art_BenchLeg5_100"
+    },
+    {
+      "object": "StaticMeshActor_3520",
+      "label": "L3Art_BenchLeg5_260"
+    },
+    {
+      "object": "StaticMeshActor_3514",
+      "label": "L3Art_LanternPost5"
+    },
+    {
+      "object": "StaticMeshActor_3515",
+      "label": "L3Art_LanternBox5"
+    },
+    {
+      "object": "StaticMeshActor_3516",
+      "label": "L3Art_LanternRoof5"
+    },
+    {
+      "object": "StaticMeshActor_3524",
+      "label": "L3Art_BenchSeat6"
+    },
+    {
+      "object": "StaticMeshActor_3525",
+      "label": "L3Art_BenchBack6"
+    },
+    {
+      "object": "StaticMeshActor_3526",
+      "label": "L3Art_BenchLeg6_100"
+    },
+    {
+      "object": "StaticMeshActor_3527",
+      "label": "L3Art_BenchLeg6_260"
+    },
+    {
+      "object": "StaticMeshActor_3521",
+      "label": "L3Art_LanternPost6"
+    },
+    {
+      "object": "StaticMeshActor_3522",
+      "label": "L3Art_LanternBox6"
+    },
+    {
+      "object": "StaticMeshActor_3523",
+      "label": "L3Art_LanternRoof6"
+    }
+  ],
+  "original_actor_count": 3840,
+  "actor_count": 3861,
+  "original_collision_interaction_transforms_unchanged": true,
+  "no_new_lights": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeStreetFurniture.umap",
+  "map_sha256": "8c93d3b2c90e8d9db6270ac15fc68feca385a610aaeddbb210ec83ca1c821ae4"
+}

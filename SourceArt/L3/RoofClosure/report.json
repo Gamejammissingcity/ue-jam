@@ -1,0 +1,439 @@
+{
+  "original_actors": 3708,
+  "new_backings": 38,
+  "repaired_l2_houses": 37,
+  "archive_roof_repaired": true,
+  "unchanged_l1_houses": 18,
+  "original_geometry_and_collision_unchanged": true,
+  "original_visibility_unchanged": true,
+  "L1_L2_maps_unchanged": true,
+  "new_meshes": 9,
+  "two_sided_materials": 12,
+  "added_triangles": 43776,
+  "repairs": [
+    {
+      "actor": "L3RoofClosure_L3Variety_R_OldStreet_0_1",
+      "source_actor": "L3Variety_R_OldStreet_0_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking00.SM_L3RoofBacking00",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_OldStreet_1_0",
+      "source_actor": "L3Variety_R_OldStreet_1_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking01.SM_L3RoofBacking01",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_OldStreet_1_1",
+      "source_actor": "L3Variety_R_OldStreet_1_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking02.SM_L3RoofBacking02",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_OldStreet_2_1",
+      "source_actor": "L3Variety_R_OldStreet_2_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking03.SM_L3RoofBacking03",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_OldStreet_3_0",
+      "source_actor": "L3Variety_R_OldStreet_3_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking04.SM_L3RoofBacking04",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_OldStreet_3_1",
+      "source_actor": "L3Variety_R_OldStreet_3_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking05.SM_L3RoofBacking05",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_FountainBackdrop_1",
+      "source_actor": "L3Variety_R_FountainBackdrop_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_FountainBackdrop_2",
+      "source_actor": "L3Variety_R_FountainBackdrop_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking07.SM_L3RoofBacking07",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Canal_0",
+      "source_actor": "L3Variety_R_Canal_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking05.SM_L3RoofBacking05",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Canal_2",
+      "source_actor": "L3Variety_R_Canal_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking04.SM_L3RoofBacking04",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Canal_3",
+      "source_actor": "L3Variety_R_Canal_3",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking02.SM_L3RoofBacking02",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_TerraceHouse",
+      "source_actor": "L3Variety_R_TerraceHouse",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking01.SM_L3RoofBacking01",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_FinalStreet_0",
+      "source_actor": "L3Variety_R_FinalStreet_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_FinalStreet_1",
+      "source_actor": "L3Variety_R_FinalStreet_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_FinalStreet_2",
+      "source_actor": "L3Variety_R_FinalStreet_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking02.SM_L3RoofBacking02",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Skyline_1",
+      "source_actor": "L3Variety_R_Skyline_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking03.SM_L3RoofBacking03",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Skyline_2",
+      "source_actor": "L3Variety_R_Skyline_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking00.SM_L3RoofBacking00",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Skyline_3",
+      "source_actor": "L3Variety_R_Skyline_3",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking01.SM_L3RoofBacking01",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Skyline_5",
+      "source_actor": "L3Variety_R_Skyline_5",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking00.SM_L3RoofBacking00",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_R_Skyline_6",
+      "source_actor": "L3Variety_R_Skyline_6",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking04.SM_L3RoofBacking04",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+      "world": "Reality",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_0",
+      "source_actor": "L3Variety_M_AlleyHouse_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_2",
+      "source_actor": "L3Variety_M_AlleyHouse_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking02.SM_L3RoofBacking02",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_3",
+      "source_actor": "L3Variety_M_AlleyHouse_3",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking02.SM_L3RoofBacking02",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_4",
+      "source_actor": "L3Variety_M_AlleyHouse_4",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_6",
+      "source_actor": "L3Variety_M_AlleyHouse_6",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking02.SM_L3RoofBacking02",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_7",
+      "source_actor": "L3Variety_M_AlleyHouse_7",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_AlleyHouse_8",
+      "source_actor": "L3Variety_M_AlleyHouse_8",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_CanalShop_1",
+      "source_actor": "L3Variety_M_CanalShop_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking05.SM_L3RoofBacking05",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_CanalShop_2",
+      "source_actor": "L3Variety_M_CanalShop_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking05.SM_L3RoofBacking05",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_Background_0",
+      "source_actor": "L3Variety_M_Background_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking01.SM_L3RoofBacking01",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_Background_2",
+      "source_actor": "L3Variety_M_Background_2",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking00.SM_L3RoofBacking00",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_Background_3",
+      "source_actor": "L3Variety_M_Background_3",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking04.SM_L3RoofBacking04",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_Background_4",
+      "source_actor": "L3Variety_M_Background_4",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking05.SM_L3RoofBacking05",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_M_FinalCourt_Backdrop",
+      "source_actor": "L3Variety_M_FinalCourt_Backdrop",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking04.SM_L3RoofBacking04",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_Cloud_TownEcho_0",
+      "source_actor": "L3Variety_Cloud_TownEcho_0",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking00.SM_L3RoofBacking00",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_Cloud_TownEcho_1",
+      "source_actor": "L3Variety_Cloud_TownEcho_1",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking01.SM_L3RoofBacking01",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3Variety_Cloud_TownEcho_3",
+      "source_actor": "L3Variety_Cloud_TownEcho_3",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking00.SM_L3RoofBacking00",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "actor": "L3RoofClosure_L3ArchiveClosure_ContinuousRoof",
+      "source_actor": "L3ArchiveClosure_ContinuousRoof",
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3ArchiveRoofBacking.SM_L3ArchiveRoofBacking",
+      "material": "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster",
+      "world": "Memory",
+      "materials": [
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red",
+        "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster"
+      ]
+    }
+  ],
+  "map_sha256": "30e56b61bd00624b351b7a08553dc7aec2db375a2999ec49ae079fb15e4d567d",
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeRoofClosure.umap",
+  "roof_and_wall_materials_separated": true,
+  "audit_pass": 266,
+  "audit_fail": 0,
+  "imported_ray_checks": 1755
+}

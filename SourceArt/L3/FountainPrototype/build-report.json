@@ -1,0 +1,17 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/Tests/L3_Fountain_AB",
+  "campaign_maps_unchanged": true,
+  "triangles": {
+    "jets": 960,
+    "upper": 1920,
+    "lower": 1920,
+    "splash": 1536
+  },
+  "actors": 528,
+  "notes": [
+    "Proxy fountain architecture only, not final G01 model",
+    "Mesh splash accent avoids unbounded particle simulation",
+    "No collision, evidence or interaction components changed",
+    "Test-only water rise envelope 70cm / 3sec; production binding pending"
+  ]
+}

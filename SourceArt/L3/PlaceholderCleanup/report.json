@@ -1,0 +1,595 @@
+{
+  "hidden_count": 66,
+  "hidden": [
+    {
+      "object": "StaticMeshActor_40",
+      "label": "Marker_FountainLever",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_41",
+      "label": "Marker_CP1",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_42",
+      "label": "Marker_M5",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_43",
+      "label": "Marker_M7",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_44",
+      "label": "Marker_CP4",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_45",
+      "label": "Marker_TerraceGuide",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_46",
+      "label": "Marker_M8b",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_47",
+      "label": "Marker_M8c",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_48",
+      "label": "Marker_R5Exit",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_49",
+      "label": "Marker_CP2",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_50",
+      "label": "Marker_M5Return",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_51",
+      "label": "Marker_WrongWay",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_52",
+      "label": "Marker_RouteIntel",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_53",
+      "label": "Marker_CP3",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_54",
+      "label": "Marker_M6",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_55",
+      "label": "Marker_CP5",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_56",
+      "label": "Marker_M7Return",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_57",
+      "label": "Marker_CloudGate",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_71",
+      "label": "Marker_M10",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_72",
+      "label": "Marker_CP5",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_73",
+      "label": "Marker_CloudReturn",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_74",
+      "label": "Marker_CP6",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_75",
+      "label": "Marker_CP7",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_76",
+      "label": "Marker_M8",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_77",
+      "label": "Marker_Shortcut",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_78",
+      "label": "Marker_ShortcutBack",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_79",
+      "label": "Marker_TimedReturn",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "obsolete interaction floor marker",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_80",
+      "label": "DistantCloud_0",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_81",
+      "label": "DistantCloud_1",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_82",
+      "label": "DistantCloud_2",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_83",
+      "label": "DistantCloud_3",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_84",
+      "label": "DistantCloud_4",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_85",
+      "label": "DistantCloud_5",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_86",
+      "label": "DistantCloud_6",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_87",
+      "label": "DistantCloud_7",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_88",
+      "label": "DistantCloud_8",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_89",
+      "label": "DistantCloud_9",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_90",
+      "label": "DistantCloud_10",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_91",
+      "label": "DistantCloud_11",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_92",
+      "label": "DistantCloud_12",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_93",
+      "label": "DistantCloud_13",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_94",
+      "label": "DistantCloud_14",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_95",
+      "label": "DistantCloud_15",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_96",
+      "label": "DistantCloud_16",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_97",
+      "label": "DistantCloud_17",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_98",
+      "label": "DistantCloud_18",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_99",
+      "label": "DistantCloud_19",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_100",
+      "label": "DistantCloud_20",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_101",
+      "label": "DistantCloud_21",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_102",
+      "label": "DistantCloud_22",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_103",
+      "label": "DistantCloud_23",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "reason": "proxy distant cloud block",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3277",
+      "label": "L3Art_Fountain_Finial",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "proxy fountain finial sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3652",
+      "label": "L3Art_M5_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3660",
+      "label": "L3Art_M7_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3675",
+      "label": "L3Art_M8b_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3683",
+      "label": "L3Art_M8c_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3697",
+      "label": "L3Art_M5Return_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3715",
+      "label": "L3Art_M6_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3727",
+      "label": "L3Art_M7Return_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3735",
+      "label": "L3Art_CloudGate_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3789",
+      "label": "L3Art_M10_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3801",
+      "label": "L3Art_CloudReturn_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3817",
+      "label": "L3Art_M8_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3825",
+      "label": "L3Art_Shortcut_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3833",
+      "label": "L3Art_ShortcutBack_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    },
+    {
+      "object": "StaticMeshActor_3841",
+      "label": "L3Art_TimedReturn_Crest",
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "reason": "obsolete portal crest sphere",
+      "previous_visibility": true,
+      "previous_cast_shadow": true
+    }
+  ],
+  "preserved_spheres": [
+    {
+      "label": "N3",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "N1",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "N2",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "StairA",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "L3_Recharge0",
+      "type": "WML2CloudPiece",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "L3_Recharge1",
+      "type": "WML2CloudPiece",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "StairB",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "AnchorA",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "AnchorB",
+      "type": "WML3Block",
+      "reason": "functional target/recharge or mechanical pivot"
+    },
+    {
+      "label": "L3Art_Lever_Pivot",
+      "type": "StaticMeshActor",
+      "reason": "functional target/recharge or mechanical pivot"
+    }
+  ],
+  "actor_count": 3708,
+  "gameplay_collision_and_interaction_unchanged": true,
+  "L1_L2_maps_unchanged": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforePlaceholderCleanup.umap",
+  "map_sha256": "7bfdd7cbc5e61aad61fb82659cd81369576345bbb674e889d102d9c9612f123e",
+  "readback_verified": true,
+  "original_actors_verified": 3707,
+  "added_nozzle": "L3Art_Fountain_Nozzle",
+  "audit_pass": 266,
+  "audit_fail": 0
+}

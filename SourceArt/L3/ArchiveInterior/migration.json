@@ -1,0 +1,133 @@
+{
+  "source": "7c5c180",
+  "added": [
+    {
+      "path": "Content/Art/L2/MechanismSamples/M_AgedCopper.uasset",
+      "sha256": "a1a05ee5d93991cfca2805d78e8d23b47fa9af0b646d06fe52b18a0cd3fb92f5"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/M_CreamGoldInlay.uasset",
+      "sha256": "5ed2de98ecc355b9320fb74beb2c8a93f9bd4d898021459c0d26e61f75a57353"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/M_DustyLavenderCeramic.uasset",
+      "sha256": "9839bf87c1352cb35f4e6d4f65c5b13003aadfe4196d22db30d862b9cc3a3095"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/M_FrostedMint.uasset",
+      "sha256": "faf2185e5aa254743039a1961a8b346e9bf3331e370b606840b0122a55ba34c2"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/M_WarmLampCore.uasset",
+      "sha256": "ebc3a0b0a208a165f87069d69a9563b95d5f58d79314ad01aa165b2037b681b2"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/Meshes/SM_CeramicFlowerCharm.uasset",
+      "sha256": "15c56f2246a455726de83ec5f8f3fdf7d7574f84564eab3c499b98d2c3f33236"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.uasset",
+      "sha256": "57cba536ea011d6b683a3812b03f8e4cbfcdfdc6a60870a17024506261d96aa5"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.uasset",
+      "sha256": "0e13f2fe0f5fda169bfae50dcb7182691eaeb52d58f2a5c3c70ccbef252b345d"
+    },
+    {
+      "path": "Content/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern.uasset",
+      "sha256": "6c79ada198346c898289951e6a66096240fc751fe8a32c2fde000b563a7a5de5"
+    },
+    {
+      "path": "Content/Art/L2/PotionTargets/M_LavenderWaxSeal.uasset",
+      "sha256": "6ccbbe52943c2ae50bc4c96ba884a92afdf97bf6a6970b98e67a937bb3e6e85b"
+    },
+    {
+      "path": "Content/Art/L2/PotionTargets/M_MemoryPotion.uasset",
+      "sha256": "13b662e7a67795c74ce5b728aa6db216cdce9398a3797a64bf42445bb5e780f8"
+    },
+    {
+      "path": "Content/Art/L2/PotionTargets/M_OldPaperSeal.uasset",
+      "sha256": "dfe7b3335a936c256a3be062ed9749aca2d46db280d7f679e3bd72f3dee239e4"
+    },
+    {
+      "path": "Content/Art/L2/PotionTargets/Meshes/SM_PotionPaperSeal_1.uasset",
+      "sha256": "310b3dd383e6890ec4f57821466196e6fccfff09caca8682b28c34565f88ecc9"
+    },
+    {
+      "path": "Content/Art/L2/PotionTargets/Meshes/SM_PotionPaperSeal_2.uasset",
+      "sha256": "8647f897c9dafdc3fc754db8dacab89524b166e69e5a372cb16eb6e5586a74b5"
+    },
+    {
+      "path": "Content/Art/L2/PotionTargets/Meshes/SM_PotionPaperSeal_4.uasset",
+      "sha256": "8f29417c5939b8bb537049b41328929be6622863b84ba3cde31b9cbe08652646"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.uasset",
+      "sha256": "abdc026402b77d5054d4404296c7795ce4bb0335b424ec873a62f553f84d25e9"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.uasset",
+      "sha256": "fa6d07e258cdd520adcd5cde1f8e12e125fae3ec9d423292fb97d3aabd762d77"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.uasset",
+      "sha256": "5516a0c709aee01a03e584bbb5f5032c730780ac838a531d825bcc7e519e8583"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_AgedCopper.uasset",
+      "sha256": "edce615dea463689caac385af870af97af4f6e8dee188351fe7ee6e5f574e22b"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_BlueCloudMist.uasset",
+      "sha256": "d3bbf82558b35e19443b59abd21876ca935cd6da7ef1acfbf1dd1424a434e1a6"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_CreamGoldInlay.uasset",
+      "sha256": "70d50287236809af988fc6c6c0ad4a90da4d92f8c63de27921884988ce46af07"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_DustyLavenderCeramic.uasset",
+      "sha256": "6ec3c9840709637498fc05d3d619cd79be87adad9a911de9af874e4a88765977"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_FadedVine.uasset",
+      "sha256": "6b67d7cce91c6043470edf2077ea1d118023d734ce9e66da1ffa6289c54ed108"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_FrostedMint.uasset",
+      "sha256": "0f6bed23050fdd4c392226c02020be7b535c5434fb90c29bc9e35df4278116b5"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_GentleRune.uasset",
+      "sha256": "e940ce6be615e7660d58df5a004b598cbbb2505db1078f789f6bde1282d14254"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_SageLeaf.uasset",
+      "sha256": "1b216060278f6eabd0b2da8f7e3221a28497e3b224c5e5eb30dc7619899cd59d"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_WarmLampCore.uasset",
+      "sha256": "1df1c33b2294fecf3a694a7162dcbf758172c0498c0b38836c2939cd680c4819"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/M_WeatheredCreamStone.uasset",
+      "sha256": "9d68fedc86fc985d6569b72be612263a8e62013a0b5640f1ab54463fc1112ebf"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.uasset",
+      "sha256": "e3aba778defe22da60576f4a1eeac4901b6c8e10a4cc1437f394724ea70be5f1"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/Meshes/SM_FlowerSpringPad.uasset",
+      "sha256": "fb217f362500cdaa15fcd5b918dc0307e6a077756ad5665846135b74b872e963"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/Meshes/SM_VineCopperRestraint.uasset",
+      "sha256": "a78fffb6cab2e5ada5b5cdc6aad14343e4a6eb3e1077d84df1f266254202ff43"
+    },
+    {
+      "path": "Content/Art/L2/RemainingProps/Meshes/SM_WeatheredRuneBridge.uasset",
+      "sha256": "0d55c9a4c049d4a2e218f5bc5715e6796ad652ae59b339d70d246b58f71088c2"
+    }
+  ]
+}

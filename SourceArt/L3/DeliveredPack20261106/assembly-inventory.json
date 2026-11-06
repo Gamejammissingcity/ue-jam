@@ -1,0 +1,8165 @@
+{
+  "exports": [
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Fountain/Parts/SM_DeliveredFountain.SM_DeliveredFountain",
+      "file": "SM_DeliveredFountain.obj"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Well/Parts/SM_DeliveredWell_Well.SM_DeliveredWell_Well",
+      "file": "SM_DeliveredWell_Well.obj"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Well/Parts/SM_DeliveredWell_立方体_001.SM_DeliveredWell_立方体_001",
+      "file": "SM_DeliveredWell_立方体_001.obj"
+    }
+  ],
+  "actors": [
+    {
+      "name": "WML3Block_1",
+      "label": "R1_Fountain",
+      "type": "WML3Block",
+      "position": [
+        5200.0,
+        8000.0,
+        -40.0
+      ],
+      "bounds_center": [
+        5200.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        2600.0,
+        2200.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_0",
+      "label": "FountainLever",
+      "type": "WML3Point",
+      "position": [
+        4900.0,
+        8000.0,
+        90.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": []
+    },
+    {
+      "name": "StaticMeshActor_40",
+      "label": "Marker_FountainLever",
+      "type": "StaticMeshActor",
+      "position": [
+        4900.0,
+        8000.0,
+        -40.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "TextRenderActor_6",
+      "label": "L3_Sign_FountainLever",
+      "type": "TextRenderActor",
+      "position": [
+        4864.718475036621,
+        8010.0,
+        245.43999809265142
+      ],
+      "bounds_center": [
+        4761.68,
+        8010.0,
+        264.44000000000005
+      ],
+      "size": [
+        206.0769500732422,
+        0.0,
+        38.000003814697266
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "WML3Block_85",
+      "label": "FountainBasin",
+      "type": "WML3Block",
+      "position": [
+        5400.0,
+        8500.0,
+        45.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        45.0
+      ],
+      "size": [
+        700.0,
+        700.0,
+        90.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_86",
+      "label": "FountainWater",
+      "type": "WML3Block",
+      "position": [
+        5400.0,
+        8500.0,
+        95.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        95.0
+      ],
+      "size": [
+        620.0,
+        620.0,
+        15.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_2",
+      "label": "M5",
+      "type": "WML3Point",
+      "position": [
+        5500.0,
+        8000.0,
+        90.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": []
+    },
+    {
+      "name": "StaticMeshActor_42",
+      "label": "Marker_M5",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        8000.0,
+        -40.0
+      ],
+      "bounds_center": [
+        5500.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "TextRenderActor_8",
+      "label": "L3_Sign_M5",
+      "type": "TextRenderActor",
+      "position": [
+        5523.384616851807,
+        7959.180568190324,
+        309.99999809265137
+      ],
+      "bounds_center": [
+        5500.0,
+        7959.180568190324,
+        329.0
+      ],
+      "size": [
+        46.76923370361328,
+        0.0,
+        38.000003814697266
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "WML3Point_10",
+      "label": "M5Return",
+      "type": "WML3Point",
+      "position": [
+        19400.0,
+        8000.0,
+        90.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": []
+    },
+    {
+      "name": "StaticMeshActor_50",
+      "label": "Marker_M5Return",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        8000.0,
+        -40.0
+      ],
+      "bounds_center": [
+        19400.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "TextRenderActor_19",
+      "label": "L3_Sign_M5Return",
+      "type": "TextRenderActor",
+      "position": [
+        19471.615394592285,
+        7959.180568190324,
+        309.99999809265137
+      ],
+      "bounds_center": [
+        19400.0,
+        7959.180568190324,
+        329.0
+      ],
+      "size": [
+        143.2307891845703,
+        0.0,
+        38.000003814697266
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "WML3Block_197",
+      "label": "StairA",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8350.0,
+        2050.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8350.000004959107,
+        2050.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        130.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "tags": []
+    },
+    {
+      "name": "TextRenderActor_43",
+      "label": "L3_Sign_StairA",
+      "type": "TextRenderActor",
+      "position": [
+        32045.307693481445,
+        8297.0,
+        1922.9999980926514
+      ],
+      "bounds_center": [
+        32000.0,
+        8297.0,
+        1942.0
+      ],
+      "size": [
+        90.61538696289062,
+        0.0,
+        38.000003814697266
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "WML3Block_198",
+      "label": "StairA_East_0",
+      "type": "WML3Block",
+      "position": [
+        32400.0,
+        8000.0,
+        1760.0
+      ],
+      "bounds_center": [
+        32400.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_199",
+      "label": "StairA_East_1",
+      "type": "WML3Block",
+      "position": [
+        32510.0,
+        8000.0,
+        1790.0
+      ],
+      "bounds_center": [
+        32510.0,
+        8000.0,
+        1790.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_200",
+      "label": "StairA_East_2",
+      "type": "WML3Block",
+      "position": [
+        32620.0,
+        8000.0,
+        1820.0
+      ],
+      "bounds_center": [
+        32620.0,
+        8000.0,
+        1820.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_201",
+      "label": "StairA_East_3",
+      "type": "WML3Block",
+      "position": [
+        32730.0,
+        8000.0,
+        1850.0
+      ],
+      "bounds_center": [
+        32730.0,
+        8000.0,
+        1850.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_202",
+      "label": "StairA_East_4",
+      "type": "WML3Block",
+      "position": [
+        32840.0,
+        8000.0,
+        1880.0
+      ],
+      "bounds_center": [
+        32840.0,
+        8000.0,
+        1880.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_203",
+      "label": "StairA_East_5",
+      "type": "WML3Block",
+      "position": [
+        32950.0,
+        8000.0,
+        1910.0
+      ],
+      "bounds_center": [
+        32950.0,
+        8000.0,
+        1910.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_204",
+      "label": "StairA_East_6",
+      "type": "WML3Block",
+      "position": [
+        33060.0,
+        8000.0,
+        1940.0
+      ],
+      "bounds_center": [
+        33060.0,
+        8000.0,
+        1940.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_205",
+      "label": "StairA_East_7",
+      "type": "WML3Block",
+      "position": [
+        33170.0,
+        8000.0,
+        1970.0
+      ],
+      "bounds_center": [
+        33170.0,
+        8000.0,
+        1970.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_206",
+      "label": "StairA_East_8",
+      "type": "WML3Block",
+      "position": [
+        33280.0,
+        8000.0,
+        2000.0
+      ],
+      "bounds_center": [
+        33280.0,
+        8000.0,
+        2000.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_207",
+      "label": "StairA_East_9",
+      "type": "WML3Block",
+      "position": [
+        33390.0,
+        8000.0,
+        2030.0
+      ],
+      "bounds_center": [
+        33390.0,
+        8000.0,
+        2030.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_208",
+      "label": "StairA_East_10",
+      "type": "WML3Block",
+      "position": [
+        33500.0,
+        8000.0,
+        2060.0
+      ],
+      "bounds_center": [
+        33500.0,
+        8000.0,
+        2060.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_209",
+      "label": "StairA_East_11",
+      "type": "WML3Block",
+      "position": [
+        33610.0,
+        8000.0,
+        2090.0
+      ],
+      "bounds_center": [
+        33610.0,
+        8000.0,
+        2090.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_210",
+      "label": "StairA_East_12",
+      "type": "WML3Block",
+      "position": [
+        33720.0,
+        8000.0,
+        2120.0
+      ],
+      "bounds_center": [
+        33720.0,
+        8000.0,
+        2120.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_211",
+      "label": "StairA_East_13",
+      "type": "WML3Block",
+      "position": [
+        33830.0,
+        8000.0,
+        2150.0
+      ],
+      "bounds_center": [
+        33830.0,
+        8000.0,
+        2150.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_212",
+      "label": "StairA_East_14",
+      "type": "WML3Block",
+      "position": [
+        33940.0,
+        8000.0,
+        2180.0
+      ],
+      "bounds_center": [
+        33940.0,
+        8000.0,
+        2180.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_213",
+      "label": "StairA_East_15",
+      "type": "WML3Block",
+      "position": [
+        34050.0,
+        8000.0,
+        2210.0
+      ],
+      "bounds_center": [
+        34050.0,
+        8000.0,
+        2210.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_214",
+      "label": "StairA_East_16",
+      "type": "WML3Block",
+      "position": [
+        34160.0,
+        8000.0,
+        2240.0
+      ],
+      "bounds_center": [
+        34160.0,
+        8000.0,
+        2240.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_215",
+      "label": "StairA_East_17",
+      "type": "WML3Block",
+      "position": [
+        34270.0,
+        8000.0,
+        2270.0
+      ],
+      "bounds_center": [
+        34270.0,
+        8000.0,
+        2270.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_216",
+      "label": "StairA_East_18",
+      "type": "WML3Block",
+      "position": [
+        34380.0,
+        8000.0,
+        2300.0
+      ],
+      "bounds_center": [
+        34380.0,
+        8000.0,
+        2300.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_217",
+      "label": "StairA_East_19",
+      "type": "WML3Block",
+      "position": [
+        34490.0,
+        8000.0,
+        2330.0
+      ],
+      "bounds_center": [
+        34490.0,
+        8000.0,
+        2330.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_218",
+      "label": "StairA_East_20",
+      "type": "WML3Block",
+      "position": [
+        34600.0,
+        8000.0,
+        2360.0
+      ],
+      "bounds_center": [
+        34600.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_219",
+      "label": "StairA_North_0",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8400.0,
+        1760.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8400.0,
+        1760.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_220",
+      "label": "StairA_North_1",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8535.0,
+        1790.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8535.0,
+        1790.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_221",
+      "label": "StairA_North_2",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8670.0,
+        1820.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8670.0,
+        1820.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_222",
+      "label": "StairA_North_3",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8805.0,
+        1850.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8805.0,
+        1850.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_223",
+      "label": "StairA_North_4",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8940.0,
+        1880.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8940.0,
+        1880.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_224",
+      "label": "StairA_North_5",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9075.0,
+        1910.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9075.0,
+        1910.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_225",
+      "label": "StairA_North_6",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9210.0,
+        1940.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9210.0,
+        1940.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_226",
+      "label": "StairA_North_7",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9345.0,
+        1970.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9345.0,
+        1970.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_227",
+      "label": "StairA_North_8",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9480.0,
+        2000.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9480.0,
+        2000.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_228",
+      "label": "StairA_North_9",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9615.0,
+        2030.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9615.0,
+        2030.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_229",
+      "label": "StairA_North_10",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9750.0,
+        2060.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9750.0,
+        2060.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_232",
+      "label": "StairB",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        8350.0,
+        2650.0
+      ],
+      "bounds_center": [
+        35000.0,
+        8350.000004959107,
+        2650.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        130.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "tags": []
+    },
+    {
+      "name": "TextRenderActor_45",
+      "label": "L3_Sign_StairB",
+      "type": "TextRenderActor",
+      "position": [
+        35045.307693481445,
+        8297.0,
+        2522.9999980926514
+      ],
+      "bounds_center": [
+        35000.0,
+        8297.0,
+        2542.0
+      ],
+      "size": [
+        90.61538696289062,
+        0.0,
+        38.000003814697266
+      ],
+      "visible": null,
+      "mesh": null,
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "WML3Block_233",
+      "label": "StairB_Up_0",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7600.0,
+        2360.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7600.0,
+        2360.0
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_234",
+      "label": "StairB_Up_1",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7526.470588235294,
+        2389.4117647058824
+      ],
+      "bounds_center": [
+        35000.0,
+        7526.470588235294,
+        2389.4117647058824
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_235",
+      "label": "StairB_Up_2",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7452.941176470588,
+        2418.823529411765
+      ],
+      "bounds_center": [
+        35000.0,
+        7452.941176470588,
+        2418.823529411765
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_236",
+      "label": "StairB_Up_3",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7379.411764705882,
+        2448.235294117647
+      ],
+      "bounds_center": [
+        35000.0,
+        7379.411764705882,
+        2448.235294117647
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_237",
+      "label": "StairB_Up_4",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7305.882352941177,
+        2477.6470588235293
+      ],
+      "bounds_center": [
+        35000.0,
+        7305.882352941177,
+        2477.6470588235293
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_238",
+      "label": "StairB_Up_5",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7232.35294117647,
+        2507.0588235294117
+      ],
+      "bounds_center": [
+        35000.0,
+        7232.35294117647,
+        2507.0588235294117
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_239",
+      "label": "StairB_Up_6",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7158.823529411765,
+        2536.470588235294
+      ],
+      "bounds_center": [
+        35000.0,
+        7158.823529411765,
+        2536.470588235294
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_240",
+      "label": "StairB_Up_7",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7085.294117647059,
+        2565.8823529411766
+      ],
+      "bounds_center": [
+        35000.0,
+        7085.294117647059,
+        2565.8823529411766
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_241",
+      "label": "StairB_Up_8",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7011.764705882353,
+        2595.294117647059
+      ],
+      "bounds_center": [
+        35000.0,
+        7011.764705882353,
+        2595.294117647059
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_242",
+      "label": "StairB_Up_9",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6938.235294117647,
+        2624.705882352941
+      ],
+      "bounds_center": [
+        35000.0,
+        6938.235294117647,
+        2624.705882352941
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_243",
+      "label": "StairB_Up_10",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6864.705882352941,
+        2654.1176470588234
+      ],
+      "bounds_center": [
+        35000.0,
+        6864.705882352941,
+        2654.1176470588234
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_244",
+      "label": "StairB_Up_11",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6791.176470588235,
+        2683.529411764706
+      ],
+      "bounds_center": [
+        35000.0,
+        6791.176470588235,
+        2683.529411764706
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_245",
+      "label": "StairB_Up_12",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6717.64705882353,
+        2712.9411764705883
+      ],
+      "bounds_center": [
+        35000.0,
+        6717.64705882353,
+        2712.9411764705883
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_246",
+      "label": "StairB_Up_13",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6644.117647058823,
+        2742.3529411764707
+      ],
+      "bounds_center": [
+        35000.0,
+        6644.117647058823,
+        2742.3529411764707
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_247",
+      "label": "StairB_Up_14",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6570.588235294118,
+        2771.764705882353
+      ],
+      "bounds_center": [
+        35000.0,
+        6570.588235294118,
+        2771.764705882353
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_248",
+      "label": "StairB_Up_15",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6497.058823529412,
+        2801.176470588235
+      ],
+      "bounds_center": [
+        35000.0,
+        6497.058823529412,
+        2801.176470588235
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_249",
+      "label": "StairB_Up_16",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6423.529411764706,
+        2830.5882352941176
+      ],
+      "bounds_center": [
+        35000.0,
+        6423.529411764706,
+        2830.5882352941176
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_250",
+      "label": "StairB_Up_17",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6350.0,
+        2860.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6350.0,
+        2860.0
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_251",
+      "label": "StairB_Across_0",
+      "type": "WML3Block",
+      "position": [
+        35400.0,
+        8000.0,
+        2360.0
+      ],
+      "bounds_center": [
+        35400.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_252",
+      "label": "StairB_Across_1",
+      "type": "WML3Block",
+      "position": [
+        35557.142857142855,
+        8000.0,
+        2367.1428571428573
+      ],
+      "bounds_center": [
+        35557.142857142855,
+        8000.0,
+        2367.1428571428573
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_253",
+      "label": "StairB_Across_2",
+      "type": "WML3Block",
+      "position": [
+        35714.28571428572,
+        8000.0,
+        2374.285714285714
+      ],
+      "bounds_center": [
+        35714.28571428572,
+        8000.0,
+        2374.285714285714
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_254",
+      "label": "StairB_Across_3",
+      "type": "WML3Block",
+      "position": [
+        35871.42857142857,
+        8000.0,
+        2381.4285714285716
+      ],
+      "bounds_center": [
+        35871.42857142857,
+        8000.0,
+        2381.4285714285716
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_255",
+      "label": "StairB_Across_4",
+      "type": "WML3Block",
+      "position": [
+        36028.57142857143,
+        8000.0,
+        2388.5714285714284
+      ],
+      "bounds_center": [
+        36028.57142857143,
+        8000.0,
+        2388.5714285714284
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_256",
+      "label": "StairB_Across_5",
+      "type": "WML3Block",
+      "position": [
+        36185.71428571428,
+        8000.0,
+        2395.714285714286
+      ],
+      "bounds_center": [
+        36185.71428571428,
+        8000.0,
+        2395.714285714286
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_257",
+      "label": "StairB_Across_6",
+      "type": "WML3Block",
+      "position": [
+        36342.857142857145,
+        8000.0,
+        2402.8571428571427
+      ],
+      "bounds_center": [
+        36342.857142857145,
+        8000.0,
+        2402.8571428571427
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_258",
+      "label": "StairB_Across_7",
+      "type": "WML3Block",
+      "position": [
+        36500.0,
+        8000.0,
+        2410.0
+      ],
+      "bounds_center": [
+        36500.0,
+        8000.0,
+        2410.0
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_259",
+      "label": "StairB_Across_8",
+      "type": "WML3Block",
+      "position": [
+        36657.142857142855,
+        8000.0,
+        2417.1428571428573
+      ],
+      "bounds_center": [
+        36657.142857142855,
+        8000.0,
+        2417.1428571428573
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_260",
+      "label": "StairB_Across_9",
+      "type": "WML3Block",
+      "position": [
+        36814.28571428572,
+        8000.0,
+        2424.285714285714
+      ],
+      "bounds_center": [
+        36814.28571428572,
+        8000.0,
+        2424.285714285714
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_261",
+      "label": "StairB_Across_10",
+      "type": "WML3Block",
+      "position": [
+        36971.42857142857,
+        8000.0,
+        2431.4285714285716
+      ],
+      "bounds_center": [
+        36971.42857142857,
+        8000.0,
+        2431.4285714285716
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_262",
+      "label": "StairB_Across_11",
+      "type": "WML3Block",
+      "position": [
+        37128.57142857143,
+        8000.0,
+        2438.5714285714284
+      ],
+      "bounds_center": [
+        37128.57142857143,
+        8000.0,
+        2438.5714285714284
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_263",
+      "label": "StairB_Across_12",
+      "type": "WML3Block",
+      "position": [
+        37285.71428571428,
+        8000.0,
+        2445.714285714286
+      ],
+      "bounds_center": [
+        37285.71428571428,
+        8000.0,
+        2445.714285714286
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_264",
+      "label": "StairB_Across_13",
+      "type": "WML3Block",
+      "position": [
+        37442.857142857145,
+        8000.0,
+        2452.8571428571427
+      ],
+      "bounds_center": [
+        37442.857142857145,
+        8000.0,
+        2452.8571428571427
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_265",
+      "label": "StairB_Across_14",
+      "type": "WML3Block",
+      "position": [
+        37600.0,
+        8000.0,
+        2460.0
+      ],
+      "bounds_center": [
+        37600.0,
+        8000.0,
+        2460.0
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": []
+    },
+    {
+      "name": "StaticMeshActor_3067",
+      "label": "L3Art_R_FountainBackdrop_0_Plinth",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.0,
+        10150.0,
+        -55.0
+      ],
+      "bounds_center": [
+        4700.0,
+        10150.0,
+        -55.0
+      ],
+      "size": [
+        910.0,
+        790.0,
+        50.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3068",
+      "label": "L3Art_R_FountainBackdrop_0_Body",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.0,
+        10150.0,
+        445.0
+      ],
+      "bounds_center": [
+        4700.0,
+        10150.0,
+        445.0
+      ],
+      "size": [
+        820.0,
+        700.0,
+        1050.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3069",
+      "label": "L3Art_R_FountainBackdrop_0_Belt",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.0,
+        10150.0,
+        497.5
+      ],
+      "bounds_center": [
+        4700.0,
+        10150.0,
+        497.5
+      ],
+      "size": [
+        850.0,
+        730.0,
+        35.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3070",
+      "label": "L3Art_R_FountainBackdrop_0_Roof-1",
+      "type": "StaticMeshActor",
+      "position": [
+        4486.8,
+        10150.0,
+        1060.0
+      ],
+      "bounds_center": [
+        4486.8,
+        10150.0,
+        1060.0
+      ],
+      "size": [
+        486.12397463387424,
+        820.0,
+        269.23759149117075
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3071",
+      "label": "L3Art_R_FountainBackdrop_0_Roof1",
+      "type": "StaticMeshActor",
+      "position": [
+        4913.2,
+        10150.0,
+        1060.0
+      ],
+      "bounds_center": [
+        4913.2,
+        10150.0,
+        1060.0
+      ],
+      "size": [
+        486.12397463387424,
+        820.0,
+        269.23759149117075
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3072",
+      "label": "L3Art_R_FountainBackdrop_0_Ridge",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.0,
+        10150.0,
+        1160.0
+      ],
+      "bounds_center": [
+        4700.0,
+        10150.0,
+        1160.0
+      ],
+      "size": [
+        50.0,
+        850.0,
+        55.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3073",
+      "label": "L3Art_R_FountainBackdrop_0_Window-1-0.28",
+      "type": "StaticMeshActor",
+      "position": [
+        4470.4,
+        9797.0,
+        602.5
+      ],
+      "bounds_center": [
+        4470.4,
+        9797.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3074",
+      "label": "L3Art_R_FountainBackdrop_0_Window-10.28",
+      "type": "StaticMeshActor",
+      "position": [
+        4929.6,
+        9797.0,
+        602.5
+      ],
+      "bounds_center": [
+        4929.6,
+        9797.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3075",
+      "label": "L3Art_R_FountainBackdrop_0_Window1-0.28",
+      "type": "StaticMeshActor",
+      "position": [
+        4470.4,
+        10503.0,
+        602.5
+      ],
+      "bounds_center": [
+        4470.4,
+        10503.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3076",
+      "label": "L3Art_R_FountainBackdrop_0_Window10.28",
+      "type": "StaticMeshActor",
+      "position": [
+        4929.6,
+        10503.0,
+        602.5
+      ],
+      "bounds_center": [
+        4929.6,
+        10503.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3077",
+      "label": "L3Art_R_FountainBackdrop_0_Door",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.0,
+        9795.0,
+        60.0
+      ],
+      "bounds_center": [
+        4700.0,
+        9795.0,
+        60.0
+      ],
+      "size": [
+        150.0,
+        18.0,
+        280.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3078",
+      "label": "L3Art_R_FountainBackdrop_0_Awning",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.0,
+        9700.0,
+        240.0
+      ],
+      "bounds_center": [
+        4700.0,
+        9700.0,
+        240.0
+      ],
+      "size": [
+        533.0,
+        232.6327143441631,
+        66.66919562677003
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3079",
+      "label": "L3Art_R_FountainBackdrop_1_Plinth",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10150.0,
+        -55.0
+      ],
+      "bounds_center": [
+        5700.0,
+        10150.0,
+        -55.0
+      ],
+      "size": [
+        910.0,
+        790.0,
+        50.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3080",
+      "label": "L3Art_R_FountainBackdrop_1_Body",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10150.0,
+        535.0
+      ],
+      "bounds_center": [
+        5700.0,
+        10150.0,
+        535.0
+      ],
+      "size": [
+        820.0,
+        700.0,
+        1230.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3081",
+      "label": "L3Art_R_FountainBackdrop_1_Belt",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10150.0,
+        596.5
+      ],
+      "bounds_center": [
+        5700.0,
+        10150.0,
+        596.5
+      ],
+      "size": [
+        850.0,
+        730.0,
+        35.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3082",
+      "label": "L3Art_R_FountainBackdrop_1_Roof-1",
+      "type": "StaticMeshActor",
+      "position": [
+        5486.8,
+        10150.0,
+        1240.0
+      ],
+      "bounds_center": [
+        5486.8,
+        10150.0,
+        1240.0
+      ],
+      "size": [
+        486.12397463387424,
+        820.0,
+        269.23759149117086
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3083",
+      "label": "L3Art_R_FountainBackdrop_1_Roof1",
+      "type": "StaticMeshActor",
+      "position": [
+        5913.2,
+        10150.0,
+        1240.0
+      ],
+      "bounds_center": [
+        5913.2,
+        10150.0,
+        1240.0
+      ],
+      "size": [
+        486.12397463387424,
+        820.0,
+        269.23759149117086
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3084",
+      "label": "L3Art_R_FountainBackdrop_1_Ridge",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10150.0,
+        1340.0
+      ],
+      "bounds_center": [
+        5700.0,
+        10150.0,
+        1340.0
+      ],
+      "size": [
+        50.0,
+        850.0,
+        55.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3085",
+      "label": "L3Art_R_FountainBackdrop_1_Window-1-0.28",
+      "type": "StaticMeshActor",
+      "position": [
+        5470.4,
+        9797.0,
+        719.5
+      ],
+      "bounds_center": [
+        5470.4,
+        9797.0,
+        719.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3086",
+      "label": "L3Art_R_FountainBackdrop_1_Window-10.28",
+      "type": "StaticMeshActor",
+      "position": [
+        5929.6,
+        9797.0,
+        719.5
+      ],
+      "bounds_center": [
+        5929.6,
+        9797.0,
+        719.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3087",
+      "label": "L3Art_R_FountainBackdrop_1_Window1-0.28",
+      "type": "StaticMeshActor",
+      "position": [
+        5470.4,
+        10503.0,
+        719.5
+      ],
+      "bounds_center": [
+        5470.4,
+        10503.0,
+        719.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3088",
+      "label": "L3Art_R_FountainBackdrop_1_Window10.28",
+      "type": "StaticMeshActor",
+      "position": [
+        5929.6,
+        10503.0,
+        719.5
+      ],
+      "bounds_center": [
+        5929.6,
+        10503.0,
+        719.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3089",
+      "label": "L3Art_R_FountainBackdrop_1_Door",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        9795.0,
+        60.0
+      ],
+      "bounds_center": [
+        5700.0,
+        9795.0,
+        60.0
+      ],
+      "size": [
+        150.0,
+        18.0,
+        280.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3090",
+      "label": "L3Art_R_FountainBackdrop_1_Awning",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        9700.0,
+        240.0
+      ],
+      "bounds_center": [
+        5700.0,
+        9700.0,
+        240.0
+      ],
+      "size": [
+        533.0,
+        232.6327143441631,
+        66.66919562677003
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3091",
+      "label": "L3Art_R_FountainBackdrop_2_Plinth",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10150.0,
+        -55.0
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        -55.0
+      ],
+      "size": [
+        910.0,
+        790.0,
+        50.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3092",
+      "label": "L3Art_R_FountainBackdrop_2_Body",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10150.0,
+        445.0
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        445.0
+      ],
+      "size": [
+        820.0,
+        700.0,
+        1050.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3093",
+      "label": "L3Art_R_FountainBackdrop_2_Belt",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10150.0,
+        497.5
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        497.5
+      ],
+      "size": [
+        850.0,
+        730.0,
+        35.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3094",
+      "label": "L3Art_R_FountainBackdrop_2_Roof-1",
+      "type": "StaticMeshActor",
+      "position": [
+        6486.8,
+        10150.0,
+        1060.0
+      ],
+      "bounds_center": [
+        6486.8,
+        10150.0,
+        1060.0
+      ],
+      "size": [
+        486.12397463387424,
+        820.0,
+        269.23759149117075
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3095",
+      "label": "L3Art_R_FountainBackdrop_2_Roof1",
+      "type": "StaticMeshActor",
+      "position": [
+        6913.2,
+        10150.0,
+        1060.0
+      ],
+      "bounds_center": [
+        6913.2,
+        10150.0,
+        1060.0
+      ],
+      "size": [
+        486.12397463387424,
+        820.0,
+        269.23759149117075
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3096",
+      "label": "L3Art_R_FountainBackdrop_2_Ridge",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10150.0,
+        1160.0
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        1160.0
+      ],
+      "size": [
+        50.0,
+        850.0,
+        55.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3097",
+      "label": "L3Art_R_FountainBackdrop_2_Window-1-0.28",
+      "type": "StaticMeshActor",
+      "position": [
+        6470.4,
+        9797.0,
+        602.5
+      ],
+      "bounds_center": [
+        6470.4,
+        9797.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3098",
+      "label": "L3Art_R_FountainBackdrop_2_Window-10.28",
+      "type": "StaticMeshActor",
+      "position": [
+        6929.6,
+        9797.0,
+        602.5
+      ],
+      "bounds_center": [
+        6929.6,
+        9797.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3099",
+      "label": "L3Art_R_FountainBackdrop_2_Window1-0.28",
+      "type": "StaticMeshActor",
+      "position": [
+        6470.4,
+        10503.0,
+        602.5
+      ],
+      "bounds_center": [
+        6470.4,
+        10503.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3100",
+      "label": "L3Art_R_FountainBackdrop_2_Window10.28",
+      "type": "StaticMeshActor",
+      "position": [
+        6929.6,
+        10503.0,
+        602.5
+      ],
+      "bounds_center": [
+        6929.6,
+        10503.0,
+        602.5
+      ],
+      "size": [
+        110.0,
+        15.0,
+        160.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3101",
+      "label": "L3Art_R_FountainBackdrop_2_Door",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        9795.0,
+        60.0
+      ],
+      "bounds_center": [
+        6700.0,
+        9795.0,
+        60.0
+      ],
+      "size": [
+        150.0,
+        18.0,
+        280.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3102",
+      "label": "L3Art_R_FountainBackdrop_2_Awning",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        9700.0,
+        240.0
+      ],
+      "bounds_center": [
+        6700.0,
+        9700.0,
+        240.0
+      ],
+      "size": [
+        533.0,
+        232.6327143441631,
+        66.66919562677003
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3270",
+      "label": "L3Art_Fountain_Coping-3500",
+      "type": "StaticMeshActor",
+      "position": [
+        5050.0,
+        8500.0,
+        120.0
+      ],
+      "bounds_center": [
+        5050.0,
+        8500.0,
+        120.0
+      ],
+      "size": [
+        60.0,
+        760.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3271",
+      "label": "L3Art_Fountain_Coping3500",
+      "type": "StaticMeshActor",
+      "position": [
+        5750.0,
+        8500.0,
+        120.0
+      ],
+      "bounds_center": [
+        5750.0,
+        8500.0,
+        120.0
+      ],
+      "size": [
+        60.0,
+        760.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3272",
+      "label": "L3Art_Fountain_Coping0-350",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8150.0,
+        120.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8150.0,
+        120.0
+      ],
+      "size": [
+        700.0,
+        60.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3273",
+      "label": "L3Art_Fountain_Coping0350",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8850.0,
+        120.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8850.0,
+        120.0
+      ],
+      "size": [
+        700.0,
+        60.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3274",
+      "label": "L3Art_Fountain_Stem",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8500.0,
+        245.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        245.0
+      ],
+      "size": [
+        90.0,
+        90.0,
+        300.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3275",
+      "label": "L3Art_Fountain_Bowl220",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8500.0,
+        220.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        220.0
+      ],
+      "size": [
+        300.0,
+        300.0,
+        45.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3276",
+      "label": "L3Art_Fountain_Bowl400",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8500.0,
+        400.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        400.0
+      ],
+      "size": [
+        200.0,
+        200.0,
+        45.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3277",
+      "label": "L3Art_Fountain_Finial",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8500.0,
+        470.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.000003051759,
+        470.0
+      ],
+      "size": [
+        80.0,
+        80.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3636",
+      "label": "L3Art_Lever_Pedestal",
+      "type": "StaticMeshActor",
+      "position": [
+        4900.0,
+        8120.0,
+        55.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8120.0,
+        54.99999999999999
+      ],
+      "size": [
+        100.0,
+        80.0,
+        110.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3637",
+      "label": "L3Art_Lever_Pivot",
+      "type": "StaticMeshActor",
+      "position": [
+        4900.0,
+        8120.0,
+        130.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8120.000002479554,
+        130.0
+      ],
+      "size": [
+        65.0,
+        65.0,
+        65.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3638",
+      "label": "L3Art_Lever_Handle",
+      "type": "StaticMeshActor",
+      "position": [
+        4900.0,
+        8095.0,
+        180.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8095.0,
+        180.0
+      ],
+      "size": [
+        75.48009681035728,
+        18.0,
+        134.4902188964636
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3639",
+      "label": "L3Art_Lever_Grip",
+      "type": "StaticMeshActor",
+      "position": [
+        4900.0,
+        8065.0,
+        240.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8065.0,
+        240.0
+      ],
+      "size": [
+        100.0,
+        30.0,
+        30.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3640",
+      "label": "L3Art_Fountain_Pipe",
+      "type": "StaticMeshActor",
+      "position": [
+        5050.0,
+        8120.0,
+        30.0
+      ],
+      "bounds_center": [
+        5050.0,
+        8120.0,
+        30.0
+      ],
+      "size": [
+        250.0,
+        40.0,
+        40.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3645",
+      "label": "L3Art_M5_Basin",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        8000.0,
+        12.0
+      ],
+      "bounds_center": [
+        5500.0,
+        8000.0,
+        12.0
+      ],
+      "size": [
+        240.0,
+        240.0,
+        24.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3646",
+      "label": "L3Art_M5_Water",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        8000.0,
+        26.0
+      ],
+      "bounds_center": [
+        5500.0,
+        8000.0,
+        26.0
+      ],
+      "size": [
+        200.0,
+        200.0,
+        12.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3647",
+      "label": "L3Art_M5_Pillar-1",
+      "type": "StaticMeshActor",
+      "position": [
+        5365.0,
+        8000.0,
+        165.0
+      ],
+      "bounds_center": [
+        5365.0,
+        8000.0,
+        165.0
+      ],
+      "size": [
+        35.0,
+        60.0,
+        330.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3648",
+      "label": "L3Art_M5_Rune-1",
+      "type": "StaticMeshActor",
+      "position": [
+        5365.0,
+        7966.0,
+        220.0
+      ],
+      "bounds_center": [
+        5365.0,
+        7966.0,
+        220.0
+      ],
+      "size": [
+        22.0,
+        8.0,
+        60.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3649",
+      "label": "L3Art_M5_Pillar1",
+      "type": "StaticMeshActor",
+      "position": [
+        5635.0,
+        8000.0,
+        165.0
+      ],
+      "bounds_center": [
+        5635.0,
+        8000.0,
+        165.0
+      ],
+      "size": [
+        35.0,
+        60.0,
+        330.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3650",
+      "label": "L3Art_M5_Rune1",
+      "type": "StaticMeshActor",
+      "position": [
+        5635.0,
+        7966.0,
+        220.0
+      ],
+      "bounds_center": [
+        5635.0,
+        7966.0,
+        220.0
+      ],
+      "size": [
+        22.0,
+        8.0,
+        60.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3651",
+      "label": "L3Art_M5_Lintel",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        8000.0,
+        335.0
+      ],
+      "bounds_center": [
+        5500.0,
+        8000.0,
+        335.0
+      ],
+      "size": [
+        325.0,
+        85.0,
+        45.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3652",
+      "label": "L3Art_M5_Crest",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        8000.0,
+        385.0
+      ],
+      "bounds_center": [
+        5500.0,
+        8000.000002670288,
+        385.0
+      ],
+      "size": [
+        70.0,
+        70.0,
+        70.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3690",
+      "label": "L3Art_M5Return_Basin",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        8000.0,
+        12.0
+      ],
+      "bounds_center": [
+        19400.0,
+        8000.0,
+        12.0
+      ],
+      "size": [
+        240.0,
+        240.0,
+        24.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3691",
+      "label": "L3Art_M5Return_Water",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        8000.0,
+        26.0
+      ],
+      "bounds_center": [
+        19400.0,
+        8000.0,
+        26.0
+      ],
+      "size": [
+        200.0,
+        200.0,
+        12.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3692",
+      "label": "L3Art_M5Return_Pillar-1",
+      "type": "StaticMeshActor",
+      "position": [
+        19265.0,
+        8000.0,
+        165.0
+      ],
+      "bounds_center": [
+        19265.0,
+        8000.0,
+        165.0
+      ],
+      "size": [
+        35.0,
+        60.0,
+        330.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3693",
+      "label": "L3Art_M5Return_Rune-1",
+      "type": "StaticMeshActor",
+      "position": [
+        19265.0,
+        7966.0,
+        220.0
+      ],
+      "bounds_center": [
+        19265.0,
+        7966.0,
+        220.0
+      ],
+      "size": [
+        22.0,
+        8.0,
+        60.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3694",
+      "label": "L3Art_M5Return_Pillar1",
+      "type": "StaticMeshActor",
+      "position": [
+        19535.0,
+        8000.0,
+        165.0
+      ],
+      "bounds_center": [
+        19535.0,
+        8000.0,
+        165.0
+      ],
+      "size": [
+        35.0,
+        60.0,
+        330.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3695",
+      "label": "L3Art_M5Return_Rune1",
+      "type": "StaticMeshActor",
+      "position": [
+        19535.0,
+        7966.0,
+        220.0
+      ],
+      "bounds_center": [
+        19535.0,
+        7966.0,
+        220.0
+      ],
+      "size": [
+        22.0,
+        8.0,
+        60.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3696",
+      "label": "L3Art_M5Return_Lintel",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        8000.0,
+        335.0
+      ],
+      "bounds_center": [
+        19400.0,
+        8000.0,
+        335.0
+      ],
+      "size": [
+        325.0,
+        85.0,
+        45.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3697",
+      "label": "L3Art_M5Return_Crest",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        8000.0,
+        385.0
+      ],
+      "bounds_center": [
+        19400.0,
+        8000.000002670288,
+        385.0
+      ],
+      "size": [
+        70.0,
+        70.0,
+        70.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3866",
+      "label": "L3Art_StairA_Socket",
+      "type": "StaticMeshActor",
+      "position": [
+        32000.0,
+        8350.0,
+        1940.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8350.0,
+        1940.0
+      ],
+      "size": [
+        150.0,
+        150.0,
+        70.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3867",
+      "label": "L3Art_StairA_RuneFin-100",
+      "type": "StaticMeshActor",
+      "position": [
+        31900.0,
+        8350.0,
+        2050.0
+      ],
+      "bounds_center": [
+        31900.0,
+        8350.0,
+        2050.0
+      ],
+      "size": [
+        25.0,
+        80.0,
+        190.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3868",
+      "label": "L3Art_StairA_RuneFin100",
+      "type": "StaticMeshActor",
+      "position": [
+        32100.0,
+        8350.0,
+        2050.0
+      ],
+      "bounds_center": [
+        32100.0,
+        8350.0,
+        2050.0
+      ],
+      "size": [
+        25.0,
+        80.0,
+        190.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3869",
+      "label": "L3Art_StairA_Crossbar",
+      "type": "StaticMeshActor",
+      "position": [
+        32000.0,
+        8420.0,
+        2160.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8420.0,
+        2160.0
+      ],
+      "size": [
+        230.0,
+        35.0,
+        30.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3870",
+      "label": "L3Art_StairB_Socket",
+      "type": "StaticMeshActor",
+      "position": [
+        35000.0,
+        8350.0,
+        2540.0
+      ],
+      "bounds_center": [
+        35000.0,
+        8350.0,
+        2540.0
+      ],
+      "size": [
+        150.0,
+        150.0,
+        70.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3871",
+      "label": "L3Art_StairB_RuneFin-100",
+      "type": "StaticMeshActor",
+      "position": [
+        34900.0,
+        8350.0,
+        2650.0
+      ],
+      "bounds_center": [
+        34900.0,
+        8350.0,
+        2650.0
+      ],
+      "size": [
+        25.0,
+        80.0,
+        190.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3872",
+      "label": "L3Art_StairB_RuneFin100",
+      "type": "StaticMeshActor",
+      "position": [
+        35100.0,
+        8350.0,
+        2650.0
+      ],
+      "bounds_center": [
+        35100.0,
+        8350.0,
+        2650.0
+      ],
+      "size": [
+        25.0,
+        80.0,
+        190.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_3873",
+      "label": "L3Art_StairB_Crossbar",
+      "type": "StaticMeshActor",
+      "position": [
+        35000.0,
+        8420.0,
+        2760.0
+      ],
+      "bounds_center": [
+        35000.0,
+        8420.0,
+        2760.0
+      ],
+      "size": [
+        230.0,
+        35.0,
+        30.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4004",
+      "label": "L3Art_StairA_Bearing",
+      "type": "StaticMeshActor",
+      "position": [
+        32000.0,
+        8000.0,
+        1700.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8000.0,
+        1700.0
+      ],
+      "size": [
+        620.0,
+        620.0,
+        140.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4005",
+      "label": "L3Art_StairA_GearHub-360",
+      "type": "StaticMeshActor",
+      "position": [
+        31640.0,
+        8000.0,
+        1760.0
+      ],
+      "bounds_center": [
+        31640.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4006",
+      "label": "L3Art_StairA_GearHub360",
+      "type": "StaticMeshActor",
+      "position": [
+        32360.0,
+        8000.0,
+        1760.0
+      ],
+      "bounds_center": [
+        32360.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4007",
+      "label": "L3Art_StairB_Bearing",
+      "type": "StaticMeshActor",
+      "position": [
+        35000.0,
+        8000.0,
+        2300.0
+      ],
+      "bounds_center": [
+        35000.0,
+        8000.0,
+        2300.0
+      ],
+      "size": [
+        620.0,
+        620.0,
+        140.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4008",
+      "label": "L3Art_StairB_GearHub-360",
+      "type": "StaticMeshActor",
+      "position": [
+        34640.0,
+        8000.0,
+        2360.0
+      ],
+      "bounds_center": [
+        34640.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4009",
+      "label": "L3Art_StairB_GearHub360",
+      "type": "StaticMeshActor",
+      "position": [
+        35360.0,
+        8000.0,
+        2360.0
+      ],
+      "bounds_center": [
+        35360.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": false,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_8",
+      "label": "L3Reuse_R_FountainBackdrop_0",
+      "type": "StaticMeshActor",
+      "position": [
+        4700.64067859711,
+        10150.000026561029,
+        -79.01188864203971
+      ],
+      "bounds_center": [
+        4700.0,
+        10150.0,
+        223.85740175661357
+      ],
+      "size": [
+        701.3490886358795,
+        700.000000815955,
+        607.7148098045391
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_9",
+      "label": "L3Reuse_R_FountainBackdrop_1",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10153.43936369319,
+        -79.97248731639974
+      ],
+      "bounds_center": [
+        5700.0,
+        10150.0,
+        366.25013591526516
+      ],
+      "size": [
+        564.4394532020578,
+        699.9999956806605,
+        892.5002686898684
+      ],
+      "visible": false,
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_10",
+      "label": "L3Reuse_R_FountainBackdrop_2",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10153.43936369319,
+        -79.97248731639974
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        366.25013591526516
+      ],
+      "size": [
+        564.4394532020578,
+        699.9999956806605,
+        892.5002686898684
+      ],
+      "visible": false,
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_971",
+      "label": "L3L2_Surface_R1_Fountain",
+      "type": "StaticMeshActor",
+      "position": [
+        5200.0,
+        8000.0,
+        -39.6
+      ],
+      "bounds_center": [
+        5200.0,
+        8000.0,
+        -39.599999999999994
+      ],
+      "size": [
+        2600.0,
+        2200.0,
+        80.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_L2Environment",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_972",
+      "label": "L3L2_Meadow_R1_Fountain-1",
+      "type": "StaticMeshActor",
+      "position": [
+        5200.0,
+        6985.0,
+        0.6
+      ],
+      "bounds_center": [
+        5200.0,
+        6985.0,
+        0.6
+      ],
+      "size": [
+        2600.0,
+        170.0,
+        1.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_L2Environment",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_973",
+      "label": "L3L2_Meadow_R1_Fountain1",
+      "type": "StaticMeshActor",
+      "position": [
+        5200.0,
+        9015.0,
+        0.6
+      ],
+      "bounds_center": [
+        5200.0,
+        9015.0,
+        0.6
+      ],
+      "size": [
+        2600.0,
+        170.0,
+        1.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_L2Environment",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1468",
+      "label": "L3Variety_R_FountainBackdrop_1",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10173.259867577008,
+        -76.58855118504118
+      ],
+      "bounds_center": [
+        5700.0,
+        10150.0,
+        447.0686008653295
+      ],
+      "size": [
+        564.4394532020578,
+        610.9591883560752,
+        1054.137198589997
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1469",
+      "label": "L3Variety_R_FountainBackdrop_2",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10150.0,
+        -76.89364452395284
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        540.0000015703309
+      ],
+      "size": [
+        412.29788203142743,
+        457.4812115691202,
+        1240.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.SM_SM_L2_Building07",
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2155",
+      "label": "L3ArchiveInterior_ArchiveReturn_Frame",
+      "type": "StaticMeshActor",
+      "position": [
+        23199.863940133393,
+        4208.487646502678,
+        2201.4781826505646
+      ],
+      "bounds_center": [
+        23200.0,
+        4200.0,
+        2400.0
+      ],
+      "size": [
+        272.28639962222223,
+        67.19871957110263,
+        400.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2156",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_0",
+      "type": "StaticMeshActor",
+      "position": [
+        23310.0,
+        4200.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23310.0,
+        4200.0,
+        2215.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2157",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_1",
+      "type": "StaticMeshActor",
+      "position": [
+        23295.26279441629,
+        4255.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23295.26279441629,
+        4255.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2158",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_2",
+      "type": "StaticMeshActor",
+      "position": [
+        23255.0,
+        4295.262794416289,
+        2215.0
+      ],
+      "bounds_center": [
+        23255.0,
+        4295.262794416289,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2159",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_3",
+      "type": "StaticMeshActor",
+      "position": [
+        23200.0,
+        4310.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23200.0,
+        4310.0,
+        2215.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2160",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_4",
+      "type": "StaticMeshActor",
+      "position": [
+        23145.0,
+        4295.262794416289,
+        2215.0
+      ],
+      "bounds_center": [
+        23145.0,
+        4295.262794416289,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2161",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_5",
+      "type": "StaticMeshActor",
+      "position": [
+        23104.73720558371,
+        4255.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23104.73720558371,
+        4255.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2162",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_6",
+      "type": "StaticMeshActor",
+      "position": [
+        23090.0,
+        4200.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23090.0,
+        4200.0,
+        2215.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2163",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_7",
+      "type": "StaticMeshActor",
+      "position": [
+        23104.73720558371,
+        4145.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23104.73720558371,
+        4145.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2164",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_8",
+      "type": "StaticMeshActor",
+      "position": [
+        23145.0,
+        4104.737205583711,
+        2215.0
+      ],
+      "bounds_center": [
+        23145.0,
+        4104.737205583711,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.882685902179674,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2165",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_9",
+      "type": "StaticMeshActor",
+      "position": [
+        23200.0,
+        4090.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23200.0,
+        4090.0,
+        2215.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2166",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_10",
+      "type": "StaticMeshActor",
+      "position": [
+        23255.0,
+        4104.737205583711,
+        2215.0
+      ],
+      "bounds_center": [
+        23255.0,
+        4104.737205583711,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.882685902179674,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2167",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_11",
+      "type": "StaticMeshActor",
+      "position": [
+        23295.26279441629,
+        4145.0,
+        2215.0
+      ],
+      "bounds_center": [
+        23295.26279441629,
+        4145.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2168",
+      "label": "L3ArchiveInterior_ArchiveReturn_Rune",
+      "type": "StaticMeshActor",
+      "position": [
+        23088.856800188893,
+        4154.400640214448,
+        2460.538464198754
+      ],
+      "bounds_center": [
+        23088.856800188893,
+        4154.400640214448,
+        2463.423079462447
+      ],
+      "size": [
+        77.47252422489692,
+        30.0,
+        121.15384107510727
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2169",
+      "label": "L3ArchiveInterior_ArchiveReturn_Board",
+      "type": "StaticMeshActor",
+      "position": [
+        23200.0,
+        4161.400640214448,
+        2574.0005703964594
+      ],
+      "bounds_center": [
+        23200.0,
+        4161.400640214448,
+        2574.0
+      ],
+      "size": [
+        150.0,
+        8.0,
+        58.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2170",
+      "label": "L3ArchiveInterior_M9_Frame",
+      "type": "StaticMeshActor",
+      "position": [
+        22599.863940133393,
+        3808.487646502678,
+        2201.4781826505646
+      ],
+      "bounds_center": [
+        22600.0,
+        3800.0,
+        2400.0
+      ],
+      "size": [
+        272.28639962222223,
+        67.19871957110263,
+        400.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2171",
+      "label": "L3ArchiveInterior_M9_Rim_0",
+      "type": "StaticMeshActor",
+      "position": [
+        22710.0,
+        3800.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22710.0,
+        3800.0,
+        2215.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2172",
+      "label": "L3ArchiveInterior_M9_Rim_1",
+      "type": "StaticMeshActor",
+      "position": [
+        22695.26279441629,
+        3855.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22695.26279441629,
+        3855.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2173",
+      "label": "L3ArchiveInterior_M9_Rim_2",
+      "type": "StaticMeshActor",
+      "position": [
+        22655.0,
+        3895.262794416288,
+        2215.0
+      ],
+      "bounds_center": [
+        22655.0,
+        3895.262794416288,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590218013,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2174",
+      "label": "L3ArchiveInterior_M9_Rim_3",
+      "type": "StaticMeshActor",
+      "position": [
+        22600.0,
+        3910.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22600.0,
+        3910.0,
+        2215.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2175",
+      "label": "L3ArchiveInterior_M9_Rim_4",
+      "type": "StaticMeshActor",
+      "position": [
+        22545.0,
+        3895.262794416288,
+        2215.0
+      ],
+      "bounds_center": [
+        22545.0,
+        3895.262794416288,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590218013,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2176",
+      "label": "L3ArchiveInterior_M9_Rim_5",
+      "type": "StaticMeshActor",
+      "position": [
+        22504.73720558371,
+        3855.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22504.73720558371,
+        3855.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2177",
+      "label": "L3ArchiveInterior_M9_Rim_6",
+      "type": "StaticMeshActor",
+      "position": [
+        22490.0,
+        3800.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22490.0,
+        3800.0,
+        2215.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2178",
+      "label": "L3ArchiveInterior_M9_Rim_7",
+      "type": "StaticMeshActor",
+      "position": [
+        22504.73720558371,
+        3745.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22504.73720558371,
+        3745.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2179",
+      "label": "L3ArchiveInterior_M9_Rim_8",
+      "type": "StaticMeshActor",
+      "position": [
+        22545.0,
+        3704.737205583712,
+        2215.0
+      ],
+      "bounds_center": [
+        22545.0,
+        3704.737205583712,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590218013,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2180",
+      "label": "L3ArchiveInterior_M9_Rim_9",
+      "type": "StaticMeshActor",
+      "position": [
+        22600.0,
+        3690.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22600.0,
+        3690.0,
+        2215.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2181",
+      "label": "L3ArchiveInterior_M9_Rim_10",
+      "type": "StaticMeshActor",
+      "position": [
+        22655.0,
+        3704.737205583712,
+        2215.0
+      ],
+      "bounds_center": [
+        22655.0,
+        3704.737205583712,
+        2215.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590218013,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2182",
+      "label": "L3ArchiveInterior_M9_Rim_11",
+      "type": "StaticMeshActor",
+      "position": [
+        22695.26279441629,
+        3745.0,
+        2215.0
+      ],
+      "bounds_center": [
+        22695.26279441629,
+        3745.0,
+        2215.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2183",
+      "label": "L3ArchiveInterior_M9_Rune",
+      "type": "StaticMeshActor",
+      "position": [
+        22488.856800188893,
+        3754.4006402144487,
+        2460.538464198754
+      ],
+      "bounds_center": [
+        22488.856800188893,
+        3754.4006402144487,
+        2463.423079462447
+      ],
+      "size": [
+        77.47252422489692,
+        30.0,
+        121.15384107510727
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2184",
+      "label": "L3ArchiveInterior_M9_Board",
+      "type": "StaticMeshActor",
+      "position": [
+        22600.0,
+        3761.400640214449,
+        2574.0005703964594
+      ],
+      "bounds_center": [
+        22600.0,
+        3761.400640214449,
+        2574.0
+      ],
+      "size": [
+        150.0,
+        8.0,
+        58.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3FountainVisual_0",
+      "label": "L3Art_Fountain_WaterEffects",
+      "type": "WML3FountainVisual",
+      "position": [
+        5400.0,
+        8500.0,
+        0.0
+      ],
+      "bounds_center": [
+        2845.369171142578,
+        4395.369171142578,
+        285.3300476074219
+      ],
+      "size": [
+        5690.738342285156,
+        8790.738342285156,
+        570.6600952148438
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Fountain/Meshes/SM_L3FountainJets.SM_L3FountainJets",
+      "tags": [
+        "L3_FountainEffects",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2201",
+      "label": "L3Art_Fountain_BasinLiner",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8500.0,
+        0.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        35.0
+      ],
+      "size": [
+        640.0,
+        640.0,
+        70.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Fountain/Meshes/SM_L3FountainBasinLiner.SM_L3FountainBasinLiner",
+      "tags": [
+        "Reality",
+        "NoCollision",
+        "L3_FountainLiner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2202",
+      "label": "L3Art_Fountain_Nozzle",
+      "type": "StaticMeshActor",
+      "position": [
+        5400.0,
+        8500.0,
+        472.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        472.0
+      ],
+      "size": [
+        16.0,
+        16.0,
+        96.0
+      ],
+      "visible": true,
+      "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+      "tags": [
+        "Reality",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2209",
+      "label": "L3RoofClosure_L3Variety_R_FountainBackdrop_1",
+      "type": "StaticMeshActor",
+      "position": [
+        5700.0,
+        10173.259867577008,
+        -76.58855118504118
+      ],
+      "bounds_center": [
+        5700.0,
+        10173.259867577008,
+        799.4767571992767
+      ],
+      "size": [
+        497.4510345802755,
+        497.4510345802737,
+        216.35909355072909
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking06.SM_L3RoofBacking06",
+      "tags": [
+        "L3_RoofClosure",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2210",
+      "label": "L3RoofClosure_L3Variety_R_FountainBackdrop_2",
+      "type": "StaticMeshActor",
+      "position": [
+        6700.0,
+        10150.0,
+        -76.89364452395284
+      ],
+      "bounds_center": [
+        6700.0,
+        10150.0,
+        1003.4924657370925
+      ],
+      "size": [
+        351.30038715554474,
+        396.4837166932375,
+        310.5148759536552
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/RoofClosure/Meshes/SM_L3RoofBacking07.SM_L3RoofBacking07",
+      "tags": [
+        "L3_RoofClosure",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2356",
+      "label": "L3ReuseProps_M5_Frame",
+      "type": "StaticMeshActor",
+      "position": [
+        5499.879246868386,
+        8007.5327862711265,
+        1.3118871023760903
+      ],
+      "bounds_center": [
+        5500.0,
+        8000.0,
+        177.5
+      ],
+      "size": [
+        241.65417966472342,
+        59.63886361935329,
+        355.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2357",
+      "label": "L3ReuseProps_M5_Rim_0",
+      "type": "StaticMeshActor",
+      "position": [
+        5610.0,
+        8000.0,
+        15.0
+      ],
+      "bounds_center": [
+        5610.0,
+        8000.0,
+        15.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2358",
+      "label": "L3ReuseProps_M5_Rim_1",
+      "type": "StaticMeshActor",
+      "position": [
+        5595.262794416289,
+        8055.0,
+        15.0
+      ],
+      "bounds_center": [
+        5595.262794416289,
+        8055.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2359",
+      "label": "L3ReuseProps_M5_Rim_2",
+      "type": "StaticMeshActor",
+      "position": [
+        5555.0,
+        8095.262794416289,
+        15.0
+      ],
+      "bounds_center": [
+        5555.0,
+        8095.262794416289,
+        15.0
+      ],
+      "size": [
+        69.79165124598876,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2360",
+      "label": "L3ReuseProps_M5_Rim_3",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        8110.0,
+        15.0
+      ],
+      "bounds_center": [
+        5500.0,
+        8110.0,
+        15.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2361",
+      "label": "L3ReuseProps_M5_Rim_4",
+      "type": "StaticMeshActor",
+      "position": [
+        5445.0,
+        8095.262794416289,
+        15.0
+      ],
+      "bounds_center": [
+        5445.0,
+        8095.262794416289,
+        15.0
+      ],
+      "size": [
+        69.79165124598876,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2362",
+      "label": "L3ReuseProps_M5_Rim_5",
+      "type": "StaticMeshActor",
+      "position": [
+        5404.737205583711,
+        8055.0,
+        15.0
+      ],
+      "bounds_center": [
+        5404.737205583711,
+        8055.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2363",
+      "label": "L3ReuseProps_M5_Rim_6",
+      "type": "StaticMeshActor",
+      "position": [
+        5390.0,
+        8000.0,
+        15.0
+      ],
+      "bounds_center": [
+        5390.0,
+        8000.0,
+        15.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2364",
+      "label": "L3ReuseProps_M5_Rim_7",
+      "type": "StaticMeshActor",
+      "position": [
+        5404.737205583711,
+        7945.0,
+        15.0
+      ],
+      "bounds_center": [
+        5404.737205583711,
+        7945.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2365",
+      "label": "L3ReuseProps_M5_Rim_8",
+      "type": "StaticMeshActor",
+      "position": [
+        5445.0,
+        7904.737205583711,
+        15.0
+      ],
+      "bounds_center": [
+        5445.0,
+        7904.737205583711,
+        15.0
+      ],
+      "size": [
+        69.79165124598876,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2366",
+      "label": "L3ReuseProps_M5_Rim_9",
+      "type": "StaticMeshActor",
+      "position": [
+        5500.0,
+        7890.0,
+        15.0
+      ],
+      "bounds_center": [
+        5500.0,
+        7890.0,
+        15.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2367",
+      "label": "L3ReuseProps_M5_Rim_10",
+      "type": "StaticMeshActor",
+      "position": [
+        5555.0,
+        7904.737205583711,
+        15.0
+      ],
+      "bounds_center": [
+        5555.0,
+        7904.737205583711,
+        15.0
+      ],
+      "size": [
+        69.79165124598876,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2368",
+      "label": "L3ReuseProps_M5_Rim_11",
+      "type": "StaticMeshActor",
+      "position": [
+        5595.262794416289,
+        7945.0,
+        15.0
+      ],
+      "bounds_center": [
+        5595.262794416289,
+        7945.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2369",
+      "label": "L3ReuseProps_M5_Rune",
+      "type": "StaticMeshActor",
+      "position": [
+        5404.172910167639,
+        7958.180568190324,
+        234.47619047619048
+      ],
+      "bounds_center": [
+        5404.172910167639,
+        7958.180568190324,
+        236.5
+      ],
+      "size": [
+        54.35374149659947,
+        21.04761992993008,
+        85.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "NoCollision",
+        "Reality",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2412",
+      "label": "L3ReuseProps_M5Return_Frame",
+      "type": "StaticMeshActor",
+      "position": [
+        19399.879246868386,
+        8007.5327862711265,
+        1.3118871023760903
+      ],
+      "bounds_center": [
+        19400.0,
+        8000.0,
+        177.5
+      ],
+      "size": [
+        241.6541796647216,
+        59.63886361935329,
+        355.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2413",
+      "label": "L3ReuseProps_M5Return_Rim_0",
+      "type": "StaticMeshActor",
+      "position": [
+        19510.0,
+        8000.0,
+        15.0
+      ],
+      "bounds_center": [
+        19510.0,
+        8000.0,
+        15.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2414",
+      "label": "L3ReuseProps_M5Return_Rim_1",
+      "type": "StaticMeshActor",
+      "position": [
+        19495.26279441629,
+        8055.0,
+        15.0
+      ],
+      "bounds_center": [
+        19495.26279441629,
+        8055.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2415",
+      "label": "L3ReuseProps_M5Return_Rim_2",
+      "type": "StaticMeshActor",
+      "position": [
+        19455.0,
+        8095.262794416289,
+        15.0
+      ],
+      "bounds_center": [
+        19455.0,
+        8095.262794416289,
+        15.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2416",
+      "label": "L3ReuseProps_M5Return_Rim_3",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        8110.0,
+        15.0
+      ],
+      "bounds_center": [
+        19400.0,
+        8110.0,
+        15.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2417",
+      "label": "L3ReuseProps_M5Return_Rim_4",
+      "type": "StaticMeshActor",
+      "position": [
+        19345.0,
+        8095.262794416289,
+        15.0
+      ],
+      "bounds_center": [
+        19345.0,
+        8095.262794416289,
+        15.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2418",
+      "label": "L3ReuseProps_M5Return_Rim_5",
+      "type": "StaticMeshActor",
+      "position": [
+        19304.73720558371,
+        8055.0,
+        15.0
+      ],
+      "bounds_center": [
+        19304.73720558371,
+        8055.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2419",
+      "label": "L3ReuseProps_M5Return_Rim_6",
+      "type": "StaticMeshActor",
+      "position": [
+        19290.0,
+        8000.0,
+        15.0
+      ],
+      "bounds_center": [
+        19290.0,
+        8000.0,
+        15.0
+      ],
+      "size": [
+        27.0,
+        65.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2420",
+      "label": "L3ReuseProps_M5Return_Rim_7",
+      "type": "StaticMeshActor",
+      "position": [
+        19304.73720558371,
+        7945.0,
+        15.0
+      ],
+      "bounds_center": [
+        19304.73720558371,
+        7945.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2421",
+      "label": "L3ReuseProps_M5Return_Rim_8",
+      "type": "StaticMeshActor",
+      "position": [
+        19345.0,
+        7904.737205583711,
+        15.0
+      ],
+      "bounds_center": [
+        19345.0,
+        7904.737205583711,
+        15.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2422",
+      "label": "L3ReuseProps_M5Return_Rim_9",
+      "type": "StaticMeshActor",
+      "position": [
+        19400.0,
+        7890.0,
+        15.0
+      ],
+      "bounds_center": [
+        19400.0,
+        7890.0,
+        15.0
+      ],
+      "size": [
+        65.0,
+        27.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2423",
+      "label": "L3ReuseProps_M5Return_Rim_10",
+      "type": "StaticMeshActor",
+      "position": [
+        19455.0,
+        7904.737205583711,
+        15.0
+      ],
+      "bounds_center": [
+        19455.0,
+        7904.737205583711,
+        15.0
+      ],
+      "size": [
+        69.79165124598512,
+        55.88268590217922,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2424",
+      "label": "L3ReuseProps_M5Return_Rim_11",
+      "type": "StaticMeshActor",
+      "position": [
+        19495.26279441629,
+        7945.0,
+        15.0
+      ],
+      "bounds_center": [
+        19495.26279441629,
+        7945.0,
+        15.0
+      ],
+      "size": [
+        55.88268590217922,
+        69.79165124598876,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2425",
+      "label": "L3ReuseProps_M5Return_Rune",
+      "type": "StaticMeshActor",
+      "position": [
+        19304.17291016764,
+        7958.180568190324,
+        234.47619047619048
+      ],
+      "bounds_center": [
+        19304.17291016764,
+        7958.180568190324,
+        236.5
+      ],
+      "size": [
+        54.35374149659765,
+        21.04761992993008,
+        85.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "NoCollision",
+        "Memory",
+        "L3_RemainingReuse"
+      ]
+    },
+    {
+      "name": "WML3TargetVisual_3",
+      "label": "L3TargetReuse_StairA",
+      "type": "WML3TargetVisual",
+      "position": [
+        32000.0,
+        8350.0,
+        2050.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8350.0,
+        1954.0
+      ],
+      "size": [
+        140.0,
+        115.0,
+        308.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_TargetVisual",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "WML3TargetVisual_4",
+      "label": "L3TargetReuse_StairB",
+      "type": "WML3TargetVisual",
+      "position": [
+        35000.0,
+        8350.0,
+        2650.0
+      ],
+      "bounds_center": [
+        35000.0,
+        8350.0,
+        2554.0
+      ],
+      "size": [
+        140.0,
+        115.0,
+        308.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_TargetVisual",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_19",
+      "label": "L3CloudRepair_StairA_East_0",
+      "type": "WML3CloudVisual",
+      "position": [
+        32400.0,
+        8000.0,
+        1800.0
+      ],
+      "bounds_center": [
+        32400.0,
+        8000.0,
+        1770.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_20",
+      "label": "L3CloudRepair_StairA_East_1",
+      "type": "WML3CloudVisual",
+      "position": [
+        32510.0,
+        8000.0,
+        1830.0
+      ],
+      "bounds_center": [
+        32510.0,
+        8000.0,
+        1800.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_21",
+      "label": "L3CloudRepair_StairA_East_2",
+      "type": "WML3CloudVisual",
+      "position": [
+        32620.0,
+        8000.0,
+        1860.0
+      ],
+      "bounds_center": [
+        32620.0,
+        8000.0,
+        1830.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_22",
+      "label": "L3CloudRepair_StairA_East_3",
+      "type": "WML3CloudVisual",
+      "position": [
+        32730.0,
+        8000.0,
+        1890.0
+      ],
+      "bounds_center": [
+        32730.0,
+        8000.0,
+        1860.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_23",
+      "label": "L3CloudRepair_StairA_East_4",
+      "type": "WML3CloudVisual",
+      "position": [
+        32840.0,
+        8000.0,
+        1920.0
+      ],
+      "bounds_center": [
+        32840.0,
+        8000.0,
+        1890.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_24",
+      "label": "L3CloudRepair_StairA_East_5",
+      "type": "WML3CloudVisual",
+      "position": [
+        32950.0,
+        8000.0,
+        1950.0
+      ],
+      "bounds_center": [
+        32950.0,
+        8000.0,
+        1920.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_25",
+      "label": "L3CloudRepair_StairA_East_6",
+      "type": "WML3CloudVisual",
+      "position": [
+        33060.0,
+        8000.0,
+        1980.0
+      ],
+      "bounds_center": [
+        33060.0,
+        8000.0,
+        1950.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_26",
+      "label": "L3CloudRepair_StairA_East_7",
+      "type": "WML3CloudVisual",
+      "position": [
+        33170.0,
+        8000.0,
+        2010.0
+      ],
+      "bounds_center": [
+        33170.0,
+        8000.0,
+        1980.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_27",
+      "label": "L3CloudRepair_StairA_East_8",
+      "type": "WML3CloudVisual",
+      "position": [
+        33280.0,
+        8000.0,
+        2040.0
+      ],
+      "bounds_center": [
+        33280.0,
+        8000.0,
+        2010.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_28",
+      "label": "L3CloudRepair_StairA_East_9",
+      "type": "WML3CloudVisual",
+      "position": [
+        33390.0,
+        8000.0,
+        2070.0
+      ],
+      "bounds_center": [
+        33390.0,
+        8000.0,
+        2040.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_29",
+      "label": "L3CloudRepair_StairA_East_10",
+      "type": "WML3CloudVisual",
+      "position": [
+        33500.0,
+        8000.0,
+        2100.0
+      ],
+      "bounds_center": [
+        33500.0,
+        8000.0,
+        2070.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_30",
+      "label": "L3CloudRepair_StairA_East_11",
+      "type": "WML3CloudVisual",
+      "position": [
+        33610.0,
+        8000.0,
+        2130.0
+      ],
+      "bounds_center": [
+        33610.0,
+        8000.0,
+        2100.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_31",
+      "label": "L3CloudRepair_StairA_East_12",
+      "type": "WML3CloudVisual",
+      "position": [
+        33720.0,
+        8000.0,
+        2160.0
+      ],
+      "bounds_center": [
+        33720.0,
+        8000.0,
+        2130.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_32",
+      "label": "L3CloudRepair_StairA_East_13",
+      "type": "WML3CloudVisual",
+      "position": [
+        33830.0,
+        8000.0,
+        2190.0
+      ],
+      "bounds_center": [
+        33830.0,
+        8000.0,
+        2160.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_33",
+      "label": "L3CloudRepair_StairA_East_14",
+      "type": "WML3CloudVisual",
+      "position": [
+        33940.0,
+        8000.0,
+        2220.0
+      ],
+      "bounds_center": [
+        33940.0,
+        8000.0,
+        2190.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_34",
+      "label": "L3CloudRepair_StairA_East_15",
+      "type": "WML3CloudVisual",
+      "position": [
+        34050.0,
+        8000.0,
+        2250.0
+      ],
+      "bounds_center": [
+        34050.0,
+        8000.0,
+        2220.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_35",
+      "label": "L3CloudRepair_StairA_East_16",
+      "type": "WML3CloudVisual",
+      "position": [
+        34160.0,
+        8000.0,
+        2280.0
+      ],
+      "bounds_center": [
+        34160.0,
+        8000.0,
+        2250.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_36",
+      "label": "L3CloudRepair_StairA_East_17",
+      "type": "WML3CloudVisual",
+      "position": [
+        34270.0,
+        8000.0,
+        2310.0
+      ],
+      "bounds_center": [
+        34270.0,
+        8000.0,
+        2280.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_37",
+      "label": "L3CloudRepair_StairA_East_18",
+      "type": "WML3CloudVisual",
+      "position": [
+        34380.0,
+        8000.0,
+        2340.0
+      ],
+      "bounds_center": [
+        34380.0,
+        8000.0,
+        2310.0
+      ],
+      "size": [
+        211.3396759033203,
+        721.3475341796875,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_38",
+      "label": "L3CloudRepair_StairA_East_19",
+      "type": "WML3CloudVisual",
+      "position": [
+        34490.0,
+        8000.0,
+        2370.0
+      ],
+      "bounds_center": [
+        34490.0,
+        8000.0,
+        2340.0
+      ],
+      "size": [
+        211.2958526611328,
+        720.7239990234375,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_39",
+      "label": "L3CloudRepair_StairA_East_20",
+      "type": "WML3CloudVisual",
+      "position": [
+        34600.0,
+        8000.0,
+        2400.0
+      ],
+      "bounds_center": [
+        34600.0,
+        8000.0,
+        2370.0
+      ],
+      "size": [
+        211.9331512451172,
+        718.1625366210938,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_40",
+      "label": "L3CloudRepair_StairA_North_0",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        8400.0,
+        1800.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8400.0,
+        1770.0
+      ],
+      "size": [
+        721.8045654296875,
+        236.38491821289062,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_41",
+      "label": "L3CloudRepair_StairA_North_1",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        8535.0,
+        1830.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8535.0,
+        1800.0
+      ],
+      "size": [
+        721.8214111328125,
+        236.3529815673828,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_42",
+      "label": "L3CloudRepair_StairA_North_2",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        8670.0,
+        1860.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8670.0,
+        1830.0
+      ],
+      "size": [
+        718.8612670898438,
+        236.9036407470703,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_43",
+      "label": "L3CloudRepair_StairA_North_3",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        8805.0,
+        1890.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8805.0,
+        1860.0
+      ],
+      "size": [
+        721.8045654296875,
+        236.38491821289062,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_44",
+      "label": "L3CloudRepair_StairA_North_4",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        8940.0,
+        1920.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8940.0,
+        1890.0
+      ],
+      "size": [
+        721.8214111328125,
+        236.3529815673828,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_45",
+      "label": "L3CloudRepair_StairA_North_5",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        9075.0,
+        1950.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9075.0,
+        1920.0
+      ],
+      "size": [
+        718.8612670898438,
+        236.9036407470703,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_46",
+      "label": "L3CloudRepair_StairA_North_6",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        9210.0,
+        1980.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9210.0,
+        1950.0
+      ],
+      "size": [
+        721.8045654296875,
+        236.38491821289062,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_47",
+      "label": "L3CloudRepair_StairA_North_7",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        9345.0,
+        2010.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9345.0,
+        1980.0
+      ],
+      "size": [
+        721.8214111328125,
+        236.3529815673828,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_48",
+      "label": "L3CloudRepair_StairA_North_8",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        9480.0,
+        2040.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9480.0,
+        2010.0
+      ],
+      "size": [
+        718.8612670898438,
+        236.9036407470703,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_49",
+      "label": "L3CloudRepair_StairA_North_9",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        9615.0,
+        2070.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9615.0,
+        2040.0
+      ],
+      "size": [
+        721.8045654296875,
+        236.38491821289062,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_50",
+      "label": "L3CloudRepair_StairA_North_10",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        9750.0,
+        2100.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9750.0,
+        2070.0
+      ],
+      "size": [
+        721.8214111328125,
+        236.3529815673828,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_55",
+      "label": "L3CloudRepair_StairB_Up_0",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7600.0,
+        2400.0
+      ],
+      "bounds_center": [
+        34999.52801513672,
+        7599.738582611084,
+        2370.0
+      ],
+      "size": [
+        717.935791015625,
+        174.93390655517578,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_56",
+      "label": "L3CloudRepair_StairB_Up_1",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7526.470588235294,
+        2429.4117647058824
+      ],
+      "bounds_center": [
+        34999.82437133789,
+        7526.3813586515535,
+        2399.4117647058824
+      ],
+      "size": [
+        721.2491455078125,
+        174.6480484008789,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_57",
+      "label": "L3CloudRepair_StairB_Up_2",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7452.941176470588,
+        2458.823529411765
+      ],
+      "bounds_center": [
+        35000.209548950195,
+        7452.5564718807445,
+        2428.823529411765
+      ],
+      "size": [
+        720.5216979980469,
+        174.53688049316406,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_58",
+      "label": "L3CloudRepair_StairB_Up_3",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7379.411764705882,
+        2488.235294117647
+      ],
+      "bounds_center": [
+        34999.52801513672,
+        7379.150347316966,
+        2458.235294117647
+      ],
+      "size": [
+        717.935791015625,
+        174.93390655517578,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_59",
+      "label": "L3CloudRepair_StairB_Up_4",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7305.882352941177,
+        2517.6470588235293
+      ],
+      "bounds_center": [
+        34999.82437133789,
+        7305.793123357436,
+        2487.6470588235293
+      ],
+      "size": [
+        721.2491455078125,
+        174.6480484008789,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_60",
+      "label": "L3CloudRepair_StairB_Up_5",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7232.35294117647,
+        2547.0588235294117
+      ],
+      "bounds_center": [
+        35000.209548950195,
+        7231.9682365866265,
+        2517.0588235294117
+      ],
+      "size": [
+        720.5216979980469,
+        174.53688049316406,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_61",
+      "label": "L3CloudRepair_StairB_Up_6",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7158.823529411765,
+        2576.470588235294
+      ],
+      "bounds_center": [
+        34999.52801513672,
+        7158.562112022849,
+        2546.470588235294
+      ],
+      "size": [
+        717.935791015625,
+        174.93390655517578,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_62",
+      "label": "L3CloudRepair_StairB_Up_7",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7085.294117647059,
+        2605.8823529411766
+      ],
+      "bounds_center": [
+        34999.82437133789,
+        7085.204888063318,
+        2575.8823529411766
+      ],
+      "size": [
+        721.2491455078125,
+        174.6480484008789,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_63",
+      "label": "L3CloudRepair_StairB_Up_8",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        7011.764705882353,
+        2635.294117647059
+      ],
+      "bounds_center": [
+        35000.209548950195,
+        7011.380001292509,
+        2605.294117647059
+      ],
+      "size": [
+        720.5216979980469,
+        174.53688049316406,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_64",
+      "label": "L3CloudRepair_StairB_Up_9",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6938.235294117647,
+        2664.705882352941
+      ],
+      "bounds_center": [
+        34999.52801513672,
+        6937.973876728731,
+        2634.705882352941
+      ],
+      "size": [
+        717.935791015625,
+        174.93390655517578,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_65",
+      "label": "L3CloudRepair_StairB_Up_10",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6864.705882352941,
+        2694.1176470588234
+      ],
+      "bounds_center": [
+        34999.82437133789,
+        6864.616652769201,
+        2664.1176470588234
+      ],
+      "size": [
+        721.2491455078125,
+        174.6480484008789,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_66",
+      "label": "L3CloudRepair_StairB_Up_11",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6791.176470588235,
+        2723.529411764706
+      ],
+      "bounds_center": [
+        35000.209548950195,
+        6790.791765998391,
+        2693.529411764706
+      ],
+      "size": [
+        720.5216979980469,
+        174.53688049316406,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_67",
+      "label": "L3CloudRepair_StairB_Up_12",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6717.64705882353,
+        2752.9411764705883
+      ],
+      "bounds_center": [
+        34999.52801513672,
+        6717.385641434614,
+        2722.9411764705883
+      ],
+      "size": [
+        717.935791015625,
+        174.93390655517578,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_68",
+      "label": "L3CloudRepair_StairB_Up_13",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6644.117647058823,
+        2782.3529411764707
+      ],
+      "bounds_center": [
+        34999.82437133789,
+        6644.028417475083,
+        2752.3529411764707
+      ],
+      "size": [
+        721.2491455078125,
+        174.6480484008789,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_69",
+      "label": "L3CloudRepair_StairB_Up_14",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6570.588235294118,
+        2811.764705882353
+      ],
+      "bounds_center": [
+        35000.209548950195,
+        6570.203530704274,
+        2781.764705882353
+      ],
+      "size": [
+        720.5216979980469,
+        174.53688049316406,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_70",
+      "label": "L3CloudRepair_StairB_Up_15",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6497.058823529412,
+        2841.176470588235
+      ],
+      "bounds_center": [
+        34999.52801513672,
+        6496.797406140496,
+        2811.176470588235
+      ],
+      "size": [
+        717.935791015625,
+        174.93390655517578,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_71",
+      "label": "L3CloudRepair_StairB_Up_16",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6423.529411764706,
+        2870.5882352941176
+      ],
+      "bounds_center": [
+        34999.82437133789,
+        6423.440182180966,
+        2840.5882352941176
+      ],
+      "size": [
+        721.2491455078125,
+        174.6480484008789,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_72",
+      "label": "L3CloudRepair_StairB_Up_17",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        6350.0,
+        2900.0
+      ],
+      "bounds_center": [
+        35000.209548950195,
+        6349.615295410156,
+        2870.0
+      ],
+      "size": [
+        720.5216979980469,
+        174.53688049316406,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_73",
+      "label": "L3CloudRepair_StairB_Across_0",
+      "type": "WML3CloudVisual",
+      "position": [
+        35400.0,
+        8000.0,
+        2400.0
+      ],
+      "bounds_center": [
+        35399.69808959961,
+        8000.189834594727,
+        2370.0
+      ],
+      "size": [
+        257.6474914550781,
+        721.5615539550781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_74",
+      "label": "L3CloudRepair_StairB_Across_1",
+      "type": "WML3CloudVisual",
+      "position": [
+        35557.142857142855,
+        8000.0,
+        2407.1428571428573
+      ],
+      "bounds_center": [
+        35557.00422341483,
+        8000.103668212891,
+        2377.1428571428573
+      ],
+      "size": [
+        258.83775329589844,
+        719.8399658203125,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_75",
+      "label": "L3CloudRepair_StairB_Across_2",
+      "type": "WML3CloudVisual",
+      "position": [
+        35714.28571428572,
+        8000.0,
+        2414.285714285714
+      ],
+      "bounds_center": [
+        35714.46117510115,
+        7999.973190307617,
+        2384.285714285714
+      ],
+      "size": [
+        258.1026611328125,
+        721.4101867675781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_76",
+      "label": "L3CloudRepair_StairB_Across_3",
+      "type": "WML3CloudVisual",
+      "position": [
+        35871.42857142857,
+        8000.0,
+        2421.4285714285716
+      ],
+      "bounds_center": [
+        35871.12666102818,
+        8000.189834594727,
+        2391.4285714285716
+      ],
+      "size": [
+        257.6474914550781,
+        721.5615539550781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_77",
+      "label": "L3CloudRepair_StairB_Across_4",
+      "type": "WML3CloudVisual",
+      "position": [
+        36028.57142857143,
+        8000.0,
+        2428.5714285714284
+      ],
+      "bounds_center": [
+        36028.4327948434,
+        8000.103668212891,
+        2398.5714285714284
+      ],
+      "size": [
+        258.83775329589844,
+        719.8399658203125,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_78",
+      "label": "L3CloudRepair_StairB_Across_5",
+      "type": "WML3CloudVisual",
+      "position": [
+        36185.71428571428,
+        8000.0,
+        2435.714285714286
+      ],
+      "bounds_center": [
+        36185.88974652971,
+        7999.973190307617,
+        2405.714285714286
+      ],
+      "size": [
+        258.1026611328125,
+        721.4101867675781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_79",
+      "label": "L3CloudRepair_StairB_Across_6",
+      "type": "WML3CloudVisual",
+      "position": [
+        36342.857142857145,
+        8000.0,
+        2442.8571428571427
+      ],
+      "bounds_center": [
+        36342.555232456754,
+        8000.189834594727,
+        2412.8571428571427
+      ],
+      "size": [
+        257.6474914550781,
+        721.5615539550781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_80",
+      "label": "L3CloudRepair_StairB_Across_7",
+      "type": "WML3CloudVisual",
+      "position": [
+        36500.0,
+        8000.0,
+        2450.0
+      ],
+      "bounds_center": [
+        36499.86136627197,
+        8000.103668212891,
+        2420.0
+      ],
+      "size": [
+        258.83775329589844,
+        719.8399658203125,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_81",
+      "label": "L3CloudRepair_StairB_Across_8",
+      "type": "WML3CloudVisual",
+      "position": [
+        36657.142857142855,
+        8000.0,
+        2457.1428571428573
+      ],
+      "bounds_center": [
+        36657.318317958285,
+        7999.973190307617,
+        2427.1428571428573
+      ],
+      "size": [
+        258.1026611328125,
+        721.4101867675781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_82",
+      "label": "L3CloudRepair_StairB_Across_9",
+      "type": "WML3CloudVisual",
+      "position": [
+        36814.28571428572,
+        8000.0,
+        2464.285714285714
+      ],
+      "bounds_center": [
+        36813.98380388533,
+        8000.189834594727,
+        2434.285714285714
+      ],
+      "size": [
+        257.6474914550781,
+        721.5615539550781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_83",
+      "label": "L3CloudRepair_StairB_Across_10",
+      "type": "WML3CloudVisual",
+      "position": [
+        36971.42857142857,
+        8000.0,
+        2471.4285714285716
+      ],
+      "bounds_center": [
+        36971.289937700545,
+        8000.103668212891,
+        2441.4285714285716
+      ],
+      "size": [
+        258.83775329589844,
+        719.8399658203125,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_84",
+      "label": "L3CloudRepair_StairB_Across_11",
+      "type": "WML3CloudVisual",
+      "position": [
+        37128.57142857143,
+        8000.0,
+        2478.5714285714284
+      ],
+      "bounds_center": [
+        37128.74688938686,
+        7999.973190307617,
+        2448.5714285714284
+      ],
+      "size": [
+        258.1026611328125,
+        721.4101867675781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_85",
+      "label": "L3CloudRepair_StairB_Across_12",
+      "type": "WML3CloudVisual",
+      "position": [
+        37285.71428571428,
+        8000.0,
+        2485.714285714286
+      ],
+      "bounds_center": [
+        37285.41237531389,
+        8000.189834594727,
+        2455.714285714286
+      ],
+      "size": [
+        257.6474914550781,
+        721.5615539550781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_86",
+      "label": "L3CloudRepair_StairB_Across_13",
+      "type": "WML3CloudVisual",
+      "position": [
+        37442.857142857145,
+        8000.0,
+        2492.8571428571427
+      ],
+      "bounds_center": [
+        37442.71850912912,
+        8000.103668212891,
+        2462.8571428571427
+      ],
+      "size": [
+        258.83775329589844,
+        719.8399658203125,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_87",
+      "label": "L3CloudRepair_StairB_Across_14",
+      "type": "WML3CloudVisual",
+      "position": [
+        37600.0,
+        8000.0,
+        2500.0
+      ],
+      "bounds_center": [
+        37600.17546081543,
+        7999.973190307617,
+        2470.0
+      ],
+      "size": [
+        258.1026611328125,
+        721.4101867675781,
+        60.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_131",
+      "label": "L3CloudRepair_L3Art_Fountain_Coping-3500",
+      "type": "WML3CloudVisual",
+      "position": [
+        5050.0,
+        8500.0,
+        120.0
+      ],
+      "bounds_center": [
+        5050.0,
+        8500.0,
+        120.0
+      ],
+      "size": [
+        60.0,
+        760.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_132",
+      "label": "L3CloudRepair_L3Art_Fountain_Coping3500",
+      "type": "WML3CloudVisual",
+      "position": [
+        5750.0,
+        8500.0,
+        120.0
+      ],
+      "bounds_center": [
+        5750.0,
+        8500.0,
+        120.0
+      ],
+      "size": [
+        60.0,
+        760.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_133",
+      "label": "L3CloudRepair_L3Art_Fountain_Coping0-350",
+      "type": "WML3CloudVisual",
+      "position": [
+        5400.0,
+        8150.0,
+        120.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8150.0,
+        120.0
+      ],
+      "size": [
+        700.0,
+        60.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_134",
+      "label": "L3CloudRepair_L3Art_Fountain_Coping0350",
+      "type": "WML3CloudVisual",
+      "position": [
+        5400.0,
+        8850.0,
+        120.0
+      ],
+      "bounds_center": [
+        5400.0,
+        8850.0,
+        120.0
+      ],
+      "size": [
+        700.0,
+        60.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_135",
+      "label": "L3CloudRepair_L3Art_Fountain_Stem",
+      "type": "WML3CloudVisual",
+      "position": [
+        5493.500172913878,
+        7760.7480198339745,
+        379.7472951218095
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        245.0
+      ],
+      "size": [
+        187.00034582775515,
+        1478.5039603320492,
+        300.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_136",
+      "label": "L3CloudRepair_L3Art_Fountain_Bowl220",
+      "type": "WML3CloudVisual",
+      "position": [
+        5400.0,
+        8500.0,
+        197.5
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        220.0
+      ],
+      "size": [
+        300.0,
+        300.0,
+        45.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_137",
+      "label": "L3CloudRepair_L3Art_Fountain_Bowl400",
+      "type": "WML3CloudVisual",
+      "position": [
+        5400.0,
+        8500.0,
+        377.5
+      ],
+      "bounds_center": [
+        5400.0,
+        8500.0,
+        400.0
+      ],
+      "size": [
+        200.0,
+        200.0,
+        45.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_138",
+      "label": "L3CloudRepair_L3Art_Lever_Pedestal",
+      "type": "WML3CloudVisual",
+      "position": [
+        4900.0,
+        8120.0,
+        -96.25
+      ],
+      "bounds_center": [
+        4900.0,
+        8120.0,
+        55.0
+      ],
+      "size": [
+        100.0,
+        80.0,
+        302.5
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_139",
+      "label": "L3CloudRepair_L3Art_Lever_Pivot",
+      "type": "WML3CloudVisual",
+      "position": [
+        4900.0,
+        8120.000002479554,
+        128.45238095238096
+      ],
+      "bounds_center": [
+        4900.0,
+        8120.000002479554,
+        130.0
+      ],
+      "size": [
+        65.0,
+        65.0,
+        65.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_140",
+      "label": "L3CloudRepair_L3Art_Lever_Handle",
+      "type": "WML3CloudVisual",
+      "position": [
+        4900.0,
+        8095.0,
+        180.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8095.0,
+        180.0
+      ],
+      "size": [
+        75.48009681035728,
+        18.0,
+        134.49021889646355
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_141",
+      "label": "L3CloudRepair_L3Art_Lever_Grip",
+      "type": "WML3CloudVisual",
+      "position": [
+        4900.0,
+        8065.0,
+        240.0
+      ],
+      "bounds_center": [
+        4900.0,
+        8065.0,
+        240.0
+      ],
+      "size": [
+        100.0,
+        30.0,
+        30.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_142",
+      "label": "L3CloudRepair_L3Art_Fountain_Pipe",
+      "type": "WML3CloudVisual",
+      "position": [
+        5050.0,
+        8120.0,
+        30.0
+      ],
+      "bounds_center": [
+        5050.0,
+        8120.0,
+        30.0
+      ],
+      "size": [
+        250.0,
+        40.0,
+        40.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_145",
+      "label": "L3CloudRepair_L3Art_StairA_Bearing",
+      "type": "WML3CloudVisual",
+      "position": [
+        32000.0,
+        8000.0,
+        1507.5
+      ],
+      "bounds_center": [
+        32000.0,
+        8000.0,
+        1700.0
+      ],
+      "size": [
+        620.0,
+        620.0,
+        385.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_146",
+      "label": "L3CloudRepair_L3Art_StairA_GearHub-360",
+      "type": "WML3CloudVisual",
+      "position": [
+        31640.0,
+        8000.0,
+        1757.6190476190477
+      ],
+      "bounds_center": [
+        31640.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_147",
+      "label": "L3CloudRepair_L3Art_StairA_GearHub360",
+      "type": "WML3CloudVisual",
+      "position": [
+        32360.0,
+        8000.0,
+        1757.6190476190477
+      ],
+      "bounds_center": [
+        32360.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_148",
+      "label": "L3CloudRepair_L3Art_StairB_Bearing",
+      "type": "WML3CloudVisual",
+      "position": [
+        35000.0,
+        8000.0,
+        2107.5
+      ],
+      "bounds_center": [
+        35000.0,
+        8000.0,
+        2300.0
+      ],
+      "size": [
+        620.0,
+        620.0,
+        385.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_149",
+      "label": "L3CloudRepair_L3Art_StairB_GearHub-360",
+      "type": "WML3CloudVisual",
+      "position": [
+        34640.0,
+        8000.0,
+        2357.6190476190477
+      ],
+      "bounds_center": [
+        34640.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    },
+    {
+      "name": "WML3CloudVisual_150",
+      "label": "L3CloudRepair_L3Art_StairB_GearHub360",
+      "type": "WML3CloudVisual",
+      "position": [
+        35360.0,
+        8000.0,
+        2357.6190476190477
+      ],
+      "bounds_center": [
+        35360.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        140.0,
+        100.0
+      ],
+      "visible": true,
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "tags": [
+        "L3_CloudMechanismRepair",
+        "NoCollision"
+      ]
+    }
+  ]
+}

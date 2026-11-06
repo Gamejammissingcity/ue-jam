@@ -1,0 +1,9 @@
+{
+  "maps_unchanged": true,
+  "views": [
+    "01_cloud_entry",
+    "02_stairs_east_up",
+    "03_stairs_north_across",
+    "04_step_edge_close"
+  ]
+}

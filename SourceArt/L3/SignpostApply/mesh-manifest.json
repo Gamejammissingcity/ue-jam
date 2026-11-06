@@ -1,0 +1,58 @@
+[
+  {
+    "type": "A",
+    "part": "Board",
+    "name": "SM_L3Sign_A_Board",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\SignpostApply\\A_Board.obj",
+    "source": "ArrowSign.glb",
+    "size_cm": [
+      186.01677380502224,
+      14.727851979970952,
+      101.65138906524096
+    ],
+    "triangles": 76,
+    "obj_y_reflected_for_unreal": true
+  },
+  {
+    "type": "A",
+    "part": "Post",
+    "name": "SM_L3Sign_A_Post",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\SignpostApply\\A_Post.obj",
+    "source": "ArrowSign.glb",
+    "size_cm": [
+      22.136664483696222,
+      22.13669102266729,
+      205.23650204740923
+    ],
+    "triangles": 44,
+    "obj_y_reflected_for_unreal": true
+  },
+  {
+    "type": "D",
+    "part": "Post",
+    "name": "SM_L3Sign_D_Post",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\SignpostApply\\D_Post.obj",
+    "source": "WoodenSignCore.glb",
+    "size_cm": [
+      15.959347801981494,
+      3.0408031307160828,
+      198.18166295966893
+    ],
+    "triangles": 12,
+    "obj_y_reflected_for_unreal": true
+  },
+  {
+    "type": "D",
+    "part": "Board",
+    "name": "SM_L3Sign_D_Board",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\SignpostApply\\D_Board.obj",
+    "source": "WoodenSignCore.glb",
+    "size_cm": [
+      143.92000623047352,
+      2.7303820559809484,
+      84.13071756078821
+    ],
+    "triangles": 80,
+    "obj_y_reflected_for_unreal": true
+  }
+]

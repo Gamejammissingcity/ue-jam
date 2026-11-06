@@ -1,0 +1,174 @@
+{
+  "summary": [
+    {
+      "count": 1,
+      "mode": "Base",
+      "gpu_ms": 2.488575,
+      "draw_calls": 216.0,
+      "round_medians": [
+        2.4992,
+        2.47795
+      ],
+      "increment_ms": 0.0
+    },
+    {
+      "count": 1,
+      "mode": "Lite",
+      "gpu_ms": 2.500325,
+      "draw_calls": 362.0,
+      "round_medians": [
+        2.4999000000000002,
+        2.50075
+      ],
+      "increment_ms": 0.01175000000000015
+    },
+    {
+      "count": 1,
+      "mode": "Plus",
+      "gpu_ms": 2.487625,
+      "draw_calls": 365.0,
+      "round_medians": [
+        2.5210999999999997,
+        2.4541500000000003
+      ],
+      "increment_ms": -0.0009500000000000064
+    },
+    {
+      "count": 4,
+      "mode": "Base",
+      "gpu_ms": 2.463425,
+      "draw_calls": 247.5,
+      "round_medians": [
+        2.47755,
+        2.4493
+      ],
+      "increment_ms": 0.0
+    },
+    {
+      "count": 4,
+      "mode": "Lite",
+      "gpu_ms": 2.5263,
+      "draw_calls": 673.0,
+      "round_medians": [
+        2.5181,
+        2.5345000000000004
+      ],
+      "increment_ms": 0.06287500000000001
+    },
+    {
+      "count": 4,
+      "mode": "Plus",
+      "gpu_ms": 2.53605,
+      "draw_calls": 685.0,
+      "round_medians": [
+        2.5378499999999997,
+        2.53425
+      ],
+      "increment_ms": 0.07262499999999994
+    }
+  ],
+  "runs": [
+    {
+      "mode": "Base",
+      "count": 1,
+      "round": 1,
+      "gpu_ms": 2.4992,
+      "p95_ms": 2.5771,
+      "draw_calls": 216.0
+    },
+    {
+      "mode": "Lite",
+      "count": 1,
+      "round": 1,
+      "gpu_ms": 2.4999000000000002,
+      "p95_ms": 2.5509,
+      "draw_calls": 362.0
+    },
+    {
+      "mode": "Plus",
+      "count": 1,
+      "round": 1,
+      "gpu_ms": 2.5210999999999997,
+      "p95_ms": 2.6038,
+      "draw_calls": 365.0
+    },
+    {
+      "mode": "Base",
+      "count": 4,
+      "round": 1,
+      "gpu_ms": 2.47755,
+      "p95_ms": 2.5601,
+      "draw_calls": 248.0
+    },
+    {
+      "mode": "Lite",
+      "count": 4,
+      "round": 1,
+      "gpu_ms": 2.5181,
+      "p95_ms": 2.5885,
+      "draw_calls": 673.0
+    },
+    {
+      "mode": "Plus",
+      "count": 4,
+      "round": 1,
+      "gpu_ms": 2.5378499999999997,
+      "p95_ms": 2.5956,
+      "draw_calls": 685.0
+    },
+    {
+      "mode": "Plus",
+      "count": 1,
+      "round": 2,
+      "gpu_ms": 2.4541500000000003,
+      "p95_ms": 2.5211,
+      "draw_calls": 365.0
+    },
+    {
+      "mode": "Lite",
+      "count": 1,
+      "round": 2,
+      "gpu_ms": 2.50075,
+      "p95_ms": 2.5534,
+      "draw_calls": 362.0
+    },
+    {
+      "mode": "Base",
+      "count": 1,
+      "round": 2,
+      "gpu_ms": 2.47795,
+      "p95_ms": 2.5413,
+      "draw_calls": 216.0
+    },
+    {
+      "mode": "Plus",
+      "count": 4,
+      "round": 2,
+      "gpu_ms": 2.53425,
+      "p95_ms": 2.5959,
+      "draw_calls": 685.0
+    },
+    {
+      "mode": "Lite",
+      "count": 4,
+      "round": 2,
+      "gpu_ms": 2.5345000000000004,
+      "p95_ms": 2.6071,
+      "draw_calls": 673.0
+    },
+    {
+      "mode": "Base",
+      "count": 4,
+      "round": 2,
+      "gpu_ms": 2.4493,
+      "p95_ms": 2.5104,
+      "draw_calls": 247.0
+    }
+  ],
+  "campaign_maps_unchanged": true,
+  "hardware": "RTX 4060 Laptop GPU, driver 592.82",
+  "context": "Single UE editor, offscreen 1920x1080 window, 100% screen percentage, fixed view, 120fps cap; editor GPUTime includes UI, not packaged-game timing",
+  "frames_per_capture": 300,
+  "discarded_frames": 30,
+  "rounds": 2
+}

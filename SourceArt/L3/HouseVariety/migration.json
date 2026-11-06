@@ -1,0 +1,345 @@
+{
+  "source_ref": "7c5c180",
+  "files": [
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.uasset",
+      "sha256": "c4f831d980fec09beda58fbea40c3a66b67c8f31d472ac3da09ff034d606bf50"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.uasset",
+      "sha256": "aa4a424ea7742abf6e96f3e697b7b3e096a880a3b1cce84b029e52d2c0682894"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.uasset",
+      "sha256": "357fb04c2613aedbfedf907ccb385344d2f286a3bed60ccdc719c6131645801c"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.uasset",
+      "sha256": "8d0994365757add32785a85ecf2c9ec66a4ab09d58ea9d9985bface7477edc3b"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.uasset",
+      "sha256": "3f30d0b7328963c48a96b95934d6f7e79a6e8b1ec143ebb4f4336f4b27aade0b"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.uasset",
+      "sha256": "1b126e4949f39de8a1667304781f2454c89099bcede054df566b96f7506154c5"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.uasset",
+      "sha256": "5e70b4a63aff6b7a92e48945458dd5abf0beb17b6b697a8c221a48451bf7c643"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.uasset",
+      "sha256": "f6fd56d352e7a86ea62d6a39d53a43fa2f4065e5c10ad2adbc3ceb28891d9088"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.uasset",
+      "sha256": "2931bd574997a20dfb5a4d416e6f2e41ed6e6f0b9d9e96602d2e89d707a88caa"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.uasset",
+      "sha256": "d23f691e3857e4a2a297e7aa77f3a0f1cb010b2b12ab1515b285a0f2f50d87f6"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.uasset",
+      "sha256": "1d251fa2382c0d9047538561435ddcf85bb1ba7e29b52e6f457d5bcffb995684"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.uasset",
+      "sha256": "31dfa5d3b27597ae1a78549f76bd4d44953033a8f15a4d2477d151ccee4f5314"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.uasset",
+      "sha256": "8dcc8247057a2aecc7f165f33b7259701540f6781283882e11e30f83f94de51f"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.uasset",
+      "sha256": "8ac85d2eddcabb67acd779a14c0f42bff11859d0eb9b0a0da34447a07b6dd0a8"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.uasset",
+      "sha256": "29a6ade286329cf5d7ddb78feb96d0bdab5adb8908ed97c9358847be6a0d22d6"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.uasset",
+      "sha256": "76b81c4f030b93a099f1d624d0f412341126bf18134ce40b196e4f54409e5896"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.uasset",
+      "sha256": "fdffc191d3925bccad8deabdeabcb1aec96cf1b2d0659beb9c7aad0c14c3e44e"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.uasset",
+      "sha256": "ae3cf4e1a2b98ad6d51e6eb76ef5f465b78083632ceb4936a53df896008cc5f3"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.uasset",
+      "sha256": "0a1eb8f4b1e83d08c398c2c25030aba1920bab2758c08c3a8709845782572a4a"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.uasset",
+      "sha256": "c20987247022a276495332b30a4ac5fce14938c00136ef6a42c91fd0bff7ae09"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.uasset",
+      "sha256": "2047b49ffe4ae3da3d2916e582925bc2c8b1e627575939b59d9f1fa66756efae"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.uasset",
+      "sha256": "54b29fb768f012f96459da6e0faa166a805f657663ebaf461f93374f1819ad08"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.uasset",
+      "sha256": "a3e04b09dc58d1e68db7b5dac24b8483c1fbd3715df1cb9dd7b3c51aab772d55"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.uasset",
+      "sha256": "3837e30dc8bab61588d977f3986fa7390b8db2e5d76df56561fbdab1d2cc1928"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.uasset",
+      "sha256": "35c4169b8dd812083a52e5481edb86b02a275d93234d8e6c7b533b1447d7cae6"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.uasset",
+      "sha256": "a6b9923fd0dc5d6dd9054d27873826aee9b6ff2850a5bebb653a880eb885d985"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.uasset",
+      "sha256": "0a67efc9d098e2eaf2aea1b6b60aee8c6f4b5d7c389bb30e98585bad0b5456da"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.uasset",
+      "sha256": "5560e84d7bf66871d045213415bdc66f44a220df2a6db7546480c38c353df0d0"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.uasset",
+      "sha256": "88312f211df4ba3e1d3505a17ce703528377f0c31c5405fab34441be771ce0f1"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.uasset",
+      "sha256": "c8b0f84871d5db9b1c35a91e4df3577057207fb8249fda25e4ed69b46bf467d0"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.uasset",
+      "sha256": "1e810bc11946b833e4fc0d227d06e2af300546a546fd9afd3ac979724e51123a"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.uasset",
+      "sha256": "9496eeb61433975df89b3f1711f05d6d23db0df3d70c463e07d47110350bfc01"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.uasset",
+      "sha256": "e75c8ab26e20d65625464d6d114c1b45c18a4e4380d6a263c8945a94e76b6120"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.uasset",
+      "sha256": "b51b9f780dad9d63dfb91356e017cc4f824dfd7050e8d8d256748c1da10806b7"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.uasset",
+      "sha256": "5e4cdfc6f378724f12a1e53aac8da6d9faff8ff63fb0c3d411d2a7c8c3fc94b8"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.uasset",
+      "sha256": "99f2155446110ee1bfa4ac41830ee17a70c80f3e5c72bacda18bbe1c59f8dad0"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.uasset",
+      "sha256": "ad164fb47ebae190f1ae1df2bac05ca069be5190e07d4c102ee918610259933a"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.uasset",
+      "sha256": "5d5dd8cc8eb4266e9d0f563ee0de9006db1cbeae1d51774c5eedf35fc4af11e7"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.uasset",
+      "sha256": "d8d9be1b0d4ba77f450b9325f09bf226b3478033c7f0e90c789090ed1dc55e49"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.uasset",
+      "sha256": "b5750189aaaabadc1c9c3c242449549aa627f9a0bd0d08632eea0a3c9b31fbd1"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.uasset",
+      "sha256": "ff796e262aa1b4cc0a188a4be46a86d4ee95ae4f156d922cc307b889a173d4b1"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.uasset",
+      "sha256": "f259753223267d4ad594980a3a50da328318d7a42c6de0ea01a26ffbac4ac12e"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_Plaster.uasset",
+      "sha256": "c221efb8f1d3d4dbe235b2b49e4d0be1809357d7161783d0bb50196082d94371"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_RoofTiles_Red.uasset",
+      "sha256": "d03669806f4d4e3f2493f72900167ad4c81c03713597356973d3edb87f102df1"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_Stone_Dark.uasset",
+      "sha256": "6adf1d1f024f671c23d6c44b875396afe2bb73f6f03b1ac879bfc86a46e2be21"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_Stone_Light.uasset",
+      "sha256": "04af0abc7e6a20b6b025feab6c77d5a7967b680b364937bb443b36841a4b3b52"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_Windows.uasset",
+      "sha256": "f5633bf15bc068542ca894723115c65aba63c2c621ebde8b9c180e83af637509"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_Wood.uasset",
+      "sha256": "d43b1da98f1b6b958476fd97e18fb4165e56e533e3b6e3c0cc3bec11a4123b30"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/MI_L2_Wood_Light.uasset",
+      "sha256": "b4a942b3cbf7e03e4446b4022d7b5d48806cb2660806bd9bcc471cc214b08f13"
+    },
+    {
+      "path": "Content/Art/L2/BuildingStyle/M_L1PaintedStructure.uasset",
+      "sha256": "03f2912bdaf4a728c077834ae901c7c2adee1f854a064aa3c2b46203afc1b710"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.uasset",
+      "sha256": "16994fb784889707a1e2ba22641667f73521b6185201fb78015a659a21d20599"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.uasset",
+      "sha256": "8c67b103643549d0d7c29a9dabae7d582925087a3c8c47ced7c7d6bc6b07842b"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.uasset",
+      "sha256": "da58ee2d1265c064236973c3f3672e5699293a43321da490ec2c15b59db4ac82"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.uasset",
+      "sha256": "d36215aa4b9154c0293fcd765ca258554396868cd4dc16b6ef7e81438a56d8cf"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.uasset",
+      "sha256": "d0d4ab7c02eda1c55d3c2939712e73b8377a5a37c8b8a4cb2a07fe128746778d"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.uasset",
+      "sha256": "f900c31bb5fd3e5559515a47c8ad26dde50b1f8dbbbc30a47d3a59fb127901ec"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.uasset",
+      "sha256": "912f2faaf7f13ed9c261773bd78e367ed39a8f68ab6bb0089f110eea6004cf5e"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.uasset",
+      "sha256": "31face6fe081337082c828a31e15dbba914a007b6fd5ff303e598b59170c4526"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Props_MI_Banner.uasset",
+      "sha256": "383c129b188380ebdcb0e961e320ceb1a23f1d20a034f2c155ced1cf0ddf1e16"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Props_MI_Page_Empty.uasset",
+      "sha256": "b0353ba9ff9b612961237e4f283a03f1184baf7fabc6272e8ee107f66e42cfc7"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.uasset",
+      "sha256": "c909be879581fa2b3d290984a10e4b3c0d2d3d207f44c50b24399f4de3d296c9"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.uasset",
+      "sha256": "f30716fa2fc7580b989aa953b01f11b48864019359873b4742997184a3f84470"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.uasset",
+      "sha256": "d53092689498ebf2cce904cd990b5a10895bb65c9b55772c9b0d34cea3c2007c"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_Brick.uasset",
+      "sha256": "49bbda700a65bfb355e70f2eabd715ee9af796bf99ae03a2938dab5fbad5d681"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_Plaster.uasset",
+      "sha256": "66f39e87979befd5029a0aea48d1084e3e20c7416e197996b565f44f4c63388b"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_RockTrim.uasset",
+      "sha256": "76b71d5146f70fa6825eee4aa11c81befd5a7c911f18ff2c43f715901f6c2029"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_RoundTiles.uasset",
+      "sha256": "7d14f7f2509cb479d33f185a1c365df379385eaf7c47b8e93a673474b92434c1"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_Vine.uasset",
+      "sha256": "0c89655373716c5225139bdc73e90c8060793cf31c4e1041e97eb1f384c8be0e"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_WindowGlass.uasset",
+      "sha256": "6c7945d3a101d959849505261f65bb8ab02a2cd66eebb4e603187b5609d49e1e"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.uasset",
+      "sha256": "caeccf225241d94d446d1f98d385e9243f4b588204dcf5f0b56d7be0ca06bbd4"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_DarkTimber.uasset",
+      "sha256": "172c2c2a4a19c6a015e40028f319734d0b4c49cad597ec467ca55c7f6df2e0bc"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_MI_MetalOrnaments.uasset",
+      "sha256": "cf79494fe94d8edc432edbe38d64be8df60feaaec4b326d45a72b5c1bd8e1d3c"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_MI_UnevenBrick.uasset",
+      "sha256": "bebc9442efc6d1c03f34aa4e7c6aea6486b82d35a3e6e3f4bbcd180a688ba44d"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_MI_WoodTrim_Wear.uasset",
+      "sha256": "a588816703ee65a2a4568a9339f982ab578c6ea1ffdcab835ecc1a75b045694a"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Meadow.uasset",
+      "sha256": "7721c1c33db971fc0ada4c60930c233f5675ec5a9ca747b4a5877f8cf02a3fb8"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Mountain0.uasset",
+      "sha256": "741e366907335bb60ace8e56b0d7bfee814db1ba4732300b5c9104052bf07c75"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Mountain1.uasset",
+      "sha256": "e848f0ba862680f273c1a0be7d04e3e5c04739ccf80e914ab7896df5091704a7"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Mountain2.uasset",
+      "sha256": "a10b04dd2bb2c7aa0a11c2d4844ac6f4d86440f7331185fa43bdb5f072c74a2b"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Mountain3.uasset",
+      "sha256": "02cbfa610fa2aaf4c90b3d2df7413d95130e7877eb94e74a748eab082defc2be"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Plaster0.uasset",
+      "sha256": "ab0d1e5deb8fd28e9fce1ddeacbc7247ad346d4ae605c7f3802b0fca69f4df7b"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Plaster1.uasset",
+      "sha256": "d7c39a6aea232db004d974b9ba3cf1b357ac046fa02dbea4cc16962f561330af"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Plaster2.uasset",
+      "sha256": "466783ca4fe66cebd9c5278bcbd4dcb3f98065fcb68b2b860ae7c28cb0dbd02c"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_Plaster3.uasset",
+      "sha256": "2bab9ffa911eef4c14c14d7a2a737c5475b687a77b71064b61a05f71cdf6e634"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_StoneMass.uasset",
+      "sha256": "cc21eb27f4923cf1ca012402531559c191ee61d3a3784952e206649820830fbd"
+    },
+    {
+      "path": "Content/Art/L2/Town/Materials/M_Town_StoneRoad.uasset",
+      "sha256": "b1b21fcc8bcfb54a0dd681d108332f0bd2ce3a754608c47056a74f523e159d1f"
+    }
+  ]
+}

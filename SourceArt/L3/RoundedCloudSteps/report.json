@@ -1,0 +1,2308 @@
+{
+  "replacements": [
+    {
+      "actor": "WML3CloudVisual_3",
+      "source": "WML3Block_181",
+      "id": "CloudEntryStairs_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V0.SM_CloudTread_1586_6500_V0",
+      "position": [
+        29700.0,
+        8000.0,
+        1400.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_4",
+      "source": "WML3Block_182",
+      "id": "CloudEntryStairs_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V1.SM_CloudTread_1586_6500_V1",
+      "position": [
+        29828.57143,
+        8000.0,
+        1428.57143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_5",
+      "source": "WML3Block_183",
+      "id": "CloudEntryStairs_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V2.SM_CloudTread_1586_6500_V2",
+      "position": [
+        29957.14286,
+        8000.0,
+        1457.14286
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_6",
+      "source": "WML3Block_184",
+      "id": "CloudEntryStairs_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V0.SM_CloudTread_1586_6500_V0",
+      "position": [
+        30085.71429,
+        8000.0,
+        1485.71429
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_7",
+      "source": "WML3Block_185",
+      "id": "CloudEntryStairs_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V1.SM_CloudTread_1586_6500_V1",
+      "position": [
+        30214.28571,
+        8000.0,
+        1514.28571
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_8",
+      "source": "WML3Block_186",
+      "id": "CloudEntryStairs_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V2.SM_CloudTread_1586_6500_V2",
+      "position": [
+        30342.85714,
+        8000.0,
+        1542.85714
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_9",
+      "source": "WML3Block_187",
+      "id": "CloudEntryStairs_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V0.SM_CloudTread_1586_6500_V0",
+      "position": [
+        30471.42857,
+        8000.0,
+        1571.42857
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_10",
+      "source": "WML3Block_188",
+      "id": "CloudEntryStairs_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V1.SM_CloudTread_1586_6500_V1",
+      "position": [
+        30600.0,
+        8000.0,
+        1600.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_11",
+      "source": "WML3Block_189",
+      "id": "CloudEntryStairs_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V2.SM_CloudTread_1586_6500_V2",
+      "position": [
+        30728.57143,
+        8000.0,
+        1628.57143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_12",
+      "source": "WML3Block_190",
+      "id": "CloudEntryStairs_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V0.SM_CloudTread_1586_6500_V0",
+      "position": [
+        30857.14286,
+        8000.0,
+        1657.14286
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_13",
+      "source": "WML3Block_191",
+      "id": "CloudEntryStairs_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V1.SM_CloudTread_1586_6500_V1",
+      "position": [
+        30985.71429,
+        8000.0,
+        1685.71429
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_14",
+      "source": "WML3Block_192",
+      "id": "CloudEntryStairs_11",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V2.SM_CloudTread_1586_6500_V2",
+      "position": [
+        31114.28571,
+        8000.0,
+        1714.28571
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_15",
+      "source": "WML3Block_193",
+      "id": "CloudEntryStairs_12",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V0.SM_CloudTread_1586_6500_V0",
+      "position": [
+        31242.85714,
+        8000.0,
+        1742.85714
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_16",
+      "source": "WML3Block_194",
+      "id": "CloudEntryStairs_13",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V1.SM_CloudTread_1586_6500_V1",
+      "position": [
+        31371.42857,
+        8000.0,
+        1771.42857
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_17",
+      "source": "WML3Block_195",
+      "id": "CloudEntryStairs_14",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V2.SM_CloudTread_1586_6500_V2",
+      "position": [
+        31500.0,
+        8000.0,
+        1800.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 158.57142857142858,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_19",
+      "source": "WML3Block_198",
+      "id": "StairA_East_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        32400.0,
+        8000.0,
+        1800.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_20",
+      "source": "WML3Block_199",
+      "id": "StairA_East_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        32510.0,
+        8000.0,
+        1830.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_21",
+      "source": "WML3Block_200",
+      "id": "StairA_East_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        32620.0,
+        8000.0,
+        1860.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_22",
+      "source": "WML3Block_201",
+      "id": "StairA_East_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        32730.0,
+        8000.0,
+        1890.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_23",
+      "source": "WML3Block_202",
+      "id": "StairA_East_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        32840.0,
+        8000.0,
+        1920.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_24",
+      "source": "WML3Block_203",
+      "id": "StairA_East_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        32950.0,
+        8000.0,
+        1950.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_25",
+      "source": "WML3Block_204",
+      "id": "StairA_East_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        33060.0,
+        8000.0,
+        1980.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_26",
+      "source": "WML3Block_205",
+      "id": "StairA_East_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        33170.0,
+        8000.0,
+        2010.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_27",
+      "source": "WML3Block_206",
+      "id": "StairA_East_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        33280.0,
+        8000.0,
+        2040.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_28",
+      "source": "WML3Block_207",
+      "id": "StairA_East_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        33390.0,
+        8000.0,
+        2070.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_29",
+      "source": "WML3Block_208",
+      "id": "StairA_East_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        33500.0,
+        8000.0,
+        2100.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_30",
+      "source": "WML3Block_209",
+      "id": "StairA_East_11",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        33610.0,
+        8000.0,
+        2130.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_31",
+      "source": "WML3Block_210",
+      "id": "StairA_East_12",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        33720.0,
+        8000.0,
+        2160.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_32",
+      "source": "WML3Block_211",
+      "id": "StairA_East_13",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        33830.0,
+        8000.0,
+        2190.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_33",
+      "source": "WML3Block_212",
+      "id": "StairA_East_14",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        33940.0,
+        8000.0,
+        2220.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_34",
+      "source": "WML3Block_213",
+      "id": "StairA_East_15",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        34050.0,
+        8000.0,
+        2250.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_35",
+      "source": "WML3Block_214",
+      "id": "StairA_East_16",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        34160.0,
+        8000.0,
+        2280.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_36",
+      "source": "WML3Block_215",
+      "id": "StairA_East_17",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        34270.0,
+        8000.0,
+        2310.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_37",
+      "source": "WML3Block_216",
+      "id": "StairA_East_18",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "position": [
+        34380.0,
+        8000.0,
+        2340.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_38",
+      "source": "WML3Block_217",
+      "id": "StairA_East_19",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "position": [
+        34490.0,
+        8000.0,
+        2370.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_39",
+      "source": "WML3Block_218",
+      "id": "StairA_East_20",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "position": [
+        34600.0,
+        8000.0,
+        2400.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 140.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_40",
+      "source": "WML3Block_219",
+      "id": "StairA_North_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "position": [
+        32000.0,
+        8400.0,
+        1800.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_41",
+      "source": "WML3Block_220",
+      "id": "StairA_North_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "position": [
+        32000.0,
+        8535.0,
+        1830.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_42",
+      "source": "WML3Block_221",
+      "id": "StairA_North_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "position": [
+        32000.0,
+        8670.0,
+        1860.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_43",
+      "source": "WML3Block_222",
+      "id": "StairA_North_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "position": [
+        32000.0,
+        8805.0,
+        1890.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_44",
+      "source": "WML3Block_223",
+      "id": "StairA_North_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "position": [
+        32000.0,
+        8940.0,
+        1920.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_45",
+      "source": "WML3Block_224",
+      "id": "StairA_North_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "position": [
+        32000.0,
+        9075.0,
+        1950.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_46",
+      "source": "WML3Block_225",
+      "id": "StairA_North_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "position": [
+        32000.0,
+        9210.0,
+        1980.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_47",
+      "source": "WML3Block_226",
+      "id": "StairA_North_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "position": [
+        32000.0,
+        9345.0,
+        2010.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_48",
+      "source": "WML3Block_227",
+      "id": "StairA_North_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "position": [
+        32000.0,
+        9480.0,
+        2040.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_49",
+      "source": "WML3Block_228",
+      "id": "StairA_North_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "position": [
+        32000.0,
+        9615.0,
+        2070.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_50",
+      "source": "WML3Block_229",
+      "id": "StairA_North_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "position": [
+        32000.0,
+        9750.0,
+        2100.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "width": 165.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_55",
+      "source": "WML3Block_233",
+      "id": "StairB_Up_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "position": [
+        35000.0,
+        7600.0,
+        2400.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_56",
+      "source": "WML3Block_234",
+      "id": "StairB_Up_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "position": [
+        35000.0,
+        7526.47059,
+        2429.41176
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_57",
+      "source": "WML3Block_235",
+      "id": "StairB_Up_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "position": [
+        35000.0,
+        7452.94118,
+        2458.82353
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_58",
+      "source": "WML3Block_236",
+      "id": "StairB_Up_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "position": [
+        35000.0,
+        7379.41176,
+        2488.23529
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_59",
+      "source": "WML3Block_237",
+      "id": "StairB_Up_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "position": [
+        35000.0,
+        7305.88235,
+        2517.64706
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_60",
+      "source": "WML3Block_238",
+      "id": "StairB_Up_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "position": [
+        35000.0,
+        7232.35294,
+        2547.05882
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_61",
+      "source": "WML3Block_239",
+      "id": "StairB_Up_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "position": [
+        35000.0,
+        7158.82353,
+        2576.47059
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_62",
+      "source": "WML3Block_240",
+      "id": "StairB_Up_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "position": [
+        35000.0,
+        7085.29412,
+        2605.88235
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_63",
+      "source": "WML3Block_241",
+      "id": "StairB_Up_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "position": [
+        35000.0,
+        7011.76471,
+        2635.29412
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_64",
+      "source": "WML3Block_242",
+      "id": "StairB_Up_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "position": [
+        35000.0,
+        6938.23529,
+        2664.70588
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_65",
+      "source": "WML3Block_243",
+      "id": "StairB_Up_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "position": [
+        35000.0,
+        6864.70588,
+        2694.11765
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_66",
+      "source": "WML3Block_244",
+      "id": "StairB_Up_11",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "position": [
+        35000.0,
+        6791.17647,
+        2723.52941
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_67",
+      "source": "WML3Block_245",
+      "id": "StairB_Up_12",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "position": [
+        35000.0,
+        6717.64706,
+        2752.94118
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_68",
+      "source": "WML3Block_246",
+      "id": "StairB_Up_13",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "position": [
+        35000.0,
+        6644.11765,
+        2782.35294
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_69",
+      "source": "WML3Block_247",
+      "id": "StairB_Up_14",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "position": [
+        35000.0,
+        6570.58824,
+        2811.76471
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_70",
+      "source": "WML3Block_248",
+      "id": "StairB_Up_15",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "position": [
+        35000.0,
+        6497.05882,
+        2841.17647
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_71",
+      "source": "WML3Block_249",
+      "id": "StairB_Up_16",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "position": [
+        35000.0,
+        6423.52941,
+        2870.58824
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_72",
+      "source": "WML3Block_250",
+      "id": "StairB_Up_17",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "position": [
+        35000.0,
+        6350.0,
+        2900.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 103.5294117647059,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_73",
+      "source": "WML3Block_251",
+      "id": "StairB_Across_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "position": [
+        35400.0,
+        8000.0,
+        2400.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_74",
+      "source": "WML3Block_252",
+      "id": "StairB_Across_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "position": [
+        35557.14286,
+        8000.0,
+        2407.14286
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_75",
+      "source": "WML3Block_253",
+      "id": "StairB_Across_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "position": [
+        35714.28571,
+        8000.0,
+        2414.28571
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_76",
+      "source": "WML3Block_254",
+      "id": "StairB_Across_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "position": [
+        35871.42857,
+        8000.0,
+        2421.42857
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_77",
+      "source": "WML3Block_255",
+      "id": "StairB_Across_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "position": [
+        36028.57143,
+        8000.0,
+        2428.57143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_78",
+      "source": "WML3Block_256",
+      "id": "StairB_Across_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "position": [
+        36185.71429,
+        8000.0,
+        2435.71429
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_79",
+      "source": "WML3Block_257",
+      "id": "StairB_Across_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "position": [
+        36342.85714,
+        8000.0,
+        2442.85714
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_80",
+      "source": "WML3Block_258",
+      "id": "StairB_Across_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "position": [
+        36500.0,
+        8000.0,
+        2450.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_81",
+      "source": "WML3Block_259",
+      "id": "StairB_Across_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "position": [
+        36657.14286,
+        8000.0,
+        2457.14286
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_82",
+      "source": "WML3Block_260",
+      "id": "StairB_Across_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "position": [
+        36814.28571,
+        8000.0,
+        2464.28571
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_83",
+      "source": "WML3Block_261",
+      "id": "StairB_Across_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "position": [
+        36971.42857,
+        8000.0,
+        2471.42857
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_84",
+      "source": "WML3Block_262",
+      "id": "StairB_Across_11",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "position": [
+        37128.57143,
+        8000.0,
+        2478.57143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_85",
+      "source": "WML3Block_263",
+      "id": "StairB_Across_12",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "position": [
+        37285.71429,
+        8000.0,
+        2485.71429
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_86",
+      "source": "WML3Block_264",
+      "id": "StairB_Across_13",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "position": [
+        37442.85714,
+        8000.0,
+        2492.85714
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_87",
+      "source": "WML3Block_265",
+      "id": "StairB_Across_14",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "position": [
+        37600.0,
+        8000.0,
+        2500.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 187.14285714285714,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_90",
+      "source": "WML3Block_270",
+      "id": "AnchorA_Permanent_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        35000.0,
+        5800.0,
+        2900.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_91",
+      "source": "WML3Block_271",
+      "id": "AnchorA_Permanent_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        35150.0,
+        5760.0,
+        2895.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_92",
+      "source": "WML3Block_272",
+      "id": "AnchorA_Permanent_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        35300.0,
+        5720.0,
+        2890.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_93",
+      "source": "WML3Block_273",
+      "id": "AnchorA_Permanent_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        35450.0,
+        5680.0,
+        2885.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_94",
+      "source": "WML3Block_274",
+      "id": "AnchorA_Permanent_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        35600.0,
+        5640.0,
+        2880.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_95",
+      "source": "WML3Block_275",
+      "id": "AnchorA_Permanent_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        35750.0,
+        5600.0,
+        2875.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_96",
+      "source": "WML3Block_276",
+      "id": "AnchorA_Permanent_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        35900.0,
+        5560.0,
+        2870.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_97",
+      "source": "WML3Block_277",
+      "id": "AnchorA_Permanent_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        36050.0,
+        5520.0,
+        2865.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_98",
+      "source": "WML3Block_278",
+      "id": "AnchorA_Permanent_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        36200.0,
+        5480.0,
+        2860.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_99",
+      "source": "WML3Block_279",
+      "id": "AnchorA_Permanent_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        36350.0,
+        5440.0,
+        2855.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_100",
+      "source": "WML3Block_280",
+      "id": "AnchorA_Permanent_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        36500.0,
+        5400.0,
+        2850.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_101",
+      "source": "WML3Block_281",
+      "id": "AnchorA_Permanent_11",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        36650.0,
+        5360.0,
+        2845.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_102",
+      "source": "WML3Block_282",
+      "id": "AnchorA_Permanent_12",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        36800.0,
+        5320.0,
+        2840.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_103",
+      "source": "WML3Block_283",
+      "id": "AnchorA_Permanent_13",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        36950.0,
+        5280.0,
+        2835.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_104",
+      "source": "WML3Block_284",
+      "id": "AnchorA_Permanent_14",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        37100.0,
+        5240.0,
+        2830.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_105",
+      "source": "WML3Block_285",
+      "id": "AnchorA_Permanent_15",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        37250.0,
+        5200.0,
+        2825.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_106",
+      "source": "WML3Block_286",
+      "id": "AnchorA_Permanent_16",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        37400.0,
+        5160.0,
+        2820.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_107",
+      "source": "WML3Block_287",
+      "id": "AnchorA_Permanent_17",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        37550.0,
+        5120.0,
+        2815.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_108",
+      "source": "WML3Block_288",
+      "id": "AnchorA_Permanent_18",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "position": [
+        37700.0,
+        5080.0,
+        2810.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_109",
+      "source": "WML3Block_289",
+      "id": "AnchorA_Permanent_19",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "position": [
+        37850.0,
+        5040.0,
+        2805.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_110",
+      "source": "WML3Block_290",
+      "id": "AnchorA_Permanent_20",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "position": [
+        38000.0,
+        5000.0,
+        2800.0
+      ],
+      "rotation": [
+        0.0,
+        -14.931417465209957,
+        0.0
+      ],
+      "width": 185.24174696260025,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_111",
+      "source": "WML3Block_291",
+      "id": "AnchorB_Permanent_0",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "position": [
+        38000.0,
+        8000.0,
+        2500.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_112",
+      "source": "WML3Block_292",
+      "id": "AnchorB_Permanent_1",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V1.SM_CloudTread_1900_6500_V1",
+      "position": [
+        38000.0,
+        7840.0,
+        2520.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_113",
+      "source": "WML3Block_293",
+      "id": "AnchorB_Permanent_2",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V2.SM_CloudTread_1900_6500_V2",
+      "position": [
+        38000.0,
+        7680.0,
+        2540.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_114",
+      "source": "WML3Block_294",
+      "id": "AnchorB_Permanent_3",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "position": [
+        38000.0,
+        7520.0,
+        2560.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_115",
+      "source": "WML3Block_295",
+      "id": "AnchorB_Permanent_4",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V1.SM_CloudTread_1900_6500_V1",
+      "position": [
+        38000.0,
+        7360.0,
+        2580.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_116",
+      "source": "WML3Block_296",
+      "id": "AnchorB_Permanent_5",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V2.SM_CloudTread_1900_6500_V2",
+      "position": [
+        38000.0,
+        7200.0,
+        2600.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_117",
+      "source": "WML3Block_297",
+      "id": "AnchorB_Permanent_6",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "position": [
+        38000.0,
+        7040.0,
+        2620.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_118",
+      "source": "WML3Block_298",
+      "id": "AnchorB_Permanent_7",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V1.SM_CloudTread_1900_6500_V1",
+      "position": [
+        38000.0,
+        6880.0,
+        2640.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_119",
+      "source": "WML3Block_299",
+      "id": "AnchorB_Permanent_8",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V2.SM_CloudTread_1900_6500_V2",
+      "position": [
+        38000.0,
+        6720.0,
+        2660.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_120",
+      "source": "WML3Block_300",
+      "id": "AnchorB_Permanent_9",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "position": [
+        38000.0,
+        6560.0,
+        2680.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_121",
+      "source": "WML3Block_301",
+      "id": "AnchorB_Permanent_10",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V1.SM_CloudTread_1900_6500_V1",
+      "position": [
+        38000.0,
+        6400.0,
+        2700.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_122",
+      "source": "WML3Block_302",
+      "id": "AnchorB_Permanent_11",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V2.SM_CloudTread_1900_6500_V2",
+      "position": [
+        38000.0,
+        6240.0,
+        2720.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_123",
+      "source": "WML3Block_303",
+      "id": "AnchorB_Permanent_12",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "position": [
+        38000.0,
+        6080.0,
+        2740.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_124",
+      "source": "WML3Block_304",
+      "id": "AnchorB_Permanent_13",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V1.SM_CloudTread_1900_6500_V1",
+      "position": [
+        38000.0,
+        5920.0,
+        2760.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_125",
+      "source": "WML3Block_305",
+      "id": "AnchorB_Permanent_14",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V2.SM_CloudTread_1900_6500_V2",
+      "position": [
+        38000.0,
+        5760.0,
+        2780.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    },
+    {
+      "actor": "WML3CloudVisual_126",
+      "source": "WML3Block_306",
+      "id": "AnchorB_Permanent_15",
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "position": [
+        38000.0,
+        5600.0,
+        2800.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "width": 190.0,
+      "depth": 650.0
+    }
+  ],
+  "mesh_variants": [
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V0.SM_CloudTread_1586_6500_V0",
+      "width": 158.57142857142858,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2112,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V1.SM_CloudTread_1586_6500_V1",
+      "width": 158.57142857142858,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2112,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1586_6500_V2.SM_CloudTread_1586_6500_V2",
+      "width": 158.57142857142858,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2112,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V0.SM_CloudTread_1400_6500_V0",
+      "width": 140.0,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2080,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V1.SM_CloudTread_1400_6500_V1",
+      "width": 140.0,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2080,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1400_6500_V2.SM_CloudTread_1400_6500_V2",
+      "width": 140.0,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2080,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V0.SM_CloudTread_1650_6500_V0",
+      "width": 165.0,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2144,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V1.SM_CloudTread_1650_6500_V1",
+      "width": 165.0,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2144,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1650_6500_V2.SM_CloudTread_1650_6500_V2",
+      "width": 165.0,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2144,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V2.SM_CloudTread_1035_6500_V2",
+      "width": 103.5294117647059,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2016,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V0.SM_CloudTread_1035_6500_V0",
+      "width": 103.5294117647059,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2016,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1035_6500_V1.SM_CloudTread_1035_6500_V1",
+      "width": 103.5294117647059,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2016,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V1.SM_CloudTread_1871_6500_V1",
+      "width": 187.14285714285714,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V2.SM_CloudTread_1871_6500_V2",
+      "width": 187.14285714285714,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1871_6500_V0.SM_CloudTread_1871_6500_V0",
+      "width": 187.14285714285714,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V2.SM_CloudTread_1852_6500_V2",
+      "width": 185.24174696260025,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V0.SM_CloudTread_1852_6500_V0",
+      "width": 185.24174696260025,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1852_6500_V1.SM_CloudTread_1852_6500_V1",
+      "width": 185.24174696260025,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V0.SM_CloudTread_1900_6500_V0",
+      "width": 190.0,
+      "depth": 650.0,
+      "variant": 0,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V1.SM_CloudTread_1900_6500_V1",
+      "width": 190.0,
+      "depth": 650.0,
+      "variant": 1,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    },
+    {
+      "mesh": "/Game/Art/L3/CloudSteps/SM_CloudTread_1900_6500_V2.SM_CloudTread_1900_6500_V2",
+      "width": 190.0,
+      "depth": 650.0,
+      "variant": 2,
+      "triangles": 2176,
+      "flat_crown_z": 0,
+      "closed": true
+    }
+  ],
+  "original_actor_count": 4230,
+  "final_actor_count": 4230,
+  "collision_and_gameplay_unchanged": true,
+  "L2_cloud_assets_unchanged": true,
+  "other_maps_unchanged": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeRoundedCloudSteps.umap",
+  "map_sha256": "0fe366aa6936c20ed5a9b3d9da0da5b8eb869094270e1222f4ad6f76bf92eee0"
+}

@@ -1,0 +1,1994 @@
+[
+  {
+    "label": "R1_Fountain",
+    "type": "WML3Block",
+    "pos": [
+      5200.0,
+      8000.0,
+      -40.0
+    ],
+    "scale": [
+      26.0,
+      22.0,
+      0.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      1300.0,
+      1100.0,
+      40.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": []
+  },
+  {
+    "label": "FountainLever",
+    "type": "WML3Point",
+    "pos": [
+      4900.0,
+      8000.0,
+      90.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mesh": null,
+    "materials": [],
+    "tags": []
+  },
+  {
+    "label": "Marker_FountainLever",
+    "type": "StaticMeshActor",
+    "pos": [
+      4900.0,
+      8000.0,
+      -40.0
+    ],
+    "scale": [
+      1.3,
+      1.3,
+      0.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      65.0,
+      65.0,
+      40.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Gold.MI_Gold"
+    ],
+    "tags": [
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3_Sign_FountainLever",
+    "type": "TextRenderActor",
+    "pos": [
+      4900.0,
+      8000.0,
+      250.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "bounds": [
+      103.0384750366211,
+      0.0,
+      19.000001907348633
+    ],
+    "mesh": null,
+    "materials": [],
+    "tags": [
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "FountainBasin",
+    "type": "WML3Block",
+    "pos": [
+      5400.0,
+      8500.0,
+      45.0
+    ],
+    "scale": [
+      7.0,
+      7.0,
+      0.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      350.0,
+      350.0,
+      45.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": []
+  },
+  {
+    "label": "FountainWater",
+    "type": "WML3Block",
+    "pos": [
+      5400.0,
+      8500.0,
+      95.0
+    ],
+    "scale": [
+      6.2,
+      6.2,
+      0.15
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      310.0,
+      310.0,
+      7.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": []
+  },
+  {
+    "label": "L3_Sign_R1 FOUNTAIN",
+    "type": "TextRenderActor",
+    "pos": [
+      4700.0,
+      9000.0,
+      350.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "bounds": [
+      121.15384674072266,
+      0.0,
+      22.5
+    ],
+    "mesh": null,
+    "materials": [],
+    "tags": [
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Plinth",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.0,
+      10150.0,
+      -55.0
+    ],
+    "scale": [
+      9.1,
+      7.9,
+      0.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      455.0,
+      395.0,
+      25.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Body",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.0,
+      10150.0,
+      445.0
+    ],
+    "scale": [
+      8.2,
+      7.0,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      410.0,
+      350.0,
+      525.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Belt",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.0,
+      10150.0,
+      497.5
+    ],
+    "scale": [
+      8.5,
+      7.3,
+      0.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      425.0,
+      365.0,
+      17.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Roof-1",
+    "type": "StaticMeshActor",
+    "pos": [
+      4486.8,
+      10150.0,
+      1060.0
+    ],
+    "scale": [
+      5.084,
+      8.2,
+      0.6
+    ],
+    "rotation": [
+      25.000000000000018,
+      0.0,
+      -0.0
+    ],
+    "bounds": [
+      243.06198731693712,
+      410.0,
+      134.61879574558537
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Roof1",
+    "type": "StaticMeshActor",
+    "pos": [
+      4913.2,
+      10150.0,
+      1060.0
+    ],
+    "scale": [
+      5.084,
+      8.2,
+      0.6
+    ],
+    "rotation": [
+      -25.000000000000007,
+      0.0,
+      -0.0
+    ],
+    "bounds": [
+      243.06198731693712,
+      410.0,
+      134.61879574558537
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Ridge",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.0,
+      10150.0,
+      1160.0
+    ],
+    "scale": [
+      0.5,
+      8.5,
+      0.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      25.0,
+      425.0,
+      27.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Window-1-0.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      4470.4,
+      9797.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Window-10.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      4929.6,
+      9797.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Window1-0.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      4470.4,
+      10503.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Window10.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      4929.6,
+      10503.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Door",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.0,
+      9795.0,
+      60.0
+    ],
+    "scale": [
+      1.5,
+      0.18,
+      2.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      75.0,
+      9.0,
+      140.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_0_Awning",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.0,
+      9700.0,
+      240.0
+    ],
+    "scale": [
+      5.33,
+      2.3,
+      0.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      8.000000000000004
+    ],
+    "bounds": [
+      266.5,
+      116.31635717208155,
+      33.33459781338502
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Cloud.MI_Cloud"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Plinth",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      10150.0,
+      -55.0
+    ],
+    "scale": [
+      9.1,
+      7.9,
+      0.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      455.0,
+      395.0,
+      25.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Body",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      10150.0,
+      535.0
+    ],
+    "scale": [
+      8.2,
+      7.0,
+      12.3
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      410.0,
+      350.0,
+      615.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Belt",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      10150.0,
+      596.5
+    ],
+    "scale": [
+      8.5,
+      7.3,
+      0.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      425.0,
+      365.0,
+      17.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Roof-1",
+    "type": "StaticMeshActor",
+    "pos": [
+      5486.8,
+      10150.0,
+      1240.0
+    ],
+    "scale": [
+      5.084,
+      8.2,
+      0.6
+    ],
+    "rotation": [
+      25.000000000000018,
+      0.0,
+      -0.0
+    ],
+    "bounds": [
+      243.06198731693712,
+      410.0,
+      134.61879574558543
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Roof1",
+    "type": "StaticMeshActor",
+    "pos": [
+      5913.2,
+      10150.0,
+      1240.0
+    ],
+    "scale": [
+      5.084,
+      8.2,
+      0.6
+    ],
+    "rotation": [
+      -25.000000000000007,
+      0.0,
+      -0.0
+    ],
+    "bounds": [
+      243.06198731693712,
+      410.0,
+      134.61879574558543
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Ridge",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      10150.0,
+      1340.0
+    ],
+    "scale": [
+      0.5,
+      8.5,
+      0.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      25.0,
+      425.0,
+      27.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Window-1-0.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      5470.4,
+      9797.0,
+      719.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Window-10.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      5929.6,
+      9797.0,
+      719.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Window1-0.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      5470.4,
+      10503.0,
+      719.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Window10.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      5929.6,
+      10503.0,
+      719.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Door",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      9795.0,
+      60.0
+    ],
+    "scale": [
+      1.5,
+      0.18,
+      2.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      75.0,
+      9.0,
+      140.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_1_Awning",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      9700.0,
+      240.0
+    ],
+    "scale": [
+      5.33,
+      2.3,
+      0.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      8.000000000000004
+    ],
+    "bounds": [
+      266.5,
+      116.31635717208155,
+      33.33459781338502
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Cloud.MI_Cloud"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Plinth",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      10150.0,
+      -55.0
+    ],
+    "scale": [
+      9.1,
+      7.9,
+      0.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      455.0,
+      395.0,
+      25.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Body",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      10150.0,
+      445.0
+    ],
+    "scale": [
+      8.2,
+      7.0,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      410.0,
+      350.0,
+      525.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Belt",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      10150.0,
+      497.5
+    ],
+    "scale": [
+      8.5,
+      7.3,
+      0.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      425.0,
+      365.0,
+      17.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Roof-1",
+    "type": "StaticMeshActor",
+    "pos": [
+      6486.8,
+      10150.0,
+      1060.0
+    ],
+    "scale": [
+      5.084,
+      8.2,
+      0.6
+    ],
+    "rotation": [
+      25.000000000000018,
+      0.0,
+      -0.0
+    ],
+    "bounds": [
+      243.06198731693712,
+      410.0,
+      134.61879574558537
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Roof1",
+    "type": "StaticMeshActor",
+    "pos": [
+      6913.2,
+      10150.0,
+      1060.0
+    ],
+    "scale": [
+      5.084,
+      8.2,
+      0.6
+    ],
+    "rotation": [
+      -25.000000000000007,
+      0.0,
+      -0.0
+    ],
+    "bounds": [
+      243.06198731693712,
+      410.0,
+      134.61879574558537
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Ridge",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      10150.0,
+      1160.0
+    ],
+    "scale": [
+      0.5,
+      8.5,
+      0.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      25.0,
+      425.0,
+      27.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Window-1-0.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      6470.4,
+      9797.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Window-10.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      6929.6,
+      9797.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Window1-0.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      6470.4,
+      10503.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Window10.28",
+    "type": "StaticMeshActor",
+    "pos": [
+      6929.6,
+      10503.0,
+      602.5
+    ],
+    "scale": [
+      1.1,
+      0.15,
+      1.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      55.0,
+      7.5,
+      80.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Door",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      9795.0,
+      60.0
+    ],
+    "scale": [
+      1.5,
+      0.18,
+      2.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      75.0,
+      9.0,
+      140.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_R_FountainBackdrop_2_Awning",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      9700.0,
+      240.0
+    ],
+    "scale": [
+      5.33,
+      2.3,
+      0.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      8.000000000000004
+    ],
+    "bounds": [
+      266.5,
+      116.31635717208155,
+      33.33459781338502
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Cloud.MI_Cloud"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Coping-3500",
+    "type": "StaticMeshActor",
+    "pos": [
+      5050.0,
+      8500.0,
+      120.0
+    ],
+    "scale": [
+      0.6,
+      7.6,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      30.0,
+      380.0,
+      50.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Coping3500",
+    "type": "StaticMeshActor",
+    "pos": [
+      5750.0,
+      8500.0,
+      120.0
+    ],
+    "scale": [
+      0.6,
+      7.6,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      30.0,
+      380.0,
+      50.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Coping0-350",
+    "type": "StaticMeshActor",
+    "pos": [
+      5400.0,
+      8150.0,
+      120.0
+    ],
+    "scale": [
+      7.0,
+      0.6,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      350.0,
+      30.0,
+      50.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Coping0350",
+    "type": "StaticMeshActor",
+    "pos": [
+      5400.0,
+      8850.0,
+      120.0
+    ],
+    "scale": [
+      7.0,
+      0.6,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      350.0,
+      30.0,
+      50.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Stem",
+    "type": "StaticMeshActor",
+    "pos": [
+      5400.0,
+      8500.0,
+      245.0
+    ],
+    "scale": [
+      0.9,
+      0.9,
+      3.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      45.0,
+      45.0,
+      150.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Bowl220",
+    "type": "StaticMeshActor",
+    "pos": [
+      5400.0,
+      8500.0,
+      220.0
+    ],
+    "scale": [
+      3.0,
+      3.0,
+      0.45
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      150.0,
+      150.0,
+      22.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Cloud.MI_Cloud"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Bowl400",
+    "type": "StaticMeshActor",
+    "pos": [
+      5400.0,
+      8500.0,
+      400.0
+    ],
+    "scale": [
+      2.0,
+      2.0,
+      0.45
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      100.0,
+      100.0,
+      22.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Cloud.MI_Cloud"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Finial",
+    "type": "StaticMeshActor",
+    "pos": [
+      5400.0,
+      8500.0,
+      470.0
+    ],
+    "scale": [
+      0.8,
+      0.8,
+      1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      40.0,
+      40.0,
+      50.0
+    ],
+    "mesh": "/Engine/BasicShapes/Sphere.Sphere",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Gold.MI_Gold"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Art_Fountain_Pipe",
+    "type": "StaticMeshActor",
+    "pos": [
+      5050.0,
+      8120.0,
+      30.0
+    ],
+    "scale": [
+      2.5,
+      0.4,
+      0.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      125.0,
+      20.0,
+      20.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone"
+    ],
+    "tags": [
+      "L3_SetDress",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Reuse_R_FountainBackdrop_0",
+    "type": "StaticMeshActor",
+    "pos": [
+      4700.64067859711,
+      10150.000026561029,
+      -79.01188864203971
+    ],
+    "scale": [
+      1.7407036416490003,
+      1.7407036416490003,
+      1.7407036416490003
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      350.67454431793976,
+      350.0000004079775,
+      303.85740490226954
+    ],
+    "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+    "materials": [
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+    ],
+    "tags": [
+      "L3_ReusableArt",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Reuse_R_FountainBackdrop_1",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      10153.43936369319,
+      -79.97248731639974
+    ],
+    "scale": [
+      2.6327412135364874,
+      2.6327412135364874,
+      2.6327412135364874
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      282.2197266010289,
+      349.99999784033025,
+      446.2501343449342
+    ],
+    "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+    "materials": [
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+    ],
+    "tags": [
+      "L3_ReusableArt",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Reuse_R_FountainBackdrop_2",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      10153.43936369319,
+      -79.97248731639974
+    ],
+    "scale": [
+      2.6327412135364874,
+      2.6327412135364874,
+      2.6327412135364874
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      282.2197266010289,
+      349.99999784033025,
+      446.2501343449342
+    ],
+    "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+    "materials": [
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+      "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+    ],
+    "tags": [
+      "L3_ReusableArt",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3L2_Surface_R1_Fountain",
+    "type": "StaticMeshActor",
+    "pos": [
+      5200.0,
+      8000.0,
+      -39.6
+    ],
+    "scale": [
+      26.0,
+      22.0,
+      0.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      1300.0,
+      1100.0,
+      40.0
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm"
+    ],
+    "tags": [
+      "L3_L2Environment",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3L2_Meadow_R1_Fountain-1",
+    "type": "StaticMeshActor",
+    "pos": [
+      5200.0,
+      6985.0,
+      0.6
+    ],
+    "scale": [
+      26.0,
+      1.7,
+      0.01
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      1300.0,
+      85.0,
+      0.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    ],
+    "tags": [
+      "L3_L2Environment",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3L2_Meadow_R1_Fountain1",
+    "type": "StaticMeshActor",
+    "pos": [
+      5200.0,
+      9015.0,
+      0.6
+    ],
+    "scale": [
+      26.0,
+      1.7,
+      0.01
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      1300.0,
+      85.0,
+      0.5
+    ],
+    "mesh": "/Engine/BasicShapes/Cube.Cube",
+    "materials": [
+      "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    ],
+    "tags": [
+      "L3_L2Environment",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Variety_R_FountainBackdrop_1",
+    "type": "StaticMeshActor",
+    "pos": [
+      5700.0,
+      10173.259867577008,
+      -76.58855118504118
+    ],
+    "scale": [
+      0.6202631353868767,
+      0.6202631353868767,
+      0.6202631353868767
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      282.2197266010289,
+      305.4795941780376,
+      527.0685992949985
+    ],
+    "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+    ],
+    "tags": [
+      "L3_HouseVariety",
+      "NoCollision",
+      "Reality"
+    ]
+  },
+  {
+    "label": "L3Variety_R_FountainBackdrop_2",
+    "type": "StaticMeshActor",
+    "pos": [
+      6700.0,
+      10150.0,
+      -76.89364452395284
+    ],
+    "scale": [
+      0.5647916192211342,
+      0.5647916192211342,
+      0.5647916192211342
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bounds": [
+      206.14894101571372,
+      228.7406057845601,
+      620.0
+    ],
+    "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.SM_SM_L2_Building07",
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red"
+    ],
+    "tags": [
+      "L3_HouseVariety",
+      "NoCollision",
+      "Reality"
+    ]
+  }
+]

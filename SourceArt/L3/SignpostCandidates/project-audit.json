@@ -1,0 +1,2006 @@
+{
+  "signs": [
+    {
+      "type": "text",
+      "label": "L3_Sign_FountainLever",
+      "name": "TextRenderActor_6",
+      "text": "FountainLever",
+      "pos": [
+        4900.0,
+        8000.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP1",
+      "name": "TextRenderActor_7",
+      "text": "CP1",
+      "pos": [
+        5200.0,
+        8000.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M5",
+      "name": "TextRenderActor_8",
+      "text": "M5",
+      "pos": [
+        5500.0,
+        8000.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M7",
+      "name": "TextRenderActor_9",
+      "text": "M7",
+      "pos": [
+        8500.0,
+        7700.0,
+        350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP4",
+      "name": "TextRenderActor_10",
+      "text": "CP4",
+      "pos": [
+        8500.0,
+        7400.0,
+        350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_N3",
+      "name": "TextRenderActor_11",
+      "text": "N3",
+      "pos": [
+        3200.0,
+        4800.0,
+        1370.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_N1",
+      "name": "TextRenderActor_12",
+      "text": "N1",
+      "pos": [
+        9000.0,
+        7600.0,
+        410.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_N2",
+      "name": "TextRenderActor_13",
+      "text": "N2",
+      "pos": [
+        8000.0,
+        8550.0,
+        750.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_TerraceGuide",
+      "name": "TextRenderActor_14",
+      "text": "TerraceGuide",
+      "pos": [
+        2600.0,
+        4500.0,
+        1250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M8b",
+      "name": "TextRenderActor_15",
+      "text": "M8b",
+      "pos": [
+        7700.0,
+        4600.0,
+        2450.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M8c",
+      "name": "TextRenderActor_16",
+      "text": "M8c",
+      "pos": [
+        8300.0,
+        4600.0,
+        2450.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_R5Exit",
+      "name": "TextRenderActor_17",
+      "text": "R5Exit",
+      "pos": [
+        8700.0,
+        1800.0,
+        2250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP2",
+      "name": "TextRenderActor_18",
+      "text": "CP2",
+      "pos": [
+        19200.0,
+        8000.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M5Return",
+      "name": "TextRenderActor_19",
+      "text": "M5Return",
+      "pos": [
+        19400.0,
+        8000.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_WrongWay",
+      "name": "TextRenderActor_20",
+      "text": "WrongWay",
+      "pos": [
+        16100.0,
+        9000.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_RouteIntel",
+      "name": "TextRenderActor_21",
+      "text": "RouteIntel",
+      "pos": [
+        15500.0,
+        6500.0,
+        250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP3",
+      "name": "TextRenderActor_22",
+      "text": "CP3",
+      "pos": [
+        16100.0,
+        4200.0,
+        1200.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M6",
+      "name": "TextRenderActor_23",
+      "text": "M6",
+      "pos": [
+        16100.0,
+        4400.0,
+        1200.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP5",
+      "name": "TextRenderActor_24",
+      "text": "CP5",
+      "pos": [
+        22400.0,
+        8000.0,
+        550.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M7Return",
+      "name": "TextRenderActor_25",
+      "text": "M7Return",
+      "pos": [
+        22600.0,
+        8000.0,
+        550.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CloudGate",
+      "name": "TextRenderActor_26",
+      "text": "CloudGate",
+      "pos": [
+        22400.0,
+        8500.0,
+        550.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M10",
+      "name": "TextRenderActor_40",
+      "text": "M10",
+      "pos": [
+        22800.0,
+        1700.0,
+        2250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP5",
+      "name": "TextRenderActor_41",
+      "text": "CP5",
+      "pos": [
+        29700.0,
+        8000.0,
+        1650.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CloudReturn",
+      "name": "TextRenderActor_42",
+      "text": "CloudReturn",
+      "pos": [
+        29400.0,
+        8000.0,
+        1650.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_StairA",
+      "name": "TextRenderActor_43",
+      "text": "StairA",
+      "pos": [
+        32000.0,
+        8350.0,
+        2170.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP6",
+      "name": "TextRenderActor_44",
+      "text": "CP6",
+      "pos": [
+        35000.0,
+        8000.0,
+        2650.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_StairB",
+      "name": "TextRenderActor_45",
+      "text": "StairB",
+      "pos": [
+        35000.0,
+        8350.0,
+        2770.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_AnchorA",
+      "name": "TextRenderActor_46",
+      "text": "AnchorA",
+      "pos": [
+        35000.0,
+        5500.0,
+        3270.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_AnchorB",
+      "name": "TextRenderActor_47",
+      "text": "AnchorB",
+      "pos": [
+        38000.0,
+        8300.0,
+        2870.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_CP7",
+      "name": "TextRenderActor_48",
+      "text": "CP7",
+      "pos": [
+        38000.0,
+        5000.0,
+        3050.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M8",
+      "name": "TextRenderActor_49",
+      "text": "M8",
+      "pos": [
+        38000.0,
+        4800.0,
+        3050.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_Shortcut",
+      "name": "TextRenderActor_50",
+      "text": "Shortcut",
+      "pos": [
+        38300.0,
+        5200.0,
+        3050.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_ShortcutBack",
+      "name": "TextRenderActor_51",
+      "text": "ShortcutBack",
+      "pos": [
+        29700.0,
+        8200.0,
+        1650.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_TimedReturn",
+      "name": "TextRenderActor_52",
+      "text": "TimedReturn",
+      "pos": [
+        34600.0,
+        10200.0,
+        2350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_R0 OLD STREET",
+      "name": "TextRenderActor_53",
+      "text": "R0 OLD STREET",
+      "pos": [
+        1200.0,
+        8600.0,
+        300.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_R1 FOUNTAIN",
+      "name": "TextRenderActor_54",
+      "text": "R1 FOUNTAIN",
+      "pos": [
+        4700.0,
+        9000.0,
+        350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_R2 TERRACE / N3",
+      "name": "TextRenderActor_55",
+      "text": "R2 TERRACE / N3",
+      "pos": [
+        1800.0,
+        5400.0,
+        1350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_R3 CANAL SEALS",
+      "name": "TextRenderActor_56",
+      "text": "R3 CANAL SEALS",
+      "pos": [
+        7600.0,
+        8800.0,
+        500.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_R4 UPPER DECK",
+      "name": "TextRenderActor_57",
+      "text": "R4 UPPER DECK",
+      "pos": [
+        7400.0,
+        5200.0,
+        2550.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M1 MEMORY HUB",
+      "name": "TextRenderActor_58",
+      "text": "M1 MEMORY HUB",
+      "pos": [
+        18500.0,
+        8700.0,
+        350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M2 MIRROR ALLEYS",
+      "name": "TextRenderActor_59",
+      "text": "M2 MIRROR ALLEYS",
+      "pos": [
+        14900.0,
+        7400.0,
+        400.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M3 ROOFTOPS",
+      "name": "TextRenderActor_60",
+      "text": "M3 ROOFTOPS",
+      "pos": [
+        15700.0,
+        4600.0,
+        1350.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_M4 CANAL INNER",
+      "name": "TextRenderActor_61",
+      "text": "M4 CANAL INNER",
+      "pos": [
+        21600.0,
+        8700.0,
+        650.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_C0 CLOUD ENTRY",
+      "name": "TextRenderActor_63",
+      "text": "C0 CLOUD ENTRY",
+      "pos": [
+        29000.0,
+        8700.0,
+        1800.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_C1 STAIR A: EAST / NORTH",
+      "name": "TextRenderActor_64",
+      "text": "C1 STAIR A: EAST / NORTH",
+      "pos": [
+        31100.0,
+        8650.0,
+        2300.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_C2 STAIR B: UP / ACROSS",
+      "name": "TextRenderActor_65",
+      "text": "C2 STAIR B: UP / ACROSS",
+      "pos": [
+        34200.0,
+        8700.0,
+        2950.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3_Sign_C3 ANCHORS / M8",
+      "name": "TextRenderActor_66",
+      "text": "C3 ANCHORS / M8",
+      "pos": [
+        37200.0,
+        5550.0,
+        3250.0
+      ],
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_TerraceGuide_Post",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_TerraceGuide_Board",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_TerraceGuide_Arrow",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_WrongWay_Post",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_WrongWay_Board",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_WrongWay_Arrow",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_RouteIntel_Post",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_RouteIntel_Board",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_RouteIntel_Arrow",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_6",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_6",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_7",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_7",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_8",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_8",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_9",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_9",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_10",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_10",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_11",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_11",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_12",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_12",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_13",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_13",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_14",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_14",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_15",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_15",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_16",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_16",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_17",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_17",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_18",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_18",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_19",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_19",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_20",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_20",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_21",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_21",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_22",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_22",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_23",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_23",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_24",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_24",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_25",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_25",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_26",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_26",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_40",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_40",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_41",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_41",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_42",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_42",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_43",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_43",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_44",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_44",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_45",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_45",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_46",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_46",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_47",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_47",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_48",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_48",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_49",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_49",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_50",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_50",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_51",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_51",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_52",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_52",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_53",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_53",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_54",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_54",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_55",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_55",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_56",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_56",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_57",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_57",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_58",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_58",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_59",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_59",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_60",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_60",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_61",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_61",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_63",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_63",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_64",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_64",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_65",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_65",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignBoard_TextRenderActor_66",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "proxy",
+      "label": "L3Art_SignPost_TextRenderActor_66",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_EvidenceL1",
+      "name": "TextRenderActor_0",
+      "text": "OLD BRIDGE RECORD",
+      "pos": [
+        21808.0,
+        4071.0,
+        2270.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_EvidenceL2",
+      "name": "TextRenderActor_1",
+      "text": "DELIVERY RECORD",
+      "pos": [
+        22408.0,
+        4071.0,
+        2270.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_ArchiveMap",
+      "name": "TextRenderActor_2",
+      "text": "ARCHIVE MAP",
+      "pos": [
+        22103.0,
+        4671.0,
+        2310.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_ChoiceWest",
+      "name": "TextRenderActor_3",
+      "text": "WEST / OLD SHOP",
+      "pos": [
+        21113.0,
+        4451.0,
+        2390.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_ChoiceEast",
+      "name": "TextRenderActor_4",
+      "text": "EAST / NEW SHOP",
+      "pos": [
+        23113.0,
+        4451.0,
+        2390.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_ChoiceMarket",
+      "name": "TextRenderActor_5",
+      "text": "MARKET",
+      "pos": [
+        22113.0,
+        3651.0,
+        2390.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_MapLegend",
+      "name": "TextRenderActor_67",
+      "text": "WEST: OLD SHOP | CANAL | EAST: NEW SHOP",
+      "pos": [
+        22323.0,
+        5226.0,
+        2490.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_RoomTitle",
+      "name": "TextRenderActor_68",
+      "text": "TOWN ARCHIVE",
+      "pos": [
+        22213.0,
+        5256.0,
+        2810.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_ArchiveReturn",
+      "name": "TextRenderActor_69",
+      "text": "RETURN",
+      "pos": [
+        23290.5,
+        4161.0,
+        2570.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_M9",
+      "name": "TextRenderActor_70",
+      "text": "FINAL COURT",
+      "pos": [
+        22690.5,
+        3761.0,
+        2570.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_FinalWest",
+      "name": "TextRenderActor_71",
+      "text": "WEST ANCHOR",
+      "pos": [
+        21105.5,
+        4781.0,
+        2580.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_FinalEast",
+      "name": "TextRenderActor_72",
+      "text": "EAST ANCHOR",
+      "pos": [
+        23105.5,
+        4781.0,
+        2580.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    },
+    {
+      "type": "text",
+      "label": "L3ArchiveInterior_Text_FinalMarket",
+      "name": "TextRenderActor_73",
+      "text": "MARKET ANCHOR",
+      "pos": [
+        22105.5,
+        3281.0,
+        2580.0
+      ],
+      "tags": [
+        "L3_ArchiveInterior",
+        "Memory",
+        "NoCollision"
+      ]
+    }
+  ],
+  "existing_candidates": [
+    {
+      "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark",
+      "size_cm": [
+        200.0,
+        200.0,
+        2.000070095062256
+      ],
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+      ]
+    },
+    {
+      "path": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "size_cm": [
+        30.77545166015625,
+        33.998046875,
+        116.83045291900635
+      ],
+      "materials": [
+        "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05",
+        "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+      ]
+    },
+    {
+      "path": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2_001",
+      "size_cm": [
+        15.383146286010742,
+        210.78237915039062,
+        41.50505018234253
+      ],
+      "materials": [
+        "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+      ]
+    },
+    {
+      "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support",
+      "size_cm": [
+        19.86035442352295,
+        203.62728023529053,
+        170.8636932373047
+      ],
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+      ]
+    },
+    {
+      "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single",
+      "size_cm": [
+        206.40996551513672,
+        11.982013702392578,
+        83.81090211868286
+      ],
+      "materials": [
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+      ]
+    }
+  ],
+  "map_sha256": "30e56b61bd00624b351b7a08553dc7aec2db375a2999ec49ae079fb15e4d567d"
+}

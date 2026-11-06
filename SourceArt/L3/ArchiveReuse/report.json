@@ -1,0 +1,2807 @@
+{
+  "new_actors": 167,
+  "source_commit": "7c5c180",
+  "retired_visuals": [
+    "L3Art_Archive_BackWall",
+    "L3Art_Archive_SideNorth20330",
+    "L3Art_Archive_SideSouth20330",
+    "L3Art_Archive_SideNorth23670",
+    "L3Art_Archive_SideSouth23670",
+    "L3Art_Archive_RoofStrip20450",
+    "L3Art_Archive_RoofStrip23550",
+    "L3Art_Archive_Bookcase20700",
+    "L3Art_Shelf20700_0",
+    "L3Art_Book20700_0_0",
+    "L3Art_Book20700_0_1",
+    "L3Art_Book20700_0_2",
+    "L3Art_Book20700_0_3",
+    "L3Art_Book20700_0_4",
+    "L3Art_Shelf20700_1",
+    "L3Art_Book20700_1_0",
+    "L3Art_Book20700_1_1",
+    "L3Art_Book20700_1_2",
+    "L3Art_Book20700_1_3",
+    "L3Art_Book20700_1_4",
+    "L3Art_Shelf20700_2",
+    "L3Art_Book20700_2_0",
+    "L3Art_Book20700_2_1",
+    "L3Art_Book20700_2_2",
+    "L3Art_Book20700_2_3",
+    "L3Art_Book20700_2_4",
+    "L3Art_Archive_Bookcase21300",
+    "L3Art_Shelf21300_0",
+    "L3Art_Book21300_0_0",
+    "L3Art_Book21300_0_1",
+    "L3Art_Book21300_0_2",
+    "L3Art_Book21300_0_3",
+    "L3Art_Book21300_0_4",
+    "L3Art_Shelf21300_1",
+    "L3Art_Book21300_1_0",
+    "L3Art_Book21300_1_1",
+    "L3Art_Book21300_1_2",
+    "L3Art_Book21300_1_3",
+    "L3Art_Book21300_1_4",
+    "L3Art_Shelf21300_2",
+    "L3Art_Book21300_2_0",
+    "L3Art_Book21300_2_1",
+    "L3Art_Book21300_2_2",
+    "L3Art_Book21300_2_3",
+    "L3Art_Book21300_2_4",
+    "L3Art_Archive_Bookcase22900",
+    "L3Art_Shelf22900_0",
+    "L3Art_Book22900_0_0",
+    "L3Art_Book22900_0_1",
+    "L3Art_Book22900_0_2",
+    "L3Art_Book22900_0_3",
+    "L3Art_Book22900_0_4",
+    "L3Art_Shelf22900_1",
+    "L3Art_Book22900_1_0",
+    "L3Art_Book22900_1_1",
+    "L3Art_Book22900_1_2",
+    "L3Art_Book22900_1_3",
+    "L3Art_Book22900_1_4",
+    "L3Art_Shelf22900_2",
+    "L3Art_Book22900_2_0",
+    "L3Art_Book22900_2_1",
+    "L3Art_Book22900_2_2",
+    "L3Art_Book22900_2_3",
+    "L3Art_Book22900_2_4",
+    "L3Art_Archive_Bookcase23500",
+    "L3Art_Shelf23500_0",
+    "L3Art_Book23500_0_0",
+    "L3Art_Book23500_0_1",
+    "L3Art_Book23500_0_2",
+    "L3Art_Book23500_0_3",
+    "L3Art_Book23500_0_4",
+    "L3Art_Shelf23500_1",
+    "L3Art_Book23500_1_0",
+    "L3Art_Book23500_1_1",
+    "L3Art_Book23500_1_2",
+    "L3Art_Book23500_1_3",
+    "L3Art_Book23500_1_4",
+    "L3Art_Shelf23500_2",
+    "L3Art_Book23500_2_0",
+    "L3Art_Book23500_2_1",
+    "L3Art_Book23500_2_2",
+    "L3Art_Book23500_2_3",
+    "L3Art_Book23500_2_4",
+    "L3Art_ReadingBench21520",
+    "L3Art_ReadingBench22480",
+    "L3Art_EvidenceL1_Desk",
+    "L3Art_EvidenceL1_Leg-90",
+    "L3Art_EvidenceL1_Leg90",
+    "L3Art_EvidenceL1_Paper0",
+    "L3Art_EvidenceL1_Paper1",
+    "L3Art_EvidenceL1_Paper2",
+    "L3Art_EvidenceL1_Seal",
+    "L3Art_EvidenceL2_Desk",
+    "L3Art_EvidenceL2_Leg-90",
+    "L3Art_EvidenceL2_Leg90",
+    "L3Art_EvidenceL2_Paper0",
+    "L3Art_EvidenceL2_Paper1",
+    "L3Art_EvidenceL2_Paper2",
+    "L3Art_EvidenceL2_Seal",
+    "MapTable",
+    "L3Art_MapTableLeg21550",
+    "L3Art_MapTableLeg22450",
+    "MapRiver",
+    "MapBridge",
+    "MapOldShop",
+    "MapNewShop",
+    "L3Art_ArchiveMap_Lectern",
+    "L3Art_ArchiveMap_Paper",
+    "L3Art_ArchiveMap_CanalDiagram"
+  ],
+  "bookcases": 4,
+  "book_stacks": 62,
+  "shelf_levels": [
+    0.06204013354466588,
+    0.30853768291773465,
+    0.4592733117070048,
+    0.6099696454939837,
+    0.760705274283254
+  ],
+  "wall_and_roof_modules": 27,
+  "protected_original_actors": 3426,
+  "original_gameplay_unchanged": true,
+  "vegetation_instances": 17034,
+  "foundation_instances": 2254,
+  "protected_maps": {
+    "Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  },
+  "actors": [
+    {
+      "actor": "L3Archive_Archive_BackWall_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        20488.8889,
+        5296.35416,
+        2200.46951
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        20866.66668,
+        5296.35416,
+        2200.00001
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        21244.44446,
+        5296.35416,
+        2200.46951
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        21622.22224,
+        5296.35416,
+        2200.46951
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        22000.00001,
+        5296.35416,
+        2200.00001
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_5",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        22377.77779,
+        5296.35416,
+        2200.46951
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_6",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        22755.55557,
+        5296.35416,
+        2200.46951
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_7",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        23133.33335,
+        5296.35416,
+        2200.00001
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_BackWall_8",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        23511.11113,
+        5296.35416,
+        2200.46951
+      ],
+      "scale": [
+        1.88889,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Archive_SideNorth20330_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        20313.64584,
+        4680.00001,
+        2200.46951
+      ],
+      "scale": [
+        1.9,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 89.99999999999999
+    },
+    {
+      "actor": "L3Archive_Archive_SideNorth20330_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        20313.64584,
+        5060.00001,
+        2200.00001
+      ],
+      "scale": [
+        1.9,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 89.99999999999999
+    },
+    {
+      "actor": "L3Archive_Archive_SideSouth20330_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        20313.64584,
+        3310.00002,
+        2200.00001
+      ],
+      "scale": [
+        2.1,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 89.99999999999999
+    },
+    {
+      "actor": "L3Archive_Archive_SideNorth23670_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "category": "Shell",
+      "position": [
+        23653.64584,
+        4680.00001,
+        2200.46951
+      ],
+      "scale": [
+        1.9,
+        1.47608,
+        2.24015
+      ],
+      "yaw": 89.99999999999999
+    },
+    {
+      "actor": "L3Archive_Archive_SideNorth23670_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        23653.64584,
+        5060.00001,
+        2200.00001
+      ],
+      "scale": [
+        1.9,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 89.99999999999999
+    },
+    {
+      "actor": "L3Archive_Archive_SideSouth23670_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.SM_Wall_Plaster_Window_Wide_Flat",
+      "category": "Shell",
+      "position": [
+        23653.64584,
+        3310.00002,
+        2200.00001
+      ],
+      "scale": [
+        2.1,
+        1.47608,
+        2.24166
+      ],
+      "yaw": 89.99999999999999
+    },
+    {
+      "actor": "L3Archive_Roof_20450_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        20450.0,
+        3199.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_20450_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        20450.0,
+        3599.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_20450_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        20450.0,
+        3999.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_20450_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        20450.0,
+        4399.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_20450_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        20450.0,
+        4799.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_20450_5",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        20450.0,
+        5199.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_23550_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        23550.0,
+        3199.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_23550_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        23550.0,
+        3599.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_23550_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        23550.0,
+        3999.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_23550_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        23550.0,
+        4399.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_23550_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        23550.0,
+        4799.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Roof_23550_5",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "category": "Shell",
+      "position": [
+        23550.0,
+        5199.47883,
+        3067.31018
+      ],
+      "scale": [
+        0.41311,
+        0.41311,
+        0.41311
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_Bookcase_20700",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.SM_Bookcase_2",
+      "category": "Furniture",
+      "position": [
+        20700.0,
+        5159.99983,
+        2203.68856
+      ],
+      "scale": [
+        2.12193,
+        2.12193,
+        2.12193
+      ],
+      "yaw": 180.0
+    },
+    {
+      "actor": "L3Archive_Books_20700_0_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20606.93245,
+        5155.45941,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.406898260116578
+    },
+    {
+      "actor": "L3Archive_Books_20700_0_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20700.7857,
+        5155.37964,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -2.9095370769500737
+    },
+    {
+      "actor": "L3Archive_LooseBook_20700_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        20705.62961,
+        5156.51011,
+        2298.1402
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_20700_0_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20794.83113,
+        5155.40247,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -1.2918652296066286
+    },
+    {
+      "actor": "L3Archive_Books_20700_1_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20606.89198,
+        5155.43563,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.9133640527725221
+    },
+    {
+      "actor": "L3Archive_Books_20700_1_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20700.79106,
+        5155.38225,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -2.719581604003907
+    },
+    {
+      "actor": "L3Archive_Books_20700_1_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20794.72794,
+        5155.35288,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -4.934843063354492
+    },
+    {
+      "actor": "L3Archive_Books_20700_2_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20606.9647,
+        5155.47939,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 3.6139187812805194
+    },
+    {
+      "actor": "L3Archive_Books_20700_2_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20700.89054,
+        5155.43481,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.8605451583862307
+    },
+    {
+      "actor": "L3Archive_LooseBook_20700_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        20705.62961,
+        5156.51011,
+        2512.64612
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_20700_2_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20794.98481,
+        5155.49234,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.37503719329834
+    },
+    {
+      "actor": "L3Archive_Books_20700_3_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20606.91962,
+        5155.45171,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 1.9308062791824339
+    },
+    {
+      "actor": "L3Archive_Books_20700_3_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20700.74719,
+        5155.36152,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -4.2636356353759775
+    },
+    {
+      "actor": "L3Archive_Books_20700_3_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20794.83247,
+        5155.40317,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -1.2436641454696655
+    },
+    {
+      "actor": "L3Archive_Books_20700_4_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20606.73421,
+        5155.35567,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -4.716614246368409
+    },
+    {
+      "actor": "L3Archive_Books_20700_4_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20700.99653,
+        5155.50006,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.821426391601564
+    },
+    {
+      "actor": "L3Archive_LooseBook_20700_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        20705.62961,
+        5156.51011,
+        2675.41938
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_20700_4_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        20795.00097,
+        5155.50302,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.991382598876953
+    },
+    {
+      "actor": "L3Archive_Bookcase_21300",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.SM_Bookcase_2",
+      "category": "Furniture",
+      "position": [
+        21300.0,
+        5159.99983,
+        2203.68856
+      ],
+      "scale": [
+        2.12193,
+        2.12193,
+        2.12193
+      ],
+      "yaw": 180.0
+    },
+    {
+      "actor": "L3Archive_Books_21300_0_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21206.77186,
+        5155.37301,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -3.397629976272584
+    },
+    {
+      "actor": "L3Archive_Books_21300_0_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21300.87993,
+        5155.42882,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.47283801436424255
+    },
+    {
+      "actor": "L3Archive_LooseBook_21300_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        21305.62961,
+        5156.51011,
+        2298.1402
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_21300_0_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21394.92304,
+        5155.45375,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.057575702667237
+    },
+    {
+      "actor": "L3Archive_Books_21300_1_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21206.9578,
+        5155.47504,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 3.3541948795318612
+    },
+    {
+      "actor": "L3Archive_Books_21300_1_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21300.9519,
+        5155.47135,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 3.1328735351562504
+    },
+    {
+      "actor": "L3Archive_Books_21300_1_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21394.75909,
+        5155.36701,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -3.8465032577514644
+    },
+    {
+      "actor": "L3Archive_Books_21300_2_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21206.80732,
+        5155.3903,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -2.1424009799957275
+    },
+    {
+      "actor": "L3Archive_Books_21300_2_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21300.80884,
+        5155.39107,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -2.0884277820587163
+    },
+    {
+      "actor": "L3Archive_LooseBook_21300_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        21305.62961,
+        5156.51011,
+        2512.64612
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_21300_2_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21394.75788,
+        5155.36645,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -3.8889479637146
+    },
+    {
+      "actor": "L3Archive_Books_21300_3_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21206.94033,
+        5155.4642,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.700288534164428
+    },
+    {
+      "actor": "L3Archive_Books_21300_3_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21300.8168,
+        5155.3951,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -1.8043497800827033
+    },
+    {
+      "actor": "L3Archive_Books_21300_3_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21394.86798,
+        5155.42218,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.03798916935920717
+    },
+    {
+      "actor": "L3Archive_Books_21300_4_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21206.86637,
+        5155.4213,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -0.02044232003390789
+    },
+    {
+      "actor": "L3Archive_Books_21300_4_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21300.87405,
+        5155.42554,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.2585722208023072
+    },
+    {
+      "actor": "L3Archive_LooseBook_21300_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        21305.62961,
+        5156.51011,
+        2675.41938
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_21300_4_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21394.86511,
+        5155.42061,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -0.06596197187900545
+    },
+    {
+      "actor": "L3Archive_Bookcase_22900",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.SM_Bookcase_2",
+      "category": "Furniture",
+      "position": [
+        22900.0,
+        5159.99983,
+        2203.68856
+      ],
+      "scale": [
+        2.12193,
+        2.12193,
+        2.12193
+      ],
+      "yaw": 180.0
+    },
+    {
+      "actor": "L3Archive_Books_22900_0_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22806.87566,
+        5155.42644,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.31750205159187317
+    },
+    {
+      "actor": "L3Archive_Books_22900_0_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22900.99541,
+        5155.49932,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.778825283050539
+    },
+    {
+      "actor": "L3Archive_LooseBook_22900_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        22905.62961,
+        5156.51011,
+        2298.1402
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_22900_0_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22994.77788,
+        5155.37587,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -3.1855282783508305
+    },
+    {
+      "actor": "L3Archive_Books_22900_1_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22806.84375,
+        5155.4091,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -0.8381579518318177
+    },
+    {
+      "actor": "L3Archive_Books_22900_1_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22900.78627,
+        5155.37992,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -2.8893561363220224
+    },
+    {
+      "actor": "L3Archive_Books_22900_1_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22994.76991,
+        5155.37208,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -3.4665772914886483
+    },
+    {
+      "actor": "L3Archive_Books_22900_2_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22806.78889,
+        5155.38119,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -2.7965118885040283
+    },
+    {
+      "actor": "L3Archive_Books_22900_2_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22900.73648,
+        5155.35669,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -4.6373443603515625
+    },
+    {
+      "actor": "L3Archive_LooseBook_22900_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        22905.62961,
+        5156.51011,
+        2512.64612
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_22900_2_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22994.98888,
+        5155.495,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.529589176177979
+    },
+    {
+      "actor": "L3Archive_Books_22900_3_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22806.8759,
+        5155.42657,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.32604539394378673
+    },
+    {
+      "actor": "L3Archive_Books_22900_3_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22900.92757,
+        5155.45647,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.225612163543702
+    },
+    {
+      "actor": "L3Archive_Books_22900_3_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22994.87169,
+        5155.42423,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.17298832535743716
+    },
+    {
+      "actor": "L3Archive_Books_22900_4_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22806.95204,
+        5155.47144,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 3.13816738128662
+    },
+    {
+      "actor": "L3Archive_Books_22900_4_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22900.82573,
+        5155.39967,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -1.4852203130722046
+    },
+    {
+      "actor": "L3Archive_LooseBook_22900_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        22905.62961,
+        5156.51011,
+        2675.41938
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_22900_4_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22994.83395,
+        5155.40394,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -1.190490484237671
+    },
+    {
+      "actor": "L3Archive_Bookcase_23500",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.SM_Bookcase_2",
+      "category": "Furniture",
+      "position": [
+        23500.0,
+        5159.99983,
+        2203.68856
+      ],
+      "scale": [
+        2.12193,
+        2.12193,
+        2.12193
+      ],
+      "yaw": 180.0
+    },
+    {
+      "actor": "L3Archive_Books_23500_0_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23406.78141,
+        5155.37757,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -3.0610411167144784
+    },
+    {
+      "actor": "L3Archive_Books_23500_0_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23500.95573,
+        5155.47374,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 3.276594638824463
+    },
+    {
+      "actor": "L3Archive_LooseBook_23500_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        23505.62961,
+        5156.51011,
+        2298.1402
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_23500_0_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23594.96135,
+        5155.47727,
+        2233.7013
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 3.487703561782837
+    },
+    {
+      "actor": "L3Archive_Books_23500_1_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23406.99774,
+        5155.50087,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.867733478546146
+    },
+    {
+      "actor": "L3Archive_Books_23500_1_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23500.94546,
+        5155.46736,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.8917598724365243
+    },
+    {
+      "actor": "L3Archive_Books_23500_1_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23594.72963,
+        5155.35363,
+        2366.80998
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -4.875970363616943
+    },
+    {
+      "actor": "L3Archive_Books_23500_2_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23406.93451,
+        5155.46066,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.4833829402923593
+    },
+    {
+      "actor": "L3Archive_Books_23500_2_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23500.87627,
+        5155.42677,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.33950987458229065
+    },
+    {
+      "actor": "L3Archive_LooseBook_23500_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        23505.62961,
+        5156.51011,
+        2512.64612
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_23500_2_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23594.8811,
+        5155.42948,
+        2448.20722
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.5157757997512817
+    },
+    {
+      "actor": "L3Archive_Books_23500_3_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23406.93906,
+        5155.46343,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 2.6528742313385028
+    },
+    {
+      "actor": "L3Archive_Books_23500_3_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23500.98245,
+        5155.4908,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 4.2854866981506365
+    },
+    {
+      "actor": "L3Archive_Books_23500_3_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23594.84965,
+        5155.41224,
+        2529.58324
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -0.6255815625190735
+    },
+    {
+      "actor": "L3Archive_Books_23500_4_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23406.73754,
+        5155.35716,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -4.600420951843262
+    },
+    {
+      "actor": "L3Archive_Books_23500_4_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23500.86907,
+        5155.42278,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 0.07753991335630421
+    },
+    {
+      "actor": "L3Archive_LooseBook_23500_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5.SM_Book_5",
+      "category": "Furniture",
+      "position": [
+        23505.62961,
+        5156.51011,
+        2675.41938
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": 8.000000000000004
+    },
+    {
+      "actor": "L3Archive_Books_23500_4_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        23594.8234,
+        5155.39847,
+        2610.98048
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "yaw": -1.568469285964966
+    },
+    {
+      "actor": "L3Archive_ReadingBench_21520",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench.SM_Bench",
+      "category": "Furniture",
+      "position": [
+        21520.0,
+        3679.38614,
+        2200.88925
+      ],
+      "scale": [
+        1.22448,
+        1.22448,
+        1.22448
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_ReadingBench_22480",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench.SM_Bench",
+      "category": "Furniture",
+      "position": [
+        22480.0,
+        3679.38614,
+        2200.88925
+      ],
+      "scale": [
+        1.22448,
+        1.22448,
+        1.22448
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_EvidenceDesk_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Table_Large.SM_Table_Large",
+      "category": "Furniture",
+      "position": [
+        21700.0,
+        4139.46536,
+        2199.8936
+      ],
+      "scale": [
+        0.84255,
+        0.84255,
+        0.84255
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_EvidenceScroll_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Scroll_1.SM_Scroll_1",
+      "category": "Furniture",
+      "position": [
+        21684.37821,
+        4128.03529,
+        2268.80853
+      ],
+      "scale": [
+        3.3,
+        3.3,
+        3.3
+      ],
+      "yaw": -6.000000000000001
+    },
+    {
+      "actor": "L3Archive_EvidenceBooks_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        21770.50916,
+        4159.34307,
+        2268.9984
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "yaw": 9.0
+    },
+    {
+      "actor": "L3Archive_EvidenceDesk_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Table_Large.SM_Table_Large",
+      "category": "Furniture",
+      "position": [
+        22300.0,
+        4139.46536,
+        2199.8936
+      ],
+      "scale": [
+        0.84255,
+        0.84255,
+        0.84255
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_EvidenceScroll_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Scroll_1.SM_Scroll_1",
+      "category": "Furniture",
+      "position": [
+        22284.80028,
+        4127.94895,
+        2268.80853
+      ],
+      "scale": [
+        3.3,
+        3.3,
+        3.3
+      ],
+      "yaw": 6.0000000000000036
+    },
+    {
+      "actor": "L3Archive_EvidenceBooks_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.SM_Book_Stack_1",
+      "category": "Furniture",
+      "position": [
+        22370.50916,
+        4159.34307,
+        2268.9984
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "yaw": 9.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_0_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21442.85714,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_0_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21442.85714,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_0_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21442.85714,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_0_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21442.85714,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_1_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21628.57143,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_1_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21628.57143,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_1_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21628.57143,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_1_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21628.57143,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_2_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21814.28571,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_2_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21814.28571,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_2_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21814.28571,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_2_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21814.28571,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_3_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22000.0,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_3_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22000.0,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_3_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22000.0,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_3_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22000.0,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_4_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22185.71429,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_4_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22185.71429,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_4_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22185.71429,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_4_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22185.71429,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_5_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22371.42857,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_5_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22371.42857,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_5_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22371.42857,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_5_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22371.42857,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_6_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22557.14286,
+        4756.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_6_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22557.14286,
+        4918.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_6_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22557.14286,
+        5081.25,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapDeck_6_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22557.14286,
+        5243.75,
+        2243.00014
+      ],
+      "scale": [
+        0.92857,
+        0.8125,
+        6.99975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_21450_4750",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        21464.96228,
+        4583.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_21450_5000",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        21464.96228,
+        4833.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_21450_5250",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        21464.96228,
+        5083.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_22000_4750",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        22014.96228,
+        4583.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_22000_5000",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        22014.96228,
+        4833.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_22000_5250",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        22014.96228,
+        5083.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_22550_4750",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        22564.96228,
+        4583.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_22550_5000",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        22564.96228,
+        4833.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapSupport_22550_5250",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "category": "Map",
+      "position": [
+        22564.96228,
+        5083.13825,
+        2234.16968
+      ],
+      "scale": [
+        0.30814,
+        0.30814,
+        0.30814
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapRiver",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "category": "Map",
+      "position": [
+        22000.0,
+        5000.0,
+        2280.0
+      ],
+      "scale": [
+        0.9,
+        6.0,
+        0.15
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21587.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21662.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21737.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21812.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21887.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_5",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21962.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_6",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22037.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_7",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22112.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_8",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22187.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_9",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22262.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_10",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22337.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapBridge_11",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22412.5,
+        5000.0,
+        2300.00039
+      ],
+      "scale": [
+        0.375,
+        0.4,
+        19.9993
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapOldShop",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "category": "Map",
+      "position": [
+        21600.0,
+        4800.38536,
+        2290.00308
+      ],
+      "scale": [
+        0.29498,
+        0.29498,
+        0.29498
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapNewShop",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "category": "Map",
+      "position": [
+        22400.10542,
+        4800.0,
+        2290.1626
+      ],
+      "scale": [
+        0.28643,
+        0.28643,
+        0.28643
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_ArchiveMapDesk",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Workbench_Drawers.SM_Workbench_Drawers",
+      "category": "Map",
+      "position": [
+        21844.70956,
+        4863.98925,
+        1983.88917
+      ],
+      "scale": [
+        3.00975,
+        3.00975,
+        3.00975
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_ArchiveMapScroll",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Scroll_1.SM_Scroll_1",
+      "category": "Map",
+      "position": [
+        21999.42428,
+        4757.18572,
+        2323.08044
+      ],
+      "scale": [
+        4.6,
+        4.6,
+        4.6
+      ],
+      "yaw": 0.0
+    },
+    {
+      "actor": "L3Archive_MapOldShop_Plinth",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        21600.0,
+        4800.0,
+        2270.25039
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        19.74931
+      ]
+    },
+    {
+      "actor": "L3Archive_MapNewShop_Plinth",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "category": "Map",
+      "position": [
+        22400.0,
+        4800.0,
+        2270.25039
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        19.74931
+      ]
+    }
+  ],
+  "close_view_refinement": "Four bookcases face the reading room; miniatures use tested Inn/House_1 geometry and Ivory/Mist palettes.",
+  "map_relief_refinement": "Original river/bridge relief heights restored; XY and clue logic unchanged."
+}

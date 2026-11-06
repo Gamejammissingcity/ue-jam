@@ -1,0 +1,13 @@
+{
+  "verified_actor_count": 3705,
+  "unique_actor_object_names": true,
+  "duplicate_labels_supported": true,
+  "added_actors": [
+    "WML3FountainVisual_0",
+    "StaticMeshActor_2201"
+  ],
+  "allowed_render_changes": [
+    "FountainWater material",
+    "FountainBasin mesh visibility"
+  ]
+}

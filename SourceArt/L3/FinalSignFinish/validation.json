@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "replaced_signs": 47,
+  "total_finished_signs": 60,
+  "original_actors_verified": 4263,
+  "visible_debug_text_count": 0,
+  "visible_placeholder_material_count": 0,
+  "instance_count": 19504,
+  "geometry_collision_interactions_unchanged": true,
+  "atlas_bindings_verified": true
+}

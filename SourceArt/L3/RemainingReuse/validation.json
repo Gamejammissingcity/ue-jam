@@ -1,0 +1,12 @@
+{
+  "original_actors_verified": 3861,
+  "hidden_parts_verified": 116,
+  "new_visual_actors_verified": 204,
+  "mirror_groups": 14,
+  "checkpoint_locations": 8,
+  "existing_instances_unchanged": true,
+  "L1_L2_maps_unchanged": true,
+  "runtime_pass": 266,
+  "runtime_fail": 0,
+  "readback_pass": true
+}

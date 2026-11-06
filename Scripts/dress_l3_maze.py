@@ -9,6 +9,7 @@ from pathlib import Path
 sub=u.get_editor_subsystem(u.EditorActorSubsystem)
 ls=u.get_editor_subsystem(u.LevelEditorSubsystem)
 assert '/L3/L3_MemoryMaze' in u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world().get_path_name()
+assert not any(a.actor_has_tag('L3_ReusableArt') for a in sub.get_all_level_actors()), 'L3 reusable art exists: restore the explicit pre-art backup before regenerating placeholders.'
 TAG='L3_SetDress'
 for a in list(sub.get_all_level_actors()):
     if a.actor_has_tag(TAG): sub.destroy_actor(a)

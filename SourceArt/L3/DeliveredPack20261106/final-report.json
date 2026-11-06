@@ -1,0 +1,143 @@
+{
+  "branch": "integration/l3-public-interfaces",
+  "map": "/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze",
+  "source": {
+    "source_folder": "C:\\Users\\tiany\\Downloads\\L2L3\\L2L3",
+    "files": [
+      {
+        "name": "PENQUAN.fbx",
+        "bytes": 44956,
+        "sha256": "f60f6b4045818dc07846619e267d2955dfb90db7f74e3fb0992f011d7098bdc0"
+      },
+      {
+        "name": "PENQUAN.png",
+        "bytes": 1018471,
+        "sha256": "1f51e50142e0636276d12f83b0e5f750c99191acfeaf9fc0daf4421fd0e18488"
+      },
+      {
+        "name": "SIGN.png",
+        "bytes": 382711,
+        "sha256": "e3696c287a62b6446ceb40576daec577c2bc956799f07677683557441e977617"
+      },
+      {
+        "name": "SWITCH.fbx",
+        "bytes": 108252,
+        "sha256": "72c9622218bbe3f320aab3bca815f59456665285917d6403cb95b7d4229072da"
+      },
+      {
+        "name": "WELL.fbx",
+        "bytes": 587100,
+        "sha256": "6ae62e250a5889202e84b27d0f661ec37404cc5ac0ad9969fbc069b396e25ec0"
+      },
+      {
+        "name": "未命名.png",
+        "bytes": 1195788,
+        "sha256": "c7d25db0d85df592c0eeec11f927675dc5301e9d980ea2383a877cd7004390e3"
+      },
+      {
+        "name": "楼梯.fbx",
+        "bytes": 2460364,
+        "sha256": "8cf97539567d9900008a53863a683d5f9dbf1713e943fb2358644dcc736c0522"
+      }
+    ]
+  },
+  "placements": 20,
+  "added_actors": 18,
+  "mapping": [
+    {
+      "source": "PENQUAN.fbx + PENQUAN.png",
+      "target": "Fountain body",
+      "count": 1,
+      "notes": "Two-tier flow, base water and ripples refitted to model; original 3s/70cm mechanism retained"
+    },
+    {
+      "source": "SWITCH.fbx + 未命名.png + SIGN.png",
+      "target": "Fountain lever",
+      "count": 1,
+      "notes": "Optimised body + housing + handle + authored ON/OFF flip card; duplicate shell excluded"
+    },
+    {
+      "source": "WELL.fbx",
+      "target": "Mirror wells",
+      "count": 16,
+      "ids": [
+        "M5",
+        "M7",
+        "M8b",
+        "M8c",
+        "M5Return",
+        "M6",
+        "M7Return",
+        "CloudGate",
+        "M10",
+        "CloudReturn",
+        "M8",
+        "Shortcut",
+        "ShortcutBack",
+        "TimedReturn",
+        "ArchiveReturn",
+        "M9"
+      ],
+      "notes": "Existing L1 painted timber material used because Well_color.png is absent; node XY and transfer destinations unchanged"
+    },
+    {
+      "source": "楼梯.fbx / Mesh188",
+      "target": "Stair A and B clockwork support",
+      "count": 2,
+      "notes": "Existing aged copper finish; cloud treads and orientation logic unchanged"
+    }
+  ],
+  "missing_original_files": [
+    {
+      "file": "Well_color.png",
+      "usage": "well original diffuse atlas",
+      "fallback": "Existing L1 painted timber palette"
+    },
+    {
+      "file": "Image_0.png",
+      "usage": "side rail diffuse atlas",
+      "fallback": "Existing world-aligned masonry; rails imported as candidates"
+    },
+    {
+      "file": "Image_2.png",
+      "usage": "side rail normal map",
+      "fallback": "Existing material normal response; rails not placed"
+    }
+  ],
+  "unused_parts": [
+    "duplicate switch shell",
+    "three side rails without matching unfinished rails",
+    "separate well pedestal"
+  ],
+  "original_actors_preserved": 4232,
+  "all_gameplay_sources_and_collisions_preserved": true,
+  "all_non_fountain_instance_layouts_preserved": true,
+  "original_text_contents_preserved": true,
+  "cloud_treads_preserved": true,
+  "shared_L1_L2_materials_unchanged": true,
+  "safety": {
+    "passed": 644,
+    "failed": 0,
+    "complete": true,
+    "log": "Saved/DeliveredPackSafetyFinal.log"
+  },
+  "full_route": {
+    "passed": 175,
+    "failed": 0,
+    "complete": true,
+    "log": "Saved/DeliveredPackFullRoute.log"
+  },
+  "full_route_note": "The complete physical route was run before the final cosmetic ON/OFF pivot binding; the final binding is covered by the 644 state/collision checks and final original-actor readback.",
+  "screenshots": [
+    "01_fountain",
+    "02_switch",
+    "03_reality_well",
+    "04_cloud_gears",
+    "05_cloud_wells",
+    "06_archive",
+    "07_switch_off",
+    "08_fountain_rising"
+  ],
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeDeliveredPack.umap",
+  "map_sha256": "2284af550a37f2231646505ef65e1f4890c4d3b739b4ebdb16b3a53e53f62269"
+}

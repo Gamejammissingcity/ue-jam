@@ -1,0 +1,42 @@
+{
+  "source": {
+    "branch": "delivery/l2-cloud-20261028",
+    "commit": "7c5c180cb11d6259ef2a44dd977a3fcd2a34e212",
+    "material": "Content/Art/L2/Sky/M_L2_CyanPaintedSky.uasset",
+    "bytes": 28221,
+    "sha256": "2cc49df5e16839e532f34bc1bd567e3fbe32a97f8a700d8b02aada650ad84cfe",
+    "references": {
+      "Scripts/StyleL2CyanSky.py": "d50682a3fd73c55a35aaf7a1a5eba4ad689f7ae84c31b7d60b149a59442ca25e",
+      "Scripts/RefineL2Sky.py": "b555f6ff76eaaec97bb8d11349a777b86716200f5e417c0f44223258eb0dda45",
+      "SourceArt/L2/Sky/RefinedPaintedSky.hlsl": "52813462e187170fc24b9cbd08a13334543f963c040cd92f97a7af380f5c963c"
+    }
+  },
+  "material": "/Game/Art/L3/Sky/MI_L3_L2PaintedSky.MI_L3_L2PaintedSky",
+  "parent_material": "/Game/Art/L2/Sky/M_L2_CyanPaintedSky",
+  "dependencies": [],
+  "procedural_clouds": true,
+  "new_textures": 0,
+  "new_lights": 0,
+  "source_material_unchanged": true,
+  "maps": [
+    {
+      "map": "/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze",
+      "sky_label": "L3_L2PaintedSky",
+      "protected_existing_actors": 4072,
+      "actor_count": 4073,
+      "map_sha256": "a95c52531cc80ef8beb3ca852441bedab9d842272e8fde03b0d764416ad210ad",
+      "native_collision_text_light_and_exposure_unchanged": true
+    },
+    {
+      "map": "/Game/WaterMirrorTown/Levels/Tests/L3_SoftLighting_Animation",
+      "sky_label": "Pilot_PastelSky",
+      "protected_existing_actors": 175,
+      "actor_count": 175,
+      "map_sha256": "28b218eb3fe006692943924aac6a96b98f374ccdd0ae00f131f4b78ffba9fad4",
+      "native_collision_text_light_and_exposure_unchanged": true
+    }
+  ],
+  "runtime_safety_pass": 316,
+  "runtime_safety_fail": 0,
+  "L1_L2_and_baseline_maps_unchanged": true
+}

@@ -1,0 +1,13 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/Tests/L3_SoftLighting_Baseline",
+  "static_mesh_actors": 164,
+  "instances": 2479,
+  "instance_mesh_groups": 12,
+  "source_roi": [
+    16500,
+    22000,
+    6200,
+    11200
+  ],
+  "campaign_maps_unchanged": true
+}

@@ -1,0 +1,2120 @@
+{
+  "texts": [
+    {
+      "name": "TextRenderActor_6",
+      "label": "L3_Sign_FountainLever",
+      "text": "FountainLever",
+      "position": [
+        4624.71848,
+        7990.0,
+        275.44
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F080) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2241",
+          "label": "L3Signs_TextRenderActor_6_Board",
+          "pos": [
+            4521.68,
+            7996.0,
+            294.44
+          ],
+          "extent": [
+            121.0384750366211,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2243",
+          "label": "L3Signs_TextRenderActor_7_Board",
+          "pos": [
+            5020.0,
+            7860.0,
+            230.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_7",
+      "label": "L3_Sign_CP1",
+      "text": "CP1",
+      "position": [
+        5049.961540222168,
+        7854.0,
+        210.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F0D0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2243",
+          "label": "L3Signs_TextRenderActor_7_Board",
+          "pos": [
+            5020.0,
+            7860.0,
+            230.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2245",
+          "label": "L3Signs_TextRenderActor_8_Board",
+          "pos": [
+            5500.0,
+            7917.0,
+            244.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_8",
+      "label": "L3_Sign_M5",
+      "text": "M5",
+      "position": [
+        5523.384616851807,
+        7911.0,
+        224.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F120) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2245",
+          "label": "L3Signs_TextRenderActor_8_Board",
+          "pos": [
+            5500.0,
+            7917.0,
+            244.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2243",
+          "label": "L3Signs_TextRenderActor_7_Board",
+          "pos": [
+            5020.0,
+            7860.0,
+            230.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_9",
+      "label": "L3_Sign_M7",
+      "text": "M7",
+      "position": [
+        8523.384616851807,
+        7611.0,
+        324.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F170) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2247",
+          "label": "L3Signs_TextRenderActor_9_Board",
+          "pos": [
+            8500.0,
+            7617.0,
+            344.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2249",
+          "label": "L3Signs_TextRenderActor_10_Board",
+          "pos": [
+            8320.0,
+            7260.0,
+            330.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_10",
+      "label": "L3_Sign_CP4",
+      "text": "CP4",
+      "position": [
+        8349.961540222168,
+        7254.0,
+        310.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F1C0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2249",
+          "label": "L3Signs_TextRenderActor_10_Board",
+          "pos": [
+            8320.0,
+            7260.0,
+            330.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2247",
+          "label": "L3Signs_TextRenderActor_9_Board",
+          "pos": [
+            8500.0,
+            7617.0,
+            344.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_11",
+      "label": "L3_Sign_N3",
+      "text": "N3",
+      "position": [
+        3221.192310333252,
+        4747.0,
+        1122.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F210) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2251",
+          "label": "L3Signs_TextRenderActor_11_Board",
+          "pos": [
+            3200.0,
+            4753.0,
+            1142.0
+          ],
+          "extent": [
+            60.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2257",
+          "label": "L3Signs_TextRenderActor_14_Board",
+          "pos": [
+            2515.874,
+            4516.0,
+            1264.44
+          ],
+          "extent": [
+            217.76999999999953,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_12",
+      "label": "L3_Sign_N1",
+      "text": "N1",
+      "position": [
+        9021.192310333252,
+        7547.0,
+        162.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F260) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2253",
+          "label": "L3Signs_TextRenderActor_12_Board",
+          "pos": [
+            9000.0,
+            7553.0,
+            182.0
+          ],
+          "extent": [
+            60.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2247",
+          "label": "L3Signs_TextRenderActor_9_Board",
+          "pos": [
+            8500.0,
+            7617.0,
+            344.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_13",
+      "label": "L3_Sign_N2",
+      "text": "N2",
+      "position": [
+        8021.192310333252,
+        8497.0,
+        502.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F2B0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2255",
+          "label": "L3Signs_TextRenderActor_13_Board",
+          "pos": [
+            8000.0,
+            8503.0,
+            522.0
+          ],
+          "extent": [
+            60.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2315",
+          "label": "L3Signs_TextRenderActor_56_Board",
+          "pos": [
+            7423.6,
+            8816.0,
+            517.0999999999999
+          ],
+          "extent": [
+            169.4423065185547,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_14",
+      "label": "L3_Sign_TerraceGuide",
+      "text": "TerraceGuide",
+      "position": [
+        2577.492347851563,
+        4510.0,
+        1245.4399980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F350) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2257",
+          "label": "L3Signs_TextRenderActor_14_Board",
+          "pos": [
+            2515.874,
+            4516.0,
+            1264.44
+          ],
+          "extent": [
+            217.76999999999953,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2251",
+          "label": "L3Signs_TextRenderActor_11_Board",
+          "pos": [
+            3200.0,
+            4753.0,
+            1142.0
+          ],
+          "extent": [
+            60.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_15",
+      "label": "L3_Sign_M8b",
+      "text": "M8b",
+      "position": [
+        7732.153846740723,
+        4511.0,
+        2424.999998092651
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F3A0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2259",
+          "label": "L3Signs_TextRenderActor_15_Board",
+          "pos": [
+            7700.0,
+            4517.0,
+            2444.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2261",
+          "label": "L3Signs_TextRenderActor_16_Board",
+          "pos": [
+            8300.0,
+            4517.0,
+            2444.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_16",
+      "label": "L3_Sign_M8c",
+      "text": "M8c",
+      "position": [
+        8331.423078536987,
+        4511.0,
+        2424.999998092651
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F3F0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2261",
+          "label": "L3Signs_TextRenderActor_16_Board",
+          "pos": [
+            8300.0,
+            4517.0,
+            2444.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2259",
+          "label": "L3Signs_TextRenderActor_15_Board",
+          "pos": [
+            7700.0,
+            4517.0,
+            2444.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_17",
+      "label": "L3_Sign_R5Exit",
+      "text": "R5Exit",
+      "position": [
+        8682.929233703613,
+        1810.0,
+        2245.439998092652
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F440) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2263",
+          "label": "L3Signs_TextRenderActor_17_Board",
+          "pos": [
+            8636.16,
+            1816.0,
+            2264.44
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2261",
+          "label": "L3Signs_TextRenderActor_16_Board",
+          "pos": [
+            8300.0,
+            4517.0,
+            2444.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_18",
+      "label": "L3_Sign_CP2",
+      "text": "CP2",
+      "position": [
+        19049.961540222168,
+        7854.0,
+        210.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F490) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2265",
+          "label": "L3Signs_TextRenderActor_18_Board",
+          "pos": [
+            19020.0,
+            7860.0,
+            230.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2267",
+          "label": "L3Signs_TextRenderActor_19_Board",
+          "pos": [
+            19400.0,
+            7917.0,
+            244.0
+          ],
+          "extent": [
+            89.61539459228516,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_19",
+      "label": "L3_Sign_M5Return",
+      "text": "M5Return",
+      "position": [
+        19471.61539459228,
+        7911.0,
+        224.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F530) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2267",
+          "label": "L3Signs_TextRenderActor_19_Board",
+          "pos": [
+            19400.0,
+            7917.0,
+            244.0
+          ],
+          "extent": [
+            89.61539459228516,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2265",
+          "label": "L3Signs_TextRenderActor_18_Board",
+          "pos": [
+            19020.0,
+            7860.0,
+            230.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_20",
+      "label": "L3_Sign_WrongWay",
+      "text": "WrongWay",
+      "position": [
+        16099.229514147948,
+        9010.0,
+        245.43999809265142
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F5D0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2269",
+          "label": "L3Signs_TextRenderActor_20_Board",
+          "pos": [
+            16045.666,
+            9016.0,
+            264.44000000000005
+          ],
+          "extent": [
+            153.9300000000021,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2321",
+          "label": "L3Signs_TextRenderActor_59_Board",
+          "pos": [
+            15405.825932214135,
+            7051.5578934071455,
+            417.0999999999999
+          ],
+          "extent": [
+            195.4038543701172,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_21",
+      "label": "L3_Sign_RouteIntel",
+      "text": "RouteIntel",
+      "position": [
+        15476.303241333007,
+        6510.0,
+        245.43999809265142
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F670) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2271",
+          "label": "L3Signs_TextRenderActor_21_Board",
+          "pos": [
+            15430.77,
+            6516.0,
+            264.44000000000005
+          ],
+          "extent": [
+            185.84999999999854,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2321",
+          "label": "L3Signs_TextRenderActor_59_Board",
+          "pos": [
+            15405.825932214135,
+            7051.5578934071455,
+            417.0999999999999
+          ],
+          "extent": [
+            195.4038543701172,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_22",
+      "label": "L3_Sign_CP3",
+      "text": "CP3",
+      "position": [
+        15949.961540222168,
+        4054.0,
+        1160.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F6C0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2273",
+          "label": "L3Signs_TextRenderActor_22_Board",
+          "pos": [
+            15920.0,
+            4060.0,
+            1180.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_460",
+          "label": "L3Reuse_Roof_4_Board_6_2",
+          "pos": [
+            15960.0,
+            4000.0,
+            957.2981177781635
+          ],
+          "extent": [
+            19.690948716699495,
+            100.0,
+            7.298117778163601
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_23",
+      "label": "L3_Sign_M6",
+      "text": "M6",
+      "position": [
+        16123.384616851807,
+        4311.0,
+        1174.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F710) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2275",
+          "label": "L3Signs_TextRenderActor_23_Board",
+          "pos": [
+            16100.0,
+            4317.0,
+            1194.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_477",
+          "label": "L3Reuse_Roof_4_Board_10_3",
+          "pos": [
+            16120.0,
+            4200.0,
+            957.2981177781635
+          ],
+          "extent": [
+            19.690948716699495,
+            100.0,
+            7.298117778163601
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_24",
+      "label": "L3_Sign_CP5",
+      "text": "CP5",
+      "position": [
+        22249.961540222168,
+        7854.0,
+        510.99999809265137
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F760) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2277",
+          "label": "L3Signs_TextRenderActor_24_Board",
+          "pos": [
+            22220.0,
+            7860.0,
+            530.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2279",
+          "label": "L3Signs_TextRenderActor_25_Board",
+          "pos": [
+            22600.0,
+            7917.0,
+            544.0
+          ],
+          "extent": [
+            89.61539459228516,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_25",
+      "label": "L3_Sign_M7Return",
+      "text": "M7Return",
+      "position": [
+        22671.61539459228,
+        7911.0,
+        524.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F800) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2279",
+          "label": "L3Signs_TextRenderActor_25_Board",
+          "pos": [
+            22600.0,
+            7917.0,
+            544.0
+          ],
+          "extent": [
+            89.61539459228516,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2277",
+          "label": "L3Signs_TextRenderActor_24_Board",
+          "pos": [
+            22220.0,
+            7860.0,
+            530.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_26",
+      "label": "L3_Sign_CloudGate",
+      "text": "CloudGate",
+      "position": [
+        22475.269241333004,
+        8411.0,
+        524.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F8A0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2281",
+          "label": "L3Signs_TextRenderActor_26_Board",
+          "pos": [
+            22400.0,
+            8417.0,
+            544.0
+          ],
+          "extent": [
+            93.26924133300781,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2279",
+          "label": "L3Signs_TextRenderActor_25_Board",
+          "pos": [
+            22600.0,
+            7917.0,
+            544.0
+          ],
+          "extent": [
+            89.61539459228516,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_40",
+      "label": "L3_Sign_M10",
+      "text": "M10",
+      "position": [
+        22832.884616851807,
+        1611.0,
+        2224.999998092651
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F8F0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2283",
+          "label": "L3Signs_TextRenderActor_40_Board",
+          "pos": [
+            22800.0,
+            1617.0,
+            2244.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2199",
+          "label": "L3ArchiveInterior_FinalMarket_Board",
+          "pos": [
+            22000.0,
+            3290.0,
+            2590.0
+          ],
+          "extent": [
+            117.5,
+            6.0,
+            27.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_41",
+      "label": "L3_Sign_CP5",
+      "text": "CP5",
+      "position": [
+        29909.961540222168,
+        7854.0,
+        1610.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F940) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2285",
+          "label": "L3Signs_TextRenderActor_41_Board",
+          "pos": [
+            29880.0,
+            7860.0,
+            1630.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2305",
+          "label": "L3Signs_TextRenderActor_51_Board",
+          "pos": [
+            29700.0,
+            8117.0,
+            1644.0
+          ],
+          "extent": [
+            106.8270898323608,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_42",
+      "label": "L3_Sign_CloudReturn",
+      "text": "CloudReturn",
+      "position": [
+        29489.153854370117,
+        7911.0,
+        1624.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1F9E0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2287",
+          "label": "L3Signs_TextRenderActor_42_Board",
+          "pos": [
+            29400.0,
+            7917.0,
+            1644.0
+          ],
+          "extent": [
+            106.8270898323608,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2305",
+          "label": "L3Signs_TextRenderActor_51_Board",
+          "pos": [
+            29700.0,
+            8117.0,
+            1644.0
+          ],
+          "extent": [
+            106.8270898323608,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_43",
+      "label": "L3_Sign_StairA",
+      "text": "StairA",
+      "position": [
+        32045.307693481445,
+        8297.0,
+        1922.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FA30) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2289",
+          "label": "L3Signs_TextRenderActor_43_Board",
+          "pos": [
+            32000.000000000004,
+            8303.0,
+            1942.0000000000005
+          ],
+          "extent": [
+            63.30769348144531,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2329",
+          "label": "L3Signs_TextRenderActor_64_Board",
+          "pos": [
+            31600.0,
+            8394.0,
+            2317.1
+          ],
+          "extent": [
+            254.25003051757812,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_44",
+      "label": "L3_Sign_CP6",
+      "text": "CP6",
+      "position": [
+        34849.96154022217,
+        7854.0,
+        2610.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FA80) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2291",
+          "label": "L3Signs_TextRenderActor_44_Board",
+          "pos": [
+            34820.0,
+            7860.0,
+            2630.0000000000005
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2293",
+          "label": "L3Signs_TextRenderActor_45_Board",
+          "pos": [
+            35000.0,
+            8303.0,
+            2542.0000000000005
+          ],
+          "extent": [
+            63.30769348144531,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_45",
+      "label": "L3_Sign_StairB",
+      "text": "StairB",
+      "position": [
+        35045.307693481445,
+        8297.0,
+        2522.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FAD0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2293",
+          "label": "L3Signs_TextRenderActor_45_Board",
+          "pos": [
+            35000.0,
+            8303.0,
+            2542.0000000000005
+          ],
+          "extent": [
+            63.30769348144531,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2291",
+          "label": "L3Signs_TextRenderActor_44_Board",
+          "pos": [
+            34820.0,
+            7860.0,
+            2630.0000000000005
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_46",
+      "label": "L3_Sign_AnchorA",
+      "text": "AnchorA",
+      "position": [
+        35060.65385055542,
+        5447.0,
+        3022.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FB20) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2295",
+          "label": "L3Signs_TextRenderActor_46_Board",
+          "pos": [
+            34999.99999999999,
+            5453.0,
+            3042.0000000000005
+          ],
+          "extent": [
+            78.65385055541992,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2333",
+          "label": "L3Signs_TextRenderActor_66_Board",
+          "pos": [
+            37011.0,
+            5566.0,
+            3267.1
+          ],
+          "extent": [
+            181.5576934814453,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_47",
+      "label": "L3_Sign_AnchorB",
+      "text": "AnchorB",
+      "position": [
+        38060.65385055542,
+        8247.0,
+        2622.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FB70) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2297",
+          "label": "L3Signs_TextRenderActor_47_Board",
+          "pos": [
+            37999.99999999999,
+            8253.0,
+            2642.0000000000005
+          ],
+          "extent": [
+            78.65385055541992,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2333",
+          "label": "L3Signs_TextRenderActor_66_Board",
+          "pos": [
+            37011.0,
+            5566.0,
+            3267.1
+          ],
+          "extent": [
+            181.5576934814453,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_48",
+      "label": "L3_Sign_CP7",
+      "text": "CP7",
+      "position": [
+        37729.96154022217,
+        5294.0,
+        3015.9999980926514
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FBC0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2299",
+          "label": "L3Signs_TextRenderActor_48_Board",
+          "pos": [
+            37700.0,
+            5300.0,
+            3035.0000000000005
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2301",
+          "label": "L3Signs_TextRenderActor_49_Board",
+          "pos": [
+            37900.0,
+            4817.0,
+            3044.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_49",
+      "label": "L3_Sign_M8",
+      "text": "M8",
+      "position": [
+        37923.38461685181,
+        4811.0,
+        3024.999998092651
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FC10) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2301",
+          "label": "L3Signs_TextRenderActor_49_Board",
+          "pos": [
+            37900.0,
+            4817.0,
+            3044.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2303",
+          "label": "L3Signs_TextRenderActor_50_Board",
+          "pos": [
+            38400.0,
+            5017.0,
+            3044.0
+          ],
+          "extent": [
+            80.11538696289062,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_50",
+      "label": "L3_Sign_Shortcut",
+      "text": "Shortcut",
+      "position": [
+        38462.11538696288,
+        5011.0,
+        3024.999998092651
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FCB0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2303",
+          "label": "L3Signs_TextRenderActor_50_Board",
+          "pos": [
+            38400.0,
+            5017.0,
+            3044.0
+          ],
+          "extent": [
+            80.11538696289062,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2301",
+          "label": "L3Signs_TextRenderActor_49_Board",
+          "pos": [
+            37900.0,
+            4817.0,
+            3044.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_51",
+      "label": "L3_Sign_ShortcutBack",
+      "text": "ShortcutBack",
+      "position": [
+        29795.82707977295,
+        8111.0,
+        1625.4066848754883
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FD50) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2305",
+          "label": "L3Signs_TextRenderActor_51_Board",
+          "pos": [
+            29700.0,
+            8117.0,
+            1644.0
+          ],
+          "extent": [
+            106.8270898323608,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2285",
+          "label": "L3Signs_TextRenderActor_41_Board",
+          "pos": [
+            29880.0,
+            7860.0,
+            1630.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_52",
+      "label": "L3_Sign_TimedReturn",
+      "text": "TimedReturn",
+      "position": [
+        34692.80770111085,
+        10111.0,
+        2324.999998092651
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FDF0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2307",
+          "label": "L3Signs_TextRenderActor_52_Board",
+          "pos": [
+            34600.0,
+            10117.0,
+            2344.0
+          ],
+          "extent": [
+            106.8270898323608,
+            4.0,
+            29.0
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2331",
+          "label": "L3Signs_TextRenderActor_65_Board",
+          "pos": [
+            34600.0,
+            8394.0,
+            2967.1
+          ],
+          "extent": [
+            244.7307891845703,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_53",
+      "label": "L3_Sign_R0 OLD STREET",
+      "text": "R0 OLD STREET",
+      "position": [
+        1171.1999999999998,
+        8610.0,
+        294.5999999999999
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FE90) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2309",
+          "label": "L3Signs_TextRenderActor_53_Board",
+          "pos": [
+            1036.1999999999998,
+            8616.0,
+            317.0999999999999
+          ],
+          "extent": [
+            153.0,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2313",
+          "label": "L3Signs_TextRenderActor_55_Board",
+          "pos": [
+            1611.0,
+            5416.0,
+            1367.1
+          ],
+          "extent": [
+            169.44232177734375,
+            4.0,
+            31.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_54",
+      "label": "L3_Sign_R1 FOUNTAIN",
+      "text": "R1 FOUNTAIN",
+      "position": [
+        4682.553846740722,
+        9010.0,
+        344.5999999999999
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FF30) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2311",
+          "label": "L3Signs_TextRenderActor_54_Board",
+          "pos": [
+            4561.4,
+            9016.0,
+            367.0999999999999
+          ],
+          "extent": [
+            139.15384674072266,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2241",
+          "label": "L3Signs_TextRenderActor_6_Board",
+          "pos": [
+            4521.68,
+            7996.0,
+            294.44
+          ],
+          "extent": [
+            121.0384750366211,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_55",
+      "label": "L3_Sign_R2 TERRACE / N3",
+      "text": "R2 TERRACE / N3",
+      "position": [
+        1762.4423217773438,
+        5410.0,
+        1344.6
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D1FFD0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2313",
+          "label": "L3Signs_TextRenderActor_55_Board",
+          "pos": [
+            1611.0,
+            5416.0,
+            1367.1
+          ],
+          "extent": [
+            169.44232177734375,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2257",
+          "label": "L3Signs_TextRenderActor_14_Board",
+          "pos": [
+            2515.874,
+            4516.0,
+            1264.44
+          ],
+          "extent": [
+            217.76999999999953,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_56",
+      "label": "L3_Sign_R3 CANAL SEALS",
+      "text": "R3 CANAL SEALS",
+      "position": [
+        7575.042306518555,
+        8810.0,
+        494.5999999999999
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C0B0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2315",
+          "label": "L3Signs_TextRenderActor_56_Board",
+          "pos": [
+            7423.6,
+            8816.0,
+            517.0999999999999
+          ],
+          "extent": [
+            169.4423065185547,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2255",
+          "label": "L3Signs_TextRenderActor_13_Board",
+          "pos": [
+            8000.0,
+            8503.0,
+            522.0
+          ],
+          "extent": [
+            60.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_57",
+      "label": "L3_Sign_R4 UPPER DECK",
+      "text": "R4 UPPER DECK",
+      "position": [
+        7376.392306518555,
+        5210.0,
+        2544.6000000000004
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C150) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Reality"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2317",
+          "label": "L3Signs_TextRenderActor_57_Board",
+          "pos": [
+            7236.2,
+            5216.0,
+            2567.1
+          ],
+          "extent": [
+            158.1923065185547,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2259",
+          "label": "L3Signs_TextRenderActor_15_Board",
+          "pos": [
+            7700.0,
+            4517.0,
+            2444.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_58",
+      "label": "L3_Sign_M1 MEMORY HUB",
+      "text": "M1 MEMORY HUB",
+      "position": [
+        18493.700015258786,
+        8710.0,
+        344.5999999999999
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C1F0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2319",
+          "label": "L3Signs_TextRenderActor_58_Board",
+          "pos": [
+            18336.2,
+            8716.0,
+            367.0999999999999
+          ],
+          "extent": [
+            175.50001525878906,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2265",
+          "label": "L3Signs_TextRenderActor_18_Board",
+          "pos": [
+            19020.0,
+            7860.0,
+            230.0
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_59",
+      "label": "L3_Sign_M2 MIRROR ALLEYS",
+      "text": "M2 MIRROR ALLEYS",
+      "position": [
+        15583.22978658425,
+        7045.5578934071455,
+        394.5999999999999
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C2E0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2321",
+          "label": "L3Signs_TextRenderActor_59_Board",
+          "pos": [
+            15405.825932214135,
+            7051.5578934071455,
+            417.0999999999999
+          ],
+          "extent": [
+            195.4038543701172,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2271",
+          "label": "L3Signs_TextRenderActor_21_Board",
+          "pos": [
+            15430.77,
+            6516.0,
+            264.44000000000005
+          ],
+          "extent": [
+            185.84999999999854,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_60",
+      "label": "L3_Sign_M3 ROOFTOPS",
+      "text": "M3 ROOFTOPS",
+      "position": [
+        15690.342306518556,
+        4610.0,
+        1344.6
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C380) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2323",
+          "label": "L3Signs_TextRenderActor_60_Board",
+          "pos": [
+            15561.4,
+            4616.0,
+            1367.1
+          ],
+          "extent": [
+            146.9423065185547,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2275",
+          "label": "L3Signs_TextRenderActor_23_Board",
+          "pos": [
+            16100.0,
+            4317.0,
+            1194.0
+          ],
+          "extent": [
+            75.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_61",
+      "label": "L3_Sign_M4 CANAL INNER",
+      "text": "M4 CANAL INNER",
+      "position": [
+        21578.503854370116,
+        8710.0,
+        644.5999999999999
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C420) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2325",
+          "label": "L3Signs_TextRenderActor_61_Board",
+          "pos": [
+            21423.6,
+            8716.0,
+            667.0999999999999
+          ],
+          "extent": [
+            172.9038543701172,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2281",
+          "label": "L3Signs_TextRenderActor_26_Board",
+          "pos": [
+            22400.0,
+            8417.0,
+            544.0
+          ],
+          "extent": [
+            93.26924133300781,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_63",
+      "label": "L3_Sign_C0 CLOUD ENTRY",
+      "text": "C0 CLOUD ENTRY",
+      "position": [
+        29403.173080444336,
+        8438.0,
+        1794.6
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C4C0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2327",
+          "label": "L3Signs_TextRenderActor_63_Board",
+          "pos": [
+            29250.0,
+            8444.0,
+            1817.1
+          ],
+          "extent": [
+            171.17308044433594,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2305",
+          "label": "L3Signs_TextRenderActor_51_Board",
+          "pos": [
+            29700.0,
+            8117.0,
+            1644.0
+          ],
+          "extent": [
+            106.8270898323608,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_64",
+      "label": "L3_Sign_C1 STAIR A: EAST / NORTH",
+      "text": "C1 STAIR A: EAST / NORTH",
+      "position": [
+        31836.250030517578,
+        8388.0,
+        2294.6000000000004
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C560) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2329",
+          "label": "L3Signs_TextRenderActor_64_Board",
+          "pos": [
+            31600.0,
+            8394.0,
+            2317.1
+          ],
+          "extent": [
+            254.25003051757812,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2289",
+          "label": "L3Signs_TextRenderActor_43_Board",
+          "pos": [
+            32000.000000000004,
+            8303.0,
+            1942.0000000000005
+          ],
+          "extent": [
+            63.30769348144531,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_65",
+      "label": "L3_Sign_C2 STAIR B: UP / ACROSS",
+      "text": "C2 STAIR B: UP / ACROSS",
+      "position": [
+        34826.73078918457,
+        8388.0,
+        2944.6000000000004
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C650) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2331",
+          "label": "L3Signs_TextRenderActor_65_Board",
+          "pos": [
+            34600.0,
+            8394.0,
+            2967.1
+          ],
+          "extent": [
+            244.7307891845703,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2293",
+          "label": "L3Signs_TextRenderActor_45_Board",
+          "pos": [
+            35000.0,
+            8303.0,
+            2542.0000000000005
+          ],
+          "extent": [
+            63.30769348144531,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TextRenderActor_66",
+      "label": "L3_Sign_C3 ANCHORS / M8",
+      "text": "C3 ANCHORS / M8",
+      "position": [
+        37174.557693481445,
+        5560.0,
+        3244.6000000000004
+      ],
+      "rotation": "<Struct 'Rotator' (0x000001B383D3C6F0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "tags": [
+        "NoCollision",
+        "Memory"
+      ],
+      "boards": [
+        {
+          "name": "StaticMeshActor_2333",
+          "label": "L3Signs_TextRenderActor_66_Board",
+          "pos": [
+            37011.0,
+            5566.0,
+            3267.1
+          ],
+          "extent": [
+            181.5576934814453,
+            4.0,
+            31.5
+          ]
+        },
+        {
+          "name": "StaticMeshActor_2299",
+          "label": "L3Signs_TextRenderActor_48_Board",
+          "pos": [
+            37700.0,
+            5300.0,
+            3035.0000000000005
+          ],
+          "extent": [
+            70.0,
+            4.0,
+            29.0
+          ]
+        }
+      ]
+    }
+  ],
+  "placeholder_materials": []
+}

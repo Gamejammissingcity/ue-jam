@@ -1,0 +1,3530 @@
+{
+  "records": [
+    {
+      "actor": "QN_Trees_1",
+      "kind": "Tree",
+      "palette": "Rust",
+      "position": [
+        2716.0093154496335,
+        1905.4230375207592,
+        21.987678349379618
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Rust.MI_Tree_Rust"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_2",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        2741.6368499488062,
+        1234.189795697978,
+        22.933603817452315
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_3",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        2769.0560806108033,
+        456.68659776149656,
+        18.597126421086525
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_4",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        2733.651873917279,
+        -1723.3035142429308,
+        35.39657536820516
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_5",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        2200.0431939994833,
+        -1983.5794645760247,
+        37.311259930477036
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_6",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        -3496.124056978086,
+        -2093.9146819265875,
+        24.284789617424536
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_7",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        -3500.8028354484845,
+        -870.1670273408123,
+        21.33097688287204
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_8",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -3503.1165719978617,
+        -355.54464015140417,
+        16.82948078451961
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_9",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -3511.2380646128713,
+        839.7254587086283,
+        23.587331537338333
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_10",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -3490.2914239239285,
+        1574.7709182942658,
+        30.70097465552344
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_11",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2674.9075385291358,
+        -2706.491932912082,
+        24.496912153530417
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_12",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2053.8722853495924,
+        -2731.6789005537476,
+        26.84796355057096
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_13",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        1656.8145754863979,
+        -2704.589315504522,
+        18.702747288970187
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_14",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        3491.117077056998,
+        -2195.42998228201,
+        18.644158467976546
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_15",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        3509.0171117884356,
+        -1607.3078157429145,
+        28.514367093924395
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_16",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        3502.931154397402,
+        -392.4779336178652,
+        18.365206673024733
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_17",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        3499.2104456264856,
+        178.74505629960774,
+        20.978097038001973
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_18",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        3496.756494273232,
+        1441.5578259188521,
+        17.514900172967696
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_19",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        3491.8212915083745,
+        2072.4406493305473,
+        17.166105726920456
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_20",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -2051.742045514026,
+        2706.4680919030784,
+        29.839540332090706
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_21",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -1554.3327861197283,
+        2691.7488802533985,
+        31.135082236571268
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_22",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        1655.0836520600253,
+        2673.5333122254074,
+        22.43059985650039
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_23",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        2436.179343644164,
+        2695.3006420507495,
+        19.151197019520286
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_24",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -6934.51927540524,
+        -4449.653184139782,
+        -126.36793972777272
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_25",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -6491.969940597548,
+        -4469.49573661889,
+        -169.90084430722243
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_26",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -6075.349126333713,
+        -4482.7224333936365,
+        -116.4882080708141
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_27",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -6921.2498110922725,
+        -3964.1822265136425,
+        24.587027444835748
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_28",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -6505.515594866751,
+        -3932.308498594786,
+        -226.13731035749944
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_29",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -6094.179819648872,
+        -3900.245788110346,
+        -75.6316639868893
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_30",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -7608.903038065089,
+        2532.6064943182437,
+        -89.7895697170529
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_31",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -7195.734446918635,
+        2517.917363075965,
+        118.50160330012052
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_32",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -6781.188865559123,
+        2487.7284475871425,
+        -205.32727231387463
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_33",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -7625.267220045662,
+        3068.0206166202915,
+        1.0460668082856692
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_34",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -7215.957989311016,
+        3102.8584219162094,
+        -188.71639678286166
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_35",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -6767.269480478738,
+        3083.7262284014973,
+        -23.478641571146248
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_36",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2914.9827515251536,
+        6216.669228203901,
+        -225.6918047747927
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_37",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2501.171179955024,
+        6188.282900456142,
+        -177.02782394646283
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_38",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2085.4830336152013,
+        6217.73464924736,
+        46.40389526159714
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_39",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2933.925982721124,
+        6799.311076707836,
+        -42.684515783433966
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_40",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2491.583783586583,
+        6780.768957549394,
+        -243.41366139015423
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_41",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2074.4279082219596,
+        6765.747951738388,
+        -20.308145077706556
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_42",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        3378.9223812185855,
+        6191.216091815948,
+        -28.716182892222264
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_43",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        3794.294379531611,
+        6217.439708064236,
+        111.12020904540682
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_44",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        4205.204420003494,
+        6250.829168543926,
+        -176.3524097884087
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_45",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        3392.2736232394664,
+        6783.413045478829,
+        -43.57500568687594
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_46",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        3804.260845976292,
+        6767.925178877471,
+        -47.05019672527369
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_47",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        4218.882058123618,
+        6739.951941857176,
+        135.8968803801829
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_48",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        7074.973634631313,
+        2318.3397637148537,
+        -61.98657416829755
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_49",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        7486.585188192047,
+        2348.4187077074,
+        -128.99526187626802
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_50",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        7928.169388056387,
+        2330.5997672334915,
+        94.7882412179739
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_51",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        7084.03957850108,
+        2868.2925772335893,
+        118.36248929078091
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_52",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        7499.054026784107,
+        2845.3432486316374,
+        -166.67514682409544
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_53",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        7915.637486568043,
+        2869.2194044237367,
+        -229.18749839137377
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_54",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        6066.682166081149,
+        -5251.75058999662,
+        -48.91348615591264
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_55",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        6510.767184159883,
+        -5267.619554287381,
+        95.96846934567074
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_56",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        6925.5850107788265,
+        -5284.27349897679,
+        -0.6802693396779915
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_57",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        6078.902706400051,
+        -4759.400723958199,
+        -197.16495387263652
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_58",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        6494.887153585718,
+        -4731.7748304889865,
+        98.29436013620476
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_59",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        6904.835323425492,
+        -4698.526491965759,
+        -19.340056135458948
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_60",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -641.2669243759469,
+        -3044.013848970126,
+        27.61617493373448
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_61",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        592.9517722261605,
+        -3856.7461187315466,
+        25.456067792454306
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_62",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -895.4701702379626,
+        -4682.157036076105,
+        27.25318609592257
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_63",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        95.82627497846637,
+        -5455.5304367098925,
+        22.53806872361594
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_64",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -1638.5009222686097,
+        -6231.280226188942,
+        22.5065684520008
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_65",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -869.044702153725,
+        -7044.013848970126,
+        27.61617493373448
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_66",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        -2845.9371166627284,
+        -7856.746118731547,
+        25.456067792454306
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_67",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        -651.0257257935183,
+        3017.8429639238952,
+        27.25318609592257
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_68",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        706.9373860895774,
+        3844.4695632901075,
+        22.53806872361594
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_69",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        -416.2787000463878,
+        4668.719773811058,
+        22.5065684520008
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_70",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        1208.733075624053,
+        5455.986151029874,
+        27.61617493373448
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_71",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        331.8406611150492,
+        6243.253881268453,
+        25.456067792454306
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_72",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        2176.75205198426,
+        7017.842963923895,
+        27.25318609592257
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Trees_73",
+      "kind": "Tree",
+      "palette": "Olive",
+      "position": [
+        1545.8262749784665,
+        7844.4695632901075,
+        22.53806872361594
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_74",
+      "kind": "Bush",
+      "palette": "Terracotta",
+      "position": [
+        2550.711659079988,
+        -1950.3330464159797,
+        44.001568344513984
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Terracotta.MI_Bush_Terracotta"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_75",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2626.1751548053953,
+        -1770.3330464159797,
+        51.93030778036922
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_76",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2592.394318333295,
+        -1590.3330464159797,
+        73.96105458052092
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_77",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        2575.644313822301,
+        -1410.3330464159797,
+        78.40044490342702
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_78",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        2467.3026857776995,
+        -1230.3330464159797,
+        80.17889345305355
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_79",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        2589.8442480996628,
+        -1050.3330464159797,
+        79.86889072072125
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_80",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2548.1141963661644,
+        -870.3330464159795,
+        73.66739659035372
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_81",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2605.6045849040834,
+        -690.3330464159795,
+        80.45070689484963
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_82",
+      "kind": "Bush",
+      "palette": "Terracotta",
+      "position": [
+        2529.904910042284,
+        -510.3330464159796,
+        70.63752262152964
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Terracotta.MI_Bush_Terracotta"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_83",
+      "kind": "Bush",
+      "palette": "Terracotta",
+      "position": [
+        2472.5366771703957,
+        -330.33304641597965,
+        42.21256116347517
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Terracotta.MI_Bush_Terracotta"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_84",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2611.940752151145,
+        -150.33304641597965,
+        30.11200929584928
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_85",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2582.3603546848703,
+        29.666953584020362,
+        17.46986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_86",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        2625.414121140709,
+        209.66695358402035,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_87",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        2553.6338479609326,
+        389.66695358402035,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_88",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        2571.4477830751457,
+        569.6669535840205,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_89",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        2475.6553173003704,
+        749.6669535840205,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_90",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2542.234950629659,
+        929.6669535840205,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_91",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2486.037834096744,
+        1109.6669535840203,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_92",
+      "kind": "Bush",
+      "palette": "Rust",
+      "position": [
+        2600.047845867309,
+        1289.6669535840203,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Rust.MI_Bush_Rust"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_93",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2465.776502131283,
+        1469.6669535840203,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_94",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2470.8550168496295,
+        1649.6669535840203,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_95",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2521.992581512574,
+        1829.6669535840203,
+        16.86986512157088
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_129",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3620.3792425585216,
+        -2204.124874257713,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_130",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3555.8895303524355,
+        -2078.0326091014404,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_132",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3479.9206924175937,
+        -1541.5731634305362,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_133",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3526.7650623966,
+        -1669.1981875569952,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_135",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3480.234649610115,
+        -776.0244567821878,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_136",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3496.318522943941,
+        -702.2262694724005,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_138",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3462.5723473860776,
+        -392.30565575552237,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_139",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3412.030036611695,
+        -322.03925926891975,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_141",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3422.2244216944023,
+        519.9294345599712,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_142",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3474.0328041760354,
+        322.18475048766044,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_144",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3585.6685040131747,
+        950.7918840838968,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_145",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3424.8928691239726,
+        864.3805022510393,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_147",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3421.5350565684657,
+        1438.9413109451566,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_148",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3629.465704786891,
+        1663.2186263283581,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_150",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3540.639083245079,
+        2093.9357555614024,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_151",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3451.518338062937,
+        2002.2230694653697,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_153",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2539.882194408071,
+        -2750.458292569632,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_154",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2822.9502363365896,
+        -2690.841349037167,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_156",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -1916.344517453861,
+        -2665.3747255901635,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_157",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2176.755391167584,
+        -2783.4137136154814,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_159",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1506.1736578486896,
+        -2561.143973483066,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_160",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -1734.2450529646517,
+        -2622.0508671868424,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_161",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1289.330637763253,
+        -2830.1027369077237,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_163",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1648.3498892982996,
+        -2720.252176482032,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_164",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1666.8786749166993,
+        -2848.4040717912094,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_166",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2283.601731270904,
+        -2689.0088405948554,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_167",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2417.26430157315,
+        -2649.696398527571,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_169",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3524.3938993630536,
+        -2148.676600995839,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_170",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3455.9653919128773,
+        -2337.100481583256,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_172",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3366.2243648164495,
+        -1526.7166958525374,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_173",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3621.1432394905737,
+        -1607.773428089871,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_175",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3568.3702848927046,
+        -1005.0307003270184,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_176",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3631.382341435233,
+        -1049.0678397915144,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_178",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3486.1851675907074,
+        -274.655563286421,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_179",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3426.324484277581,
+        -259.3830921166605,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_181",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3587.4394157512083,
+        239.21680187182272,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_182",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3499.2894442404886,
+        114.94056138576889,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_184",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3602.2274425201203,
+        1076.016568412542,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_185",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3358.983551828379,
+        974.4036650754241,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_187",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3572.0026371599147,
+        1404.4475353794799,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_188",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3565.579596844184,
+        1495.7246514861058,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_190",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3522.654582022871,
+        2199.4622205236315,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_191",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3547.9920011413346,
+        1944.1028154890162,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_193",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -2777.9955328140195,
+        2806.502152694164,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_194",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -2878.47208579367,
+        2664.3742278264294,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_196",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1983.7294241204038,
+        2668.473216895308,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_197",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -2104.2448989752725,
+        2793.1013483663337,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_199",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -1608.6096270406608,
+        2644.960893138841,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_200",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -1597.3691028344758,
+        2653.360399486772,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_202",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1769.0005015827612,
+        2588.6687724909084,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_203",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        1662.2171989840958,
+        2639.0330116861687,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_205",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        2340.1583166398505,
+        2620.620306085609,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_206",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        2481.546017534211,
+        2753.7649881153293,
+        6.707196523534485
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_221",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1747.6953720643426,
+        2009.542061178028,
+        -1.6464017382327576
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_222",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1977.1166241899043,
+        1989.3669993009364,
+        -1.6464017382327576
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_223",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2216.9963050806164,
+        2019.2925783905184,
+        -1.6464017382327576
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_225",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3351.5231396782874,
+        -2122.9974177438166,
+        196.61896190433015
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_227",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3351.5231396782874,
+        -1682.9974177438169,
+        199.20994750562463
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_229",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3351.5231396782874,
+        -1242.9974177438169,
+        203.80457435528075
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_231",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -3351.5231396782874,
+        -802.9974177438168,
+        204.6296542963482
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_233",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3351.5231396782874,
+        -362.99741774381675,
+        189.67895226727285
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_235",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3351.5231396782874,
+        77.00258225618329,
+        201.56928166476575
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_237",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3351.5231396782874,
+        517.0025822561832,
+        213.12003318518097
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_239",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -3351.5231396782874,
+        957.0025822561832,
+        201.41975952226184
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_241",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3351.5231396782874,
+        1397.0025822561831,
+        192.46601518418075
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_243",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3351.5231396782874,
+        1837.0025822561834,
+        213.71574362647178
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_245",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        -3351.5231396782874,
+        2277.0025822561834,
+        206.53935740357778
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_247",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2792.7640931821034,
+        -2522.7060021298344,
+        211.29867304188357
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_249",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2352.7640931821034,
+        -2522.7060021298344,
+        213.60839045257902
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_251",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -1912.7640931821031,
+        -2522.7060021298344,
+        182.2942928713543
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_253",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1472.7640931821031,
+        -2522.7060021298344,
+        184.81717900089902
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_255",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1010.2112745456825,
+        -2522.7060021298344,
+        174.26114324107687
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_257",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1010.2112745456825,
+        -2522.7060021298344,
+        165.29488025557197
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_259",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        989.7887254543175,
+        -2522.7060021298344,
+        156.97881123273237
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_261",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1087.2359068178969,
+        -2522.7060021298344,
+        201.21668445474418
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_263",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1527.2359068178969,
+        -2522.7060021298344,
+        205.0423229909132
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_265",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1967.2359068178969,
+        -2522.7060021298344,
+        183.88620052314474
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_267",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2407.2359068178966,
+        -2522.7060021298344,
+        204.68165477014009
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_269",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2847.2359068178966,
+        -2522.7060021298344,
+        208.36512792668273
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_271",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3328.4768603217126,
+        -2122.9974177438166,
+        207.1843725803289
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_273",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3328.4768603217126,
+        -1682.9974177438169,
+        205.83677043807145
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_275",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3328.4768603217126,
+        -1242.9974177438169,
+        179.4379115586396
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_277",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        3328.4768603217126,
+        -802.9974177438168,
+        188.38923082865148
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_279",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3328.4768603217126,
+        -362.99741774381675,
+        208.0666568697945
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_281",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3328.4768603217126,
+        77.00258225618329,
+        213.43876651846583
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_283",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3328.4768603217126,
+        517.0025822561832,
+        202.063132699871
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_285",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        3328.4768603217126,
+        957.0025822561832,
+        181.279411162339
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_287",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3328.4768603217126,
+        1397.0025822561831,
+        190.20950716530675
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_289",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3328.4768603217126,
+        1837.0025822561834,
+        183.50740878110628
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_291",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        3328.4768603217126,
+        2277.0025822561834,
+        207.0293676478122
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_293",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2792.7640931821034,
+        2517.2939978701656,
+        192.5254711602574
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_295",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -2352.7640931821034,
+        2517.2939978701656,
+        190.11188399351752
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_297",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        -1912.7640931821031,
+        2517.2939978701656,
+        196.96273738466226
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_299",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1472.7640931821031,
+        2517.2939978701656,
+        181.22738652822622
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_301",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1010.2112745456825,
+        2517.2939978701656,
+        161.7815050644946
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_303",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        -1010.2112745456825,
+        2517.2939978701656,
+        164.83600559015045
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_305",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        989.7887254543175,
+        2517.2939978701656,
+        160.1514819621019
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_307",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1087.2359068178969,
+        2517.2939978701656,
+        210.02723745005912
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_309",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1527.2359068178969,
+        2517.2939978701656,
+        202.06469313355046
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_311",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        1967.2359068178969,
+        2517.2939978701656,
+        200.2844828218445
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_313",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2407.2359068178966,
+        2517.2939978701656,
+        181.48875587310127
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "QN_Bushes_315",
+      "kind": "Bush",
+      "palette": "Olive",
+      "position": [
+        2847.2359068178966,
+        2517.2939978701656,
+        205.87043479040764
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.MI_Bush_Olive"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_2_4",
+      "kind": "Tree",
+      "palette": "Ochre",
+      "position": [
+        2660.0,
+        -1510.0,
+        79.841794345474
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.MI_Tree_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_4_5",
+      "kind": "Tree",
+      "palette": "Terracotta",
+      "position": [
+        2820.0,
+        -720.0,
+        34.95448771063375
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Terracotta.MI_Tree_Terracotta"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_1_6",
+      "kind": "Tree",
+      "palette": "Sage",
+      "position": [
+        2460.0,
+        -2020.0,
+        37.57638316427698
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_CommonTree_5_7",
+      "kind": "Tree",
+      "palette": "CoolGreen",
+      "position": [
+        760.0,
+        -1980.0,
+        27.04129098815684
+      ],
+      "slots": [
+        {
+          "index": 1,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.MI_Nature_Leaves_NormalTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_Bush_Common_14",
+      "kind": "Bush",
+      "palette": "Ochre",
+      "position": [
+        2388.3218486038086,
+        -1590.6636913147563,
+        68.13943557052106
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.MI_Bush_Ochre"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_Bush_Common_23",
+      "kind": "Bush",
+      "palette": "Sage",
+      "position": [
+        2727.379830714004,
+        -1030.8377516589112,
+        51.641320294587246
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.MI_Bush_Sage"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_Bush_Common_32",
+      "kind": "Bush",
+      "palette": "Terracotta",
+      "position": [
+        2194.6069782648638,
+        -2008.5358147140573,
+        16.848373867491723
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Terracotta.MI_Bush_Terracotta"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_Bush_Common_41",
+      "kind": "Bush",
+      "palette": "CoolGreen",
+      "position": [
+        631.867483234379,
+        -1792.089101488164,
+        37.692608988475484
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.MI_Bush_CoolGreen"
+        }
+      ]
+    },
+    {
+      "actor": "WaterwheelGarden_Bush_Common_50",
+      "kind": "Bush",
+      "palette": "Terracotta",
+      "position": [
+        2592.3486654137596,
+        -383.64905236189134,
+        60.23187394464742
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.MI_Nature_Leaves_TwistedTree",
+          "after": "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Terracotta.MI_Bush_Terracotta"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "Tree": {
+      "Rust": 1,
+      "Terracotta": 1,
+      "Ochre": 7,
+      "Sage": 26,
+      "CoolGreen": 29,
+      "Olive": 13
+    },
+    "Bush": {
+      "Rust": 1,
+      "Terracotta": 5,
+      "Ochre": 11,
+      "Sage": 25,
+      "CoolGreen": 48,
+      "Olive": 39
+    }
+  },
+  "protected_actors": 27,
+  "formal_unchanged": true,
+  "formal_sha256": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+  "geometry_changed": false,
+  "collision_changed": false,
+  "notes": "Restore red appearance on existing replacement trees/bush clumps, not hidden primitive blockout geometry; shared source materials untouched."
+}

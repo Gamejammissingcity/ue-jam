@@ -1,0 +1,124 @@
+{
+  "branch": "integration/l3-public-interfaces",
+  "map": "/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze",
+  "map_sha256": "55838390451f890bef7d15861fa146041459008d5aacf71d1f688ab579d570c7",
+  "cloud_source": {
+    "commit": "7c5c180cb11d6259ef2a44dd977a3fcd2a34e212",
+    "assets": [
+      {
+        "path": "Content/Art/L2/CloudSample/SM_CloudPlatformSample.uasset",
+        "sha256": "f87687efb926a59c95fbd046c24c54c31e332abedfff0e06dfc644195b850aee",
+        "bytes": 101682
+      },
+      {
+        "path": "Content/Art/L2/CloudRendering/M_CreamCloud.uasset",
+        "sha256": "a808a3ac4b91af02e31be771feb6a27854b18235b2d3a70ee33ce4bc34ff3d7f",
+        "bytes": 7074
+      },
+      {
+        "path": "Content/Art/L2/CloudRendering/M_CreamTimedCloud.uasset",
+        "sha256": "bdfdda46e934c84ed2716369c69e902ac7b9d22ba036a465aa783edc0cb8f803",
+        "bytes": 7660
+      }
+    ]
+  },
+  "replaced_originals": 157,
+  "replacement_counts": {
+    "unfinished_roof_route": 2,
+    "unfinished_cloud_stable_platform": 8,
+    "unfinished_cloud_entry_steps": 15,
+    "unfinished_switchable_steps": 65,
+    "moving_recharge_sphere": 2,
+    "unfinished_permanent_bridge": 37,
+    "unfinished_timed_platform": 2,
+    "unfinished_fountain_body": 7,
+    "unfinished_lever": 4,
+    "unfinished_lever_pipe": 1,
+    "unfinished_exit_marker": 2,
+    "unfinished_stair_bearing": 6,
+    "unfinished_recharge_mount": 6
+  },
+  "original_actors_preserved": 4073,
+  "final_actor_count": 4230,
+  "cloud_top_alignment_count": 127,
+  "original_collisions_interactions_and_transforms_preserved": true,
+  "clouds_follow_orientation_unlock_and_expiry": true,
+  "recharge_visuals_follow_original_motion_and_touch_feedback": true,
+  "final_assembly_changes": {
+    "changes": [
+      "L3Art_Lever_Handle",
+      "L3Art_Lever_Grip",
+      "L3Art_Fountain_Pipe",
+      "L3Art_L3_Recharge0_Cradle_Support",
+      "L3Art_L3_Recharge1_Cradle_Support"
+    ],
+    "handle_matches_original_local_axes": true,
+    "map_sha256": "55838390451f890bef7d15861fa146041459008d5aacf71d1f688ab579d570c7"
+  },
+  "polish_changes": {
+    "changes": [
+      "L3Art_Fountain_Coping-3500",
+      "L3Art_Fountain_Coping3500",
+      "L3Art_Fountain_Coping0-350",
+      "L3Art_Fountain_Coping0350",
+      "L3Art_Fountain_Bowl220",
+      "L3Art_Fountain_Bowl400",
+      "L3Art_L3_Recharge0_Cradle_Support",
+      "L3Art_L3_Recharge0_TrackEnd-200_Grounded",
+      "L3Art_L3_Recharge0_TrackEnd200_Grounded",
+      "L3Art_L3_Recharge1_Cradle_Support",
+      "L3Art_L3_Recharge1_TrackEnd-200_Grounded",
+      "L3Art_L3_Recharge1_TrackEnd200_Grounded"
+    ],
+    "original_actors_unchanged": true,
+    "round_tiers_restored": true,
+    "map_sha256": "00574f7cdf12967c6b8ca76647bb9b259ea775cd2341f9c2d6cb0a23f0e28851"
+  },
+  "safety": {
+    "pass_count": 632,
+    "fail_count": 0,
+    "complete": true,
+    "log": "Saved/CloudMechanismSafetyFinal.log"
+  },
+  "full_route": {
+    "pass_count": 175,
+    "fail_count": 0,
+    "complete": true,
+    "log": "Saved/CloudMechanismFullRoute.log"
+  },
+  "full_route_note": "Full route ran before the final cosmetic handle/grip/beam proportions; final reload verifies all original gameplay/collision data unchanged.",
+  "remaining_environment_bases": [
+    {
+      "label": "L3Art_R_TownFoundation",
+      "size": [
+        11400.0,
+        13000.0,
+        600.0
+      ]
+    },
+    {
+      "label": "L3Art_M_TownFoundation",
+      "size": [
+        11400.0,
+        13000.0,
+        600.0
+      ]
+    }
+  ],
+  "visible_missing_default_material_count": 0,
+  "performance": {
+    "new_lights": 0,
+    "cloud_cast_shadows": false,
+    "recharge_tick_actors": 2,
+    "static_visuals_use_existing_director_refresh": true,
+    "frame_time_benchmark": "not performed"
+  },
+  "screenshots": [
+    "01_cloud_entry.png",
+    "02_stairs_east_up.png",
+    "03_stairs_north_across.png",
+    "04_recharge_spheres.png",
+    "05_fountain_lever.png",
+    "06_lever_detail.png"
+  ]
+}

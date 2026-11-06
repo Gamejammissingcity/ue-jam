@@ -1,0 +1,31 @@
+{
+  "fountain_count": 1,
+  "original_actors": 3705,
+  "added_actor": "L3Art_Fountain_WaterEffects",
+  "changed_originals": [
+    "FountainWater"
+  ],
+  "collision_and_transforms_preserved": true,
+  "L1_L2_maps_unchanged": true,
+  "ring_instances": 48,
+  "ring_components": 6,
+  "shadow_casting": false,
+  "body_and_lever_preserved": true,
+  "materials": [
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainFlow.MI_L3FountainFlow",
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainLower.MI_L3FountainLower",
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainWater.MI_L3FountainWater"
+  ],
+  "triangles": {
+    "jets": 960,
+    "upper": 1920,
+    "lower": 1920,
+    "splash": 1536
+  },
+  "map_sha256": "5752f57bee1b03ec1882fb8a877924c50dfbe9948f49f1244e929e9d60333f1c",
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeFountainEffects.umap",
+  "basin_graybox_render_hidden": true,
+  "original_basin_collision_preserved": true,
+  "basin_liner": "L3Art_Fountain_BasinLiner",
+  "added_actor_count": 2
+}

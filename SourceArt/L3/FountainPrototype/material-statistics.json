@@ -1,0 +1,12 @@
+{
+  "M_FountainFlow": {
+    "num_vertex_shader_instructions": 156,
+    "num_pixel_shader_instructions": 80,
+    "num_samplers": 1
+  },
+  "M_ImpactRipple": {
+    "num_vertex_shader_instructions": 140,
+    "num_pixel_shader_instructions": 72,
+    "num_samplers": 1
+  }
+}

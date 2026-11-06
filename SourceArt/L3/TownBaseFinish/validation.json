@@ -1,0 +1,34 @@
+{
+  "original_actors_unchanged": 4230,
+  "added_actors": 2,
+  "rock_instances": 168,
+  "original_instance_counts_unchanged": true,
+  "closed_core": true,
+  "source_bounds_preserved": true,
+  "all_cosmetics_no_collision": true,
+  "rows": [
+    {
+      "actor": "WML3TownBaseVisual_0",
+      "source": "StaticMeshActor_3256",
+      "world": "Reality",
+      "core_size": [
+        11400.0,
+        13000.0,
+        600.0
+      ],
+      "rock_instances": 84
+    },
+    {
+      "actor": "WML3TownBaseVisual_1",
+      "source": "StaticMeshActor_3263",
+      "world": "Memory",
+      "core_size": [
+        11400.0,
+        13000.0,
+        600.0
+      ],
+      "rock_instances": 84
+    }
+  ],
+  "map_sha256": "14c3abffd14e90384092c87fcf8b6f893b33209c2dff53ea9e984f309da5b8c7"
+}

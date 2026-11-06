@@ -1,0 +1,79 @@
+{
+  "meshes": [
+    {
+      "mesh": "SM_L3RoofBacking00",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking01",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking02",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking03",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking04",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking05",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking06",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3RoofBacking07",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    },
+    {
+      "mesh": "SM_L3ArchiveRoofBacking",
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "geometry_bounds_match": true,
+      "ray_checks": 195,
+      "remaining_misses": 0
+    }
+  ],
+  "total_ray_checks": 1755,
+  "remaining_misses": 0,
+  "all_closed_manifold": true
+}

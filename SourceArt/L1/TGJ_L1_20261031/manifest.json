@@ -1,0 +1,70 @@
+{
+  "source_commit": "e2fb8c8",
+  "source_branch": "d0u19-patch-1",
+  "archive_sha256": "d1d00ccb68329f7ce50e2fc0e43b6aa88da3e6a038b570b5f3cd993d452c71a7",
+  "files": [
+    {
+      "path": "TGJ L1/31boat.png",
+      "size": 501807,
+      "sha256": "187fbca7f75aa23515624f5f99da3443ebc2e05e2cfce0c59c8ca4e2ee3e8e03"
+    },
+    {
+      "path": "TGJ L1/31bridge.png",
+      "size": 1992925,
+      "sha256": "9e0b058b4a316b6f98c574c5da171e4a40dca9f6978d92764a0bc07e05684318"
+    },
+    {
+      "path": "TGJ L1/31controler.png",
+      "size": 616141,
+      "sha256": "3fc5941975f8268d3296482994c09896c93f5562e718b3a02a2de95389a42e61"
+    },
+    {
+      "path": "TGJ L1/31house1.png",
+      "size": 949444,
+      "sha256": "c4e747665621640311e300f1bd917eccbc543d827bab3bf970ee5998b876b164"
+    },
+    {
+      "path": "TGJ L1/31shuikeng.png",
+      "size": 911753,
+      "sha256": "f2b4c54f8361d431fd95fd92467c02a632b1d1b950be9790ad61211175af6089"
+    },
+    {
+      "path": "TGJ L1/31shuizha.png",
+      "size": 1327382,
+      "sha256": "10af4b903ddd2d3f5429cde0023f01554e35f5e1641aafc4506ddbe261893534"
+    },
+    {
+      "path": "TGJ L1/l1 .fbx",
+      "size": 3184652,
+      "sha256": "fd10dec9f6c2e2aa90410b0ca8d18261558df8395b5bd8069bed5552dedbfd2b"
+    },
+    {
+      "path": "TGJ L1/shuiqu1normal.jpg",
+      "size": 185291,
+      "sha256": "5a0a21d1ccc2202665c58e3112343b5416ca50efe0533544e92a46b3d5719ffa"
+    },
+    {
+      "path": "TGJ L1/shuizha_normal.png",
+      "size": 1433017,
+      "sha256": "c8b1e76cd1598703740c6e9a521b994a3fdf0a1b59bfe415d0cc7577daaaac8b"
+    },
+    {
+      "path": "TGJ L1/水车.fbx",
+      "size": 944060,
+      "sha256": "cfcd465eba62719d79138e844ce2506d413ddf131c16f783fa4ae0489849e1a8"
+    },
+    {
+      "path": "TGJ L1/wood.png",
+      "size": 1595150,
+      "sha256": "807538edc1139d1143c4c79444e6f2ed831e18c9e9d8927e22c2b5494166a6ea",
+      "source": "用户补充 wood.png",
+      "usage": "水车.fbx 引用的木纹贴图"
+    }
+  ],
+  "excluded_files": [
+    {
+      "path": "TGJ L1/31nomal.001.png",
+      "reason": "用户确认为测试图片，已从本地接入资产删除；原远程压缩包不变。"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "path": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune",
+    "size": [
+      36.79999923706055,
+      94.0,
+      147.0
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      3.5
+    ],
+    "materials": [
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune",
+    "size": [
+      36.400001525878906,
+      94.0,
+      147.0
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      3.5
+    ],
+    "materials": [
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass",
+    "size": [
+      180.0,
+      180.0,
+      16.0
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      36.0
+    ],
+    "materials": [
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1",
+    "size": [
+      11.386897087097168,
+      11.386897087097168,
+      14.038218528032303
+    ],
+    "origin": [
+      0.0,
+      -4.76837158203125e-07,
+      6.979552730917931
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2",
+    "size": [
+      12.743634223937988,
+      12.74363374710083,
+      26.151723539456725
+    ],
+    "origin": [
+      0.0,
+      -7.152557373046875e-07,
+      13.05826870817691
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4",
+    "size": [
+      14.77185344696045,
+      14.77185344696045,
+      20.055852567777038
+    ],
+    "origin": [
+      0.0,
+      -9.5367431640625e-07,
+      10.010333222337067
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark",
+    "size": [
+      157.39920043945312,
+      38.845218658447266,
+      231.22594541311264
+    ],
+    "origin": [
+      0.07865142822265625,
+      -4.906410217285156,
+      114.75848725438118
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone",
+    "size": [
+      50.0,
+      101.0,
+      70.0
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+    "size": [
+      30.77545166015625,
+      33.998046875,
+      116.83045291900635
+    ],
+    "origin": [
+      -48.556941986083984,
+      541.5148315429688,
+      -52.47529172897339
+    ],
+    "materials": [
+      "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05",
+      "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+    ]
+  },
+  {
+    "path": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2_001",
+    "size": [
+      15.383146286010742,
+      210.78237915039062,
+      41.50505018234253
+    ],
+    "origin": [
+      39.44037342071533,
+      414.5956268310547,
+      22.922165155410767
+    ],
+    "materials": [
+      "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.MI_L1Supp_M_wood_planks_05"
+    ]
+  }
+]

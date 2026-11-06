@@ -1,0 +1,733 @@
+{
+  "foundations": [
+    {
+      "house": "L3Reuse_R_OldStreet_0_0",
+      "old": "L3Art_R_OldStreet_0_0_Plinth",
+      "world": 0,
+      "center": [
+        900.0,
+        6570.000000000001
+      ],
+      "width": 625.2026161554134,
+      "depth": 624.0000007273658,
+      "top": -59.50000292096621,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_OldStreet_0_1",
+      "old": "L3Art_R_OldStreet_0_1_Plinth",
+      "world": 0,
+      "center": [
+        900.0,
+        9530.0
+      ],
+      "width": 503.1574554258345,
+      "depth": 329.25510908050114,
+      "top": -59.49999854183551,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_OldStreet_1_0",
+      "old": "L3Art_R_OldStreet_1_0_Plinth",
+      "world": 0,
+      "center": [
+        1800.0,
+        6570.0
+      ],
+      "width": 503.15745542583403,
+      "depth": 306.6453161822684,
+      "top": -59.49999854183551,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_OldStreet_1_1",
+      "old": "L3Art_R_OldStreet_1_1_Plinth",
+      "world": 0,
+      "center": [
+        1800.0,
+        9530.0
+      ],
+      "width": 503.15745542583403,
+      "depth": 567.0099243885046,
+      "top": -59.49999854183551,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_R_OldStreet_2_0",
+      "old": "L3Art_R_OldStreet_2_0_Plinth",
+      "world": 0,
+      "center": [
+        2700.0,
+        6570.000000000001
+      ],
+      "width": 625.202616155413,
+      "depth": 624.0000007273658,
+      "top": -59.50000292096621,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_OldStreet_2_1",
+      "old": "L3Art_R_OldStreet_2_1_Plinth",
+      "world": 0,
+      "center": [
+        2700.0,
+        9530.0
+      ],
+      "width": 466.05504587155997,
+      "depth": 418.73253352152534,
+      "top": -59.49999854183545,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_OldStreet_3_0",
+      "old": "L3Art_R_OldStreet_3_0_Plinth",
+      "world": 0,
+      "center": [
+        3600.0,
+        6570.0
+      ],
+      "width": 503.15745542583403,
+      "depth": 376.0974919344624,
+      "top": -59.49999854183551,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_OldStreet_3_1",
+      "old": "L3Art_R_OldStreet_3_1_Plinth",
+      "world": 0,
+      "center": [
+        3600.0,
+        9530.0
+      ],
+      "width": 503.15745542583403,
+      "depth": 479.40324079199576,
+      "top": -59.49999854183551,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_R_FountainBackdrop_0",
+      "old": "L3Art_R_FountainBackdrop_0_Plinth",
+      "world": 0,
+      "center": [
+        4700.0,
+        10150.0
+      ],
+      "width": 673.2951250904443,
+      "depth": 672.0000007833168,
+      "top": -79.50000314565597,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_FountainBackdrop_1",
+      "old": "L3Art_R_FountainBackdrop_1_Plinth",
+      "world": 0,
+      "center": [
+        5700.0,
+        10150.0
+      ],
+      "width": 541.8618750739755,
+      "depth": 586.5208208218321,
+      "top": -79.49999842966906,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_FountainBackdrop_2",
+      "old": "L3Art_R_FountainBackdrop_2_Plinth",
+      "world": 0,
+      "center": [
+        6700.0,
+        10150.0
+      ],
+      "width": 395.80596675017034,
+      "depth": 439.1819631063554,
+      "top": -79.49999842966906,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Canal_0",
+      "old": "L3Art_R_Canal_0_Plinth",
+      "world": 0,
+      "center": [
+        9900.0,
+        7400.0
+      ],
+      "width": 541.8618750739738,
+      "depth": 516.2804131606099,
+      "top": 0.5000015703309373,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_R_Canal_1",
+      "old": "L3Art_R_Canal_1_Plinth",
+      "world": 0,
+      "center": [
+        9900.0,
+        8500.0
+      ],
+      "width": 672.0000081438536,
+      "depth": 670.7073750732956,
+      "top": 0.49999686039490143,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Canal_2",
+      "old": "L3Art_R_Canal_2_Plinth",
+      "world": 0,
+      "center": [
+        7100.0,
+        9400.0
+      ],
+      "width": 541.8618750739755,
+      "depth": 405.02806823711256,
+      "top": 0.5000015703309373,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Canal_3",
+      "old": "L3Art_R_Canal_3_Plinth",
+      "world": 0,
+      "center": [
+        8500.0,
+        9600.0
+      ],
+      "width": 541.8618750739738,
+      "depth": 610.6260724183882,
+      "top": 0.5000015703309373,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_TerraceHouse",
+      "old": "L3Art_R_TerraceHouse_Plinth",
+      "world": 0,
+      "center": [
+        2000.0,
+        3750.0
+      ],
+      "width": 409.5450618505898,
+      "depth": 671.9999958534323,
+      "top": 0.5000015703309373,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_R_UpperDeckTower",
+      "old": "L3Art_R_UpperDeckTower_Plinth",
+      "world": 0,
+      "center": [
+        9250.0,
+        4650.0
+      ],
+      "width": 576.0000069804454,
+      "depth": 574.892035777109,
+      "top": 0.49999730890988303,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_FinalStreet_0",
+      "old": "L3Art_R_FinalStreet_0_Plinth",
+      "world": 0,
+      "center": [
+        7100.0,
+        650.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 670.3095095106622,
+      "top": 0.5000017946639446,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_FinalStreet_1",
+      "old": "L3Art_R_FinalStreet_1_Plinth",
+      "world": 0,
+      "center": [
+        8300.0,
+        650.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 670.3095095106622,
+      "top": 0.5000017946639446,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_FinalStreet_2",
+      "old": "L3Art_R_FinalStreet_2_Plinth",
+      "world": 0,
+      "center": [
+        9500.0,
+        650.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 549.533021310543,
+      "top": 0.5000017946639446,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_R_Skyline_0",
+      "old": "L3Art_R_Skyline_0_Plinth",
+      "world": 0,
+      "center": [
+        900.0,
+        12000.0
+      ],
+      "width": 961.8501787006359,
+      "depth": 960.0000011190225,
+      "top": -99.50000449379417,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Skyline_1",
+      "old": "L3Art_R_Skyline_1_Plinth",
+      "world": 0,
+      "center": [
+        2400.0,
+        12000.0
+      ],
+      "width": 590.1820748059276,
+      "depth": 656.880733944954,
+      "top": -99.49999775667004,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Skyline_2",
+      "old": "L3Art_R_Skyline_2_Plinth",
+      "world": 0,
+      "center": [
+        3900.0,
+        12000.0
+      ],
+      "width": 628.20276110064,
+      "depth": 959.9999940763308,
+      "top": -99.49999775667004,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Skyline_3",
+      "old": "L3Art_R_Skyline_3_Plinth",
+      "world": 0,
+      "center": [
+        5400.0,
+        11999.999999999998
+      ],
+      "width": 585.0643740722711,
+      "depth": 959.9999940763308,
+      "top": -99.49999775667004,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_R_Skyline_4",
+      "old": "L3Art_R_Skyline_4_Plinth",
+      "world": 0,
+      "center": [
+        6900.0,
+        12000.0
+      ],
+      "width": 961.850178700636,
+      "depth": 960.0000011190225,
+      "top": -99.50000449379417,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Skyline_5",
+      "old": "L3Art_R_Skyline_5_Plinth",
+      "world": 0,
+      "center": [
+        8400.0,
+        12000.0
+      ],
+      "width": 628.20276110064,
+      "depth": 959.9999940763308,
+      "top": -99.49999775667004,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_R_Skyline_6",
+      "old": "L3Art_R_Skyline_6_Plinth",
+      "world": 0,
+      "center": [
+        9900.0,
+        12000.0
+      ],
+      "width": 774.0883929628227,
+      "depth": 578.6115260530205,
+      "top": -99.49999775666998,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_0",
+      "old": "L3Art_M_AlleyHouse_0_Plinth",
+      "world": 1,
+      "center": [
+        14800.0,
+        7400.0
+      ],
+      "width": 624.0000100902922,
+      "depth": 576.4873189666669,
+      "top": -59.499998191630425,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_M_AlleyHouse_1",
+      "old": "L3Art_M_AlleyHouse_1_Plinth",
+      "world": 1,
+      "center": [
+        17200.0,
+        7100.0
+      ],
+      "width": 865.665160830575,
+      "depth": 864.0000010071205,
+      "top": -59.50000404441482,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_2",
+      "old": "L3Art_M_AlleyHouse_2_Plinth",
+      "world": 1,
+      "center": [
+        16950.0,
+        8500.0
+      ],
+      "width": 270.93093753698514,
+      "depth": 305.3130362091924,
+      "top": -59.49999921483453,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_3",
+      "old": "L3Art_M_AlleyHouse_3_Plinth",
+      "world": 1,
+      "center": [
+        15000.0,
+        9300.0
+      ],
+      "width": 541.8618750739738,
+      "depth": 610.6260724183882,
+      "top": -59.49999842966906,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_4",
+      "old": "L3Art_M_AlleyHouse_4_Plinth",
+      "world": 1,
+      "center": [
+        17000.0,
+        10200.0
+      ],
+      "width": 541.8618750739772,
+      "depth": 586.5208208218321,
+      "top": -59.49999842966906,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_M_AlleyHouse_5",
+      "old": "L3Art_M_AlleyHouse_5_Plinth",
+      "world": 1,
+      "center": [
+        18800.0,
+        10300.0
+      ],
+      "width": 769.4801429605088,
+      "depth": 768.0000008952187,
+      "top": -59.500003595035366,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_6",
+      "old": "L3Art_M_AlleyHouse_6_Plinth",
+      "world": 1,
+      "center": [
+        19900.0,
+        6600.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 549.5330213105434,
+      "top": -59.499998205336055,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_7",
+      "old": "L3Art_M_AlleyHouse_7_Plinth",
+      "world": 1,
+      "center": [
+        20800.0,
+        8000.0
+      ],
+      "width": 576.0000093141175,
+      "depth": 532.1421405846157,
+      "top": -59.49999833073571,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_AlleyHouse_8",
+      "old": "L3Art_M_AlleyHouse_8_Plinth",
+      "world": 1,
+      "center": [
+        18400.0,
+        6600.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 670.3095095106615,
+      "top": -59.499998205336055,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_M_CanalShop_0",
+      "old": "L3Art_M_CanalShop_0_Plinth",
+      "world": 1,
+      "center": [
+        21400.0,
+        9650.0
+      ],
+      "width": 769.4801429605088,
+      "depth": 768.0000008952187,
+      "top": 100.49999640496463,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_CanalShop_1",
+      "old": "L3Art_M_CanalShop_1_Plinth",
+      "world": 1,
+      "center": [
+        22500.0,
+        9650.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 590.0347578978399,
+      "top": 100.50000179466383,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_CanalShop_2",
+      "old": "L3Art_M_CanalShop_2_Plinth",
+      "world": 1,
+      "center": [
+        23700.0,
+        9650.0
+      ],
+      "width": 619.2707143702568,
+      "depth": 590.0347578978399,
+      "top": 100.50000179466383,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_Background_0",
+      "old": "L3Art_M_Background_0_Plinth",
+      "world": 1,
+      "center": [
+        14500.0,
+        12000.0
+      ],
+      "width": 696.6795536665397,
+      "depth": 424.5858224062167,
+      "top": -99.49999798100299,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_M_Background_1",
+      "old": "L3Art_M_Background_1_Plinth",
+      "world": 1,
+      "center": [
+        16300.0,
+        12000.000000000002
+      ],
+      "width": 865.6651608305733,
+      "depth": 864.0000010071205,
+      "top": -99.50000404441482,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_Background_2",
+      "old": "L3Art_M_Background_2_Plinth",
+      "world": 1,
+      "center": [
+        18100.0,
+        12000.0
+      ],
+      "width": 565.3824849905795,
+      "depth": 863.9999946686975,
+      "top": -99.49999798100305,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_Background_3",
+      "old": "L3Art_M_Background_3_Plinth",
+      "world": 1,
+      "center": [
+        19900.0,
+        12000.0
+      ],
+      "width": 645.8181778331659,
+      "depth": 863.9999946686975,
+      "top": -99.49999798100305,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_Background_4",
+      "old": "L3Art_M_Background_4_Plinth",
+      "world": 1,
+      "center": [
+        21700.0,
+        12000.0
+      ],
+      "width": 696.6795536665431,
+      "depth": 731.199711731103,
+      "top": -99.49999798100305,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_M_Background_5",
+      "old": "L3Art_M_Background_5_Plinth",
+      "world": 1,
+      "center": [
+        23500.0,
+        12000.000000000002
+      ],
+      "width": 865.665160830575,
+      "depth": 864.0000010071205,
+      "top": -99.50000404441482,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_M_FinalCourt_Backdrop",
+      "old": "L3Art_M_FinalCourt_Backdrop_Plinth",
+      "world": 1,
+      "center": [
+        22300.0,
+        500.00000000000006
+      ],
+      "width": 502.30302720357895,
+      "depth": 671.9999958534324,
+      "top": 700.500001570331,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_Cloud_TownEcho_0",
+      "old": "L3Art_Cloud_TownEcho_0_Plinth",
+      "world": 1,
+      "center": [
+        29000.0,
+        6000.0
+      ],
+      "width": 580.566294722117,
+      "depth": 379.90974124673113,
+      "top": 300.50000168249744,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_Cloud_TownEcho_1",
+      "old": "L3Art_Cloud_TownEcho_1_Plinth",
+      "world": 1,
+      "center": [
+        31000.0,
+        12000.0
+      ],
+      "width": 438.7982805542042,
+      "depth": 719.999995557249,
+      "top": 700.5000016824974,
+      "height": 40.0
+    },
+    {
+      "house": "L3Reuse_Cloud_TownEcho_2",
+      "old": "L3Art_Cloud_TownEcho_2_Plinth",
+      "world": 1,
+      "center": [
+        34500.0,
+        11900.0
+      ],
+      "width": 720.0000087255612,
+      "depth": 718.6150447213871,
+      "top": 900.4999966361374,
+      "height": 40.0
+    },
+    {
+      "house": "L3Variety_Cloud_TownEcho_3",
+      "old": "L3Art_Cloud_TownEcho_3_Plinth",
+      "world": 1,
+      "center": [
+        39000.0,
+        9500.0
+      ],
+      "width": 580.56629472211,
+      "depth": 379.9097412467259,
+      "top": 1200.5000016824974,
+      "height": 40.0
+    }
+  ],
+  "retired_visuals": [
+    "L3Art_R_OldStreet_0_0_Plinth",
+    "L3Art_R_OldStreet_0_1_Plinth",
+    "L3Art_R_OldStreet_1_0_Plinth",
+    "L3Art_R_OldStreet_1_1_Plinth",
+    "L3Art_R_OldStreet_2_0_Plinth",
+    "L3Art_R_OldStreet_2_1_Plinth",
+    "L3Art_R_OldStreet_3_0_Plinth",
+    "L3Art_R_OldStreet_3_1_Plinth",
+    "L3Art_R_FountainBackdrop_0_Plinth",
+    "L3Art_R_FountainBackdrop_1_Plinth",
+    "L3Art_R_FountainBackdrop_2_Plinth",
+    "L3Art_R_Canal_0_Plinth",
+    "L3Art_R_Canal_1_Plinth",
+    "L3Art_R_Canal_2_Plinth",
+    "L3Art_R_Canal_3_Plinth",
+    "L3Art_R_TerraceHouse_Plinth",
+    "L3Art_R_UpperDeckTower_Plinth",
+    "L3Art_R_FinalStreet_0_Plinth",
+    "L3Art_R_FinalStreet_1_Plinth",
+    "L3Art_R_FinalStreet_2_Plinth",
+    "L3Art_R_Skyline_0_Plinth",
+    "L3Art_R_Skyline_1_Plinth",
+    "L3Art_R_Skyline_2_Plinth",
+    "L3Art_R_Skyline_3_Plinth",
+    "L3Art_R_Skyline_4_Plinth",
+    "L3Art_R_Skyline_5_Plinth",
+    "L3Art_R_Skyline_6_Plinth",
+    "L3Art_M_AlleyHouse_0_Plinth",
+    "L3Art_M_AlleyHouse_1_Plinth",
+    "L3Art_M_AlleyHouse_2_Plinth",
+    "L3Art_M_AlleyHouse_3_Plinth",
+    "L3Art_M_AlleyHouse_4_Plinth",
+    "L3Art_M_AlleyHouse_5_Plinth",
+    "L3Art_M_AlleyHouse_6_Plinth",
+    "L3Art_M_AlleyHouse_7_Plinth",
+    "L3Art_M_AlleyHouse_8_Plinth",
+    "L3Art_M_CanalShop_0_Plinth",
+    "L3Art_M_CanalShop_1_Plinth",
+    "L3Art_M_CanalShop_2_Plinth",
+    "L3Art_M_Background_0_Plinth",
+    "L3Art_M_Background_1_Plinth",
+    "L3Art_M_Background_2_Plinth",
+    "L3Art_M_Background_3_Plinth",
+    "L3Art_M_Background_4_Plinth",
+    "L3Art_M_Background_5_Plinth",
+    "L3Art_M_FinalCourt_Backdrop_Plinth",
+    "L3Art_Cloud_TownEcho_0_Plinth",
+    "L3Art_Cloud_TownEcho_1_Plinth",
+    "L3Art_Cloud_TownEcho_2_Plinth",
+    "L3Art_Cloud_TownEcho_3_Plinth",
+    "L3Art_M_RoofWindow_0_-220",
+    "L3Art_M_RoofWindow_0_220",
+    "L3Art_M_RoofCornice_0",
+    "L3Art_M_RoofWindow_1_-220",
+    "L3Art_M_RoofWindow_1_220",
+    "L3Art_M_RoofCornice_1",
+    "L3Art_M_RoofWindow_2_-220",
+    "L3Art_M_RoofWindow_2_220",
+    "L3Art_M_RoofCornice_2",
+    "L3Art_M_RoofWindow_3_-220",
+    "L3Art_M_RoofWindow_3_220",
+    "L3Art_M_RoofCornice_3",
+    "L3Art_M_RoofWindow_4_-220",
+    "L3Art_M_RoofWindow_4_220",
+    "L3Art_M_RoofCornice_4"
+  ],
+  "new_actors": 202,
+  "stone_instances": 2254,
+  "wood_trim_pieces": 200,
+  "old_windows_hidden": 10,
+  "old_cornices_hidden": 5,
+  "protected_original_actors": 2988,
+  "original_gameplay_and_house_models_unchanged": true,
+  "vegetation_instances": 17034,
+  "protected_maps": {
+    "Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  }
+}

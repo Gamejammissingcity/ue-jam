@@ -203,6 +203,7 @@ void AWMDirector::ApplyWorld(){
  }TestCheck(OK,TEXT("World visibility and collision synchronized"));}
  for(TActorIterator<ADirectionalLight>I(GetWorld());I;++I)if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent()))Light->SetIntensity(World==EWMWorld::Memory?100000.f:65000.f);
  for(TActorIterator<APostProcessVolume>I(GetWorld());I;++I){I->Settings.bOverride_ColorSaturation=true;I->Settings.ColorSaturation=FVector4(1,1,1,World==EWMWorld::Memory?1.1f:.65f);}
+ if(auto* L3=Cast<AWML3MazeDirector>(AWML2CloudDirector::Get(this)))L3->ApplyLightingLook();
  if(bTesting){
   FCollisionQueryParams Q;Q.AddIgnoredActor(Player());FHitResult H;
   if(Chapter==1){bool Bridge=GetWorld()->LineTraceSingleByChannel(H,FVector(0,600,100),FVector(0,600,-80),ECC_Visibility,Q);TestCheck(Bridge==(World==EWMWorld::Memory),TEXT("Reality bridge gap / memory bridge floor collision"));
@@ -411,7 +412,3 @@ void AWMHUD::DrawHUD(){Super::DrawHUD();auto* D=Director();if(!D||!Canvas)return
  if(!D->Modal())DrawRect(FLinearColor::White,Canvas->SizeX*.5f-2,Canvas->SizeY*.5f-2,4,4);
  if(D->Transition>=0){float T=D->Transition;float A=FMath::Clamp(1-FMath::Abs(T-.6f)/.3f,0.f,1.f);DrawRect(FLinearColor(.015,.08,.14,A),0,0,Canvas->SizeX,Canvas->SizeY);for(int R=0;R<4;++R){float Radius=FMath::Fmod(T*700+R*180,1000.f);for(int I=0;I<64;++I){float X=I*2*PI/64,Y=(I+1)*2*PI/64;Canvas->K2_DrawLine(FVector2D(Canvas->SizeX*.5f+FMath::Cos(X)*Radius,Canvas->SizeY*.5f+FMath::Sin(X)*Radius),FVector2D(Canvas->SizeX*.5f+FMath::Cos(Y)*Radius,Canvas->SizeY*.5f+FMath::Sin(Y)*Radius),2,FLinearColor(.3,.8,1,A*.5));}}}
 }
-
-
-
-

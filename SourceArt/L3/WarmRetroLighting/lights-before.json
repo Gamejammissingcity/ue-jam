@@ -1,0 +1,28 @@
+[
+  {
+    "actor": "DirectionalLight_0",
+    "label": "DirectionalLight",
+    "type": "DirectionalLight",
+    "intensity": 80000.0,
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "cast_shadows": true,
+    "use_temperature": false,
+    "temperature": 6500.0
+  },
+  {
+    "actor": "SkyLight_0",
+    "label": "SkyLight",
+    "type": "SkyLight",
+    "intensity": 1.0,
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "cast_shadows": true
+  }
+]

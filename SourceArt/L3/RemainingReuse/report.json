@@ -1,0 +1,2087 @@
+{
+  "original_actors": 3861,
+  "new_actors": 204,
+  "actors": [
+    {
+      "object": "StaticMeshActor_2356",
+      "label": "L3ReuseProps_M5_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2357",
+      "label": "L3ReuseProps_M5_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2358",
+      "label": "L3ReuseProps_M5_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2359",
+      "label": "L3ReuseProps_M5_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2360",
+      "label": "L3ReuseProps_M5_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2361",
+      "label": "L3ReuseProps_M5_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2362",
+      "label": "L3ReuseProps_M5_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2363",
+      "label": "L3ReuseProps_M5_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2364",
+      "label": "L3ReuseProps_M5_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2365",
+      "label": "L3ReuseProps_M5_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2366",
+      "label": "L3ReuseProps_M5_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2367",
+      "label": "L3ReuseProps_M5_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2368",
+      "label": "L3ReuseProps_M5_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2369",
+      "label": "L3ReuseProps_M5_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 320.0
+    },
+    {
+      "object": "StaticMeshActor_2370",
+      "label": "L3ReuseProps_M7_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2371",
+      "label": "L3ReuseProps_M7_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2372",
+      "label": "L3ReuseProps_M7_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2373",
+      "label": "L3ReuseProps_M7_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2374",
+      "label": "L3ReuseProps_M7_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2375",
+      "label": "L3ReuseProps_M7_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2376",
+      "label": "L3ReuseProps_M7_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2377",
+      "label": "L3ReuseProps_M7_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2378",
+      "label": "L3ReuseProps_M7_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2379",
+      "label": "L3ReuseProps_M7_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2380",
+      "label": "L3ReuseProps_M7_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2381",
+      "label": "L3ReuseProps_M7_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2382",
+      "label": "L3ReuseProps_M7_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 100.0
+    },
+    {
+      "object": "StaticMeshActor_2383",
+      "label": "L3ReuseProps_M7_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 420.0
+    },
+    {
+      "object": "StaticMeshActor_2384",
+      "label": "L3ReuseProps_M8b_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2385",
+      "label": "L3ReuseProps_M8b_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2386",
+      "label": "L3ReuseProps_M8b_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2387",
+      "label": "L3ReuseProps_M8b_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2388",
+      "label": "L3ReuseProps_M8b_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2389",
+      "label": "L3ReuseProps_M8b_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2390",
+      "label": "L3ReuseProps_M8b_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2391",
+      "label": "L3ReuseProps_M8b_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2392",
+      "label": "L3ReuseProps_M8b_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2393",
+      "label": "L3ReuseProps_M8b_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2394",
+      "label": "L3ReuseProps_M8b_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2395",
+      "label": "L3ReuseProps_M8b_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2396",
+      "label": "L3ReuseProps_M8b_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2397",
+      "label": "L3ReuseProps_M8b_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 2520.0
+    },
+    {
+      "object": "StaticMeshActor_2398",
+      "label": "L3ReuseProps_M8c_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2399",
+      "label": "L3ReuseProps_M8c_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2400",
+      "label": "L3ReuseProps_M8c_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2401",
+      "label": "L3ReuseProps_M8c_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2402",
+      "label": "L3ReuseProps_M8c_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2403",
+      "label": "L3ReuseProps_M8c_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2404",
+      "label": "L3ReuseProps_M8c_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2405",
+      "label": "L3ReuseProps_M8c_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2406",
+      "label": "L3ReuseProps_M8c_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2407",
+      "label": "L3ReuseProps_M8c_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2408",
+      "label": "L3ReuseProps_M8c_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2409",
+      "label": "L3ReuseProps_M8c_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2410",
+      "label": "L3ReuseProps_M8c_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2200.0
+    },
+    {
+      "object": "StaticMeshActor_2411",
+      "label": "L3ReuseProps_M8c_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 2520.0
+    },
+    {
+      "object": "StaticMeshActor_2412",
+      "label": "L3ReuseProps_M5Return_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2413",
+      "label": "L3ReuseProps_M5Return_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2414",
+      "label": "L3ReuseProps_M5Return_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2415",
+      "label": "L3ReuseProps_M5Return_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2416",
+      "label": "L3ReuseProps_M5Return_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2417",
+      "label": "L3ReuseProps_M5Return_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2418",
+      "label": "L3ReuseProps_M5Return_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2419",
+      "label": "L3ReuseProps_M5Return_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2420",
+      "label": "L3ReuseProps_M5Return_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2421",
+      "label": "L3ReuseProps_M5Return_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2422",
+      "label": "L3ReuseProps_M5Return_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2423",
+      "label": "L3ReuseProps_M5Return_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2424",
+      "label": "L3ReuseProps_M5Return_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 0.0
+    },
+    {
+      "object": "StaticMeshActor_2425",
+      "label": "L3ReuseProps_M5Return_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 320.0
+    },
+    {
+      "object": "StaticMeshActor_2426",
+      "label": "L3ReuseProps_M6_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2427",
+      "label": "L3ReuseProps_M6_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2428",
+      "label": "L3ReuseProps_M6_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2429",
+      "label": "L3ReuseProps_M6_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2430",
+      "label": "L3ReuseProps_M6_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2431",
+      "label": "L3ReuseProps_M6_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2432",
+      "label": "L3ReuseProps_M6_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2433",
+      "label": "L3ReuseProps_M6_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2434",
+      "label": "L3ReuseProps_M6_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2435",
+      "label": "L3ReuseProps_M6_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2436",
+      "label": "L3ReuseProps_M6_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2437",
+      "label": "L3ReuseProps_M6_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2438",
+      "label": "L3ReuseProps_M6_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 950.0
+    },
+    {
+      "object": "StaticMeshActor_2439",
+      "label": "L3ReuseProps_M6_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 1270.0
+    },
+    {
+      "object": "StaticMeshActor_2440",
+      "label": "L3ReuseProps_M7Return_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2441",
+      "label": "L3ReuseProps_M7Return_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2442",
+      "label": "L3ReuseProps_M7Return_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2443",
+      "label": "L3ReuseProps_M7Return_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2444",
+      "label": "L3ReuseProps_M7Return_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2445",
+      "label": "L3ReuseProps_M7Return_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2446",
+      "label": "L3ReuseProps_M7Return_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2447",
+      "label": "L3ReuseProps_M7Return_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2448",
+      "label": "L3ReuseProps_M7Return_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2449",
+      "label": "L3ReuseProps_M7Return_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2450",
+      "label": "L3ReuseProps_M7Return_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2451",
+      "label": "L3ReuseProps_M7Return_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2452",
+      "label": "L3ReuseProps_M7Return_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2453",
+      "label": "L3ReuseProps_M7Return_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 620.0
+    },
+    {
+      "object": "StaticMeshActor_2454",
+      "label": "L3ReuseProps_CloudGate_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2455",
+      "label": "L3ReuseProps_CloudGate_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2456",
+      "label": "L3ReuseProps_CloudGate_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2457",
+      "label": "L3ReuseProps_CloudGate_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2458",
+      "label": "L3ReuseProps_CloudGate_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2459",
+      "label": "L3ReuseProps_CloudGate_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2460",
+      "label": "L3ReuseProps_CloudGate_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2461",
+      "label": "L3ReuseProps_CloudGate_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2462",
+      "label": "L3ReuseProps_CloudGate_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2463",
+      "label": "L3ReuseProps_CloudGate_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2464",
+      "label": "L3ReuseProps_CloudGate_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2465",
+      "label": "L3ReuseProps_CloudGate_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2466",
+      "label": "L3ReuseProps_CloudGate_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 300.0
+    },
+    {
+      "object": "StaticMeshActor_2467",
+      "label": "L3ReuseProps_CloudGate_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 620.0
+    },
+    {
+      "object": "StaticMeshActor_2468",
+      "label": "L3ReuseProps_M10_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2469",
+      "label": "L3ReuseProps_M10_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2470",
+      "label": "L3ReuseProps_M10_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2471",
+      "label": "L3ReuseProps_M10_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2472",
+      "label": "L3ReuseProps_M10_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2473",
+      "label": "L3ReuseProps_M10_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2474",
+      "label": "L3ReuseProps_M10_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2475",
+      "label": "L3ReuseProps_M10_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2476",
+      "label": "L3ReuseProps_M10_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2477",
+      "label": "L3ReuseProps_M10_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2478",
+      "label": "L3ReuseProps_M10_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2479",
+      "label": "L3ReuseProps_M10_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2480",
+      "label": "L3ReuseProps_M10_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2000.0
+    },
+    {
+      "object": "StaticMeshActor_2481",
+      "label": "L3ReuseProps_M10_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 2320.0
+    },
+    {
+      "object": "StaticMeshActor_2482",
+      "label": "L3ReuseProps_CloudReturn_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2483",
+      "label": "L3ReuseProps_CloudReturn_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2484",
+      "label": "L3ReuseProps_CloudReturn_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2485",
+      "label": "L3ReuseProps_CloudReturn_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2486",
+      "label": "L3ReuseProps_CloudReturn_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2487",
+      "label": "L3ReuseProps_CloudReturn_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2488",
+      "label": "L3ReuseProps_CloudReturn_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2489",
+      "label": "L3ReuseProps_CloudReturn_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2490",
+      "label": "L3ReuseProps_CloudReturn_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2491",
+      "label": "L3ReuseProps_CloudReturn_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2492",
+      "label": "L3ReuseProps_CloudReturn_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2493",
+      "label": "L3ReuseProps_CloudReturn_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2494",
+      "label": "L3ReuseProps_CloudReturn_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2495",
+      "label": "L3ReuseProps_CloudReturn_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 1720.0
+    },
+    {
+      "object": "StaticMeshActor_2496",
+      "label": "L3ReuseProps_M8_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2497",
+      "label": "L3ReuseProps_M8_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2498",
+      "label": "L3ReuseProps_M8_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2499",
+      "label": "L3ReuseProps_M8_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2500",
+      "label": "L3ReuseProps_M8_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2501",
+      "label": "L3ReuseProps_M8_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2502",
+      "label": "L3ReuseProps_M8_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2503",
+      "label": "L3ReuseProps_M8_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2504",
+      "label": "L3ReuseProps_M8_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2505",
+      "label": "L3ReuseProps_M8_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2506",
+      "label": "L3ReuseProps_M8_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2507",
+      "label": "L3ReuseProps_M8_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2508",
+      "label": "L3ReuseProps_M8_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2509",
+      "label": "L3ReuseProps_M8_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 3120.0
+    },
+    {
+      "object": "StaticMeshActor_2510",
+      "label": "L3ReuseProps_Shortcut_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2511",
+      "label": "L3ReuseProps_Shortcut_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2512",
+      "label": "L3ReuseProps_Shortcut_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2513",
+      "label": "L3ReuseProps_Shortcut_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2514",
+      "label": "L3ReuseProps_Shortcut_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2515",
+      "label": "L3ReuseProps_Shortcut_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2516",
+      "label": "L3ReuseProps_Shortcut_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2517",
+      "label": "L3ReuseProps_Shortcut_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2518",
+      "label": "L3ReuseProps_Shortcut_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2519",
+      "label": "L3ReuseProps_Shortcut_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2520",
+      "label": "L3ReuseProps_Shortcut_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2521",
+      "label": "L3ReuseProps_Shortcut_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2522",
+      "label": "L3ReuseProps_Shortcut_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2800.0
+    },
+    {
+      "object": "StaticMeshActor_2523",
+      "label": "L3ReuseProps_Shortcut_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 3120.0
+    },
+    {
+      "object": "StaticMeshActor_2524",
+      "label": "L3ReuseProps_ShortcutBack_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2525",
+      "label": "L3ReuseProps_ShortcutBack_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2526",
+      "label": "L3ReuseProps_ShortcutBack_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2527",
+      "label": "L3ReuseProps_ShortcutBack_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2528",
+      "label": "L3ReuseProps_ShortcutBack_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2529",
+      "label": "L3ReuseProps_ShortcutBack_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2530",
+      "label": "L3ReuseProps_ShortcutBack_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2531",
+      "label": "L3ReuseProps_ShortcutBack_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2532",
+      "label": "L3ReuseProps_ShortcutBack_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2533",
+      "label": "L3ReuseProps_ShortcutBack_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2534",
+      "label": "L3ReuseProps_ShortcutBack_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2535",
+      "label": "L3ReuseProps_ShortcutBack_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2536",
+      "label": "L3ReuseProps_ShortcutBack_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 1400.0
+    },
+    {
+      "object": "StaticMeshActor_2537",
+      "label": "L3ReuseProps_ShortcutBack_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 1720.0
+    },
+    {
+      "object": "StaticMeshActor_2538",
+      "label": "L3ReuseProps_TimedReturn_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "key": "frame",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2539",
+      "label": "L3ReuseProps_TimedReturn_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2540",
+      "label": "L3ReuseProps_TimedReturn_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2541",
+      "label": "L3ReuseProps_TimedReturn_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2542",
+      "label": "L3ReuseProps_TimedReturn_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2543",
+      "label": "L3ReuseProps_TimedReturn_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2544",
+      "label": "L3ReuseProps_TimedReturn_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2545",
+      "label": "L3ReuseProps_TimedReturn_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2546",
+      "label": "L3ReuseProps_TimedReturn_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2547",
+      "label": "L3ReuseProps_TimedReturn_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2548",
+      "label": "L3ReuseProps_TimedReturn_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2549",
+      "label": "L3ReuseProps_TimedReturn_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2550",
+      "label": "L3ReuseProps_TimedReturn_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "key": "stone",
+      "bottom": 2100.0
+    },
+    {
+      "object": "StaticMeshActor_2551",
+      "label": "L3ReuseProps_TimedReturn_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "key": "rune",
+      "bottom": 2420.0
+    },
+    {
+      "object": "StaticMeshActor_2552",
+      "label": "L3ReuseProps_CP1_0_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 2.0
+    },
+    {
+      "object": "StaticMeshActor_2553",
+      "label": "L3ReuseProps_CP4_1_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 102.0
+    },
+    {
+      "object": "StaticMeshActor_2554",
+      "label": "L3ReuseProps_CP2_2_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 2.0
+    },
+    {
+      "object": "StaticMeshActor_2555",
+      "label": "L3ReuseProps_CP3_3_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 952.0
+    },
+    {
+      "object": "StaticMeshActor_2556",
+      "label": "L3ReuseProps_CP5_4_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 302.0
+    },
+    {
+      "object": "StaticMeshActor_2557",
+      "label": "L3ReuseProps_CP5_5_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 1402.0
+    },
+    {
+      "object": "StaticMeshActor_2558",
+      "label": "L3ReuseProps_CP6_6_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 2402.0
+    },
+    {
+      "object": "StaticMeshActor_2559",
+      "label": "L3ReuseProps_CP7_7_Compass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "key": "compass",
+      "bottom": 2802.0
+    }
+  ],
+  "hidden": [
+    {
+      "object": "StaticMeshActor_3645",
+      "label": "L3Art_M5_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3647",
+      "label": "L3Art_M5_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3649",
+      "label": "L3Art_M5_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3648",
+      "label": "L3Art_M5_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3650",
+      "label": "L3Art_M5_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3651",
+      "label": "L3Art_M5_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3653",
+      "label": "L3Art_M7_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3655",
+      "label": "L3Art_M7_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3657",
+      "label": "L3Art_M7_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3656",
+      "label": "L3Art_M7_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3658",
+      "label": "L3Art_M7_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3659",
+      "label": "L3Art_M7_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3668",
+      "label": "L3Art_M8b_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3670",
+      "label": "L3Art_M8b_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3672",
+      "label": "L3Art_M8b_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3671",
+      "label": "L3Art_M8b_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3673",
+      "label": "L3Art_M8b_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3674",
+      "label": "L3Art_M8b_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3676",
+      "label": "L3Art_M8c_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3678",
+      "label": "L3Art_M8c_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3680",
+      "label": "L3Art_M8c_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3679",
+      "label": "L3Art_M8c_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3681",
+      "label": "L3Art_M8c_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3682",
+      "label": "L3Art_M8c_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3690",
+      "label": "L3Art_M5Return_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3692",
+      "label": "L3Art_M5Return_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3694",
+      "label": "L3Art_M5Return_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3693",
+      "label": "L3Art_M5Return_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3695",
+      "label": "L3Art_M5Return_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3696",
+      "label": "L3Art_M5Return_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3708",
+      "label": "L3Art_M6_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3710",
+      "label": "L3Art_M6_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3712",
+      "label": "L3Art_M6_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3711",
+      "label": "L3Art_M6_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3713",
+      "label": "L3Art_M6_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3714",
+      "label": "L3Art_M6_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3720",
+      "label": "L3Art_M7Return_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3722",
+      "label": "L3Art_M7Return_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3724",
+      "label": "L3Art_M7Return_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3723",
+      "label": "L3Art_M7Return_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3725",
+      "label": "L3Art_M7Return_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3726",
+      "label": "L3Art_M7Return_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3728",
+      "label": "L3Art_CloudGate_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3730",
+      "label": "L3Art_CloudGate_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3732",
+      "label": "L3Art_CloudGate_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3731",
+      "label": "L3Art_CloudGate_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3733",
+      "label": "L3Art_CloudGate_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3734",
+      "label": "L3Art_CloudGate_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3782",
+      "label": "L3Art_M10_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3784",
+      "label": "L3Art_M10_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3786",
+      "label": "L3Art_M10_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3785",
+      "label": "L3Art_M10_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3787",
+      "label": "L3Art_M10_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3788",
+      "label": "L3Art_M10_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3794",
+      "label": "L3Art_CloudReturn_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3796",
+      "label": "L3Art_CloudReturn_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3798",
+      "label": "L3Art_CloudReturn_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3797",
+      "label": "L3Art_CloudReturn_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3799",
+      "label": "L3Art_CloudReturn_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3800",
+      "label": "L3Art_CloudReturn_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3810",
+      "label": "L3Art_M8_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3812",
+      "label": "L3Art_M8_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3814",
+      "label": "L3Art_M8_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3813",
+      "label": "L3Art_M8_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3815",
+      "label": "L3Art_M8_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3816",
+      "label": "L3Art_M8_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3818",
+      "label": "L3Art_Shortcut_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3820",
+      "label": "L3Art_Shortcut_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3822",
+      "label": "L3Art_Shortcut_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3821",
+      "label": "L3Art_Shortcut_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3823",
+      "label": "L3Art_Shortcut_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3824",
+      "label": "L3Art_Shortcut_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3826",
+      "label": "L3Art_ShortcutBack_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3828",
+      "label": "L3Art_ShortcutBack_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3830",
+      "label": "L3Art_ShortcutBack_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3829",
+      "label": "L3Art_ShortcutBack_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3831",
+      "label": "L3Art_ShortcutBack_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3832",
+      "label": "L3Art_ShortcutBack_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3834",
+      "label": "L3Art_TimedReturn_Basin"
+    },
+    {
+      "object": "StaticMeshActor_3836",
+      "label": "L3Art_TimedReturn_Pillar-1"
+    },
+    {
+      "object": "StaticMeshActor_3838",
+      "label": "L3Art_TimedReturn_Pillar1"
+    },
+    {
+      "object": "StaticMeshActor_3837",
+      "label": "L3Art_TimedReturn_Rune-1"
+    },
+    {
+      "object": "StaticMeshActor_3839",
+      "label": "L3Art_TimedReturn_Rune1"
+    },
+    {
+      "object": "StaticMeshActor_3840",
+      "label": "L3Art_TimedReturn_Lintel"
+    },
+    {
+      "object": "StaticMeshActor_3641",
+      "label": "L3Art_CP1_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3642",
+      "label": "L3Art_CP1_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3643",
+      "label": "L3Art_CP1_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3644",
+      "label": "L3Art_CP1_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3661",
+      "label": "L3Art_CP4_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3662",
+      "label": "L3Art_CP4_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3663",
+      "label": "L3Art_CP4_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3664",
+      "label": "L3Art_CP4_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3686",
+      "label": "L3Art_CP2_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3687",
+      "label": "L3Art_CP2_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3688",
+      "label": "L3Art_CP2_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3689",
+      "label": "L3Art_CP2_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3704",
+      "label": "L3Art_CP3_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3705",
+      "label": "L3Art_CP3_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3706",
+      "label": "L3Art_CP3_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3707",
+      "label": "L3Art_CP3_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3716",
+      "label": "L3Art_CP5_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3717",
+      "label": "L3Art_CP5_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3718",
+      "label": "L3Art_CP5_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3719",
+      "label": "L3Art_CP5_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3790",
+      "label": "L3Art_CP5_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3791",
+      "label": "L3Art_CP5_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3792",
+      "label": "L3Art_CP5_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3793",
+      "label": "L3Art_CP5_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3802",
+      "label": "L3Art_CP6_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3803",
+      "label": "L3Art_CP6_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3804",
+      "label": "L3Art_CP6_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3805",
+      "label": "L3Art_CP6_Corner100100"
+    },
+    {
+      "object": "StaticMeshActor_3806",
+      "label": "L3Art_CP7_Corner-100-100"
+    },
+    {
+      "object": "StaticMeshActor_3807",
+      "label": "L3Art_CP7_Corner-100100"
+    },
+    {
+      "object": "StaticMeshActor_3808",
+      "label": "L3Art_CP7_Corner100-100"
+    },
+    {
+      "object": "StaticMeshActor_3809",
+      "label": "L3Art_CP7_Corner100100"
+    }
+  ],
+  "mirror_groups": [
+    {
+      "name": "M5",
+      "center": [
+        5500.0,
+        8000.0,
+        0.0
+      ],
+      "world": "Reality"
+    },
+    {
+      "name": "M7",
+      "center": [
+        8500.0,
+        7700.0,
+        100.0
+      ],
+      "world": "Reality"
+    },
+    {
+      "name": "M8b",
+      "center": [
+        7700.0,
+        4600.0,
+        2200.0
+      ],
+      "world": "Reality"
+    },
+    {
+      "name": "M8c",
+      "center": [
+        8300.0,
+        4600.0,
+        2200.0
+      ],
+      "world": "Reality"
+    },
+    {
+      "name": "M5Return",
+      "center": [
+        19400.0,
+        8000.0,
+        0.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "M6",
+      "center": [
+        16100.0,
+        4400.0,
+        950.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "M7Return",
+      "center": [
+        22600.0,
+        8000.0,
+        300.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "CloudGate",
+      "center": [
+        22400.0,
+        8500.0,
+        300.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "M10",
+      "center": [
+        22800.0,
+        1700.0,
+        2000.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "CloudReturn",
+      "center": [
+        29400.0,
+        8000.0,
+        1400.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "M8",
+      "center": [
+        38000.0,
+        4800.0,
+        2800.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "Shortcut",
+      "center": [
+        38300.0,
+        5200.0,
+        2800.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "ShortcutBack",
+      "center": [
+        29700.0,
+        8200.0,
+        1400.0
+      ],
+      "world": "Memory"
+    },
+    {
+      "name": "TimedReturn",
+      "center": [
+        34600.0,
+        10200.0,
+        2100.0
+      ],
+      "world": "Memory"
+    }
+  ],
+  "checkpoints": [
+    [
+      "CP1",
+      5200.0,
+      8000.0,
+      0.0
+    ],
+    [
+      "CP4",
+      8500.0,
+      7400.0,
+      100.0
+    ],
+    [
+      "CP2",
+      19200.0,
+      8000.0,
+      0.0
+    ],
+    [
+      "CP3",
+      16100.0,
+      4200.0,
+      950.0
+    ],
+    [
+      "CP5",
+      22400.0,
+      8000.0,
+      300.0
+    ],
+    [
+      "CP5",
+      29700.0,
+      8000.0,
+      1400.0
+    ],
+    [
+      "CP6",
+      35000.0,
+      8000.0,
+      2400.0
+    ],
+    [
+      "CP7",
+      38000.0,
+      5000.0,
+      2800.0
+    ]
+  ],
+  "original_gameplay_and_collision_unchanged": true,
+  "existing_instances_unchanged": true,
+  "protected_maps": {
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  },
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeRemainingReuse.umap",
+  "map_sha256": "49b906ea65b5e12f0c397eb7a88c230b006a35e2a6ce91190f3680e18901b0d8",
+  "refinement": "Water emblems mounted against the front of the timber lintel; no floating gap."
+}

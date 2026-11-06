@@ -1,0 +1,2914 @@
+{
+  "changed": [
+    {
+      "actor": "StaticMeshActor_969",
+      "label": "L3L2_Meadow_R0_OldStreet-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_970",
+      "label": "L3L2_Meadow_R0_OldStreet1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_972",
+      "label": "L3L2_Meadow_R1_Fountain-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_973",
+      "label": "L3L2_Meadow_R1_Fountain1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_975",
+      "label": "L3L2_Meadow_OldStreet_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_976",
+      "label": "L3L2_Meadow_OldStreet_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_978",
+      "label": "L3L2_Meadow_OldStreet_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_979",
+      "label": "L3L2_Meadow_OldStreet_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_981",
+      "label": "L3L2_Meadow_OldStreet_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_982",
+      "label": "L3L2_Meadow_OldStreet_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_984",
+      "label": "L3L2_Meadow_OldStreet_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_985",
+      "label": "L3L2_Meadow_OldStreet_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_987",
+      "label": "L3L2_Meadow_OldStreet_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_988",
+      "label": "L3L2_Meadow_OldStreet_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_990",
+      "label": "L3L2_Meadow_OldStreet_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_991",
+      "label": "L3L2_Meadow_OldStreet_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_993",
+      "label": "L3L2_Meadow_OldStreet_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_994",
+      "label": "L3L2_Meadow_OldStreet_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_996",
+      "label": "L3L2_Meadow_OldStreet_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_997",
+      "label": "L3L2_Meadow_OldStreet_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_999",
+      "label": "L3L2_Meadow_OldStreet_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1000",
+      "label": "L3L2_Meadow_OldStreet_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1002",
+      "label": "L3L2_Meadow_OldStreet_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1003",
+      "label": "L3L2_Meadow_OldStreet_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1005",
+      "label": "L3L2_Meadow_OldStreet_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1006",
+      "label": "L3L2_Meadow_OldStreet_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1008",
+      "label": "L3L2_Meadow_OldStreet_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1009",
+      "label": "L3L2_Meadow_OldStreet_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1011",
+      "label": "L3L2_Meadow_OldStreet_12-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1012",
+      "label": "L3L2_Meadow_OldStreet_121",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1014",
+      "label": "L3L2_Meadow_OldStreet_13-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1015",
+      "label": "L3L2_Meadow_OldStreet_131",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1017",
+      "label": "L3L2_Meadow_OldStreet_14-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1018",
+      "label": "L3L2_Meadow_OldStreet_141",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1020",
+      "label": "L3L2_Meadow_OldStreet_15-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1021",
+      "label": "L3L2_Meadow_OldStreet_151",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1023",
+      "label": "L3L2_Meadow_OldStreet_16-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1024",
+      "label": "L3L2_Meadow_OldStreet_161",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1026",
+      "label": "L3L2_Meadow_OldStreet_17-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1027",
+      "label": "L3L2_Meadow_OldStreet_171",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1029",
+      "label": "L3L2_Meadow_OldStreet_18-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1030",
+      "label": "L3L2_Meadow_OldStreet_181",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1032",
+      "label": "L3L2_Meadow_OldStreet_19-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1033",
+      "label": "L3L2_Meadow_OldStreet_191",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1035",
+      "label": "L3L2_Meadow_OldStreet_20-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1036",
+      "label": "L3L2_Meadow_OldStreet_201",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1038",
+      "label": "L3L2_Meadow_OldStreet_21-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1039",
+      "label": "L3L2_Meadow_OldStreet_211",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1041",
+      "label": "L3L2_Meadow_OldStreet_22-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1042",
+      "label": "L3L2_Meadow_OldStreet_221",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1044",
+      "label": "L3L2_Meadow_R2_Terrace-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1045",
+      "label": "L3L2_Meadow_R2_Terrace1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1047",
+      "label": "L3L2_Meadow_R3_CanalCourt-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1048",
+      "label": "L3L2_Meadow_R3_CanalCourt1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1050",
+      "label": "L3L2_Meadow_R4_UpperDeck-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1051",
+      "label": "L3L2_Meadow_R4_UpperDeck1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1053",
+      "label": "L3L2_Meadow_R5_TownCenter-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1054",
+      "label": "L3L2_Meadow_R5_TownCenter1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1056",
+      "label": "L3L2_Meadow_TerraceReturn_0_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1057",
+      "label": "L3L2_Meadow_TerraceReturn_0_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1059",
+      "label": "L3L2_Meadow_TerraceReturn_0_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1060",
+      "label": "L3L2_Meadow_TerraceReturn_0_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1062",
+      "label": "L3L2_Meadow_TerraceReturn_0_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1063",
+      "label": "L3L2_Meadow_TerraceReturn_0_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1065",
+      "label": "L3L2_Meadow_TerraceReturn_0_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1066",
+      "label": "L3L2_Meadow_TerraceReturn_0_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1068",
+      "label": "L3L2_Meadow_TerraceReturn_0_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1069",
+      "label": "L3L2_Meadow_TerraceReturn_0_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1071",
+      "label": "L3L2_Meadow_TerraceReturn_0_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1072",
+      "label": "L3L2_Meadow_TerraceReturn_0_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1074",
+      "label": "L3L2_Meadow_TerraceReturn_0_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1075",
+      "label": "L3L2_Meadow_TerraceReturn_0_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1077",
+      "label": "L3L2_Meadow_TerraceReturn_0_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1078",
+      "label": "L3L2_Meadow_TerraceReturn_0_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1080",
+      "label": "L3L2_Meadow_TerraceReturn_1_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1081",
+      "label": "L3L2_Meadow_TerraceReturn_1_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1083",
+      "label": "L3L2_Meadow_TerraceReturn_1_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1084",
+      "label": "L3L2_Meadow_TerraceReturn_1_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1086",
+      "label": "L3L2_Meadow_TerraceReturn_1_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1087",
+      "label": "L3L2_Meadow_TerraceReturn_1_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1089",
+      "label": "L3L2_Meadow_TerraceReturn_1_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1090",
+      "label": "L3L2_Meadow_TerraceReturn_1_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1092",
+      "label": "L3L2_Meadow_TerraceReturn_1_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1093",
+      "label": "L3L2_Meadow_TerraceReturn_1_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1095",
+      "label": "L3L2_Meadow_TerraceReturn_1_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1096",
+      "label": "L3L2_Meadow_TerraceReturn_1_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1098",
+      "label": "L3L2_Meadow_TerraceReturn_1_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1099",
+      "label": "L3L2_Meadow_TerraceReturn_1_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1101",
+      "label": "L3L2_Meadow_TerraceReturn_1_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1102",
+      "label": "L3L2_Meadow_TerraceReturn_1_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1104",
+      "label": "L3L2_Meadow_TerraceReturn_1_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1105",
+      "label": "L3L2_Meadow_TerraceReturn_1_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1107",
+      "label": "L3L2_Meadow_TerraceReturn_1_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1108",
+      "label": "L3L2_Meadow_TerraceReturn_1_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1110",
+      "label": "L3L2_Meadow_TerraceReturn_2_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1111",
+      "label": "L3L2_Meadow_TerraceReturn_2_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1113",
+      "label": "L3L2_Meadow_TerraceReturn_2_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1114",
+      "label": "L3L2_Meadow_TerraceReturn_2_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1116",
+      "label": "L3L2_Meadow_TerraceReturn_2_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1117",
+      "label": "L3L2_Meadow_TerraceReturn_2_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1119",
+      "label": "L3L2_Meadow_TerraceReturn_2_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1120",
+      "label": "L3L2_Meadow_TerraceReturn_2_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1122",
+      "label": "L3L2_Meadow_TerraceReturn_2_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1123",
+      "label": "L3L2_Meadow_TerraceReturn_2_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1125",
+      "label": "L3L2_Meadow_TerraceReturn_2_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1126",
+      "label": "L3L2_Meadow_TerraceReturn_2_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1128",
+      "label": "L3L2_Meadow_TerraceReturn_2_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1129",
+      "label": "L3L2_Meadow_TerraceReturn_2_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1131",
+      "label": "L3L2_Meadow_TerraceReturn_2_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1132",
+      "label": "L3L2_Meadow_TerraceReturn_2_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1134",
+      "label": "L3L2_Meadow_TerraceReturn_2_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1135",
+      "label": "L3L2_Meadow_TerraceReturn_2_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1137",
+      "label": "L3L2_Meadow_TerraceReturn_2_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1138",
+      "label": "L3L2_Meadow_TerraceReturn_2_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1140",
+      "label": "L3L2_Meadow_TerraceReturn_2_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1141",
+      "label": "L3L2_Meadow_TerraceReturn_2_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1143",
+      "label": "L3L2_Meadow_TerraceReturn_2_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1144",
+      "label": "L3L2_Meadow_TerraceReturn_2_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1146",
+      "label": "L3L2_Meadow_TerraceReturn_3_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1147",
+      "label": "L3L2_Meadow_TerraceReturn_3_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1149",
+      "label": "L3L2_Meadow_TerraceReturn_3_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1150",
+      "label": "L3L2_Meadow_TerraceReturn_3_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1152",
+      "label": "L3L2_Meadow_TerraceReturn_3_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1153",
+      "label": "L3L2_Meadow_TerraceReturn_3_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1155",
+      "label": "L3L2_Meadow_TerraceReturn_3_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1156",
+      "label": "L3L2_Meadow_TerraceReturn_3_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1158",
+      "label": "L3L2_Meadow_TerraceReturn_3_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1159",
+      "label": "L3L2_Meadow_TerraceReturn_3_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1161",
+      "label": "L3L2_Meadow_TerraceReturn_3_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1162",
+      "label": "L3L2_Meadow_TerraceReturn_3_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1164",
+      "label": "L3L2_Meadow_TerraceReturn_3_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1165",
+      "label": "L3L2_Meadow_TerraceReturn_3_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1167",
+      "label": "L3L2_Meadow_TerraceReturn_3_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1168",
+      "label": "L3L2_Meadow_TerraceReturn_3_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1170",
+      "label": "L3L2_Meadow_TerraceReturn_3_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1171",
+      "label": "L3L2_Meadow_TerraceReturn_3_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1173",
+      "label": "L3L2_Meadow_TerraceReturn_3_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1174",
+      "label": "L3L2_Meadow_TerraceReturn_3_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1176",
+      "label": "L3L2_Meadow_TerraceReturn_3_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1177",
+      "label": "L3L2_Meadow_TerraceReturn_3_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1179",
+      "label": "L3L2_Meadow_TerraceReturn_3_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1180",
+      "label": "L3L2_Meadow_TerraceReturn_3_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1182",
+      "label": "L3L2_Meadow_TerraceReturn_3_12-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1183",
+      "label": "L3L2_Meadow_TerraceReturn_3_121",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1185",
+      "label": "L3L2_Meadow_TerraceReturn_4_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1186",
+      "label": "L3L2_Meadow_TerraceReturn_4_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1188",
+      "label": "L3L2_Meadow_TerraceReturn_4_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1189",
+      "label": "L3L2_Meadow_TerraceReturn_4_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1191",
+      "label": "L3L2_Meadow_TerraceReturn_4_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1192",
+      "label": "L3L2_Meadow_TerraceReturn_4_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1194",
+      "label": "L3L2_Meadow_TerraceReturn_4_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1195",
+      "label": "L3L2_Meadow_TerraceReturn_4_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1197",
+      "label": "L3L2_Meadow_TerraceReturn_4_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1198",
+      "label": "L3L2_Meadow_TerraceReturn_4_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1200",
+      "label": "L3L2_Meadow_TerraceReturn_4_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1201",
+      "label": "L3L2_Meadow_TerraceReturn_4_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1203",
+      "label": "L3L2_Meadow_TerraceReturn_4_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1204",
+      "label": "L3L2_Meadow_TerraceReturn_4_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1206",
+      "label": "L3L2_Meadow_TerraceReturn_4_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1207",
+      "label": "L3L2_Meadow_TerraceReturn_4_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1209",
+      "label": "L3L2_Meadow_TerraceReturn_4_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1210",
+      "label": "L3L2_Meadow_TerraceReturn_4_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1212",
+      "label": "L3L2_Meadow_TerraceReturn_4_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1213",
+      "label": "L3L2_Meadow_TerraceReturn_4_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1215",
+      "label": "L3L2_Meadow_TerraceReturn_4_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1216",
+      "label": "L3L2_Meadow_TerraceReturn_4_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1218",
+      "label": "L3L2_Meadow_M1_Hub-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1219",
+      "label": "L3L2_Meadow_M1_Hub1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1221",
+      "label": "L3L2_Meadow_AlleyEntry_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1222",
+      "label": "L3L2_Meadow_AlleyEntry_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1224",
+      "label": "L3L2_Meadow_AlleyEntry_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1225",
+      "label": "L3L2_Meadow_AlleyEntry_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1227",
+      "label": "L3L2_Meadow_AlleyEntry_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1228",
+      "label": "L3L2_Meadow_AlleyEntry_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1230",
+      "label": "L3L2_Meadow_AlleyEntry_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1231",
+      "label": "L3L2_Meadow_AlleyEntry_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1233",
+      "label": "L3L2_Meadow_AlleyEntry_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1234",
+      "label": "L3L2_Meadow_AlleyEntry_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1236",
+      "label": "L3L2_Meadow_AlleyEntry_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1237",
+      "label": "L3L2_Meadow_AlleyEntry_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1239",
+      "label": "L3L2_Meadow_AlleyEntry_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1240",
+      "label": "L3L2_Meadow_AlleyEntry_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1242",
+      "label": "L3L2_Meadow_AlleyEntry_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1243",
+      "label": "L3L2_Meadow_AlleyEntry_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1245",
+      "label": "L3L2_Meadow_AlleyEntry_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1246",
+      "label": "L3L2_Meadow_AlleyEntry_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1248",
+      "label": "L3L2_Meadow_AlleyEntry_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1249",
+      "label": "L3L2_Meadow_AlleyEntry_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1251",
+      "label": "L3L2_Meadow_AlleyEntry_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1252",
+      "label": "L3L2_Meadow_AlleyEntry_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1254",
+      "label": "L3L2_Meadow_AlleyEntry_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1255",
+      "label": "L3L2_Meadow_AlleyEntry_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1257",
+      "label": "L3L2_Meadow_AlleyEntry_12-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1258",
+      "label": "L3L2_Meadow_AlleyEntry_121",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1260",
+      "label": "L3L2_Meadow_AlleyEntry_13-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1261",
+      "label": "L3L2_Meadow_AlleyEntry_131",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1263",
+      "label": "L3L2_Meadow_AlleyEntry_14-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1264",
+      "label": "L3L2_Meadow_AlleyEntry_141",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1266",
+      "label": "L3L2_Meadow_AlleyEntry_15-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1267",
+      "label": "L3L2_Meadow_AlleyEntry_151",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1269",
+      "label": "L3L2_Meadow_AlleyEntry_16-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1270",
+      "label": "L3L2_Meadow_AlleyEntry_161",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1272",
+      "label": "L3L2_Meadow_AlleyEntry_17-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1273",
+      "label": "L3L2_Meadow_AlleyEntry_171",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1275",
+      "label": "L3L2_Meadow_AlleyEntry_18-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1276",
+      "label": "L3L2_Meadow_AlleyEntry_181",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1278",
+      "label": "L3L2_Meadow_AlleyEntry_19-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1279",
+      "label": "L3L2_Meadow_AlleyEntry_191",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1281",
+      "label": "L3L2_Meadow_AlleyEntry_20-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1282",
+      "label": "L3L2_Meadow_AlleyEntry_201",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1284",
+      "label": "L3L2_Meadow_WrongAlley_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1285",
+      "label": "L3L2_Meadow_WrongAlley_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1287",
+      "label": "L3L2_Meadow_WrongAlley_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1288",
+      "label": "L3L2_Meadow_WrongAlley_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1290",
+      "label": "L3L2_Meadow_WrongAlley_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1291",
+      "label": "L3L2_Meadow_WrongAlley_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1293",
+      "label": "L3L2_Meadow_WrongAlley_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1294",
+      "label": "L3L2_Meadow_WrongAlley_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1296",
+      "label": "L3L2_Meadow_WrongAlley_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1297",
+      "label": "L3L2_Meadow_WrongAlley_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1299",
+      "label": "L3L2_Meadow_WrongAlley_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1300",
+      "label": "L3L2_Meadow_WrongAlley_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1302",
+      "label": "L3L2_Meadow_WrongAlley_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1303",
+      "label": "L3L2_Meadow_WrongAlley_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1305",
+      "label": "L3L2_Meadow_WrongAlley_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1306",
+      "label": "L3L2_Meadow_WrongAlley_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1308",
+      "label": "L3L2_Meadow_WrongAlley_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1309",
+      "label": "L3L2_Meadow_WrongAlley_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1311",
+      "label": "L3L2_Meadow_LoopAlley_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1312",
+      "label": "L3L2_Meadow_LoopAlley_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1314",
+      "label": "L3L2_Meadow_LoopAlley_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1315",
+      "label": "L3L2_Meadow_LoopAlley_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1317",
+      "label": "L3L2_Meadow_LoopAlley_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1318",
+      "label": "L3L2_Meadow_LoopAlley_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1320",
+      "label": "L3L2_Meadow_LoopAlley_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1321",
+      "label": "L3L2_Meadow_LoopAlley_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1323",
+      "label": "L3L2_Meadow_LoopAlley_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1324",
+      "label": "L3L2_Meadow_LoopAlley_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1326",
+      "label": "L3L2_Meadow_LoopAlley_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1327",
+      "label": "L3L2_Meadow_LoopAlley_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1329",
+      "label": "L3L2_Meadow_LoopAlley_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1330",
+      "label": "L3L2_Meadow_LoopAlley_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1332",
+      "label": "L3L2_Meadow_LoopAlley_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1333",
+      "label": "L3L2_Meadow_LoopAlley_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1335",
+      "label": "L3L2_Meadow_LoopAlley_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1336",
+      "label": "L3L2_Meadow_LoopAlley_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1338",
+      "label": "L3L2_Meadow_LoopAlley_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1339",
+      "label": "L3L2_Meadow_LoopAlley_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1341",
+      "label": "L3L2_Meadow_LoopAlley_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1342",
+      "label": "L3L2_Meadow_LoopAlley_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1344",
+      "label": "L3L2_Meadow_LoopAlley_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1345",
+      "label": "L3L2_Meadow_LoopAlley_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1347",
+      "label": "L3L2_Meadow_LoopAlley_12-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1348",
+      "label": "L3L2_Meadow_LoopAlley_121",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1350",
+      "label": "L3L2_Meadow_LoopHome_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1351",
+      "label": "L3L2_Meadow_LoopHome_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1353",
+      "label": "L3L2_Meadow_LoopHome_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1354",
+      "label": "L3L2_Meadow_LoopHome_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1356",
+      "label": "L3L2_Meadow_LoopHome_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1357",
+      "label": "L3L2_Meadow_LoopHome_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1359",
+      "label": "L3L2_Meadow_LoopHome_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1360",
+      "label": "L3L2_Meadow_LoopHome_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1362",
+      "label": "L3L2_Meadow_LoopHome_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1363",
+      "label": "L3L2_Meadow_LoopHome_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1365",
+      "label": "L3L2_Meadow_LoopHome_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1366",
+      "label": "L3L2_Meadow_LoopHome_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1368",
+      "label": "L3L2_Meadow_LoopHome_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1369",
+      "label": "L3L2_Meadow_LoopHome_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1371",
+      "label": "L3L2_Meadow_LoopHome_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1372",
+      "label": "L3L2_Meadow_LoopHome_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1374",
+      "label": "L3L2_Meadow_LoopHome_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1375",
+      "label": "L3L2_Meadow_LoopHome_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1377",
+      "label": "L3L2_Meadow_LoopHome_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1378",
+      "label": "L3L2_Meadow_LoopHome_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1380",
+      "label": "L3L2_Meadow_LoopHome_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1381",
+      "label": "L3L2_Meadow_LoopHome_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1383",
+      "label": "L3L2_Meadow_LoopHome_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1384",
+      "label": "L3L2_Meadow_LoopHome_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1386",
+      "label": "L3L2_Meadow_AlleyToRoof_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1387",
+      "label": "L3L2_Meadow_AlleyToRoof_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1389",
+      "label": "L3L2_Meadow_AlleyToRoof_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1390",
+      "label": "L3L2_Meadow_AlleyToRoof_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1392",
+      "label": "L3L2_Meadow_AlleyToRoof_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1393",
+      "label": "L3L2_Meadow_AlleyToRoof_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1395",
+      "label": "L3L2_Meadow_AlleyToRoof_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1396",
+      "label": "L3L2_Meadow_AlleyToRoof_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1398",
+      "label": "L3L2_Meadow_AlleyToRoof_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1399",
+      "label": "L3L2_Meadow_AlleyToRoof_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1401",
+      "label": "L3L2_Meadow_AlleyToRoof_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1402",
+      "label": "L3L2_Meadow_AlleyToRoof_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1404",
+      "label": "L3L2_Meadow_AlleyToRoof_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1405",
+      "label": "L3L2_Meadow_AlleyToRoof_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1407",
+      "label": "L3L2_Meadow_AlleyToRoof_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1408",
+      "label": "L3L2_Meadow_AlleyToRoof_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1410",
+      "label": "L3L2_Meadow_AlleyToRoof_8-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1411",
+      "label": "L3L2_Meadow_AlleyToRoof_81",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1413",
+      "label": "L3L2_Meadow_AlleyToRoof_9-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1414",
+      "label": "L3L2_Meadow_AlleyToRoof_91",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1416",
+      "label": "L3L2_Meadow_AlleyToRoof_10-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1417",
+      "label": "L3L2_Meadow_AlleyToRoof_101",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1419",
+      "label": "L3L2_Meadow_AlleyToRoof_11-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1420",
+      "label": "L3L2_Meadow_AlleyToRoof_111",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1422",
+      "label": "L3L2_Meadow_RoofApproach_0-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1423",
+      "label": "L3L2_Meadow_RoofApproach_01",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1425",
+      "label": "L3L2_Meadow_RoofApproach_1-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1426",
+      "label": "L3L2_Meadow_RoofApproach_11",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1428",
+      "label": "L3L2_Meadow_RoofApproach_2-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1429",
+      "label": "L3L2_Meadow_RoofApproach_21",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1431",
+      "label": "L3L2_Meadow_RoofApproach_3-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1432",
+      "label": "L3L2_Meadow_RoofApproach_31",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1434",
+      "label": "L3L2_Meadow_RoofApproach_4-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1435",
+      "label": "L3L2_Meadow_RoofApproach_41",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1437",
+      "label": "L3L2_Meadow_RoofApproach_5-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1438",
+      "label": "L3L2_Meadow_RoofApproach_51",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1440",
+      "label": "L3L2_Meadow_RoofApproach_6-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1441",
+      "label": "L3L2_Meadow_RoofApproach_61",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1443",
+      "label": "L3L2_Meadow_RoofApproach_7-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1444",
+      "label": "L3L2_Meadow_RoofApproach_71",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1446",
+      "label": "L3L2_Meadow_M4_CanalInner-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1447",
+      "label": "L3L2_Meadow_M4_CanalInner1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1450",
+      "label": "L3L2_Meadow_MF_FinalCourt-1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1451",
+      "label": "L3L2_Meadow_MF_FinalCourt1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "after": "/Game/Art/L3/ColorStyle/M_GrassStoneTransitionMuted.M_GrassStoneTransitionMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1452",
+      "label": "L3L2_Surface_L3Art_R_LowerQuay0",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1453",
+      "label": "L3L2_Surface_L3Art_R_LowerQuay1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1454",
+      "label": "L3L2_Surface_L3Art_R_LowerQuay2",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1455",
+      "label": "L3L2_Surface_L3Art_R_LowerQuay3",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1456",
+      "label": "L3L2_Surface_L3Art_R_LowerQuay4",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1457",
+      "label": "L3L2_Surface_L3Art_M_LowerQuay0",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1458",
+      "label": "L3L2_Surface_L3Art_M_LowerQuay1",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1459",
+      "label": "L3L2_Surface_L3Art_M_LowerQuay2",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1460",
+      "label": "L3L2_Surface_L3Art_M_LowerQuay3",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "StaticMeshActor_1461",
+      "label": "L3L2_Surface_L3Art_M_LowerQuay4",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow",
+      "after": "/Game/Art/L3/ColorStyle/MI_MeadowMuted.MI_MeadowMuted"
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_Bush_Common_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeLeavesMuted.MI_VergeLeavesMuted"
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_Clover_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeGrassMuted.MI_VergeGrassMuted"
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_Fern_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeLeavesMuted.MI_VergeLeavesMuted"
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_Grass_Common_Short_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeGrassMuted.MI_VergeGrassMuted"
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_Grass_Common_Tall_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeGrassMuted.MI_VergeGrassMuted"
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_Bush_Common_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeLeavesMuted.MI_VergeLeavesMuted"
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_Clover_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeGrassMuted.MI_VergeGrassMuted"
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_Fern_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeLeavesMuted.MI_VergeLeavesMuted"
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_Grass_Common_Short_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeGrassMuted.MI_VergeGrassMuted"
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_Grass_Common_Tall_0",
+      "slot": 0,
+      "before": "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass",
+      "after": "/Game/Art/L3/ColorStyle/MI_VergeGrassMuted.MI_VergeGrassMuted"
+    },
+    {
+      "actor": "StaticMeshActor_2561",
+      "label": "L3Delivered_Fountain",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L3/DeliveredPack20261106/Materials/M_DeliveredFountain.M_DeliveredFountain",
+      "after": "/Game/Art/L3/ColorStyle/MI_Fountain.MI_Fountain"
+    },
+    {
+      "actor": "WML3DeliveredSwitch_0",
+      "label": "L3Delivered_FountainSwitch",
+      "component": "Base",
+      "slot": 0,
+      "before": "/Game/Art/L3/DeliveredPack20261106/Materials/M_DeliveredSwitchBody.M_DeliveredSwitchBody",
+      "after": "/Game/Art/L3/ColorStyle/MI_SwitchBody.MI_SwitchBody"
+    },
+    {
+      "actor": "WML3DeliveredSwitch_0",
+      "label": "L3Delivered_FountainSwitch",
+      "component": "Housing",
+      "slot": 0,
+      "before": "/Game/Art/L3/DeliveredPack20261106/Materials/M_DeliveredSwitchBody.M_DeliveredSwitchBody",
+      "after": "/Game/Art/L3/ColorStyle/MI_SwitchBody.MI_SwitchBody"
+    },
+    {
+      "actor": "WML3DeliveredSwitch_0",
+      "label": "L3Delivered_FountainSwitch",
+      "component": "Handle",
+      "slot": 0,
+      "before": "/Game/Art/L3/DeliveredPack20261106/Materials/M_DeliveredSwitchBody.M_DeliveredSwitchBody",
+      "after": "/Game/Art/L3/ColorStyle/MI_SwitchBody.MI_SwitchBody"
+    },
+    {
+      "actor": "WML3DeliveredSwitch_0",
+      "label": "L3Delivered_FountainSwitch",
+      "component": "Sign",
+      "slot": 0,
+      "before": "/Game/Art/L3/DeliveredPack20261106/Materials/M_DeliveredSwitchSigns.M_DeliveredSwitchSigns",
+      "after": "/Game/Art/L3/ColorStyle/MI_SwitchSigns.MI_SwitchSigns"
+    },
+    {
+      "actor": "StaticMeshActor_2562",
+      "label": "L3Delivered_Well_M5",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2563",
+      "label": "L3Delivered_Well_M7",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2564",
+      "label": "L3Delivered_Well_M8b",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2565",
+      "label": "L3Delivered_Well_M8c",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2566",
+      "label": "L3Delivered_Well_M5Return",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2567",
+      "label": "L3Delivered_Well_M6",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2568",
+      "label": "L3Delivered_Well_M7Return",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2569",
+      "label": "L3Delivered_Well_CloudGate",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2570",
+      "label": "L3Delivered_Well_M10",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2571",
+      "label": "L3Delivered_Well_CloudReturn",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2572",
+      "label": "L3Delivered_Well_M8",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2573",
+      "label": "L3Delivered_Well_Shortcut",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2574",
+      "label": "L3Delivered_Well_ShortcutBack",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2575",
+      "label": "L3Delivered_Well_TimedReturn",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2576",
+      "label": "L3Delivered_Well_ArchiveReturn",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    },
+    {
+      "actor": "StaticMeshActor_2577",
+      "label": "L3Delivered_Well_M9",
+      "component": "StaticMeshComponent0",
+      "slot": 0,
+      "before": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+      "after": "/Game/Art/L3/ColorStyle/MI_WellPainted.MI_WellPainted"
+    }
+  ],
+  "pcg_rules": [],
+  "actor_count": 4250,
+  "instance_count": 19504,
+  "geometry_collision_interaction_unchanged": true,
+  "layout_unchanged": true,
+  "shared_L1_L2_unchanged": true
+}

@@ -1,0 +1,182 @@
+{
+  "PCGVolume_0:ISM_SM_Bush_Common_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Bush_Common.SM_Bush_Common",
+    "count": 114,
+    "sha256": "bdb9ac6ee923199fd024c22dbebd79fdb790039c84a6c3bdc63f3d7c75156740"
+  },
+  "PCGVolume_0:ISM_SM_Clover_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Clover_2.SM_Clover_2",
+    "count": 1127,
+    "sha256": "4f473d9030285ecb209c996282d1af63001da5f6b83276897b51aae85dd3c2a0"
+  },
+  "PCGVolume_0:ISM_SM_CommonTree_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+    "count": 13,
+    "sha256": "eeaec766c8044762b21e26dc870d60b803f8c12cdd27773d11dd49f1e6d6b90b"
+  },
+  "PCGVolume_0:ISM_SM_CommonTree_1": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+    "count": 11,
+    "sha256": "6b8a7bf69e551dc540672821944359ace9db694bd1d80098bf3e7d0ab45c8f13"
+  },
+  "PCGVolume_0:ISM_SM_CommonTree_2": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+    "count": 12,
+    "sha256": "b8404c66f1cb7cb82c8736cef27edc498576e44dc43b3e39ffeb463ad2882f35"
+  },
+  "PCGVolume_0:ISM_SM_Fern_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Fern_1.SM_Fern_1",
+    "count": 120,
+    "sha256": "201308565c0394974faacb732f420ca85bdb22db1acfb160657925759487b5ae"
+  },
+  "PCGVolume_0:ISM_SM_Flower_3_Group_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Flower_3_Group.SM_Flower_3_Group",
+    "count": 564,
+    "sha256": "0f530bb5893303bbba5b6b52c7dca832a2d33fc26aaf5712ebd12e44b355b9ee"
+  },
+  "PCGVolume_0:ISM_SM_Grass_Common_Short_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short.SM_Grass_Common_Short",
+    "count": 3431,
+    "sha256": "081a703d5f30f261829cc918d20a5c752df89354a31f704a65955e398dbe0a47"
+  },
+  "PCGVolume_0:ISM_SM_Grass_Common_Tall_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Tall.SM_Grass_Common_Tall",
+    "count": 1614,
+    "sha256": "188f97e500a593e9a5ab87b47478ceaeb33ca9b90c7991d2db1ec11b25fc92f9"
+  },
+  "PCGVolume_0:ISM_SM_Pebble_Round_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_2.SM_Pebble_Round_2",
+    "count": 2041,
+    "sha256": "548e43ae0202aa49582531f06a61fa3d3f8e5ede492e902e96634e3702f2168d"
+  },
+  "PCGVolume_0:ISM_SM_Rock_Medium_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+    "count": 80,
+    "sha256": "7635ce5dd7464fb55054a7064f5ffd4d5480cfb5a7b7306adb9f55088bc4d62b"
+  },
+  "PCGVolume_1:ISM_SM_Bush_Common_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Bush_Common.SM_Bush_Common",
+    "count": 93,
+    "sha256": "b0c02b21ed05fbdd1a522ef82cbee29bb91eef67bc7fbe300240e6ac1bb3ec3f"
+  },
+  "PCGVolume_1:ISM_SM_Clover_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Clover_2.SM_Clover_2",
+    "count": 973,
+    "sha256": "15ab3109b9ba12c4cc1ce23c7b0de59006441acee1b8f1a1d6852bbfd1504153"
+  },
+  "PCGVolume_1:ISM_SM_CommonTree_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+    "count": 9,
+    "sha256": "07b16cb1d7639e561ca10c08fc23623ffc933ef69ad0573b61681eccc7dfaa9e"
+  },
+  "PCGVolume_1:ISM_SM_CommonTree_1": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+    "count": 8,
+    "sha256": "481ecc9187700a05efb2b5a942cbef33a559b8002557b837679474d16eed7942"
+  },
+  "PCGVolume_1:ISM_SM_CommonTree_2": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+    "count": 9,
+    "sha256": "63c0e1a1c2a468b1527fb91f6e7d1671b5102a4c862ea1577c18904cf80b1d8c"
+  },
+  "PCGVolume_1:ISM_SM_Fern_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Fern_1.SM_Fern_1",
+    "count": 101,
+    "sha256": "46f9c62ead49d022d5bd30fa177ae836a7772d00aa5db895093bd5002215918b"
+  },
+  "PCGVolume_1:ISM_SM_Flower_3_Group_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Flower_3_Group.SM_Flower_3_Group",
+    "count": 490,
+    "sha256": "a0e7078fa137c8842dd32b4a879068b9685af3a9f604349049041ab6d424c062"
+  },
+  "PCGVolume_1:ISM_SM_Grass_Common_Short_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short.SM_Grass_Common_Short",
+    "count": 2939,
+    "sha256": "76c4fb9a32cc5f96350e3b7d8a4a3d02e3c69a8cb06b5519bad1fde4c117f0f6"
+  },
+  "PCGVolume_1:ISM_SM_Grass_Common_Tall_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Tall.SM_Grass_Common_Tall",
+    "count": 1465,
+    "sha256": "ee92801f549c77f8b31a4f0ac58ff8e301e84cc67e9d259849c0bc501406d6c6"
+  },
+  "PCGVolume_1:ISM_SM_Pebble_Round_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_2.SM_Pebble_Round_2",
+    "count": 1751,
+    "sha256": "b33b801d8421da20dd90c75504f4b3d4b057d81d5817073c05e651ae6f1f97a0"
+  },
+  "PCGVolume_1:ISM_SM_Rock_Medium_0": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+    "count": 69,
+    "sha256": "9d16f96ab44d57251858eec176e960dc03fb344e537c9ca138612ab0e47ead6c"
+  },
+  "PCGVolume_2:ISM_SM_L3_ReusedCanalStone_0": {
+    "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+    "count": 1186,
+    "sha256": "71dc6c0eef8473e5a2c7efe2f63a16a2bc1f0cefcf5e89aa73c02ecd22e8b74c"
+  },
+  "PCGVolume_3:ISM_SM_L3_ReusedCanalStone_0": {
+    "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+    "count": 1068,
+    "sha256": "455c937f13f34509d6500e9be6da1a4a384955a1d2a52772d193e9f1bfd61432"
+  },
+  "WML3FountainVisual_0:BaseRipple0": {
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "count": 8,
+    "sha256": "f991f250474ad1f5685abed237df90cb9eebb0bfefd8d9d3079b2f6a0c46ddca"
+  },
+  "WML3FountainVisual_0:MiddleRipple0": {
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "count": 8,
+    "sha256": "32775d9533a8a929afc824f192d73e6555ffb283e16b8d3c05d7cb4c82d57f18"
+  },
+  "WML3FountainVisual_0:BaseRipple1": {
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "count": 8,
+    "sha256": "97b8e218a52ef9a091726d94bee03cb1195a8f9820435f871a1aa2082b4a95c2"
+  },
+  "WML3FountainVisual_0:MiddleRipple1": {
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "count": 8,
+    "sha256": "93e1946dbec882165813856ccde2d2edbec2751f93fe3a1d2f3d97a2055f4f8e"
+  },
+  "WML3FountainVisual_0:BaseRipple2": {
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "count": 8,
+    "sha256": "7fb52fb66e210e309689a629de5694d8141f92a315da870d6eb7745022bbec9a"
+  },
+  "WML3FountainVisual_0:MiddleRipple2": {
+    "mesh": "/Engine/BasicShapes/Plane.Plane",
+    "count": 8,
+    "sha256": "51b8ad7c9c7f760d0e188f4aba84fe6b1cd5353619e5f37e45847a3e59cb9f77"
+  },
+  "WML3TownBaseVisual_0:Rocks1": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+    "count": 28,
+    "sha256": "126fe769a15a65fc4e5ae3786c58f9b4e0a365e07ff973282e9cd948729d2f50"
+  },
+  "WML3TownBaseVisual_0:Rocks2": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+    "count": 28,
+    "sha256": "646114150c67019b761e314816aeb23537ee6223024e5b8d64de805f32feca37"
+  },
+  "WML3TownBaseVisual_0:Rocks3": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+    "count": 28,
+    "sha256": "5ba39c35f307b08031aaaddcd74b2a142a33148c252a6c04fb37053f0be46f21"
+  },
+  "WML3TownBaseVisual_1:Rocks1": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+    "count": 28,
+    "sha256": "3ee1cd4edb47b263ce5171e95a586a09e104a7825ac2f071f2304c5aba3c66a1"
+  },
+  "WML3TownBaseVisual_1:Rocks2": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+    "count": 28,
+    "sha256": "fb81098bfe04b2fc8bd467c127fd6e69573cf9960eb656e7ffb246b78ae1d2d5"
+  },
+  "WML3TownBaseVisual_1:Rocks3": {
+    "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+    "count": 28,
+    "sha256": "322ab66f6cba4a21d29b5ba90bc94567226ec525f80cab9affdf0b83cfff5800"
+  }
+}

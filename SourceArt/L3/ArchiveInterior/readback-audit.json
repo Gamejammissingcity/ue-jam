@@ -1,0 +1,12 @@
+{
+  "original_actors_verified": 3634,
+  "new_visuals": 71,
+  "changed_gameplay": [],
+  "collision_unchanged": true,
+  "evidence_text_unchanged": true,
+  "visible_basic_shape_exceptions": [
+    "L3Art_ArchiveReturn_Water",
+    "L3Art_M9_Water",
+    "L3L2_Surface_F1_Archive"
+  ]
+}

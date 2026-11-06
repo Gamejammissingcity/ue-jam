@@ -1,0 +1,968 @@
+{
+  "map_sha256": "01c913f4622d1ce9a652529982b976dc7c49af4da5f1241dd07cb246f28c1a88",
+  "read_only": true,
+  "native_mechanisms": [
+    {
+      "id": "EvidenceL1",
+      "object": "WML3Point_20",
+      "type": "WML3Point",
+      "position": [
+        21700.0,
+        4000.0,
+        2290.0
+      ],
+      "configuration_unchanged": true,
+      "text": "旧桥资料 / 旅店材料：镇中心旧街的入口位于旧桥西岸；旧集市在东岸，不能从集市直达旧街。桥西有沿水渠延伸的小路。"
+    },
+    {
+      "id": "EvidenceL2",
+      "object": "WML3Point_21",
+      "type": "WML3Point",
+      "position": [
+        22300.0,
+        4000.0,
+        2290.0
+      ],
+      "configuration_unchanged": true,
+      "text": "阁楼投递记录：信件投递到桥西旧药铺。旧药铺临水渠，位于通往镇中心的小路上；新门牌对应的是东岸新店，并非信件目的地。"
+    },
+    {
+      "id": "ArchiveMap",
+      "object": "WML3Point_22",
+      "type": "WML3Point",
+      "position": [
+        22000.0,
+        4600.0,
+        2290.0
+      ],
+      "configuration_unchanged": true,
+      "text": "旧地图：蓝线是南北水渠，横跨水面的灰线是旧桥。\nWEST：旧桥西岸 → 临渠旧药铺 → 镇中心。\nEAST：旧桥东岸 → 新药铺 → 集市。\nMARKET：跨桥 → 东岸集市 → 封闭货场。\n对照旧桥资料和投递记录，走到对应道路牌按 E 选择，再用 Q 激活那条路的紫色锚点。"
+    },
+    {
+      "id": "ChoiceWest",
+      "object": "WML3Point_23",
+      "type": "WML3Point",
+      "position": [
+        21000.0,
+        4300.0,
+        2290.0
+      ],
+      "configuration_unchanged": true
+    },
+    {
+      "id": "ChoiceEast",
+      "object": "WML3Point_24",
+      "type": "WML3Point",
+      "position": [
+        23000.0,
+        4300.0,
+        2290.0
+      ],
+      "configuration_unchanged": true
+    },
+    {
+      "id": "ChoiceMarket",
+      "object": "WML3Point_25",
+      "type": "WML3Point",
+      "position": [
+        22000.0,
+        3500.0,
+        2290.0
+      ],
+      "configuration_unchanged": true
+    },
+    {
+      "id": "ArchiveReturn",
+      "object": "WML3Point_19",
+      "type": "WML3Point",
+      "position": [
+        23200.0,
+        4200.0,
+        2290.0
+      ],
+      "configuration_unchanged": true
+    },
+    {
+      "id": "M9",
+      "object": "WML3Point_26",
+      "type": "WML3Point",
+      "position": [
+        22600.0,
+        3800.0,
+        2290.0
+      ],
+      "configuration_unchanged": true
+    },
+    {
+      "id": "CP8",
+      "object": "WML3Point_18",
+      "type": "WML3Point",
+      "position": [
+        22000.0,
+        4200.0,
+        2290.0
+      ],
+      "configuration_unchanged": true
+    },
+    {
+      "id": "FinalWest",
+      "object": "WML3Block_175",
+      "type": "WML3Block",
+      "position": [
+        21000.0,
+        4700.0,
+        2460.0
+      ],
+      "configuration_unchanged": true,
+      "hit_proxy_preserved": true,
+      "proxy_visible": false
+    },
+    {
+      "id": "FinalEast",
+      "object": "WML3Block_176",
+      "type": "WML3Block",
+      "position": [
+        23000.0,
+        4700.0,
+        2460.0
+      ],
+      "configuration_unchanged": true,
+      "hit_proxy_preserved": true,
+      "proxy_visible": false
+    },
+    {
+      "id": "FinalMarket",
+      "object": "WML3Block_177",
+      "type": "WML3Block",
+      "position": [
+        22000.0,
+        3200.0,
+        2460.0
+      ],
+      "configuration_unchanged": true,
+      "hit_proxy_preserved": true,
+      "proxy_visible": false
+    },
+    {
+      "visual_prefix": "L3Archive_EvidenceDesk_",
+      "expected": 2,
+      "found": 2
+    },
+    {
+      "visual_prefix": "L3Archive_EvidenceScroll_",
+      "expected": 2,
+      "found": 2
+    },
+    {
+      "visual_prefix": "L3Archive_MapDeck_",
+      "expected": 28,
+      "found": 28
+    },
+    {
+      "visual_prefix": "L3Archive_MapBridge_",
+      "expected": 12,
+      "found": 12
+    },
+    {
+      "visual_prefix": "L3Archive_MapOldShop",
+      "expected": 2,
+      "found": 2
+    },
+    {
+      "visual_prefix": "L3Archive_MapNewShop",
+      "expected": 2,
+      "found": 2
+    },
+    {
+      "water": "ArchiveReturn",
+      "visible": true,
+      "material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "water": "M9",
+      "visible": true,
+      "material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    }
+  ],
+  "archive_interior_actors": 71,
+  "expected_archive_interior_actors": 71,
+  "visuals": [
+    {
+      "label": "L3ArchiveInterior_EvidenceL1_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_EvidenceL2_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveMap_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceWest_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceWest_Post",
+      "components": [
+        {
+          "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceEast_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceEast_Post",
+      "components": [
+        {
+          "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceMarket_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceMarket_Post",
+      "components": [
+        {
+          "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_MapLegend_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_RoomTitle_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_CheckpointCompass",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+            "/Game/Art/L2/RemainingProps/M_WeatheredCreamStone.M_WeatheredCreamStone",
+            "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay",
+            "/Game/Art/L2/RemainingProps/M_GentleRune.M_GentleRune"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Frame",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_0",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_1",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_2",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_3",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_4",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_5",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_6",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_7",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_8",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_9",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_10",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_11",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rune",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+            "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+            "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Frame",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_0",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_1",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_2",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_3",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_4",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_5",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_6",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_7",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_8",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_9",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_10",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_11",
+      "components": [
+        {
+          "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rune",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+            "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+            "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Pedestal",
+      "components": [
+        {
+          "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber",
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Cap",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Vessel",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.SM_Potion_1",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/PotionTargets/M_MemoryPotion.M_MemoryPotion"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Emblem",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+            "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+            "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Pedestal",
+      "components": [
+        {
+          "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber",
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Cap",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Vessel",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/PotionTargets/M_MemoryPotion.M_MemoryPotion"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Emblem",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+            "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+            "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Pedestal",
+      "components": [
+        {
+          "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber",
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Cap",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Vessel",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/PotionTargets/M_MemoryPotion.M_MemoryPotion"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Emblem",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+            "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+            "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Board",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_MapCanal",
+      "components": [
+        {
+          "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+          "visible": true,
+          "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+          "materials": [
+            "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror"
+          ]
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "latest_full_route_matches_current_map": true,
+  "full_route_pass": 175,
+  "full_route_fail": 0
+}

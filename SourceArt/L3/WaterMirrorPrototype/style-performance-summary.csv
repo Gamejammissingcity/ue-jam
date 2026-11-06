@@ -1,0 +1,5 @@
+﻿mode,scenario,gpu_median_ms,p95_ms,water_pass_ms,translucency_pass_ms,draw_calls
+C,close overhead high coverage,2.6929499999999997,2.7578750000000003,0.0,0.0224,199.0
+B,close overhead high coverage,2.8415,2.9603675,0.395775,0.019975,205.0
+C,16 pools wide fixed view,2.71,2.7739725,0.0,0.0218,232.5
+B,16 pools wide fixed view,2.761375,2.838365,0.2078,0.021949999999999997,237.0

@@ -1,0 +1,32 @@
+{
+  "branch": "integration/l3-public-interfaces",
+  "replaced_town_bases": 2,
+  "rock_instances": 168,
+  "existing_assets_reused": true,
+  "original_actors_unchanged": 4230,
+  "all_original_instance_counts_preserved": true,
+  "remaining_unfinished_primitives": [],
+  "visible_missing_or_default_materials": 0,
+  "retained_functional_geometry": {
+    "technical_water_carrier": 29,
+    "finished_ground_carrier": 494,
+    "finished_nozzle": 1,
+    "finished_sky_carrier": 1
+  },
+  "safety": {
+    "passed": 632,
+    "failed": 0,
+    "complete": true,
+    "log": "Saved/TownBaseFinishSafety.log"
+  },
+  "new_tick_actors": 0,
+  "no_new_lights": true,
+  "frame_time_benchmark": "not performed",
+  "screenshots": [
+    "01_reality_overview",
+    "02_memory_overview",
+    "03_reality_edge",
+    "04_memory_edge"
+  ],
+  "map_sha256": "14c3abffd14e90384092c87fcf8b6f893b33209c2dff53ea9e984f309da5b8c7"
+}

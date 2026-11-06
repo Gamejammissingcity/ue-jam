@@ -1,0 +1,61 @@
+{
+  "summary": [
+    {
+      "mode": "A",
+      "gpu_ms": 2.9436,
+      "draw_calls": 2565.0,
+      "round_medians": [
+        2.9459999999999997,
+        2.9412
+      ],
+      "p95_ms": 2.98165
+    },
+    {
+      "mode": "B",
+      "gpu_ms": 3.1311999999999998,
+      "draw_calls": 5783.0,
+      "round_medians": [
+        3.1346499999999997,
+        3.12775
+      ],
+      "p95_ms": 3.1703,
+      "increment_ms": 0.18759999999999977,
+      "increment_percent": 6.373148525614885
+    }
+  ],
+  "runs": [
+    {
+      "mode": "A",
+      "round": 1,
+      "gpu_ms": 2.9459999999999997,
+      "p95_ms": 2.9816,
+      "draw_calls": 2565.0
+    },
+    {
+      "mode": "B",
+      "round": 1,
+      "gpu_ms": 3.1346499999999997,
+      "p95_ms": 3.1734,
+      "draw_calls": 5783.0
+    },
+    {
+      "mode": "B",
+      "round": 2,
+      "gpu_ms": 3.12775,
+      "p95_ms": 3.1672,
+      "draw_calls": 5783.0
+    },
+    {
+      "mode": "A",
+      "round": 2,
+      "gpu_ms": 2.9412,
+      "p95_ms": 2.9817,
+      "draw_calls": 2565.0
+    }
+  ],
+  "context": "Single offscreen Unreal Editor, 1920x1080 window, 100% screen percentage, 120fps cap; editor GPUTime includes UI. Identical corner geometry and instances, A/B/B/A order. Both use stable PCF shadows; no Lumen or volumetric fog enabled.",
+  "frames_per_capture": 300,
+  "discarded_frames": 30,
+  "rounds": 2,
+  "campaign_maps_and_shared_assets_unchanged": true
+}

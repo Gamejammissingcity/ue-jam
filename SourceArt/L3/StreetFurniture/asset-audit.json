@@ -1,0 +1,223 @@
+{
+  "meshes": [
+    {
+      "path": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern",
+      "origin": [
+        0.0,
+        0.0,
+        10.75
+      ],
+      "size": [
+        128.0,
+        128.0,
+        175.5
+      ],
+      "slots": [
+        {
+          "name": "Glass",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        },
+        {
+          "name": "Copper",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        },
+        {
+          "name": "Light",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        },
+        {
+          "name": "Petal",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "path": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001",
+      "origin": [
+        -48.556941986083984,
+        541.5148315429688,
+        -52.47529172897339
+      ],
+      "size": [
+        30.77545166015625,
+        33.998046875,
+        116.83045291900635
+      ],
+      "slots": [
+        {
+          "name": "M_wood_05",
+          "material": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05"
+        },
+        {
+          "name": "M_wood_detail_01",
+          "material": "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01"
+        }
+      ]
+    },
+    {
+      "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+      "origin": [
+        0.0,
+        0.5013179779052734,
+        25.9344682097435
+      ],
+      "size": [
+        277.66815185546875,
+        53.42670822143555,
+        53.32137882709503
+      ],
+      "slots": [
+        {
+          "name": "MI_Trim_Furniture",
+          "material": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+        },
+        {
+          "name": "MI_Trim_Metal",
+          "material": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_FrostedMint",
+      "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+      "blend": "<BlendMode.BLEND_OPAQUE: 0>",
+      "expressions": [
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionNoise",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionLinearInterpolate",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "name": "M_AgedCopper",
+      "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+      "blend": "<BlendMode.BLEND_OPAQUE: 0>",
+      "expressions": [
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionNoise",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionLinearInterpolate",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "name": "M_CreamGoldInlay",
+      "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+      "blend": "<BlendMode.BLEND_OPAQUE: 0>",
+      "expressions": [
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionNoise",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionLinearInterpolate",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "name": "M_WarmLampCore",
+      "shading": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+      "blend": "<BlendMode.BLEND_OPAQUE: 0>",
+      "expressions": [
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionNoise",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionLinearInterpolate",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant3Vector",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": ""
+        }
+      ]
+    }
+  ]
+}

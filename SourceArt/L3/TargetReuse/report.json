@@ -1,0 +1,224 @@
+{
+  "original_actors": 4065,
+  "new_actors": [
+    {
+      "object": "WML3TargetVisual_0",
+      "label": "L3TargetReuse_N3",
+      "target": "WML3Block_87",
+      "id": "N3",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "ground_z": 1000.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    },
+    {
+      "object": "WML3TargetVisual_1",
+      "label": "L3TargetReuse_N1",
+      "target": "WML3Block_88",
+      "id": "N1",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "ground_z": 100.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    },
+    {
+      "object": "WML3TargetVisual_2",
+      "label": "L3TargetReuse_N2",
+      "target": "WML3Block_90",
+      "id": "N2",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "ground_z": 100.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    },
+    {
+      "object": "WML3TargetVisual_3",
+      "label": "L3TargetReuse_StairA",
+      "target": "WML3Block_197",
+      "id": "StairA",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "ground_z": 1800.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    },
+    {
+      "object": "WML3TargetVisual_4",
+      "label": "L3TargetReuse_StairB",
+      "target": "WML3Block_232",
+      "id": "StairB",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "ground_z": 2400.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    },
+    {
+      "object": "WML3TargetVisual_5",
+      "label": "L3TargetReuse_AnchorA",
+      "target": "WML3Block_267",
+      "id": "AnchorA",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "ground_z": 2900.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    },
+    {
+      "object": "WML3TargetVisual_6",
+      "label": "L3TargetReuse_AnchorB",
+      "target": "WML3Block_269",
+      "id": "AnchorB",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "ground_z": 2500.0,
+      "floor_found": true,
+      "feedback_slot": 2
+    }
+  ],
+  "hidden": [
+    {
+      "object": "WML3Block_87",
+      "label": "N3"
+    },
+    {
+      "object": "StaticMeshActor_3842",
+      "label": "L3Art_N3_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3843",
+      "label": "L3Art_N3_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3844",
+      "label": "L3Art_N3_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3845",
+      "label": "L3Art_N3_Crossbar"
+    },
+    {
+      "object": "WML3Block_88",
+      "label": "N1"
+    },
+    {
+      "object": "StaticMeshActor_3846",
+      "label": "L3Art_N1_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3847",
+      "label": "L3Art_N1_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3848",
+      "label": "L3Art_N1_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3849",
+      "label": "L3Art_N1_Crossbar"
+    },
+    {
+      "object": "WML3Block_90",
+      "label": "N2"
+    },
+    {
+      "object": "StaticMeshActor_3850",
+      "label": "L3Art_N2_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3851",
+      "label": "L3Art_N2_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3852",
+      "label": "L3Art_N2_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3853",
+      "label": "L3Art_N2_Crossbar"
+    },
+    {
+      "object": "WML3Block_197",
+      "label": "StairA"
+    },
+    {
+      "object": "StaticMeshActor_3866",
+      "label": "L3Art_StairA_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3867",
+      "label": "L3Art_StairA_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3868",
+      "label": "L3Art_StairA_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3869",
+      "label": "L3Art_StairA_Crossbar"
+    },
+    {
+      "object": "WML3Block_232",
+      "label": "StairB"
+    },
+    {
+      "object": "StaticMeshActor_3870",
+      "label": "L3Art_StairB_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3871",
+      "label": "L3Art_StairB_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3872",
+      "label": "L3Art_StairB_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3873",
+      "label": "L3Art_StairB_Crossbar"
+    },
+    {
+      "object": "WML3Block_267",
+      "label": "AnchorA"
+    },
+    {
+      "object": "StaticMeshActor_3874",
+      "label": "L3Art_AnchorA_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3875",
+      "label": "L3Art_AnchorA_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3876",
+      "label": "L3Art_AnchorA_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3877",
+      "label": "L3Art_AnchorA_Crossbar"
+    },
+    {
+      "object": "WML3Block_269",
+      "label": "AnchorB"
+    },
+    {
+      "object": "StaticMeshActor_3878",
+      "label": "L3Art_AnchorB_Socket"
+    },
+    {
+      "object": "StaticMeshActor_3879",
+      "label": "L3Art_AnchorB_RuneFin-100"
+    },
+    {
+      "object": "StaticMeshActor_3880",
+      "label": "L3Art_AnchorB_RuneFin100"
+    },
+    {
+      "object": "StaticMeshActor_3881",
+      "label": "L3Art_AnchorB_Crossbar"
+    }
+  ],
+  "original_gameplay_collision_and_interactions_unchanged": true,
+  "protected_maps": {
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  },
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeTargetReuse.umap",
+  "map_sha256": "01c913f4622d1ce9a652529982b976dc7c49af4da5f1241dd07cb246f28c1a88"
+}

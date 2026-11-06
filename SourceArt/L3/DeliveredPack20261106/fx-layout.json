@@ -1,0 +1,22 @@
+{
+  "meshes": {
+    "Jets": "/Game/Art/L3/DeliveredPack20261106/FX/SM_DeliveredFountainJets.SM_DeliveredFountainJets",
+    "UpperFall": "/Game/Art/L3/DeliveredPack20261106/FX/SM_DeliveredFountainUpperFall.SM_DeliveredFountainUpperFall",
+    "LowerFall": "/Game/Art/L3/DeliveredPack20261106/FX/SM_DeliveredFountainLowerFall.SM_DeliveredFountainLowerFall",
+    "Splash": "/Game/Art/L3/DeliveredPack20261106/FX/SM_DeliveredFountainSplash.SM_DeliveredFountainSplash"
+  },
+  "tier_center": [
+    -17.662813206909114,
+    -6.981602350481935
+  ],
+  "upper_water_z": 390.6686773706113,
+  "middle_water_z": 263.335128309321,
+  "base_water_low_z": 22.5,
+  "body_scale": [
+    0.22925093999248242,
+    0.22925093999248242,
+    0.2675074560111141
+  ],
+  "body_height": 500,
+  "body_width": 760
+}

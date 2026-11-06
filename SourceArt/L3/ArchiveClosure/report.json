@@ -1,0 +1,62 @@
+{
+  "new_actors": 41,
+  "retired_shell": [
+    "L3Archive_Archive_BackWall_0",
+    "L3Archive_Archive_BackWall_1",
+    "L3Archive_Archive_BackWall_2",
+    "L3Archive_Archive_BackWall_3",
+    "L3Archive_Archive_BackWall_4",
+    "L3Archive_Archive_BackWall_5",
+    "L3Archive_Archive_BackWall_6",
+    "L3Archive_Archive_BackWall_7",
+    "L3Archive_Archive_BackWall_8",
+    "L3Archive_Archive_SideNorth20330_0",
+    "L3Archive_Archive_SideNorth20330_1",
+    "L3Archive_Archive_SideSouth20330_0",
+    "L3Archive_Archive_SideNorth23670_0",
+    "L3Archive_Archive_SideNorth23670_1",
+    "L3Archive_Archive_SideSouth23670_0",
+    "L3Archive_Roof_20450_0",
+    "L3Archive_Roof_20450_1",
+    "L3Archive_Roof_20450_2",
+    "L3Archive_Roof_20450_3",
+    "L3Archive_Roof_20450_4",
+    "L3Archive_Roof_20450_5",
+    "L3Archive_Roof_23550_0",
+    "L3Archive_Roof_23550_1",
+    "L3Archive_Roof_23550_2",
+    "L3Archive_Roof_23550_3",
+    "L3Archive_Roof_23550_4",
+    "L3Archive_Roof_23550_5"
+  ],
+  "original_gameplay_unchanged": 3593,
+  "collision_unchanged": true,
+  "ceiling_panels": 2,
+  "roof_bounds": {
+    "origin": [
+      22000.0,
+      4200.0,
+      3560.0
+    ],
+    "size": [
+      3580.0,
+      2500.0,
+      1080.0
+    ]
+  },
+  "door_openings": [
+    {
+      "side": "front",
+      "width": 600,
+      "height": 500
+    },
+    {
+      "side": "west/east",
+      "width": 970,
+      "height": 500
+    }
+  ],
+  "before_map_sha256": "b1d9442488cf6ceff00a41d65bcbb14e235f58e1fb8b03d41530a48bc44cc735",
+  "after_map_sha256": "da98395ad5512b09c5ee1d3f5bd5f245d74d94eb12ae16b2e7fe11a2c0dcb458",
+  "roof_refinement": "Raised 100cm to prevent ceiling/rafter protrusions at eaves."
+}

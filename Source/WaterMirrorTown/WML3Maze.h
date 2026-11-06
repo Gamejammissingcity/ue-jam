@@ -43,6 +43,11 @@ public:
  virtual FString Objective() const override;
  virtual void Set(FName Flag) override;
  virtual void RefreshPieces() override;
+ UPROPERTY(EditAnywhere,Category="L3|Lighting",meta=(ClampMin="1000",ClampMax="12000")) float RealitySunTemperature=4800.f;
+ UPROPERTY(EditAnywhere,Category="L3|Lighting",meta=(ClampMin="1000",ClampMax="12000")) float MemorySunTemperature=5200.f;
+ UPROPERTY(EditAnywhere,Category="L3|Lighting",meta=(ClampMin="0",ClampMax="4")) float RealitySkyIntensity=1.5f;
+ UPROPERTY(EditAnywhere,Category="L3|Lighting",meta=(ClampMin="0",ClampMax="4")) float MemorySkyIntensity=1.f;
+ void ApplyLightingLook();
  UPROPERTY(EditAnywhere,Category="L3|Route") FVector StairASafe=FVector(32000,8000,1890);
  UPROPERTY(EditAnywhere,Category="L3|Route") FVector StairBSafe=FVector(35000,8000,2490);
  UPROPERTY(EditAnywhere,Category="L3|Route") float CloudStartX=27000;
@@ -62,6 +67,7 @@ public:
  void AdvanceFountain(float Dt);
  void ApplyFountainVisual();
  void MechanismAudit();
+ void TargetVisualAudit();
  FVector FountainHighPoint=FVector::ZeroVector;
  UFUNCTION(BlueprintCallable,Category="L3|Mechanisms") bool ToggleStair(int32 Group);
  UFUNCTION(BlueprintPure,Category="L3|State") bool IsExitReady() const;

@@ -1,0 +1,30 @@
+{
+  "Flat": {
+    "num_vertex_shader_instructions": 136,
+    "num_pixel_shader_instructions": 72,
+    "num_samplers": 0,
+    "num_vertex_texture_samples": 0,
+    "num_pixel_texture_samples": 3
+  },
+  "A": {
+    "num_vertex_shader_instructions": 349,
+    "num_pixel_shader_instructions": 302,
+    "num_samplers": 2,
+    "num_vertex_texture_samples": 3,
+    "num_pixel_texture_samples": 0
+  },
+  "B": {
+    "num_vertex_shader_instructions": 271,
+    "num_pixel_shader_instructions": 1126,
+    "num_samplers": 5,
+    "num_vertex_texture_samples": 3,
+    "num_pixel_texture_samples": 2
+  },
+  "C": {
+    "num_vertex_shader_instructions": 140,
+    "num_pixel_shader_instructions": 93,
+    "num_samplers": 2,
+    "num_vertex_texture_samples": 3,
+    "num_pixel_texture_samples": 2
+  }
+}

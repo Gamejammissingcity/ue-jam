@@ -1,0 +1,226 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze",
+  "selected": "C Stylized Opaque Unlit",
+  "material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available",
+  "surface_count": 16,
+  "original_actor_count": 3705,
+  "changed_material_actors": [
+    {
+      "id": "M5",
+      "actor": "L3Art_M5_Water",
+      "name": "StaticMeshActor_3646",
+      "world": 0,
+      "location": [
+        5500.0,
+        8000.0,
+        26.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M7",
+      "actor": "L3Art_M7_Water",
+      "name": "StaticMeshActor_3654",
+      "world": 0,
+      "location": [
+        8500.0,
+        7700.0,
+        126.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M8b",
+      "actor": "L3Art_M8b_Water",
+      "name": "StaticMeshActor_3669",
+      "world": 0,
+      "location": [
+        7700.0,
+        4600.0,
+        2226.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M8c",
+      "actor": "L3Art_M8c_Water",
+      "name": "StaticMeshActor_3677",
+      "world": 0,
+      "location": [
+        8300.0,
+        4600.0,
+        2226.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M5Return",
+      "actor": "L3Art_M5Return_Water",
+      "name": "StaticMeshActor_3691",
+      "world": 1,
+      "location": [
+        19400.0,
+        8000.0,
+        26.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M6",
+      "actor": "L3Art_M6_Water",
+      "name": "StaticMeshActor_3709",
+      "world": 1,
+      "location": [
+        16100.0,
+        4400.0,
+        976.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M7Return",
+      "actor": "L3Art_M7Return_Water",
+      "name": "StaticMeshActor_3721",
+      "world": 1,
+      "location": [
+        22600.0,
+        8000.0,
+        326.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "CloudGate",
+      "actor": "L3Art_CloudGate_Water",
+      "name": "StaticMeshActor_3729",
+      "world": 1,
+      "location": [
+        22400.0,
+        8500.0,
+        326.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "ArchiveReturn",
+      "actor": "L3Art_ArchiveReturn_Water",
+      "name": "StaticMeshActor_3741",
+      "world": 1,
+      "location": [
+        23200.0,
+        4200.0,
+        2226.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M9",
+      "actor": "L3Art_M9_Water",
+      "name": "StaticMeshActor_3775",
+      "world": 1,
+      "location": [
+        22600.0,
+        3800.0,
+        2226.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M10",
+      "actor": "L3Art_M10_Water",
+      "name": "StaticMeshActor_3783",
+      "world": 1,
+      "location": [
+        22800.0,
+        1700.0,
+        2026.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "CloudReturn",
+      "actor": "L3Art_CloudReturn_Water",
+      "name": "StaticMeshActor_3795",
+      "world": 1,
+      "location": [
+        29400.0,
+        8000.0,
+        1426.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "M8",
+      "actor": "L3Art_M8_Water",
+      "name": "StaticMeshActor_3811",
+      "world": 1,
+      "location": [
+        38000.0,
+        4800.0,
+        2826.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "Shortcut",
+      "actor": "L3Art_Shortcut_Water",
+      "name": "StaticMeshActor_3819",
+      "world": 1,
+      "location": [
+        38300.0,
+        5200.0,
+        2826.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "ShortcutBack",
+      "actor": "L3Art_ShortcutBack_Water",
+      "name": "StaticMeshActor_3827",
+      "world": 1,
+      "location": [
+        29700.0,
+        8200.0,
+        1426.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    },
+    {
+      "id": "TimedReturn",
+      "actor": "L3Art_TimedReturn_Water",
+      "name": "StaticMeshActor_3835",
+      "world": 1,
+      "location": [
+        34600.0,
+        10200.0,
+        2126.0
+      ],
+      "old_material": "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror",
+      "new_material": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available"
+    }
+  ],
+  "original_gameplay_and_collision_unchanged": true,
+  "other_maps": {
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  },
+  "before_map_sha256": "93efc0f18388e33dc5110f8347ab88d1f791d819304f1d96e7f10bad11c1b86b",
+  "after_map_sha256": "2e2cc221ed103dadd5ee6c2e67e07dd891b62eb4bc5f1c6815b7c7255b4d18dd",
+  "runtime_state_binding": false,
+  "note": "Uses the selected available/base appearance consistently, matching the previous static surface behavior. State binding/transfer particles are a separate pass."
+}

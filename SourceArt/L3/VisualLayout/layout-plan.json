@@ -1,0 +1,5348 @@
+[
+  {
+    "object": "TextRenderActor_6",
+    "label": "L3_Sign_FountainLever",
+    "old_position": [
+      4900.0,
+      8000.0,
+      250.0
+    ],
+    "position": [
+      4864.718475036621,
+      8010.0,
+      245.43999809265142
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_7",
+    "label": "L3_Sign_CP1",
+    "old_position": [
+      5200.0,
+      8000.0,
+      250.0
+    ],
+    "position": [
+      5049.961540222168,
+      7854.0,
+      210.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_8",
+    "label": "L3_Sign_M5",
+    "old_position": [
+      5500.0,
+      8000.0,
+      250.0
+    ],
+    "position": [
+      5523.384616851807,
+      7959.180568190324,
+      309.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_9",
+    "label": "L3_Sign_M7",
+    "old_position": [
+      8500.0,
+      7700.0,
+      350.0
+    ],
+    "position": [
+      8523.384616851807,
+      7659.180568190324,
+      409.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_10",
+    "label": "L3_Sign_CP4",
+    "old_position": [
+      8500.0,
+      7400.0,
+      350.0
+    ],
+    "position": [
+      8349.961540222168,
+      7254.0,
+      310.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_11",
+    "label": "L3_Sign_N3",
+    "old_position": [
+      3200.0,
+      4800.0,
+      1370.0
+    ],
+    "position": [
+      3221.192310333252,
+      4747.0,
+      1122.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_12",
+    "label": "L3_Sign_N1",
+    "old_position": [
+      9000.0,
+      7600.0,
+      410.0
+    ],
+    "position": [
+      9021.192310333252,
+      7547.0,
+      162.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_13",
+    "label": "L3_Sign_N2",
+    "old_position": [
+      8000.0,
+      8550.0,
+      750.0
+    ],
+    "position": [
+      8021.192310333252,
+      8497.0,
+      502.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_14",
+    "label": "L3_Sign_TerraceGuide",
+    "old_position": [
+      2600.0,
+      4500.0,
+      1250.0
+    ],
+    "position": [
+      2577.492347851563,
+      4510.0,
+      1245.4399980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_15",
+    "label": "L3_Sign_M8b",
+    "old_position": [
+      7700.0,
+      4600.0,
+      2450.0
+    ],
+    "position": [
+      7732.153846740723,
+      4559.180568190324,
+      2509.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_16",
+    "label": "L3_Sign_M8c",
+    "old_position": [
+      8300.0,
+      4600.0,
+      2450.0
+    ],
+    "position": [
+      8331.423078536987,
+      4559.180568190324,
+      2509.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_17",
+    "label": "L3_Sign_R5Exit",
+    "old_position": [
+      8700.0,
+      1800.0,
+      2250.0
+    ],
+    "position": [
+      8682.929233703613,
+      1810.0,
+      2245.439998092652
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_18",
+    "label": "L3_Sign_CP2",
+    "old_position": [
+      19200.0,
+      8000.0,
+      250.0
+    ],
+    "position": [
+      19049.961540222168,
+      7854.0,
+      210.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_19",
+    "label": "L3_Sign_M5Return",
+    "old_position": [
+      19400.0,
+      8000.0,
+      250.0
+    ],
+    "position": [
+      19471.615394592285,
+      7959.180568190324,
+      309.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_20",
+    "label": "L3_Sign_WrongWay",
+    "old_position": [
+      16100.0,
+      9000.0,
+      250.0
+    ],
+    "position": [
+      16099.229514147948,
+      9010.0,
+      245.43999809265142
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_21",
+    "label": "L3_Sign_RouteIntel",
+    "old_position": [
+      15500.0,
+      6500.0,
+      250.0
+    ],
+    "position": [
+      15476.303241333007,
+      6510.0,
+      245.43999809265142
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_22",
+    "label": "L3_Sign_CP3",
+    "old_position": [
+      16100.0,
+      4200.0,
+      1200.0
+    ],
+    "position": [
+      15949.961540222168,
+      4054.0,
+      1160.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_23",
+    "label": "L3_Sign_M6",
+    "old_position": [
+      16100.0,
+      4400.0,
+      1200.0
+    ],
+    "position": [
+      16123.384616851807,
+      4359.180568190324,
+      1259.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_24",
+    "label": "L3_Sign_CP5",
+    "old_position": [
+      22400.0,
+      8000.0,
+      550.0
+    ],
+    "position": [
+      22249.961540222168,
+      7854.0,
+      510.99999809265137
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_25",
+    "label": "L3_Sign_M7Return",
+    "old_position": [
+      22600.0,
+      8000.0,
+      550.0
+    ],
+    "position": [
+      22671.615394592285,
+      7959.180568190324,
+      609.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_26",
+    "label": "L3_Sign_CloudGate",
+    "old_position": [
+      22400.0,
+      8500.0,
+      550.0
+    ],
+    "position": [
+      22475.269241333008,
+      8459.18056819032,
+      609.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_40",
+    "label": "L3_Sign_M10",
+    "old_position": [
+      22800.0,
+      1700.0,
+      2250.0
+    ],
+    "position": [
+      22832.884616851807,
+      1659.1805681903234,
+      2309.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_41",
+    "label": "L3_Sign_CP5",
+    "old_position": [
+      29700.0,
+      8000.0,
+      1650.0
+    ],
+    "position": [
+      29909.961540222168,
+      7854.0,
+      1610.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_42",
+    "label": "L3_Sign_CloudReturn",
+    "old_position": [
+      29400.0,
+      8000.0,
+      1650.0
+    ],
+    "position": [
+      29489.153854370117,
+      7959.180568190324,
+      1709.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_43",
+    "label": "L3_Sign_StairA",
+    "old_position": [
+      32000.0,
+      8350.0,
+      2170.0
+    ],
+    "position": [
+      32045.307693481445,
+      8297.0,
+      1922.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_44",
+    "label": "L3_Sign_CP6",
+    "old_position": [
+      35000.0,
+      8000.0,
+      2650.0
+    ],
+    "position": [
+      34849.96154022217,
+      7854.0,
+      2610.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_45",
+    "label": "L3_Sign_StairB",
+    "old_position": [
+      35000.0,
+      8350.0,
+      2770.0
+    ],
+    "position": [
+      35045.307693481445,
+      8297.0,
+      2522.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_46",
+    "label": "L3_Sign_AnchorA",
+    "old_position": [
+      35000.0,
+      5500.0,
+      3270.0
+    ],
+    "position": [
+      35060.65385055542,
+      5447.0,
+      3022.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_47",
+    "label": "L3_Sign_AnchorB",
+    "old_position": [
+      38000.0,
+      8300.0,
+      2870.0
+    ],
+    "position": [
+      38060.65385055542,
+      8247.0,
+      2622.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_48",
+    "label": "L3_Sign_CP7",
+    "old_position": [
+      38000.0,
+      5000.0,
+      3050.0
+    ],
+    "position": [
+      37729.96154022217,
+      5294.0,
+      3015.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_49",
+    "label": "L3_Sign_M8",
+    "old_position": [
+      38000.0,
+      4800.0,
+      3050.0
+    ],
+    "position": [
+      37923.38461685181,
+      4859.180568190324,
+      3109.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_50",
+    "label": "L3_Sign_Shortcut",
+    "old_position": [
+      38300.0,
+      5200.0,
+      3050.0
+    ],
+    "position": [
+      38462.11538696289,
+      5059.180568190324,
+      3109.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_51",
+    "label": "L3_Sign_ShortcutBack",
+    "old_position": [
+      29700.0,
+      8200.0,
+      1650.0
+    ],
+    "position": [
+      29795.82707977295,
+      8159.180568190322,
+      1710.4066848754883
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 37.18662643432617,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_52",
+    "label": "L3_Sign_TimedReturn",
+    "old_position": [
+      34600.0,
+      10200.0,
+      2350.0
+    ],
+    "position": [
+      34692.80770111084,
+      10159.18056819032,
+      2409.9999980926514
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 38.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_53",
+    "label": "L3_Sign_R0 OLD STREET",
+    "old_position": [
+      1200.0,
+      8600.0,
+      300.0
+    ],
+    "position": [
+      1171.1999999999998,
+      8610.0,
+      294.5999999999999
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_54",
+    "label": "L3_Sign_R1 FOUNTAIN",
+    "old_position": [
+      4700.0,
+      9000.0,
+      350.0
+    ],
+    "position": [
+      4682.553846740722,
+      9010.0,
+      344.5999999999999
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_55",
+    "label": "L3_Sign_R2 TERRACE / N3",
+    "old_position": [
+      1800.0,
+      5400.0,
+      1350.0
+    ],
+    "position": [
+      1762.4423217773438,
+      5410.0,
+      1344.6
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_56",
+    "label": "L3_Sign_R3 CANAL SEALS",
+    "old_position": [
+      7600.0,
+      8800.0,
+      500.0
+    ],
+    "position": [
+      7575.042306518555,
+      8810.0,
+      494.5999999999999
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_57",
+    "label": "L3_Sign_R4 UPPER DECK",
+    "old_position": [
+      7400.0,
+      5200.0,
+      2550.0
+    ],
+    "position": [
+      7376.392306518555,
+      5210.0,
+      2544.6000000000004
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_58",
+    "label": "L3_Sign_M1 MEMORY HUB",
+    "old_position": [
+      18500.0,
+      8700.0,
+      350.0
+    ],
+    "position": [
+      18493.700015258786,
+      8710.0,
+      344.5999999999999
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_59",
+    "label": "L3_Sign_M2 MIRROR ALLEYS",
+    "old_position": [
+      15607.42593,
+      7035.55789,
+      400.0
+    ],
+    "position": [
+      15583.22978658425,
+      7045.5578934071455,
+      394.5999999999999
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_60",
+    "label": "L3_Sign_M3 ROOFTOPS",
+    "old_position": [
+      15700.0,
+      4600.0,
+      1350.0
+    ],
+    "position": [
+      15690.342306518556,
+      4610.0,
+      1344.6
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_61",
+    "label": "L3_Sign_M4 CANAL INNER",
+    "old_position": [
+      21600.0,
+      8700.0,
+      650.0
+    ],
+    "position": [
+      21578.503854370116,
+      8710.0,
+      644.5999999999999
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_63",
+    "label": "L3_Sign_C0 CLOUD ENTRY",
+    "old_position": [
+      29426.4,
+      8428.0,
+      1800.0
+    ],
+    "position": [
+      29403.173080444336,
+      8438.0,
+      1794.6
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_64",
+    "label": "L3_Sign_C1 STAIR A: EAST / NORTH",
+    "old_position": [
+      31902.4,
+      8378.0,
+      2300.0
+    ],
+    "position": [
+      31836.250030517578,
+      8388.0,
+      2294.6000000000004
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_65",
+    "label": "L3_Sign_C2 STAIR B: UP / ACROSS",
+    "old_position": [
+      34889.8,
+      8378.0,
+      2950.0
+    ],
+    "position": [
+      34826.73078918457,
+      8388.0,
+      2944.6000000000004
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "TextRenderActor_66",
+    "label": "L3_Sign_C3 ANCHORS / M8",
+    "old_position": [
+      37200.0,
+      5550.0,
+      3250.0
+    ],
+    "position": [
+      37174.557693481445,
+      5560.0,
+      3244.6000000000004
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 45.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "StaticMeshActor_2146",
+    "label": "L3ArchiveInterior_ChoiceWest_Board",
+    "old_position": [
+      21000.0,
+      4460.00012,
+      2400.0
+    ],
+    "position": [
+      20750.0,
+      4340.00011801306,
+      2400.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.25,
+      0.325,
+      5.999789722182951
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2147",
+    "label": "L3ArchiveInterior_ChoiceWest_Post",
+    "old_position": [
+      21034.7112,
+      4087.73228,
+      2370.84838
+    ],
+    "position": [
+      20784.711195646785,
+      3967.7322772447865,
+      2370.848377073086
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7148554712677871,
+      0.7059229045786178,
+      1.5406941897656294
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "TextRenderActor_3",
+    "label": "L3ArchiveInterior_Text_ChoiceWest",
+    "old_position": [
+      21113.0,
+      4451.0,
+      2390.0
+    ],
+    "position": [
+      20828.269233703613,
+      4332.0,
+      2389.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 22.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "StaticMeshActor_2148",
+    "label": "L3ArchiveInterior_ChoiceEast_Board",
+    "old_position": [
+      23000.0,
+      4460.00012,
+      2400.0
+    ],
+    "position": [
+      23250.0,
+      4340.00011801306,
+      2400.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.25,
+      0.325,
+      5.999789722182951
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2149",
+    "label": "L3ArchiveInterior_ChoiceEast_Post",
+    "old_position": [
+      23034.7112,
+      4087.73228,
+      2370.84838
+    ],
+    "position": [
+      23284.711195646785,
+      3967.7322772447865,
+      2370.848377073086
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7148554712677871,
+      0.7059229045786178,
+      1.5406941897656294
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "TextRenderActor_4",
+    "label": "L3ArchiveInterior_Text_ChoiceEast",
+    "old_position": [
+      23113.0,
+      4451.0,
+      2390.0
+    ],
+    "position": [
+      23328.692306518555,
+      4332.0,
+      2389.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 22.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "StaticMeshActor_2150",
+    "label": "L3ArchiveInterior_ChoiceMarket_Board",
+    "old_position": [
+      22000.0,
+      3660.00012,
+      2400.0
+    ],
+    "position": [
+      22220.0,
+      3660.0001180130607,
+      2400.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      89.99999999999999
+    ],
+    "scale": [
+      1.25,
+      0.325,
+      5.999789722182951
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2151",
+    "label": "L3ArchiveInterior_ChoiceMarket_Post",
+    "old_position": [
+      22034.7112,
+      3287.73228,
+      2370.84838
+    ],
+    "position": [
+      22254.711195646785,
+      3287.7322772447865,
+      2370.848377073086
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7148554712677871,
+      0.7059229045786178,
+      1.5406941897656294
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "TextRenderActor_5",
+    "label": "L3ArchiveInterior_Text_ChoiceMarket",
+    "old_position": [
+      22113.0,
+      3651.0,
+      2390.0
+    ],
+    "position": [
+      22255.961540222168,
+      3652.0,
+      2389.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 22.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "StaticMeshActor_2168",
+    "label": "L3ArchiveInterior_ArchiveReturn_Rune",
+    "old_position": [
+      23200.0,
+      4168.0,
+      2687.69231
+    ],
+    "position": [
+      23088.856800188893,
+      4154.400640214448,
+      2460.538464198754
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.824175789626581,
+      0.824175789626581,
+      0.824175789626581
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2169",
+    "label": "L3ArchiveInterior_ArchiveReturn_Board",
+    "old_position": [
+      23200.0,
+      4170.00012,
+      2580.0
+    ],
+    "position": [
+      23200.0,
+      4161.400640214448,
+      2574.0005703964594
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "scale": [
+      0.75,
+      0.04,
+      28.998983657217597
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "TextRenderActor_69",
+    "label": "L3ArchiveInterior_Text_ArchiveReturn",
+    "old_position": [
+      23290.5,
+      4161.0,
+      2570.0
+    ],
+    "position": [
+      23231.923078536987,
+      4155.400640214448,
+      2564.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 20.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "StaticMeshActor_2183",
+    "label": "L3ArchiveInterior_M9_Rune",
+    "old_position": [
+      22600.0,
+      3768.0,
+      2687.69231
+    ],
+    "position": [
+      22488.856800188893,
+      3754.4006402144487,
+      2460.538464198754
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.824175789626581,
+      0.824175789626581,
+      0.824175789626581
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2184",
+    "label": "L3ArchiveInterior_M9_Board",
+    "old_position": [
+      22600.0,
+      3770.00012,
+      2580.0
+    ],
+    "position": [
+      22600.0,
+      3761.400640214449,
+      2574.0005703964594
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "scale": [
+      0.75,
+      0.04,
+      28.998983657217597
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "TextRenderActor_70",
+    "label": "L3ArchiveInterior_Text_M9",
+    "old_position": [
+      22690.5,
+      3761.0,
+      2570.0
+    ],
+    "position": [
+      22652.692306518555,
+      3755.4006402144487,
+      2564.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "text_world_size": 20.0,
+    "visible": null,
+    "shadow": null
+  },
+  {
+    "object": "StaticMeshActor_2241",
+    "label": "L3Signs_TextRenderActor_6_Board",
+    "old_position": [
+      4761.68,
+      8016.0,
+      264.44
+    ],
+    "position": [
+      4761.68,
+      8016.0,
+      264.44000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.6820242321252612,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2242",
+    "label": "L3Signs_TextRenderActor_6_Post",
+    "old_position": [
+      4761.68,
+      8022.0,
+      125.0
+    ],
+    "position": [
+      4761.68,
+      8028.0,
+      132.22000000000003
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.3343313679600293
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2243",
+    "label": "L3Signs_TextRenderActor_7_Board",
+    "old_position": [
+      5150.0,
+      8016.0,
+      264.44
+    ],
+    "position": [
+      5020.0,
+      7860.0,
+      230.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2244",
+    "label": "L3Signs_TextRenderActor_7_Post",
+    "old_position": [
+      5150.0,
+      8022.0,
+      125.0
+    ],
+    "position": [
+      5020.0,
+      7872.0,
+      115.00000000000001
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2245",
+    "label": "L3Signs_TextRenderActor_8_Board",
+    "old_position": [
+      5450.0,
+      8016.0,
+      264.44
+    ],
+    "position": [
+      5500.0,
+      7965.180568190324,
+      329.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2246",
+    "label": "L3Signs_TextRenderActor_8_Post",
+    "old_position": [
+      5450.0,
+      8022.0,
+      125.0
+    ],
+    "position": [
+      5450.0,
+      8022.0,
+      125.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2247",
+    "label": "L3Signs_TextRenderActor_9_Board",
+    "old_position": [
+      8450.0,
+      7716.0,
+      364.44
+    ],
+    "position": [
+      8500.0,
+      7665.180568190324,
+      429.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2248",
+    "label": "L3Signs_TextRenderActor_9_Post",
+    "old_position": [
+      8450.0,
+      7722.0,
+      225.0
+    ],
+    "position": [
+      8450.0,
+      7722.0,
+      225.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2249",
+    "label": "L3Signs_TextRenderActor_10_Board",
+    "old_position": [
+      8450.0,
+      7416.0,
+      364.44
+    ],
+    "position": [
+      8320.0,
+      7260.0,
+      330.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2250",
+    "label": "L3Signs_TextRenderActor_10_Post",
+    "old_position": [
+      8450.0,
+      7422.0,
+      225.0
+    ],
+    "position": [
+      8320.0,
+      7272.0,
+      215.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2251",
+    "label": "L3Signs_TextRenderActor_11_Board",
+    "old_position": [
+      3150.0,
+      4816.0,
+      1384.44
+    ],
+    "position": [
+      3200.0,
+      4753.0,
+      1142.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8337964758477099,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2252",
+    "label": "L3Signs_TextRenderActor_11_Post",
+    "old_position": [
+      3150.0,
+      4822.0,
+      1185.0
+    ],
+    "position": [
+      3150.0,
+      4822.0,
+      1185.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.8669740059945952
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2253",
+    "label": "L3Signs_TextRenderActor_12_Board",
+    "old_position": [
+      8950.0,
+      7616.0,
+      424.44
+    ],
+    "position": [
+      9000.0,
+      7553.0,
+      182.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8337964758477099,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2254",
+    "label": "L3Signs_TextRenderActor_12_Post",
+    "old_position": [
+      8950.0,
+      7622.0,
+      255.0
+    ],
+    "position": [
+      8950.0,
+      7622.0,
+      255.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.564221464481958
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2255",
+    "label": "L3Signs_TextRenderActor_13_Board",
+    "old_position": [
+      7950.0,
+      8566.0,
+      764.44
+    ],
+    "position": [
+      8000.0,
+      8503.0,
+      522.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8337964758477099,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2256",
+    "label": "L3Signs_TextRenderActor_13_Post",
+    "old_position": [
+      7950.0,
+      8572.0,
+      425.0
+    ],
+    "position": [
+      7950.0,
+      8572.0,
+      425.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      3.279819199720235
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2257",
+    "label": "L3Signs_TextRenderActor_14_Board",
+    "old_position": [
+      2515.874,
+      4516.0,
+      1264.44
+    ],
+    "position": [
+      2515.874,
+      4516.0,
+      1264.44
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.3414018068550853,
+      0.5431885160087836,
+      0.5705775391444883
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2258",
+    "label": "L3Signs_TextRenderActor_14_Post",
+    "old_position": [
+      2472.32,
+      4522.0,
+      1125.0
+    ],
+    "position": [
+      2515.874,
+      4528.0,
+      1132.2200000000003
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7227828189020029,
+      0.6324341491583406,
+      1.2884647964194915
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2259",
+    "label": "L3Signs_TextRenderActor_15_Board",
+    "old_position": [
+      7650.0,
+      4616.0,
+      2464.44
+    ],
+    "position": [
+      7700.0,
+      4565.180568190324,
+      2529.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2260",
+    "label": "L3Signs_TextRenderActor_15_Post",
+    "old_position": [
+      7650.0,
+      4622.0,
+      2325.0
+    ],
+    "position": [
+      7650.0,
+      4622.0,
+      2325.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2261",
+    "label": "L3Signs_TextRenderActor_16_Board",
+    "old_position": [
+      8250.0,
+      4616.0,
+      2464.44
+    ],
+    "position": [
+      8300.0,
+      4565.180568190324,
+      2529.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2262",
+    "label": "L3Signs_TextRenderActor_16_Post",
+    "old_position": [
+      8250.0,
+      4622.0,
+      2325.0
+    ],
+    "position": [
+      8250.0,
+      4622.0,
+      2325.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2263",
+    "label": "L3Signs_TextRenderActor_17_Board",
+    "old_position": [
+      8636.16,
+      1816.0,
+      2264.44
+    ],
+    "position": [
+      8636.16,
+      1816.0,
+      2264.44
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2264",
+    "label": "L3Signs_TextRenderActor_17_Post",
+    "old_position": [
+      8636.16,
+      1822.0,
+      2125.0
+    ],
+    "position": [
+      8636.16,
+      1828.0,
+      2132.2200000000003
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.3343313679600293
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2265",
+    "label": "L3Signs_TextRenderActor_18_Board",
+    "old_position": [
+      19150.0,
+      8016.0,
+      264.44
+    ],
+    "position": [
+      19020.0,
+      7860.0,
+      230.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2266",
+    "label": "L3Signs_TextRenderActor_18_Post",
+    "old_position": [
+      19150.0,
+      8022.0,
+      125.0
+    ],
+    "position": [
+      19020.0,
+      7872.0,
+      115.00000000000001
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2267",
+    "label": "L3Signs_TextRenderActor_19_Board",
+    "old_position": [
+      19314.88,
+      8016.0,
+      264.44
+    ],
+    "position": [
+      19400.000000000004,
+      7965.180568190324,
+      329.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.245350003212488,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2268",
+    "label": "L3Signs_TextRenderActor_19_Post",
+    "old_position": [
+      19314.88,
+      8022.0,
+      125.0
+    ],
+    "position": [
+      19314.88,
+      8022.0,
+      125.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2269",
+    "label": "L3Signs_TextRenderActor_20_Board",
+    "old_position": [
+      16045.666,
+      9016.0,
+      264.44
+    ],
+    "position": [
+      16045.666,
+      9016.0,
+      264.44000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.6550120775552601,
+      0.5431885160087836,
+      0.5705775391444883
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2270",
+    "label": "L3Signs_TextRenderActor_20_Post",
+    "old_position": [
+      16014.88,
+      9022.0,
+      125.0
+    ],
+    "position": [
+      16045.666,
+      9028.0,
+      132.22000000000003
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7227828189020029,
+      0.6324341491583406,
+      1.2884647964194915
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2271",
+    "label": "L3Signs_TextRenderActor_21_Board",
+    "old_position": [
+      15430.77,
+      6516.0,
+      264.44
+    ],
+    "position": [
+      15430.77,
+      6516.0,
+      264.44000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.9982069422051483,
+      0.5431885160087836,
+      0.5705775391444883
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2272",
+    "label": "L3Signs_TextRenderActor_21_Post",
+    "old_position": [
+      15393.6,
+      6522.0,
+      125.0
+    ],
+    "position": [
+      15430.770000000002,
+      6528.0,
+      132.22000000000003
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7227828189020029,
+      0.6324341491583406,
+      1.2884647964194915
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2273",
+    "label": "L3Signs_TextRenderActor_22_Board",
+    "old_position": [
+      16050.0,
+      4216.0,
+      1214.44
+    ],
+    "position": [
+      15920.0,
+      4060.0,
+      1180.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2274",
+    "label": "L3Signs_TextRenderActor_22_Post",
+    "old_position": [
+      16050.0,
+      4222.0,
+      1075.0
+    ],
+    "position": [
+      15920.0,
+      4072.0,
+      1065.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2275",
+    "label": "L3Signs_TextRenderActor_23_Board",
+    "old_position": [
+      16050.0,
+      4416.0,
+      1214.44
+    ],
+    "position": [
+      16100.0,
+      4365.180568190324,
+      1279.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2276",
+    "label": "L3Signs_TextRenderActor_23_Post",
+    "old_position": [
+      16050.0,
+      4422.0,
+      1075.0
+    ],
+    "position": [
+      16050.0,
+      4422.0,
+      1075.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2277",
+    "label": "L3Signs_TextRenderActor_24_Board",
+    "old_position": [
+      22350.0,
+      8016.0,
+      564.44
+    ],
+    "position": [
+      22220.0,
+      7860.0,
+      530.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2278",
+    "label": "L3Signs_TextRenderActor_24_Post",
+    "old_position": [
+      22350.0,
+      8022.0,
+      425.0
+    ],
+    "position": [
+      22220.0,
+      7872.0,
+      415.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2279",
+    "label": "L3Signs_TextRenderActor_25_Board",
+    "old_position": [
+      22514.88,
+      8016.0,
+      564.44
+    ],
+    "position": [
+      22600.000000000004,
+      7965.180568190324,
+      629.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.245350003212488,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2280",
+    "label": "L3Signs_TextRenderActor_25_Post",
+    "old_position": [
+      22514.88,
+      8022.0,
+      425.0
+    ],
+    "position": [
+      22514.88,
+      8022.0,
+      425.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2281",
+    "label": "L3Signs_TextRenderActor_26_Board",
+    "old_position": [
+      22304.24,
+      8516.0,
+      564.44
+    ],
+    "position": [
+      22400.000000000004,
+      8465.18056819032,
+      629.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2961260788075244,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2282",
+    "label": "L3Signs_TextRenderActor_26_Post",
+    "old_position": [
+      22304.24,
+      8522.0,
+      425.0
+    ],
+    "position": [
+      22304.24,
+      8522.0,
+      425.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2283",
+    "label": "L3Signs_TextRenderActor_40_Board",
+    "old_position": [
+      22750.0,
+      1716.0,
+      2264.44
+    ],
+    "position": [
+      22800.0,
+      1665.1805681903234,
+      2329.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2284",
+    "label": "L3Signs_TextRenderActor_40_Post",
+    "old_position": [
+      22750.0,
+      1722.0,
+      2125.0
+    ],
+    "position": [
+      22750.0,
+      1722.0,
+      2125.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2285",
+    "label": "L3Signs_TextRenderActor_41_Board",
+    "old_position": [
+      29650.0,
+      8016.0,
+      1664.44
+    ],
+    "position": [
+      29880.0,
+      7860.0,
+      1630.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2286",
+    "label": "L3Signs_TextRenderActor_41_Post",
+    "old_position": [
+      29650.0,
+      8022.0,
+      1525.0
+    ],
+    "position": [
+      29880.0,
+      7872.0,
+      1515.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2287",
+    "label": "L3Signs_TextRenderActor_42_Board",
+    "old_position": [
+      29282.96,
+      8016.0,
+      1664.44
+    ],
+    "position": [
+      29400.0,
+      7965.180568190324,
+      1729.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.4845341837881525,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2288",
+    "label": "L3Signs_TextRenderActor_42_Post",
+    "old_position": [
+      29282.96,
+      8022.0,
+      1525.0
+    ],
+    "position": [
+      29282.96,
+      8022.0,
+      1525.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2289",
+    "label": "L3Signs_TextRenderActor_43_Board",
+    "old_position": [
+      31936.16,
+      8366.0,
+      2184.44
+    ],
+    "position": [
+      32000.000000000004,
+      8303.0,
+      1942.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8797621953146022,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2290",
+    "label": "L3Signs_TextRenderActor_43_Post",
+    "old_position": [
+      31936.16,
+      8372.0,
+      1985.0
+    ],
+    "position": [
+      31936.16,
+      8372.0,
+      1985.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.8669740059945952
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2291",
+    "label": "L3Signs_TextRenderActor_44_Board",
+    "old_position": [
+      34950.0,
+      8016.0,
+      2664.44
+    ],
+    "position": [
+      34820.0,
+      7860.0,
+      2630.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2292",
+    "label": "L3Signs_TextRenderActor_44_Post",
+    "old_position": [
+      34950.0,
+      8022.0,
+      2525.0
+    ],
+    "position": [
+      34820.0,
+      7872.0,
+      2515.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2293",
+    "label": "L3Signs_TextRenderActor_45_Board",
+    "old_position": [
+      34936.16,
+      8366.0,
+      2784.44
+    ],
+    "position": [
+      35000.0,
+      8303.0,
+      2542.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8797621953146022,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2294",
+    "label": "L3Signs_TextRenderActor_45_Post",
+    "old_position": [
+      34936.16,
+      8372.0,
+      2585.0
+    ],
+    "position": [
+      34936.16,
+      8372.0,
+      2585.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.8669740059945952
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2295",
+    "label": "L3Signs_TextRenderActor_46_Board",
+    "old_position": [
+      34925.52,
+      5516.0,
+      3284.44
+    ],
+    "position": [
+      34999.99999999999,
+      5453.0,
+      3042.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.093021723416026,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2296",
+    "label": "L3Signs_TextRenderActor_46_Post",
+    "old_position": [
+      34925.52,
+      5522.0,
+      3085.0
+    ],
+    "position": [
+      34925.52,
+      5522.0,
+      3085.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.8669740059945952
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2297",
+    "label": "L3Signs_TextRenderActor_47_Board",
+    "old_position": [
+      37925.52,
+      8316.0,
+      2884.44
+    ],
+    "position": [
+      37999.99999999999,
+      8253.0,
+      2642.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.093021723416026,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2298",
+    "label": "L3Signs_TextRenderActor_47_Post",
+    "old_position": [
+      37925.52,
+      8322.0,
+      2685.0
+    ],
+    "position": [
+      37925.52,
+      8322.0,
+      2685.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.8669740059945952
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2299",
+    "label": "L3Signs_TextRenderActor_48_Board",
+    "old_position": [
+      37950.0,
+      5016.0,
+      3064.44
+    ],
+    "position": [
+      37700.0,
+      5300.0,
+      3035.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9727625551556615,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2300",
+    "label": "L3Signs_TextRenderActor_48_Post",
+    "old_position": [
+      37950.0,
+      5022.0,
+      2927.5
+    ],
+    "position": [
+      37700.0,
+      5312.0,
+      2920.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.127865644026274,
+      4.604045646341838,
+      1.1605514091317755
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2301",
+    "label": "L3Signs_TextRenderActor_49_Board",
+    "old_position": [
+      37950.0,
+      4816.0,
+      3064.44
+    ],
+    "position": [
+      37900.0,
+      4865.180568190324,
+      3129.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0422455948096372,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2302",
+    "label": "L3Signs_TextRenderActor_49_Post",
+    "old_position": [
+      37950.0,
+      4822.0,
+      2927.5
+    ],
+    "position": [
+      37950.0,
+      4822.0,
+      2927.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.2362395445099346
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2303",
+    "label": "L3Signs_TextRenderActor_50_Board",
+    "old_position": [
+      38214.88,
+      5216.0,
+      3064.44
+    ],
+    "position": [
+      38400.00000000001,
+      5065.180568190324,
+      3129.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.1133321218472294,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2304",
+    "label": "L3Signs_TextRenderActor_50_Post",
+    "old_position": [
+      38214.88,
+      5222.0,
+      2925.0
+    ],
+    "position": [
+      38214.88,
+      5222.0,
+      2925.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2305",
+    "label": "L3Signs_TextRenderActor_51_Board",
+    "old_position": [
+      29572.32,
+      8216.0,
+      1664.44
+    ],
+    "position": [
+      29700.0,
+      8165.180568190322,
+      1729.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.4845341837881525,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2306",
+    "label": "L3Signs_TextRenderActor_51_Post",
+    "old_position": [
+      29572.32,
+      8222.0,
+      1525.0
+    ],
+    "position": [
+      29572.32,
+      8222.0,
+      1525.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2307",
+    "label": "L3Signs_TextRenderActor_52_Board",
+    "old_position": [
+      34482.96,
+      10216.0,
+      2364.44
+    ],
+    "position": [
+      34599.99999999999,
+      10165.18056819032,
+      2429.0000000000005
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.4845341837881525,
+      2.9299929829169478,
+      0.6894033933060498
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2308",
+    "label": "L3Signs_TextRenderActor_52_Post",
+    "old_position": [
+      34482.96,
+      10222.0,
+      2225.0
+    ],
+    "position": [
+      34482.96,
+      10222.0,
+      2225.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      5.2617664529621,
+      1.261468922969321
+    ],
+    "text_world_size": null,
+    "visible": false,
+    "shadow": false
+  },
+  {
+    "object": "StaticMeshActor_2309",
+    "label": "L3Signs_TextRenderActor_53_Board",
+    "old_position": [
+      1036.2,
+      8616.0,
+      317.1
+    ],
+    "position": [
+      1036.1999999999998,
+      8616.0,
+      317.0999999999999
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12618101341166,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2310",
+    "label": "L3Signs_TextRenderActor_53_Post",
+    "old_position": [
+      1036.2,
+      8622.0,
+      150.0
+    ],
+    "position": [
+      1036.1999999999998,
+      8628.0,
+      158.54999999999995
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.6000471818942863
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2311",
+    "label": "L3Signs_TextRenderActor_54_Board",
+    "old_position": [
+      4561.4,
+      9016.0,
+      367.1
+    ],
+    "position": [
+      4561.4,
+      9016.0,
+      367.0999999999999
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.9337664502177812,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2312",
+    "label": "L3Signs_TextRenderActor_54_Post",
+    "old_position": [
+      4561.4,
+      9022.0,
+      175.0
+    ],
+    "position": [
+      4561.4,
+      9028.0,
+      183.54999999999995
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.8523409664881505
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2313",
+    "label": "L3Signs_TextRenderActor_55_Board",
+    "old_position": [
+      1611.0,
+      5416.0,
+      1367.1
+    ],
+    "position": [
+      1611.0,
+      5416.0,
+      1367.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.354673512623381,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2314",
+    "label": "L3Signs_TextRenderActor_55_Post",
+    "old_position": [
+      1611.0,
+      5422.0,
+      1175.0
+    ],
+    "position": [
+      1611.0,
+      5428.0,
+      1183.5500000000002
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.8523409664881505
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2315",
+    "label": "L3Signs_TextRenderActor_56_Board",
+    "old_position": [
+      7423.6,
+      8816.0,
+      517.1
+    ],
+    "position": [
+      7423.6,
+      8816.0,
+      517.0999999999999
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.3546733005779723,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2316",
+    "label": "L3Signs_TextRenderActor_56_Post",
+    "old_position": [
+      7423.6,
+      8822.0,
+      300.0
+    ],
+    "position": [
+      7423.6,
+      8828.0,
+      308.54999999999995
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.1046347510820147
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2317",
+    "label": "L3Signs_TextRenderActor_57_Board",
+    "old_position": [
+      7236.2,
+      5216.0,
+      2567.1
+    ],
+    "position": [
+      7236.2,
+      5216.0,
+      2567.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.1983364613565266,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2318",
+    "label": "L3Signs_TextRenderActor_57_Post",
+    "old_position": [
+      7236.2,
+      5222.0,
+      2375.0
+    ],
+    "position": [
+      7236.2,
+      5228.0,
+      2383.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.8523409664881505
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2319",
+    "label": "L3Signs_TextRenderActor_58_Board",
+    "old_position": [
+      18336.2,
+      8716.0,
+      367.1
+    ],
+    "position": [
+      18336.2,
+      8716.0,
+      367.0999999999999
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.4388549038999603,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2320",
+    "label": "L3Signs_TextRenderActor_58_Post",
+    "old_position": [
+      18336.2,
+      8722.0,
+      175.0
+    ],
+    "position": [
+      18336.2,
+      8728.0,
+      183.54999999999995
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.8523409664881505
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2321",
+    "label": "L3Signs_TextRenderActor_59_Board",
+    "old_position": [
+      15405.82593,
+      7051.55789,
+      417.1
+    ],
+    "position": [
+      15405.825932214135,
+      7051.5578934071455,
+      417.0999999999999
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.7154507523477136,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2322",
+    "label": "L3Signs_TextRenderActor_59_Post",
+    "old_position": [
+      15405.82593,
+      7057.55789,
+      200.0
+    ],
+    "position": [
+      15405.825932214135,
+      7063.5578934071455,
+      208.54999999999995
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.1046347510820147
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2323",
+    "label": "L3Signs_TextRenderActor_60_Board",
+    "old_position": [
+      15561.4,
+      4616.0,
+      1367.1
+    ],
+    "position": [
+      15561.4,
+      4616.0,
+      1367.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.041999622135081,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2324",
+    "label": "L3Signs_TextRenderActor_60_Post",
+    "old_position": [
+      15561.4,
+      4622.0,
+      1150.0
+    ],
+    "position": [
+      15561.4,
+      4628.0,
+      1158.5500000000002
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.1046347510820147
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2325",
+    "label": "L3Signs_TextRenderActor_61_Board",
+    "old_position": [
+      21423.6,
+      8716.0,
+      667.1
+    ],
+    "position": [
+      21423.6,
+      8716.0,
+      667.0999999999999
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.4027770739048226,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2326",
+    "label": "L3Signs_TextRenderActor_61_Post",
+    "old_position": [
+      21423.6,
+      8722.0,
+      475.0
+    ],
+    "position": [
+      21423.6,
+      8728.0,
+      483.54999999999995
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      1.8523409664881505
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2327",
+    "label": "L3Signs_TextRenderActor_63_Board",
+    "old_position": [
+      29250.0,
+      8444.0,
+      1817.1
+    ],
+    "position": [
+      29250.0,
+      8444.0,
+      1817.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.3787251872413973,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2328",
+    "label": "L3Signs_TextRenderActor_63_Post",
+    "old_position": [
+      29250.0,
+      8450.0,
+      1600.0
+    ],
+    "position": [
+      29250.0,
+      8456.0,
+      1608.5500000000002
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.1046347510820147
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2329",
+    "label": "L3Signs_TextRenderActor_64_Board",
+    "old_position": [
+      31600.0,
+      8394.0,
+      2317.1
+    ],
+    "position": [
+      31600.0,
+      8394.0,
+      2317.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.5332129904954885,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2330",
+    "label": "L3Signs_TextRenderActor_64_Post",
+    "old_position": [
+      31600.0,
+      8400.0,
+      2050.0
+    ],
+    "position": [
+      31600.0,
+      8406.0,
+      2058.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.609222320269743
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2331",
+    "label": "L3Signs_TextRenderActor_65_Board",
+    "old_position": [
+      34600.0,
+      8394.0,
+      2967.1
+    ],
+    "position": [
+      34600.0,
+      8394.0,
+      2967.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.400927825892059,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2332",
+    "label": "L3Signs_TextRenderActor_65_Post",
+    "old_position": [
+      34600.0,
+      8400.0,
+      2675.0
+    ],
+    "position": [
+      34600.0,
+      8406.0,
+      2683.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.8615161048636075
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2333",
+    "label": "L3Signs_TextRenderActor_66_Board",
+    "old_position": [
+      37011.0,
+      5566.0,
+      3267.1
+    ],
+    "position": [
+      37011.0,
+      5566.0,
+      3267.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.5230360831311303,
+      2.9299929829169478,
+      0.748834720315192
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2334",
+    "label": "L3Signs_TextRenderActor_66_Post",
+    "old_position": [
+      37011.0,
+      5572.0,
+      3042.5
+    ],
+    "position": [
+      37011.0,
+      5578.0,
+      3051.05
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0025472391344656,
+      4.604045646341838,
+      2.180322886460174
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2369",
+    "label": "L3ReuseProps_M5_Rune",
+    "old_position": [
+      5500.0,
+      7940.0,
+      360.47619
+    ],
+    "position": [
+      5404.172910167639,
+      7958.180568190324,
+      234.47619047619048
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2383",
+    "label": "L3ReuseProps_M7_Rune",
+    "old_position": [
+      8500.0,
+      7640.0,
+      460.47619
+    ],
+    "position": [
+      8404.17291016764,
+      7658.180568190324,
+      334.4761904761905
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2397",
+    "label": "L3ReuseProps_M8b_Rune",
+    "old_position": [
+      7700.0,
+      4540.0,
+      2560.47619
+    ],
+    "position": [
+      7604.172910167639,
+      4558.180568190324,
+      2434.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2411",
+    "label": "L3ReuseProps_M8c_Rune",
+    "old_position": [
+      8300.0,
+      4540.0,
+      2560.47619
+    ],
+    "position": [
+      8204.17291016764,
+      4558.180568190324,
+      2434.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2425",
+    "label": "L3ReuseProps_M5Return_Rune",
+    "old_position": [
+      19400.0,
+      7940.0,
+      360.47619
+    ],
+    "position": [
+      19304.17291016764,
+      7958.180568190324,
+      234.47619047619048
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2439",
+    "label": "L3ReuseProps_M6_Rune",
+    "old_position": [
+      16100.0,
+      4340.0,
+      1310.47619
+    ],
+    "position": [
+      16004.17291016764,
+      4358.180568190324,
+      1184.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2453",
+    "label": "L3ReuseProps_M7Return_Rune",
+    "old_position": [
+      22600.0,
+      7940.0,
+      660.47619
+    ],
+    "position": [
+      22504.17291016764,
+      7958.180568190324,
+      534.4761904761905
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2467",
+    "label": "L3ReuseProps_CloudGate_Rune",
+    "old_position": [
+      22400.0,
+      8440.0,
+      660.47619
+    ],
+    "position": [
+      22304.17291016764,
+      8458.18056819032,
+      534.4761904761905
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2481",
+    "label": "L3ReuseProps_M10_Rune",
+    "old_position": [
+      22800.0,
+      1640.0,
+      2360.47619
+    ],
+    "position": [
+      22704.17291016764,
+      1658.1805681903234,
+      2234.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2495",
+    "label": "L3ReuseProps_CloudReturn_Rune",
+    "old_position": [
+      29400.0,
+      7940.0,
+      1760.47619
+    ],
+    "position": [
+      29304.17291016764,
+      7958.180568190324,
+      1634.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2509",
+    "label": "L3ReuseProps_M8_Rune",
+    "old_position": [
+      38000.0,
+      4740.0,
+      3160.47619
+    ],
+    "position": [
+      37804.17291016763,
+      4858.180568190324,
+      3034.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2523",
+    "label": "L3ReuseProps_Shortcut_Rune",
+    "old_position": [
+      38300.0,
+      5140.0,
+      3160.47619
+    ],
+    "position": [
+      38304.17291016763,
+      5058.180568190324,
+      3034.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2537",
+    "label": "L3ReuseProps_ShortcutBack_Rune",
+    "old_position": [
+      29700.0,
+      8140.0,
+      1760.47619
+    ],
+    "position": [
+      29604.17291016764,
+      8158.180568190322,
+      1634.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2551",
+    "label": "L3ReuseProps_TimedReturn_Rune",
+    "old_position": [
+      34600.0,
+      10140.0,
+      2460.47619
+    ],
+    "position": [
+      34504.17291016763,
+      10158.18056819032,
+      2334.4761904761904
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.5782312925170068,
+      0.5782312925170068,
+      0.5782312925170068
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_3811",
+    "label": "L3Art_M8_Water",
+    "old_position": [
+      38000.0,
+      4800.0,
+      2826.0
+    ],
+    "position": [
+      37900.0,
+      4900.0,
+      2826.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      2.0,
+      0.12
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2496",
+    "label": "L3ReuseProps_M8_Frame",
+    "old_position": [
+      37999.87925,
+      4807.53279,
+      2801.31189
+    ],
+    "position": [
+      37899.87924686839,
+      4907.5327862711265,
+      2801.311887102376
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5352948362509677,
+      1.5352948362509677,
+      1.5352948362509677
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2497",
+    "label": "L3ReuseProps_M8_Rim_0",
+    "old_position": [
+      38110.0,
+      4800.0,
+      2815.0
+    ],
+    "position": [
+      38010.0,
+      4900.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2498",
+    "label": "L3ReuseProps_M8_Rim_1",
+    "old_position": [
+      38095.26279,
+      4855.0,
+      2815.0
+    ],
+    "position": [
+      37995.26279441629,
+      4955.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      30.000000000000025,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2499",
+    "label": "L3ReuseProps_M8_Rim_2",
+    "old_position": [
+      38055.0,
+      4895.26279,
+      2815.0
+    ],
+    "position": [
+      37955.0,
+      4995.262794416289,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      59.99999999999999,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2500",
+    "label": "L3ReuseProps_M8_Rim_3",
+    "old_position": [
+      38000.0,
+      4910.0,
+      2815.0
+    ],
+    "position": [
+      37900.0,
+      5010.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      89.99999999999999,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2501",
+    "label": "L3ReuseProps_M8_Rim_4",
+    "old_position": [
+      37945.0,
+      4895.26279,
+      2815.0
+    ],
+    "position": [
+      37845.0,
+      4995.262794416289,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      119.99999999999999,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2502",
+    "label": "L3ReuseProps_M8_Rim_5",
+    "old_position": [
+      37904.73721,
+      4855.0,
+      2815.0
+    ],
+    "position": [
+      37804.73720558371,
+      4955.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      150.0,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2503",
+    "label": "L3ReuseProps_M8_Rim_6",
+    "old_position": [
+      37890.0,
+      4800.0,
+      2815.0
+    ],
+    "position": [
+      37790.0,
+      4900.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2504",
+    "label": "L3ReuseProps_M8_Rim_7",
+    "old_position": [
+      37904.73721,
+      4745.0,
+      2815.0
+    ],
+    "position": [
+      37804.73720558371,
+      4845.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -150.0,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2505",
+    "label": "L3ReuseProps_M8_Rim_8",
+    "old_position": [
+      37945.0,
+      4704.73721,
+      2815.0
+    ],
+    "position": [
+      37845.0,
+      4804.737205583711,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -120.00000000000007,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2506",
+    "label": "L3ReuseProps_M8_Rim_9",
+    "old_position": [
+      38000.0,
+      4690.0,
+      2815.0
+    ],
+    "position": [
+      37900.0,
+      4790.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2507",
+    "label": "L3ReuseProps_M8_Rim_10",
+    "old_position": [
+      38055.0,
+      4704.73721,
+      2815.0
+    ],
+    "position": [
+      37955.0,
+      4804.737205583711,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -59.999999999999986,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2508",
+    "label": "L3ReuseProps_M8_Rim_11",
+    "old_position": [
+      38095.26279,
+      4745.0,
+      2815.0
+    ],
+    "position": [
+      37995.26279441629,
+      4845.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -30.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_3819",
+    "label": "L3Art_Shortcut_Water",
+    "old_position": [
+      38300.0,
+      5200.0,
+      2826.0
+    ],
+    "position": [
+      38400.0,
+      5100.0,
+      2826.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      2.0,
+      0.12
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2510",
+    "label": "L3ReuseProps_Shortcut_Frame",
+    "old_position": [
+      38299.87925,
+      5207.53279,
+      2801.31189
+    ],
+    "position": [
+      38399.87924686839,
+      5107.5327862711265,
+      2801.311887102376
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5352948362509677,
+      1.5352948362509677,
+      1.5352948362509677
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2511",
+    "label": "L3ReuseProps_Shortcut_Rim_0",
+    "old_position": [
+      38410.0,
+      5200.0,
+      2815.0
+    ],
+    "position": [
+      38510.0,
+      5100.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2512",
+    "label": "L3ReuseProps_Shortcut_Rim_1",
+    "old_position": [
+      38395.26279,
+      5255.0,
+      2815.0
+    ],
+    "position": [
+      38495.26279441629,
+      5155.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      30.000000000000025,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2513",
+    "label": "L3ReuseProps_Shortcut_Rim_2",
+    "old_position": [
+      38355.0,
+      5295.26279,
+      2815.0
+    ],
+    "position": [
+      38455.0,
+      5195.262794416289,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      59.99999999999999,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2514",
+    "label": "L3ReuseProps_Shortcut_Rim_3",
+    "old_position": [
+      38300.0,
+      5310.0,
+      2815.0
+    ],
+    "position": [
+      38400.0,
+      5210.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      89.99999999999999,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2515",
+    "label": "L3ReuseProps_Shortcut_Rim_4",
+    "old_position": [
+      38245.0,
+      5295.26279,
+      2815.0
+    ],
+    "position": [
+      38345.0,
+      5195.262794416289,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      119.99999999999999,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2516",
+    "label": "L3ReuseProps_Shortcut_Rim_5",
+    "old_position": [
+      38204.73721,
+      5255.0,
+      2815.0
+    ],
+    "position": [
+      38304.73720558371,
+      5155.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      150.0,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2517",
+    "label": "L3ReuseProps_Shortcut_Rim_6",
+    "old_position": [
+      38190.0,
+      5200.0,
+      2815.0
+    ],
+    "position": [
+      38290.0,
+      5100.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      180.0,
+      -0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2518",
+    "label": "L3ReuseProps_Shortcut_Rim_7",
+    "old_position": [
+      38204.73721,
+      5145.0,
+      2815.0
+    ],
+    "position": [
+      38304.73720558371,
+      5045.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -150.0,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2519",
+    "label": "L3ReuseProps_Shortcut_Rim_8",
+    "old_position": [
+      38245.0,
+      5104.73721,
+      2815.0
+    ],
+    "position": [
+      38345.0,
+      5004.737205583711,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -120.00000000000007,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2520",
+    "label": "L3ReuseProps_Shortcut_Rim_9",
+    "old_position": [
+      38300.0,
+      5090.0,
+      2815.0
+    ],
+    "position": [
+      38400.0,
+      4990.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -90.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2521",
+    "label": "L3ReuseProps_Shortcut_Rim_10",
+    "old_position": [
+      38355.0,
+      5104.73721,
+      2815.0
+    ],
+    "position": [
+      38455.0,
+      5004.737205583711,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -59.999999999999986,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  },
+  {
+    "object": "StaticMeshActor_2522",
+    "label": "L3ReuseProps_Shortcut_Rim_11",
+    "old_position": [
+      38395.26279,
+      5145.0,
+      2815.0
+    ],
+    "position": [
+      38495.26279441629,
+      5045.0,
+      2815.0
+    ],
+    "rotation": [
+      0.0,
+      -30.00000000000001,
+      0.0
+    ],
+    "scale": [
+      0.54,
+      0.6435643564356436,
+      0.42857142857142855
+    ],
+    "text_world_size": null,
+    "visible": true,
+    "shadow": true
+  }
+]

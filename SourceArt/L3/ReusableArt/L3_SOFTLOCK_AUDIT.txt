@@ -1,0 +1,255 @@
+
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | L3 fountain water actor exists
+PASS | L3 | L3 fountain lever starts continuous water rise
+PASS | L3 | L3 repeated lever preserves running water and state revision
+PASS | L3 | L3 rising water keeps mirror locked with continuous progress
+PASS | L3 | L3 rising water position and no collision match template
+PASS | L3 | L3 paused water retains exact timeline
+PASS | L3 | L3 mirror unlocks only at full fountain height
+PASS | L3 | L3 completed fountain cannot restart
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | L3 world blocker visibility and collision: BrokenArch0
+PASS | L3 | L3 world blocker visibility and collision: ClosedMarket0
+PASS | L3 | L3 fountain world visibility never enables water collision
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | L3 world blocker visibility and collision: BrokenArch1
+PASS | L3 | L3 world blocker visibility and collision: ClosedMarket1
+PASS | L3 | L3 fountain world visibility never enables water collision
+PASS | L3 | L3 ready exit rejects remote completion
+PASS | L3 | L3 final exit has safe reachable landing
+PASS | L3 | L3 grounded reality exit accepts complete route
+PASS | L3 | L3 airborne exit rejects completion
+PASS | L3 | L3 modal exit rejects completion
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Standalone starts without assumed L1/L2 evidence
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | M5 requires the fountain lever
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP1 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP4 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP2 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP3 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP5 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP8 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP5 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP6 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | CP7 wrong-world respawn is safe and retains state
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M5
+PASS | L3 | Destination world: M5
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M7
+PASS | L3 | Destination world: M7
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M8b
+PASS | L3 | Destination world: M8b
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M8c
+PASS | L3 | Destination world: M8c
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M5Return
+PASS | L3 | Destination world: M5Return
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M6
+PASS | L3 | Destination world: M6
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M7Return
+PASS | L3 | Destination world: M7Return
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: CloudGate
+PASS | L3 | Destination world: CloudGate
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: ArchiveReturn
+PASS | L3 | Destination world: ArchiveReturn
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M9
+PASS | L3 | Destination world: M9
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M10
+PASS | L3 | Destination world: M10
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: CloudReturn
+PASS | L3 | Destination world: CloudReturn
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: M8
+PASS | L3 | Destination world: M8
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: Shortcut
+PASS | L3 | Destination world: Shortcut
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: ShortcutBack
+PASS | L3 | Destination world: ShortcutBack
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Safe mirror transfer: TimedReturn
+PASS | L3 | Destination world: TimedReturn
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Active stair layout exists
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Active stair layout exists
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Active stair layout exists
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Active stair layout exists
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | M8 rejects incomplete anchors
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Repeated seal hit counted only once
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Partial seal progress survives respawn
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Partial seals survive world changes without early unlock
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | N2 rejects ground-height attack
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Three unique seals permanently unlock M7
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Missing evidence does not silently solve archive
+PASS | L3 | L3 evidence uses stable IDs without duplicate cards
+PASS | L3 | L3 evidence uses stable IDs without duplicate cards
+PASS | L3 | L3 evidence uses stable IDs without duplicate cards
+PASS | L3 | Both wrong spatial choices remain retryable
+PASS | L3 | Correct route selection alone does not open M9
+PASS | L3 | Correct route plus corresponding echo anchor opens M9
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Archive respawn retains puzzle and permanent shortcut
+PASS | L3 | Expired timed cloud disables visibility and collision
+PASS | L3 | Timed cloud can reset for another attempt
+PASS | L3 | Expired timed cloud disables visibility and collision
+PASS | L3 | Timed cloud can reset for another attempt
+PASS | L3 | L3 unified exit query accepts complete authored conditions
+PASS | L3 | L3 exit rejects missing L3_M5Active
+PASS | L3 | L3 exit rejects missing L3_RouteIntelKnown
+PASS | L3 | L3 exit rejects missing L3_CP3
+PASS | L3 | L3 exit rejects missing L3_M6Reached
+PASS | L3 | L3 exit rejects missing L3_N1
+PASS | L3 | L3 exit rejects missing L3_N2
+PASS | L3 | L3 exit rejects missing L3_N3
+PASS | L3 | L3 exit rejects missing L3_M7Unlocked
+PASS | L3 | L3 exit rejects missing L3_CloudEntered
+PASS | L3 | L3 exit rejects missing L3_CP7
+PASS | L3 | L3 exit rejects missing L3_AnchorAActive
+PASS | L3 | L3 exit rejects missing L3_AnchorBActive
+PASS | L3 | L3 exit rejects missing L3_Evidence_L1
+PASS | L3 | L3 exit rejects missing L3_Evidence_L2
+PASS | L3 | L3 exit rejects missing L3_MapRead
+PASS | L3 | L3 exit rejects missing L3_MapPuzzleSolved
+PASS | L3 | L3 exit rejects missing L3_M9Active
+PASS | L3 | L3 exit rejects missing L3_ReturnedToReality
+PASS | L3 | L3 exit rejects memory world
+PASS | L3 | L3 public stair interface rejects invalid group
+PASS | L3 | L3_SOFTLOCK_AUDIT_COMPLETE

@@ -1,0 +1,20 @@
+{
+  "scene_modified": false,
+  "imported_into_content": false,
+  "basic_info_sign_groups": 47,
+  "direction_sign_groups": 3,
+  "downloaded_original_models": 6,
+  "prepared_derived_model": "WoodenSignCore.glb",
+  "recommended_info_sign": "WoodenSignCore.glb",
+  "recommended_single_direction": [
+    "ArrowSign.glb",
+    "InfoSign.glb"
+  ],
+  "recommended_multi_direction": [
+    "BlankSign.glb",
+    "MultiSignpost.glb"
+  ],
+  "excluded": "TownSign.glb: modern highway gantry",
+  "license": "Per-model CC0 declarations archived",
+  "preview": "candidate-models.png"
+}

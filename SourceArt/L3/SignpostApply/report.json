@@ -1,0 +1,1208 @@
+{
+  "original_actors": 3746,
+  "new_actors": 94,
+  "A_signs": 3,
+  "D_signs": 44,
+  "retired_count": 103,
+  "retired": {
+    "StaticMeshActor_3882": {
+      "label": "L3Art_SignBoard_TextRenderActor_6",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3883": {
+      "label": "L3Art_SignPost_TextRenderActor_6",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3884": {
+      "label": "L3Art_SignBoard_TextRenderActor_7",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3885": {
+      "label": "L3Art_SignPost_TextRenderActor_7",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3886": {
+      "label": "L3Art_SignBoard_TextRenderActor_8",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3887": {
+      "label": "L3Art_SignPost_TextRenderActor_8",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3888": {
+      "label": "L3Art_SignBoard_TextRenderActor_9",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3889": {
+      "label": "L3Art_SignPost_TextRenderActor_9",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3890": {
+      "label": "L3Art_SignBoard_TextRenderActor_10",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3891": {
+      "label": "L3Art_SignPost_TextRenderActor_10",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3892": {
+      "label": "L3Art_SignBoard_TextRenderActor_11",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3893": {
+      "label": "L3Art_SignPost_TextRenderActor_11",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3894": {
+      "label": "L3Art_SignBoard_TextRenderActor_12",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3895": {
+      "label": "L3Art_SignPost_TextRenderActor_12",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3896": {
+      "label": "L3Art_SignBoard_TextRenderActor_13",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3897": {
+      "label": "L3Art_SignPost_TextRenderActor_13",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3665": {
+      "label": "L3Art_TerraceGuide_Post",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3666": {
+      "label": "L3Art_TerraceGuide_Board",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3667": {
+      "label": "L3Art_TerraceGuide_Arrow",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3898": {
+      "label": "L3Art_SignBoard_TextRenderActor_14",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3899": {
+      "label": "L3Art_SignPost_TextRenderActor_14",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3900": {
+      "label": "L3Art_SignBoard_TextRenderActor_15",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3901": {
+      "label": "L3Art_SignPost_TextRenderActor_15",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3902": {
+      "label": "L3Art_SignBoard_TextRenderActor_16",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3903": {
+      "label": "L3Art_SignPost_TextRenderActor_16",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3904": {
+      "label": "L3Art_SignBoard_TextRenderActor_17",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3905": {
+      "label": "L3Art_SignPost_TextRenderActor_17",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3906": {
+      "label": "L3Art_SignBoard_TextRenderActor_18",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3907": {
+      "label": "L3Art_SignPost_TextRenderActor_18",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3908": {
+      "label": "L3Art_SignBoard_TextRenderActor_19",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3909": {
+      "label": "L3Art_SignPost_TextRenderActor_19",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3698": {
+      "label": "L3Art_WrongWay_Post",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3699": {
+      "label": "L3Art_WrongWay_Board",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3700": {
+      "label": "L3Art_WrongWay_Arrow",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3910": {
+      "label": "L3Art_SignBoard_TextRenderActor_20",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3911": {
+      "label": "L3Art_SignPost_TextRenderActor_20",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3701": {
+      "label": "L3Art_RouteIntel_Post",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3702": {
+      "label": "L3Art_RouteIntel_Board",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3703": {
+      "label": "L3Art_RouteIntel_Arrow",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3912": {
+      "label": "L3Art_SignBoard_TextRenderActor_21",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3913": {
+      "label": "L3Art_SignPost_TextRenderActor_21",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3914": {
+      "label": "L3Art_SignBoard_TextRenderActor_22",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3915": {
+      "label": "L3Art_SignPost_TextRenderActor_22",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3916": {
+      "label": "L3Art_SignBoard_TextRenderActor_23",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3917": {
+      "label": "L3Art_SignPost_TextRenderActor_23",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3918": {
+      "label": "L3Art_SignBoard_TextRenderActor_24",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3919": {
+      "label": "L3Art_SignPost_TextRenderActor_24",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3920": {
+      "label": "L3Art_SignBoard_TextRenderActor_25",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3921": {
+      "label": "L3Art_SignPost_TextRenderActor_25",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3922": {
+      "label": "L3Art_SignBoard_TextRenderActor_26",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3923": {
+      "label": "L3Art_SignPost_TextRenderActor_26",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3950": {
+      "label": "L3Art_SignBoard_TextRenderActor_40",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3951": {
+      "label": "L3Art_SignPost_TextRenderActor_40",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3952": {
+      "label": "L3Art_SignBoard_TextRenderActor_41",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3953": {
+      "label": "L3Art_SignPost_TextRenderActor_41",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3954": {
+      "label": "L3Art_SignBoard_TextRenderActor_42",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3955": {
+      "label": "L3Art_SignPost_TextRenderActor_42",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3956": {
+      "label": "L3Art_SignBoard_TextRenderActor_43",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3957": {
+      "label": "L3Art_SignPost_TextRenderActor_43",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3958": {
+      "label": "L3Art_SignBoard_TextRenderActor_44",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3959": {
+      "label": "L3Art_SignPost_TextRenderActor_44",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3960": {
+      "label": "L3Art_SignBoard_TextRenderActor_45",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3961": {
+      "label": "L3Art_SignPost_TextRenderActor_45",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3962": {
+      "label": "L3Art_SignBoard_TextRenderActor_46",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3963": {
+      "label": "L3Art_SignPost_TextRenderActor_46",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3964": {
+      "label": "L3Art_SignBoard_TextRenderActor_47",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3965": {
+      "label": "L3Art_SignPost_TextRenderActor_47",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3966": {
+      "label": "L3Art_SignBoard_TextRenderActor_48",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3967": {
+      "label": "L3Art_SignPost_TextRenderActor_48",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3968": {
+      "label": "L3Art_SignBoard_TextRenderActor_49",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3969": {
+      "label": "L3Art_SignPost_TextRenderActor_49",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3970": {
+      "label": "L3Art_SignBoard_TextRenderActor_50",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3971": {
+      "label": "L3Art_SignPost_TextRenderActor_50",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3972": {
+      "label": "L3Art_SignBoard_TextRenderActor_51",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3973": {
+      "label": "L3Art_SignPost_TextRenderActor_51",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3974": {
+      "label": "L3Art_SignBoard_TextRenderActor_52",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3975": {
+      "label": "L3Art_SignPost_TextRenderActor_52",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3976": {
+      "label": "L3Art_SignBoard_TextRenderActor_53",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3977": {
+      "label": "L3Art_SignPost_TextRenderActor_53",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3978": {
+      "label": "L3Art_SignBoard_TextRenderActor_54",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3979": {
+      "label": "L3Art_SignPost_TextRenderActor_54",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3980": {
+      "label": "L3Art_SignBoard_TextRenderActor_55",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3981": {
+      "label": "L3Art_SignPost_TextRenderActor_55",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3982": {
+      "label": "L3Art_SignBoard_TextRenderActor_56",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3983": {
+      "label": "L3Art_SignPost_TextRenderActor_56",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3984": {
+      "label": "L3Art_SignBoard_TextRenderActor_57",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3985": {
+      "label": "L3Art_SignPost_TextRenderActor_57",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3986": {
+      "label": "L3Art_SignBoard_TextRenderActor_58",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3987": {
+      "label": "L3Art_SignPost_TextRenderActor_58",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3988": {
+      "label": "L3Art_SignBoard_TextRenderActor_59",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3989": {
+      "label": "L3Art_SignPost_TextRenderActor_59",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3990": {
+      "label": "L3Art_SignBoard_TextRenderActor_60",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3991": {
+      "label": "L3Art_SignPost_TextRenderActor_60",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3992": {
+      "label": "L3Art_SignBoard_TextRenderActor_61",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3993": {
+      "label": "L3Art_SignPost_TextRenderActor_61",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3996": {
+      "label": "L3Art_SignBoard_TextRenderActor_63",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3997": {
+      "label": "L3Art_SignPost_TextRenderActor_63",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3998": {
+      "label": "L3Art_SignBoard_TextRenderActor_64",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_3999": {
+      "label": "L3Art_SignPost_TextRenderActor_64",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_4000": {
+      "label": "L3Art_SignBoard_TextRenderActor_65",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_4001": {
+      "label": "L3Art_SignPost_TextRenderActor_65",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_4002": {
+      "label": "L3Art_SignBoard_TextRenderActor_66",
+      "visible": true,
+      "cast_shadow": true
+    },
+    "StaticMeshActor_4003": {
+      "label": "L3Art_SignPost_TextRenderActor_66",
+      "visible": true,
+      "cast_shadow": true
+    }
+  },
+  "signs": [
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_6",
+      "text": "FountainLever",
+      "original_board": "StaticMeshActor_3882",
+      "original_post": "StaticMeshActor_3883",
+      "board": "L3Signs_TextRenderActor_6_Board",
+      "post": "L3Signs_TextRenderActor_6_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_1",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_7",
+      "text": "CP1",
+      "original_board": "StaticMeshActor_3884",
+      "original_post": "StaticMeshActor_3885",
+      "board": "L3Signs_TextRenderActor_7_Board",
+      "post": "L3Signs_TextRenderActor_7_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_1",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_8",
+      "text": "M5",
+      "original_board": "StaticMeshActor_3886",
+      "original_post": "StaticMeshActor_3887",
+      "board": "L3Signs_TextRenderActor_8_Board",
+      "post": "L3Signs_TextRenderActor_8_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_1",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_9",
+      "text": "M7",
+      "original_board": "StaticMeshActor_3888",
+      "original_post": "StaticMeshActor_3889",
+      "board": "L3Signs_TextRenderActor_9_Board",
+      "post": "L3Signs_TextRenderActor_9_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_26",
+      "ground_z": 100.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_10",
+      "text": "CP4",
+      "original_board": "StaticMeshActor_3890",
+      "original_post": "StaticMeshActor_3891",
+      "board": "L3Signs_TextRenderActor_10_Board",
+      "post": "L3Signs_TextRenderActor_10_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_26",
+      "ground_z": 100.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_11",
+      "text": "N3",
+      "original_board": "StaticMeshActor_3892",
+      "original_post": "StaticMeshActor_3893",
+      "board": "L3Signs_TextRenderActor_11_Board",
+      "post": "L3Signs_TextRenderActor_11_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_25",
+      "ground_z": 1000.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_12",
+      "text": "N1",
+      "original_board": "StaticMeshActor_3894",
+      "original_post": "StaticMeshActor_3895",
+      "board": "L3Signs_TextRenderActor_12_Board",
+      "post": "L3Signs_TextRenderActor_12_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_26",
+      "ground_z": 100.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_13",
+      "text": "N2",
+      "original_board": "StaticMeshActor_3896",
+      "original_post": "StaticMeshActor_3897",
+      "board": "L3Signs_TextRenderActor_13_Board",
+      "post": "L3Signs_TextRenderActor_13_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_26",
+      "ground_z": 100.0
+    },
+    {
+      "type": "A",
+      "text_actor": "TextRenderActor_14",
+      "text": "TerraceGuide",
+      "original_board": "StaticMeshActor_3898",
+      "original_post": "StaticMeshActor_3899",
+      "board": "L3Signs_TextRenderActor_14_Board",
+      "post": "L3Signs_TextRenderActor_14_Post",
+      "world": "Reality",
+      "arrow_direction": "+X",
+      "ground_source": "WML3Block_25",
+      "ground_z": 1000.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_15",
+      "text": "M8b",
+      "original_board": "StaticMeshActor_3900",
+      "original_post": "StaticMeshActor_3901",
+      "board": "L3Signs_TextRenderActor_15_Board",
+      "post": "L3Signs_TextRenderActor_15_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_27",
+      "ground_z": 2200.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_16",
+      "text": "M8c",
+      "original_board": "StaticMeshActor_3902",
+      "original_post": "StaticMeshActor_3903",
+      "board": "L3Signs_TextRenderActor_16_Board",
+      "post": "L3Signs_TextRenderActor_16_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_27",
+      "ground_z": 2200.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_17",
+      "text": "R5Exit",
+      "original_board": "StaticMeshActor_3904",
+      "original_post": "StaticMeshActor_3905",
+      "board": "L3Signs_TextRenderActor_17_Board",
+      "post": "L3Signs_TextRenderActor_17_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_28",
+      "ground_z": 2000.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_18",
+      "text": "CP2",
+      "original_board": "StaticMeshActor_3906",
+      "original_post": "StaticMeshActor_3907",
+      "board": "L3Signs_TextRenderActor_18_Board",
+      "post": "L3Signs_TextRenderActor_18_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_91",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_19",
+      "text": "M5Return",
+      "original_board": "StaticMeshActor_3908",
+      "original_post": "StaticMeshActor_3909",
+      "board": "L3Signs_TextRenderActor_19_Board",
+      "post": "L3Signs_TextRenderActor_19_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_91",
+      "ground_z": 0.0
+    },
+    {
+      "type": "A",
+      "text_actor": "TextRenderActor_20",
+      "text": "WrongWay",
+      "original_board": "StaticMeshActor_3910",
+      "original_post": "StaticMeshActor_3911",
+      "board": "L3Signs_TextRenderActor_20_Board",
+      "post": "L3Signs_TextRenderActor_20_Post",
+      "world": "Memory",
+      "arrow_direction": "+X",
+      "ground_source": "WML3Block_120",
+      "ground_z": 0.0
+    },
+    {
+      "type": "A",
+      "text_actor": "TextRenderActor_21",
+      "text": "RouteIntel",
+      "original_board": "StaticMeshActor_3912",
+      "original_post": "StaticMeshActor_3913",
+      "board": "L3Signs_TextRenderActor_21_Board",
+      "post": "L3Signs_TextRenderActor_21_Post",
+      "world": "Memory",
+      "arrow_direction": "+X",
+      "ground_source": "WML3Block_157",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_22",
+      "text": "CP3",
+      "original_board": "StaticMeshActor_3914",
+      "original_post": "StaticMeshActor_3915",
+      "board": "L3Signs_TextRenderActor_22_Board",
+      "post": "L3Signs_TextRenderActor_22_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_171",
+      "ground_z": 950.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_23",
+      "text": "M6",
+      "original_board": "StaticMeshActor_3916",
+      "original_post": "StaticMeshActor_3917",
+      "board": "L3Signs_TextRenderActor_23_Board",
+      "post": "L3Signs_TextRenderActor_23_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_172",
+      "ground_z": 950.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_24",
+      "text": "CP5",
+      "original_board": "StaticMeshActor_3918",
+      "original_post": "StaticMeshActor_3919",
+      "board": "L3Signs_TextRenderActor_24_Board",
+      "post": "L3Signs_TextRenderActor_24_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_173",
+      "ground_z": 300.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_25",
+      "text": "M7Return",
+      "original_board": "StaticMeshActor_3920",
+      "original_post": "StaticMeshActor_3921",
+      "board": "L3Signs_TextRenderActor_25_Board",
+      "post": "L3Signs_TextRenderActor_25_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_173",
+      "ground_z": 300.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_26",
+      "text": "CloudGate",
+      "original_board": "StaticMeshActor_3922",
+      "original_post": "StaticMeshActor_3923",
+      "board": "L3Signs_TextRenderActor_26_Board",
+      "post": "L3Signs_TextRenderActor_26_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_173",
+      "ground_z": 300.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_40",
+      "text": "M10",
+      "original_board": "StaticMeshActor_3950",
+      "original_post": "StaticMeshActor_3951",
+      "board": "L3Signs_TextRenderActor_40_Board",
+      "post": "L3Signs_TextRenderActor_40_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_179",
+      "ground_z": 2000.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_41",
+      "text": "CP5",
+      "original_board": "StaticMeshActor_3952",
+      "original_post": "StaticMeshActor_3953",
+      "board": "L3Signs_TextRenderActor_41_Board",
+      "post": "L3Signs_TextRenderActor_41_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_180",
+      "ground_z": 1400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_42",
+      "text": "CloudReturn",
+      "original_board": "StaticMeshActor_3954",
+      "original_post": "StaticMeshActor_3955",
+      "board": "L3Signs_TextRenderActor_42_Board",
+      "post": "L3Signs_TextRenderActor_42_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_180",
+      "ground_z": 1400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_43",
+      "text": "StairA",
+      "original_board": "StaticMeshActor_3956",
+      "original_post": "StaticMeshActor_3957",
+      "board": "L3Signs_TextRenderActor_43_Board",
+      "post": "L3Signs_TextRenderActor_43_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_196",
+      "ground_z": 1800.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_44",
+      "text": "CP6",
+      "original_board": "StaticMeshActor_3958",
+      "original_post": "StaticMeshActor_3959",
+      "board": "L3Signs_TextRenderActor_44_Board",
+      "post": "L3Signs_TextRenderActor_44_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_231",
+      "ground_z": 2400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_45",
+      "text": "StairB",
+      "original_board": "StaticMeshActor_3960",
+      "original_post": "StaticMeshActor_3961",
+      "board": "L3Signs_TextRenderActor_45_Board",
+      "post": "L3Signs_TextRenderActor_45_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_231",
+      "ground_z": 2400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_46",
+      "text": "AnchorA",
+      "original_board": "StaticMeshActor_3962",
+      "original_post": "StaticMeshActor_3963",
+      "board": "L3Signs_TextRenderActor_46_Board",
+      "post": "L3Signs_TextRenderActor_46_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_266",
+      "ground_z": 2900.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_47",
+      "text": "AnchorB",
+      "original_board": "StaticMeshActor_3964",
+      "original_post": "StaticMeshActor_3965",
+      "board": "L3Signs_TextRenderActor_47_Board",
+      "post": "L3Signs_TextRenderActor_47_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_268",
+      "ground_z": 2500.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_48",
+      "text": "CP7",
+      "original_board": "StaticMeshActor_3966",
+      "original_post": "StaticMeshActor_3967",
+      "board": "L3Signs_TextRenderActor_48_Board",
+      "post": "L3Signs_TextRenderActor_48_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_289",
+      "ground_z": 2805.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_49",
+      "text": "M8",
+      "original_board": "StaticMeshActor_3968",
+      "original_post": "StaticMeshActor_3969",
+      "board": "L3Signs_TextRenderActor_49_Board",
+      "post": "L3Signs_TextRenderActor_49_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_289",
+      "ground_z": 2805.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_50",
+      "text": "Shortcut",
+      "original_board": "StaticMeshActor_3970",
+      "original_post": "StaticMeshActor_3971",
+      "board": "L3Signs_TextRenderActor_50_Board",
+      "post": "L3Signs_TextRenderActor_50_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_307",
+      "ground_z": 2800.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_51",
+      "text": "ShortcutBack",
+      "original_board": "StaticMeshActor_3972",
+      "original_post": "StaticMeshActor_3973",
+      "board": "L3Signs_TextRenderActor_51_Board",
+      "post": "L3Signs_TextRenderActor_51_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_180",
+      "ground_z": 1400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_52",
+      "text": "TimedReturn",
+      "original_board": "StaticMeshActor_3974",
+      "original_post": "StaticMeshActor_3975",
+      "board": "L3Signs_TextRenderActor_52_Board",
+      "post": "L3Signs_TextRenderActor_52_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_620",
+      "ground_z": 2100.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_53",
+      "text": "R0 OLD STREET",
+      "original_board": "StaticMeshActor_3976",
+      "original_post": "StaticMeshActor_3977",
+      "board": "L3Signs_TextRenderActor_53_Board",
+      "post": "L3Signs_TextRenderActor_53_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_0",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_54",
+      "text": "R1 FOUNTAIN",
+      "original_board": "StaticMeshActor_3978",
+      "original_post": "StaticMeshActor_3979",
+      "board": "L3Signs_TextRenderActor_54_Board",
+      "post": "L3Signs_TextRenderActor_54_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_1",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_55",
+      "text": "R2 TERRACE / N3",
+      "original_board": "StaticMeshActor_3980",
+      "original_post": "StaticMeshActor_3981",
+      "board": "L3Signs_TextRenderActor_55_Board",
+      "post": "L3Signs_TextRenderActor_55_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_25",
+      "ground_z": 1000.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_56",
+      "text": "R3 CANAL SEALS",
+      "original_board": "StaticMeshActor_3982",
+      "original_post": "StaticMeshActor_3983",
+      "board": "L3Signs_TextRenderActor_56_Board",
+      "post": "L3Signs_TextRenderActor_56_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_26",
+      "ground_z": 100.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_57",
+      "text": "R4 UPPER DECK",
+      "original_board": "StaticMeshActor_3984",
+      "original_post": "StaticMeshActor_3985",
+      "board": "L3Signs_TextRenderActor_57_Board",
+      "post": "L3Signs_TextRenderActor_57_Post",
+      "world": "Reality",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_27",
+      "ground_z": 2200.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_58",
+      "text": "M1 MEMORY HUB",
+      "original_board": "StaticMeshActor_3986",
+      "original_post": "StaticMeshActor_3987",
+      "board": "L3Signs_TextRenderActor_58_Board",
+      "post": "L3Signs_TextRenderActor_58_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_91",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_59",
+      "text": "M2 MIRROR ALLEYS",
+      "original_board": "StaticMeshActor_3988",
+      "original_post": "StaticMeshActor_3989",
+      "board": "L3Signs_TextRenderActor_59_Board",
+      "post": "L3Signs_TextRenderActor_59_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_155",
+      "ground_z": 0.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_60",
+      "text": "M3 ROOFTOPS",
+      "original_board": "StaticMeshActor_3990",
+      "original_post": "StaticMeshActor_3991",
+      "board": "L3Signs_TextRenderActor_60_Board",
+      "post": "L3Signs_TextRenderActor_60_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_172",
+      "ground_z": 950.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_61",
+      "text": "M4 CANAL INNER",
+      "original_board": "StaticMeshActor_3992",
+      "original_post": "StaticMeshActor_3993",
+      "board": "L3Signs_TextRenderActor_61_Board",
+      "post": "L3Signs_TextRenderActor_61_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_173",
+      "ground_z": 300.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_63",
+      "text": "C0 CLOUD ENTRY",
+      "original_board": "StaticMeshActor_3996",
+      "original_post": "StaticMeshActor_3997",
+      "board": "L3Signs_TextRenderActor_63_Board",
+      "post": "L3Signs_TextRenderActor_63_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_180",
+      "ground_z": 1400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_64",
+      "text": "C1 STAIR A: EAST / NORTH",
+      "original_board": "StaticMeshActor_3998",
+      "original_post": "StaticMeshActor_3999",
+      "board": "L3Signs_TextRenderActor_64_Board",
+      "post": "L3Signs_TextRenderActor_64_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_196",
+      "ground_z": 1800.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_65",
+      "text": "C2 STAIR B: UP / ACROSS",
+      "original_board": "StaticMeshActor_4000",
+      "original_post": "StaticMeshActor_4001",
+      "board": "L3Signs_TextRenderActor_65_Board",
+      "post": "L3Signs_TextRenderActor_65_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_231",
+      "ground_z": 2400.0
+    },
+    {
+      "type": "D",
+      "text_actor": "TextRenderActor_66",
+      "text": "C3 ANCHORS / M8",
+      "original_board": "StaticMeshActor_4002",
+      "original_post": "StaticMeshActor_4003",
+      "board": "L3Signs_TextRenderActor_66_Board",
+      "post": "L3Signs_TextRenderActor_66_Post",
+      "world": "Memory",
+      "arrow_direction": null,
+      "ground_source": "WML3Block_283",
+      "ground_z": 2835.0
+    }
+  ],
+  "original_text_and_gameplay_unchanged": true,
+  "L1_L2_maps_unchanged": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeSignpostApply.umap",
+  "map_sha256": "94459a3918213d2db9c62bbce5b3c6bdd89a2055d3ff1ad4ae3b1c8cbaa4f701",
+  "readback_verified": true,
+  "original_text_count": 74,
+  "posts_grounded": 47,
+  "relocated_region_labels": [
+    {
+      "text_actor": "TextRenderActor_59",
+      "text": "M2 MIRROR ALLEYS",
+      "from_position": [
+        14900.0,
+        7400.0,
+        400.0
+      ],
+      "to_position": [
+        15607.425932214135,
+        7035.5578934071455,
+        400.0
+      ],
+      "host_platform": "AlleyToRoof_8"
+    },
+    {
+      "text_actor": "TextRenderActor_63",
+      "text": "C0 CLOUD ENTRY",
+      "from_position": [
+        29000.0,
+        8700.0,
+        1800.0
+      ],
+      "to_position": [
+        29426.4,
+        8428.0,
+        1800.0
+      ],
+      "host_platform": "C0_Entry"
+    },
+    {
+      "text_actor": "TextRenderActor_64",
+      "text": "C1 STAIR A: EAST / NORTH",
+      "from_position": [
+        31100.0,
+        8650.0,
+        2300.0
+      ],
+      "to_position": [
+        31902.4,
+        8378.0,
+        2300.0
+      ],
+      "host_platform": "C1_StableRoot"
+    },
+    {
+      "text_actor": "TextRenderActor_65",
+      "text": "C2 STAIR B: UP / ACROSS",
+      "from_position": [
+        34200.0,
+        8700.0,
+        2950.0
+      ],
+      "to_position": [
+        34889.8,
+        8378.0,
+        2950.0
+      ],
+      "host_platform": "C2_StableRoot"
+    }
+  ],
+  "audit_pass": 266,
+  "audit_fail": 0
+}

@@ -1,0 +1,63 @@
+{
+  "context": "UE editor offscreen, 1920x1080 window, fixed viewport/camera, 100% screen percentage, 120fps cap, no campaign changes; not a packaged-game benchmark",
+  "frames_per_capture": 300,
+  "warmup_seconds": 5,
+  "cases": [
+    {
+      "round": 1,
+      "count": 1,
+      "mode": "C",
+      "file": "WaterMirrorStyleSolo_C_1_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_C_1_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 1,
+      "mode": "B",
+      "file": "WaterMirrorStyleSolo_B_1_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_B_1_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 16,
+      "mode": "C",
+      "file": "WaterMirrorStyleSolo_C_16_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_C_16_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 16,
+      "mode": "B",
+      "file": "WaterMirrorStyleSolo_B_16_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_B_16_R1.csv"
+    },
+    {
+      "round": 2,
+      "count": 1,
+      "mode": "B",
+      "file": "WaterMirrorStyleSolo_B_1_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_B_1_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 1,
+      "mode": "C",
+      "file": "WaterMirrorStyleSolo_C_1_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_C_1_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 16,
+      "mode": "B",
+      "file": "WaterMirrorStyleSolo_B_16_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_B_16_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 16,
+      "mode": "C",
+      "file": "WaterMirrorStyleSolo_C_16_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\WaterMirrorStyleSolo_C_16_R2.csv"
+    }
+  ]
+}

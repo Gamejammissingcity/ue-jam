@@ -5,6 +5,7 @@ from pathlib import Path
 sub=u.get_editor_subsystem(u.EditorActorSubsystem)
 ls=u.get_editor_subsystem(u.LevelEditorSubsystem)
 assert ls.load_level('/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze')
+assert not any(a.actor_has_tag('L3_ReusableArt') for a in sub.get_all_level_actors()), 'L3 reusable art exists: restore the explicit pre-art backup before regenerating placeholders.'
 for a in sub.get_all_level_actors():
     if isinstance(a,(u.StaticMeshActor,u.TextRenderActor,u.WMNode,u.WMDirector,u.PlayerStart,u.WML2CloudPiece,u.WML2CloudDirector,u.WML3Block)):
         sub.destroy_actor(a)

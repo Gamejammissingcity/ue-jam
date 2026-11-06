@@ -1,0 +1,12 @@
+{
+  "branch": "delivery/l2-cloud-20261028",
+  "commit": "7c5c180cb11d6259ef2a44dd977a3fcd2a34e212",
+  "material": "Content/Art/L2/Sky/M_L2_CyanPaintedSky.uasset",
+  "bytes": 28221,
+  "sha256": "2cc49df5e16839e532f34bc1bd567e3fbe32a97f8a700d8b02aada650ad84cfe",
+  "references": {
+    "Scripts/StyleL2CyanSky.py": "d50682a3fd73c55a35aaf7a1a5eba4ad689f7ae84c31b7d60b149a59442ca25e",
+    "Scripts/RefineL2Sky.py": "b555f6ff76eaaec97bb8d11349a777b86716200f5e417c0f44223258eb0dda45",
+    "SourceArt/L2/Sky/RefinedPaintedSky.hlsl": "52813462e187170fc24b9cbd08a13334543f963c040cd92f97a7af380f5c963c"
+  }
+}

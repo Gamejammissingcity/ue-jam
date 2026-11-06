@@ -1,0 +1,513 @@
+{
+  "source_ref": "7c5c180",
+  "files": [
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Ground_Meadow.uasset",
+      "sha256": "11c66d1fc51ffaa14b08925ed99a3bc02d85c5fc055fede15c562efe4d2c0b88"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Ground_Playable.uasset",
+      "sha256": "a1b6e0d9c2a058c43b9e7d98a4a1c0b30b56c7b1677d20c0eb5d53f03863d378"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Ground_Soil.uasset",
+      "sha256": "4bfb28d8dc06a22fc029b32e3593d1df66b56d90c4fdeecea33086463ff42948"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.uasset",
+      "sha256": "33bdac0bdb5ac4133a6740230fb35469a4b18e9e2c9c270c0b35b3aeef36cac4"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_FarRidge.uasset",
+      "sha256": "b277020ee20daa4589058ff376d26187afde0c509e24ffdf2e1a9d7ee586d88a"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Flowers.uasset",
+      "sha256": "aaccb863b264a91b74707990193a087a198f1eb972b9b5f51e1b52037f3deb49"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Grass.uasset",
+      "sha256": "d9e78e42e06994e60bb7258dc89d94cc9359d4c635567599b3c66c8b51ac063d"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Leaves.uasset",
+      "sha256": "de5721a9a52e0f0316d806637175725da5a6491ed717d9cbb848e4a57af5f7f2"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.uasset",
+      "sha256": "af1c775a91a9fd01dad7849eed86aec96c011a85b2589a07f0dfdb33030e6b95"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Leaves_TwistedTree.uasset",
+      "sha256": "ed50130f9a03054f0f4986aa587ddb895cb66cb5bc85fe974d3bf090800950f1"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_PathRocks.uasset",
+      "sha256": "fc06da2f74facc969439ae4574c466c2e86b6dd0ef52bf012ff2359360042c92"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Rocks.uasset",
+      "sha256": "921c8d446178587cb87afa511989053ff2fcd6ae4871a692d983f2afbe85cf5e"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/M_L1_GrassLayered.uasset",
+      "sha256": "563a1998940a463d1f6d8f58d9b2a66e9a17ec7874e0ce6ba1f3e07151190898"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/M_L1_GroundCel.uasset",
+      "sha256": "e177e4a930bffbddeb46ce003e0f2f3876902f3c9b155030bd34de93fcf39858"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/M_L1_GroundLayered.uasset",
+      "sha256": "2ccca641b837132b68974fd3e27612a47d887b960d9e7a6532ebd55c79157cd9"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/M_L1_NatureCel.uasset",
+      "sha256": "f5b4ff83af827ca04dd8519f18b21045bd21ff182fad6bdde9b1bd2f241b1f69"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_CoolGreen.uasset",
+      "sha256": "14c87a5d3eddb3acf3eed4c4ef462d333ca0eb63951264ba87f0bb1b673d9020"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Ochre.uasset",
+      "sha256": "d9c87641e4da0de64e62d4ed110ace76e38a8e8a8efc1c39bbcdeed7220d96a8"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Olive.uasset",
+      "sha256": "f20497502b5193f2d908e296dd9350f1a03f1d420074768ea9fad4042431b3b8"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Rust.uasset",
+      "sha256": "77fde3e40f5b8bc2e46c647142ec120444ffd17bb3c6859e92b0b508b4146489"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Sage.uasset",
+      "sha256": "26aef6108ef177ec3bfdb9fe83ac4b3a91ce561da97af8ddd0b4b262aa16a880"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Bush_Terracotta.uasset",
+      "sha256": "7cd4c61e1ae6b859e92fed3a4c349f7c5c5720fe0815ef21c3cbee593fdee091"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.uasset",
+      "sha256": "c8f969e99e34b53333b67d443b19021f29767538933f15895bfd2e2c48e81525"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.uasset",
+      "sha256": "712535eed4f609816a3d4d3af1dcd4487c5d35053e946615ced97d73553c0316"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.uasset",
+      "sha256": "da6960a19e052d93db4854e76b4df3e7a5cedb60729da31dbf2fe2a35d71b455"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Rust.uasset",
+      "sha256": "efb95f2ca6016121586a367e00e81ffaa948d718061370d643ead9e5e77a3241"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.uasset",
+      "sha256": "1bcb3e5aa468e085660d2f059dbde13e49de3e0f97db4f82d057d59af6673a2d"
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Terracotta.uasset",
+      "sha256": "d35356949c1bc10c90252c17289c689aa3769ca3ce3f3522bb66d7f16a7dc34d"
+    },
+    {
+      "path": "Content/Art/L2/CentralGreen/Materials/MI_Tree1_0.uasset",
+      "sha256": "ddb9325ad220c43cdb37178f82a35b14d971b8a3a4d1d67e2de8d6d9fecd566d"
+    },
+    {
+      "path": "Content/Art/L2/CentralGreen/Materials/MI_Tree1_1.uasset",
+      "sha256": "d002c4db046c51362e3e6aa8013dc93c3575d0904948a37a809758664ed45eaa"
+    },
+    {
+      "path": "Content/Art/L2/CentralGreen/Materials/MI_Tree2_0.uasset",
+      "sha256": "894a6b867720b508302f59413df166ccd14d7743d5201ecdccd17e8810298062"
+    },
+    {
+      "path": "Content/Art/L2/CentralGreen/Materials/MI_Tree2_1.uasset",
+      "sha256": "e1a3d9ef7d09b2da984eb429ace1a71271cb328679bd80c2e31a9881a7a13823"
+    },
+    {
+      "path": "Content/Art/L2/CentralGreen/Materials/MI_Tree3_0.uasset",
+      "sha256": "c82fce220e6a7cb9f8fc730b9099675c2816388696687b9d40b5d27925738200"
+    },
+    {
+      "path": "Content/Art/L2/CentralGreen/Materials/MI_Tree3_1.uasset",
+      "sha256": "04173f096475650b1c3e328f9463701721d376b37c9bb497a01ac5be7c7f160c"
+    },
+    {
+      "path": "Content/Art/L2/Detail/Materials/M_Detail_DarkWood.uasset",
+      "sha256": "c639638c27eb513699c79ad275336c42954e44d2fdd83887fa5bcd02068e5a14"
+    },
+    {
+      "path": "Content/Art/L2/Detail/Materials/M_Detail_GablePlaster.uasset",
+      "sha256": "1d52eec1933306209d8387c36b9d7143cda07e6dc6e7a325711e88ea82bebdf2"
+    },
+    {
+      "path": "Content/Art/L2/Detail/Materials/M_Detail_HerbalGreen.uasset",
+      "sha256": "15fdf4a041e89c22ee5a78fd5b77adcba7171e522b7e68fea4e87ac905c5f0a4"
+    },
+    {
+      "path": "Content/Art/L2/Detail/Materials/M_PharmacyRoof_TileScale.uasset",
+      "sha256": "e651413ccd5033ee7b7c8c73ff56f9c07672ca80f98126ef02926b512fc0d14f"
+    },
+    {
+      "path": "Content/Art/L2/Detail/Materials/M_RoadEdge_MudMoss.uasset",
+      "sha256": "978faa87e1a9b122604c5bf9c16176558e90c91f63b1535392087f39da9812e8"
+    },
+    {
+      "path": "Content/Art/L2/Detail/Materials/M_TerraceStone_World200cm.uasset",
+      "sha256": "c58356266d16ad4af3f90c4d19186ef700cd5cd729526daaa7512dd5e4c7d427"
+    },
+    {
+      "path": "Content/Art/L2/Ground/M_L2_Grass_0.uasset",
+      "sha256": "c09b68a33a7833fbe98d937bf9fd9bdf2d76aaa1099320d220910f66a5ae77ac"
+    },
+    {
+      "path": "Content/Art/L2/Ground/M_L2_Grass_1.uasset",
+      "sha256": "8799b402a425a90c4784dc78bf6ce86bd212f13a1517acb7522f267edf661c4e"
+    },
+    {
+      "path": "Content/Art/L2/Ground/M_L2_Grass_2.uasset",
+      "sha256": "c3fc3291184917b75dc52e8a5876a6a9daf1d51727da0661d3753703bef9a11a"
+    },
+    {
+      "path": "Content/Art/L2/Ground/M_L2_StoneRoad.uasset",
+      "sha256": "a322057bcb49b6039a4b0b9eda7978fbd13282cac36d3c168792d2ca9e78be3d"
+    },
+    {
+      "path": "Content/Art/L2/Ground/Meshes/SM_L2_GrassTuft.uasset",
+      "sha256": "a5814835860df91c61f45b960023537042a17fbb4003f15c98a8ecb5e79a80fc"
+    },
+    {
+      "path": "Content/Art/L2/Ground/Textures/T_L2_StoneRoad_BaseColor.uasset",
+      "sha256": "a5b6ea6df6925e0cb21bdfdf197244606c756b731651dee70e09faec541bbe7e"
+    },
+    {
+      "path": "Content/Art/L2/Ground/Textures/T_L2_StoneRoad_Normal.uasset",
+      "sha256": "c8f11ad21a22ad17c4ddf71409a544f6b0dd68f86f66fc37aa31516261e9ab25"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Flowers.uasset",
+      "sha256": "67181163f6402afb8920b96cf28ce6a9caa1b37950089e8a4fc75c8d6ede96aa"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.uasset",
+      "sha256": "0c963f6de64c23da0f110371e3c06f40b9c79e3c2a69e4ad5862451fd5de702f"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass_Dry.uasset",
+      "sha256": "13e37e6343f9b3c42ace09bbc7a8317e7eca678d5f30b546b7984f84636b3408"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass_GrayGreen.uasset",
+      "sha256": "e1fa5591283efce6fe6baab55f782a7c71156541e13e24f418c456017524af5a"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.uasset",
+      "sha256": "f04f6e38fd19b91a03e7f524237cc105b2be61d3318abe5f841aee1ea4afe921"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_PathRocks.uasset",
+      "sha256": "b0993786689c7b381529e82aa9caebc23dab6ba391e04229732ab77cf02843e4"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Rocks.uasset",
+      "sha256": "14eed17336db45d443cb9280e3cccb3cd0d9de5a5cae2d0ee1cb2189559c4c7b"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Flowers.uasset",
+      "sha256": "d07c0b9099fc7d21ebd9f2f4b8f3eb5f373b0d0e0642ac1f03a1a3452e2dbe7c"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Grass.uasset",
+      "sha256": "197c266d7964b1196260b2c7b6754942fa4084f929ba7e2436a04ebbaed6c49f"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Leaves.uasset",
+      "sha256": "62e6d62756b45fe58aedc9accbba155d16234defaa1c8e379d9f5a5cb2b807bf"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_PathRocks.uasset",
+      "sha256": "a781e0fff3b39a30ef946b9c223bd7cbe6959cd303bf601d4e2e39705c1cec0f"
+    },
+    {
+      "path": "Content/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Rocks.uasset",
+      "sha256": "05cca6af7ebdff54b7ffc13741480d6442b0f89d9759eb44a7cf92ac333b23ec"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Props/T_Page_Noise.uasset",
+      "sha256": "0c2aa19623dd1f7e8ca7959c10a1a734c7dc6437d8f3b9aec1a03e37e97382a3"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Props/T_Trim_Cloth_BaseColor.uasset",
+      "sha256": "cbaadb46d2178cbcd5891b0e56037f8712b4c1ad5a27a0b29b5b112ee165ef9c"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Props/T_Trim_Furniture_BaseColor.uasset",
+      "sha256": "e260ff2f30c16bfef0186d6b9a063f544251cb967c5d3e2a39bcdc3e2da332bc"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Props/T_Trim_Metal_BaseColor.uasset",
+      "sha256": "4874f253ea3696a3d7c4c17e90d98eecba953f0bfc1728177631ace15bb10bea"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Props/T_Trim_Props_BaseColor.uasset",
+      "sha256": "ad5fd2325602d835630382d2009bda0381b3a03681fe02ff1d050424a51fb4fb"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Village/T_Brick_BaseColor.uasset",
+      "sha256": "200089e35d92bf79d15ba0414968474c9281282df441985879725a514072ff8f"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Village/T_Plaster_BaseColor.uasset",
+      "sha256": "ef9a7154236869c3fb3fe35cbe558ced6dbbf1467a1c4809cd656ee88277cb56"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Village/T_RockTrim_BaseColor.uasset",
+      "sha256": "30e90c849bce0339a48e638158288a90ece52136ffe338fa33024c52f864fc1d"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Village/T_RoundTiles_BaseColor.uasset",
+      "sha256": "9421e44b45adfdbae36deaf4c607f958050956fafb9568561d0824e2af9fe515"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Village/T_VineLeaf_png.uasset",
+      "sha256": "65cbf6fcbb9c4d84595d7585cfb7e3b9ed1dcc39022a66d242c005f0de773f16"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Textures/Village/T_WoodTrim_BaseColor.uasset",
+      "sha256": "be0b5024a088867454a851f6b453032c53468f35460f278ebaf82135197b3f8c"
+    },
+    {
+      "path": "Content/Art/L2/Town/Textures/T_MetalOrnaments_BaseColor.uasset",
+      "sha256": "8ead1cd9d004762cf58f205fa65fb826a1fda985c9efba11f339f6cc40a5862f"
+    },
+    {
+      "path": "Content/Art/L2/Town/Textures/T_UnevenBrick_BaseColor.uasset",
+      "sha256": "9df273eedeff2e6ec93a144ff535a778e035e36d55f452fa5a447f1bceb33540"
+    },
+    {
+      "path": "Content/Art/L2/Town/Textures/T_WoodTrim_BaseColor.uasset",
+      "sha256": "8e380b8ed56a90eb95751e89bc9e49db691abd3f4680bbe4a6f7962ddec9baa6"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.uasset",
+      "sha256": "6121fd6dfc12c0da50a9436730eb861e6b5b29bf5a73c27faaa37948bb7b0d0d"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_PilotMeadow_Parent.uasset",
+      "sha256": "e415ef52960ee69dab3aa08b18e6731b280bf471825318068b63976db6d83312"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_Tree_0_CommonTree_1.uasset",
+      "sha256": "56e76ab2db74e2a1aaca42fb32a1fe91e64c596ae801c4d7cd75d133658d1950"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_Tree_0_CommonTree_2.uasset",
+      "sha256": "43747fd2b03267d67b04b10ee40fb98dd3f4dbe325ea9eac9721f20ad81321fd"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_Tree_0_CommonTree_3.uasset",
+      "sha256": "00a989c24d126de52c9b4f34d00dea2b302f84f9b9390b97a7928eb8deaac889"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_Tree_1_CommonTree_1.uasset",
+      "sha256": "2138412f79e0246715fee267406db4a34b976b0d6c2d40a8f1d552368f04d0e9"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_Tree_1_CommonTree_2.uasset",
+      "sha256": "b2c7526ce38609b871a7e2c1d4c0b8f0d8cdf2ced610ba558719c27345f2b8e0"
+    },
+    {
+      "path": "Content/Art/L2/VegetationPilot/Materials/MI_Tree_1_CommonTree_3.uasset",
+      "sha256": "2f479643c53ee7b5531928e6c1a7f350ebd296682157590bdfe72f94c3164af7"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Bark_NormalTree.uasset",
+      "sha256": "8bc7689cca06a9739fa03d9ad6272677ee75ee7b2799ee1778ffcaccffb82658"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Flowers.uasset",
+      "sha256": "4aa2ae474e6814e074c6d3908a3849d3c8a0d9a03ead86d43b2b6319854fed5e"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Grass.uasset",
+      "sha256": "e1b80fc38aa86b01943cdfd3ada398b439a264d9b3267aae7b69e69e660707d3"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Leaves.uasset",
+      "sha256": "e68a35f310543316a199477c3874beb314d59a2a0439c04f88048fca8e1cb111"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Leaves_NormalTree.uasset",
+      "sha256": "9ec097619d04a26f5841f4c0a4c4e871a73a84dc07542f3631ebd5d9ecf6c51a"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Leaves_TwistedTree.uasset",
+      "sha256": "481732eb56d7c4b5238e969039a4a1c29f76ab62146ef8df6ae8d172350b9ede"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_PathRocks.uasset",
+      "sha256": "efccbb00c2e07af3e831eb25f866c091a8e1fc05eb40b4e7b9d78afe3b476919"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Materials/M_Rocks.uasset",
+      "sha256": "f0ad9b11e0a78170b8225526f7a86317ac81a52d251c8635a75e7c2792a32bde"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Bush_Common.uasset",
+      "sha256": "c18bb373b8df82095950f953727d7504e44a91574d25c6babc92a5571602bb67"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Bush_Common_Flowers.uasset",
+      "sha256": "ab0e4a42754082c9796a34b6fb388373bf3942e5411f67007f69d0c688829795"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Clover_2.uasset",
+      "sha256": "43e0dbab43222d8222ae2825829357e862bbb4c30cb1285d6924c2932aef1da1"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.uasset",
+      "sha256": "071c536d3f3bb89ec0c7d866894427bc43828bf297d287833dbc1d95e34a2932"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.uasset",
+      "sha256": "e76c9eb48256e79b069ab8f0aaf42ca4b66a5d0095e0278f7eb5940ef6b147a5"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.uasset",
+      "sha256": "67d3e82c66fb21fe6cd85a11aad4c3b6f62c4ea1f9e92a376430aef8642ead99"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_CommonTree_4.uasset",
+      "sha256": "0f32a7b4b3ce48521fe707b51b8ff465db909ce0e71e26f4305a731deed5b595"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_CommonTree_5.uasset",
+      "sha256": "642430a1d01a929de463300fb8fb3654369f2f152818dde524ecd6135bb540db"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Fern_1.uasset",
+      "sha256": "e738611177099365e2828f3c899a5ada40d728413da774fe4ce69c73f1433c16"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Flower_3_Group.uasset",
+      "sha256": "f0c39e6c7ca0efb531df45cd62f48f2626bbb9ca7f30b985cf8e4be996f921d8"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short.uasset",
+      "sha256": "e7e377c88c69be7662e9852d672f06a60b4984970ec798e9b542f63ceccb82aa"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Tall.uasset",
+      "sha256": "19b3b2ee54c71937d3e21ab45a10bc38c7cc45696eb0997117348ebf0affefd9"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_1.uasset",
+      "sha256": "df67eda47d6b00079100af6d52578c80fbb2b50f655c2ed5593bab26bbec3778"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_2.uasset",
+      "sha256": "24bdb8b3eb59c244997c23099cb55be8eb3cb5dcfa38bdc98a0718799ce346c1"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_3.uasset",
+      "sha256": "9a2919e25372a1456fb3ed53daca39db89fe7512551d559b9e21274f5c594ba5"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pine_1.uasset",
+      "sha256": "f47649c46ff429653fb3999951f56960a661fff5beb818f8b69807b1eaaf8a0d"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pine_2.uasset",
+      "sha256": "5303d97dfa1447118bb14bd1b70e0972349c6412d5998832e22937cbfbdb58ad"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pine_3.uasset",
+      "sha256": "507bac20473130750d8c7ce1f480656521784e21e2363243484b127d27782c0d"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pine_4.uasset",
+      "sha256": "51d077fab577a0ddcbb2839aa1dabd40b8a74877d0637585200bba051f724195"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Pine_5.uasset",
+      "sha256": "41cab9df4c88c5b613139a7271f2daa00f93ba466b8949796ff17520586730a1"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Plant_1.uasset",
+      "sha256": "c92a988f8710bdad238639c2105d0930f802d95634204446f1e6b688df8ec963"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Plant_7.uasset",
+      "sha256": "71edc91340835005d9e70ab9b633f8e46dc449669f5dc055e4f8602b648a1729"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.uasset",
+      "sha256": "4c3a5052c412bbe3f94c6f6018ebb01709173f62d63e2997cc8b2ffa79949d6e"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.uasset",
+      "sha256": "3b013ec24ae42de75d6cd6b30523a771d042a605fab7fcffde54001fda59c705"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.uasset",
+      "sha256": "ce377e0208508d0bcebdac1e7e338cd6ed37828f0db6e148a827398a0fdfb86d"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_TwistedTree_1.uasset",
+      "sha256": "92363d4e99fd6e68326e3cc2ac1a8bbbc01d384350e885710c14c047aaebfcef"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_TwistedTree_2.uasset",
+      "sha256": "e5981f9b1a77e499581fd76d5765a2c81bc93c7bd301854d8bb2566f2d3ec3ab"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Meshes/SM_TwistedTree_3.uasset",
+      "sha256": "3f2b20cd2c2a4f4f64069cee5d33aa3e11dbb73d2a44461f12295f6554b4a787"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Bark_NormalTree.uasset",
+      "sha256": "d2a634ba5c34040bf9e9dfa505f333385f7cf0e8c0b9e20b8397e23a85d01b41"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Bark_TwistedTree.uasset",
+      "sha256": "c77a38a2a51c5a6a4e04d40cc68175f55eade8cdb34e7062596684de8c278a32"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Flowers.uasset",
+      "sha256": "c6603b70cd0c9ea5db5a8062b084b936afc251b80bd2c19139f284c71556eb1e"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Grass.uasset",
+      "sha256": "813b4796b8463b70233546ad32e51673795b8a835b6cfdb94adf0a9c6aeeb0d4"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Leaf_Pine_C.uasset",
+      "sha256": "5c608e1f1f8eb4c326ba0b9452798dd23018f84d1800093a43915c73125a9230"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Leaves.uasset",
+      "sha256": "c779587213f44e7fd1f2dc22c42a92451f72a5a92a61a2cb8586cd53ae7d9439"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Leaves_NormalTree_C.uasset",
+      "sha256": "10246f01bc49266075d777396fbd614b337783212f7e4aca1e335e993471f689"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Leaves_TwistedTree_C.uasset",
+      "sha256": "0f72ad8fa684badda4b5bcde3a3f4cc25525f7fb37ebcbb5f31a806ea8e61d0c"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_PathRocks_Diffuse.uasset",
+      "sha256": "c81fe1e41cfe15edb4f45e96abdd37dd736e90ffa9fa6ecbd3e71744aed84ec3"
+    },
+    {
+      "path": "Content/Art/Quaternius/Nature/Textures/T_Rocks_Diffuse.uasset",
+      "sha256": "cd3bfddf256fe070167e569f45953f6c1f1a54c12a54e4e403f157fc6ef5345e"
+    }
+  ]
+}

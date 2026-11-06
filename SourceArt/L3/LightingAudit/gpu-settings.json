@@ -1,0 +1,9 @@
+{
+  "r.DynamicGlobalIlluminationMethod": 0,
+  "r.ReflectionMethod": 2,
+  "r.GenerateMeshDistanceFields": 0,
+  "r.Shadow.Virtual.Enable": 0,
+  "sg.GlobalIlluminationQuality": 3,
+  "sg.ShadowQuality": 3,
+  "sg.ReflectionQuality": 3
+}

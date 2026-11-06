@@ -1,0 +1,23 @@
+[
+  {
+    "name": "MaterialExpressionVertexNormalWS_0",
+    "type": "MaterialExpressionVertexNormalWS"
+  },
+  {
+    "name": "MaterialExpressionCustom_0",
+    "type": "MaterialExpressionCustom",
+    "code": "float t=smoothstep(-0.25,0.8,normalize(CloudNormal).z); return lerp(float3(0.22,0.28,0.35),float3(0.30,0.285,0.255),t);"
+  },
+  {
+    "name": "MaterialExpressionMultiply_0",
+    "type": "MaterialExpressionMultiply"
+  },
+  {
+    "name": "MaterialExpressionConstant_0",
+    "type": "MaterialExpressionConstant"
+  },
+  {
+    "name": "MaterialExpressionConstant_1",
+    "type": "MaterialExpressionConstant"
+  }
+]

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:/Users/tiany/.codex-clean/worktrees/l3-public-interfaces/ue-gj/Scripts/BenchmarkL3FountainSample.py", line 63, in tick
+    elif elapsed>60:raise RuntimeError('CSV timeout')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CSV timeout

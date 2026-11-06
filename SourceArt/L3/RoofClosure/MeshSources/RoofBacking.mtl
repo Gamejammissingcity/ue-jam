@@ -1,0 +1,4 @@
+newmtl RoofSurface
+Kd 0.3 0.3 0.3
+newmtl WallSurface
+Kd 0.7 0.7 0.6

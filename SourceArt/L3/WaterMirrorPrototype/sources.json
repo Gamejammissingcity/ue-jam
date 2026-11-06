@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ProcTexture",
+    "url": "https://proctexture.com/pbr-packs/water/water-surface.zip",
+    "page": "https://proctexture.com/textures/water/surface-water/water-surface",
+    "license": "CC0 1.0 (see bundled license and archived page)",
+    "sha256": "ebd1276ca7475ae028335d8f2ff3b3d3b179e50e7a4ad73bb3d1f0d234c727d6",
+    "files": [
+      "water-water-surface-1k/baseColor.png",
+      "water-water-surface-1k/height.png",
+      "water-water-surface-1k/normal.png",
+      "water-water-surface-1k/roughness.png",
+      "water-water-surface-1k/ambientOcclusion.png"
+    ]
+  },
+  {
+    "name": "GodotLearning",
+    "url": "https://godotlearning.com/library/stylized-water/stylized-water.zip",
+    "page": "https://godotlearning.com/shaders/stylized-water",
+    "license": "CC0 1.0 (see bundled license and archived page)",
+    "sha256": "3aa13862466a27624e64d9f10795410adf5d8f9adb366faa7deb61f8df8bffe7",
+    "files": [
+      "LICENSE.txt",
+      "README.md",
+      "stylized_water.gdshader",
+      "water_normal_a.png",
+      "water_normal_a.png.import",
+      "water_normal_b.png",
+      "water_normal_b.png.import"
+    ]
+  }
+]

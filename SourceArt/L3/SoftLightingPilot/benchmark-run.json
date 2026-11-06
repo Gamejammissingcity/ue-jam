@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "mode": "A",
+      "round": 1,
+      "file": "SoftLightingPilot_A_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\SoftLightingPilot_A_R1.csv"
+    },
+    {
+      "mode": "B",
+      "round": 1,
+      "file": "SoftLightingPilot_B_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\SoftLightingPilot_B_R1.csv"
+    },
+    {
+      "mode": "B",
+      "round": 2,
+      "file": "SoftLightingPilot_B_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\SoftLightingPilot_B_R2.csv"
+    },
+    {
+      "mode": "A",
+      "round": 2,
+      "file": "SoftLightingPilot_A_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\SoftLightingPilot_A_R2.csv"
+    }
+  ],
+  "frames": 300,
+  "context": "Single offscreen Unreal Editor, 1920x1080 window, 100% screen percentage, 120fps cap; editor GPUTime includes UI. Identical corner geometry and instances, A/B/B/A order. Both use stable PCF shadows; no Lumen or volumetric fog enabled.",
+  "campaign_maps_and_shared_assets_unchanged": true
+}

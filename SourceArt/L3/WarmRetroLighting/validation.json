@@ -1,0 +1,41 @@
+{
+  "original_actors_preserved": 4232,
+  "preserved_instances": 19504,
+  "lights": [
+    {
+      "actor": "DirectionalLight_0",
+      "label": "DirectionalLight",
+      "type": "DirectionalLight",
+      "intensity": 65000.0,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "cast_shadows": true,
+      "use_temperature": true,
+      "temperature": 4800.0
+    },
+    {
+      "actor": "SkyLight_0",
+      "label": "SkyLight",
+      "type": "SkyLight",
+      "intensity": 1.5,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "cast_shadows": true
+    }
+  ],
+  "runtime_settings": {
+    "reality_sun_temperature": 4800.0,
+    "memory_sun_temperature": 5200.0,
+    "reality_sky_intensity": 1.5,
+    "memory_sky_intensity": 1.0
+  },
+  "all_geometry_materials_collision_and_interactions_preserved": true,
+  "light_count": 2,
+  "map_sha256": "c8f127aa0c246f0b6aa1bc1647cbd0b4ed87685a82c84dcff13165c44ca5bb54"
+}

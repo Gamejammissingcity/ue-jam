@@ -1,0 +1,236 @@
+[
+  {
+    "group": "anchor",
+    "file": "1.png",
+    "size": [
+      1880,
+      440
+    ],
+    "sha256": "06ab6b5487f7009a0b63fc0c3f9a0dccb007af5917ec87f9d4564ac964dfbe06"
+  },
+  {
+    "group": "anchor",
+    "file": "2.png",
+    "size": [
+      1880,
+      440
+    ],
+    "sha256": "729fb610040397c0e3d566ca7a16ac9eee51c2c1a8d02fa94bbb07af194391ea"
+  },
+  {
+    "group": "anchor",
+    "file": "3.png",
+    "size": [
+      1880,
+      440
+    ],
+    "sha256": "bca010236515c686e0f18a303e817355bb81ef693f658c1107ccaac1cd55d085"
+  },
+  {
+    "group": "anchor",
+    "file": "4.png",
+    "size": [
+      1880,
+      440
+    ],
+    "sha256": "660d6aae27ae073bfcd2bf7ad4966ab881a400ee830d89da8d6dfd662bdab531"
+  },
+  {
+    "group": "anchor",
+    "file": "5.png",
+    "size": [
+      1880,
+      440
+    ],
+    "sha256": "bc29e5d931cd98afc5b569a3c4df8398b97bae6f3e8be08a1bef5ece465e935c"
+  },
+  {
+    "group": "anchor",
+    "file": "6.png",
+    "size": [
+      1880,
+      440
+    ],
+    "sha256": "e000ea0552cbb4dded982e105bfe1caa1ce6f861b45e766ac7e6103438a7259d"
+  },
+  {
+    "group": "ARCHIVE MAP",
+    "file": "1.png",
+    "size": [
+      1840,
+      384
+    ],
+    "sha256": "a4d44fd112628a8d31373d6e2ffa81f7c39832928e48443a9a890ea56598093c"
+  },
+  {
+    "group": "ARCHIVE MAP",
+    "file": "2.png",
+    "size": [
+      1840,
+      384
+    ],
+    "sha256": "94701b1e48894985a947ec33fc2637780650368f538aeb5a08d45a4f3272718d"
+  },
+  {
+    "group": "FINAL COURT",
+    "file": "1.png",
+    "size": [
+      1640,
+      360
+    ],
+    "sha256": "f2b6bb8567baf943b3e99a10c4a6a94d87b77c643a1451e6d85aaeef21bcbfd8"
+  },
+  {
+    "group": "FINAL COURT",
+    "file": "2.png",
+    "size": [
+      1640,
+      360
+    ],
+    "sha256": "2614b3d31f8cef62bbb065d3f1905b94a61c5ff76f4d6ec8d00f3af413c53169"
+  },
+  {
+    "group": "OLD BRIDGE RECORD",
+    "file": "1.png",
+    "size": [
+      1920,
+      352
+    ],
+    "sha256": "71e0ba3ee9076deb27ae2876c0c155c97d7543e4a6d8a0daebf4dea95d6b7e37"
+  },
+  {
+    "group": "OLD BRIDGE RECORD",
+    "file": "2.png",
+    "size": [
+      1920,
+      352
+    ],
+    "sha256": "22ed88fa7a18b8c2edb7805406bd6cdae2ea469536e391215a58b4ae3b99dacb"
+  },
+  {
+    "group": "OLD BRIDGE RECORD",
+    "file": "3.png",
+    "size": [
+      1920,
+      352
+    ],
+    "sha256": "63875fc1c68a0c7b7910e335e360fa08db466698d0accb8c0cd477284d941e3f"
+  },
+  {
+    "group": "OLD BRIDGE RECORD",
+    "file": "4.png",
+    "size": [
+      1920,
+      352
+    ],
+    "sha256": "a2912967eb9a4c3357769bdafde9df8cd5a1528925c2556fda347512a82a984e"
+  },
+  {
+    "group": "RETURN",
+    "file": "1.png",
+    "size": [
+      1640,
+      360
+    ],
+    "sha256": "398654dbfe3fa36246b8539e31426e8b5684521d9d4d133ff4fe3f2962243794"
+  },
+  {
+    "group": "RETURN",
+    "file": "2.png",
+    "size": [
+      1640,
+      360
+    ],
+    "sha256": "d4f7b15fa2deed358fbcfae3b7e86c44e0d348210ce55b3a888fe940d94d68d4"
+  },
+  {
+    "group": "TOWN ARCHIVE",
+    "file": "1.png",
+    "size": [
+      1800,
+      300
+    ],
+    "sha256": "bca400a0f9ebd4793867adb1c076128067ce7bc44fc9e1d05ee7e377799df3fc"
+  },
+  {
+    "group": "TOWN ARCHIVE",
+    "file": "2.png",
+    "size": [
+      1800,
+      300
+    ],
+    "sha256": "88c5e707e18c4c115f9c9c08a3426feeb72982b243bcb6d3216884647aa7413e"
+  },
+  {
+    "group": "WEST",
+    "file": "1.png",
+    "size": [
+      2680,
+      240
+    ],
+    "sha256": "2a5c617826eb4631d609699aa1e4bb6cd0242029f1d3e26f93b966b9dce5fcaf"
+  },
+  {
+    "group": "WEST",
+    "file": "2.png",
+    "size": [
+      2680,
+      240
+    ],
+    "sha256": "de80acea4f138e989702cee7895035504e6c40df2c910e1788ecbcd2960e2fe7"
+  },
+  {
+    "group": "分路牌",
+    "file": "1.png",
+    "size": [
+      2000,
+      520
+    ],
+    "sha256": "40842cc48e264f512cffa7a8e501c8088199a851caeaf55e7ff8131a82531237"
+  },
+  {
+    "group": "分路牌",
+    "file": "2.png",
+    "size": [
+      2000,
+      520
+    ],
+    "sha256": "6e0798538f2999a262bd9e1226016c85ad19c5624733cd10dcd87c110aa20ca0"
+  },
+  {
+    "group": "分路牌",
+    "file": "3.png",
+    "size": [
+      2000,
+      520
+    ],
+    "sha256": "6812e67a9094ce705f2d33dfdeee8c5474920d016f93e4ba8b01d73b8834e40c"
+  },
+  {
+    "group": "分路牌",
+    "file": "4.png",
+    "size": [
+      2000,
+      520
+    ],
+    "sha256": "6395ade4c0017b372b062ec9433a50649098206088a6530b13bd3926b9201f48"
+  },
+  {
+    "group": "分路牌",
+    "file": "5.png",
+    "size": [
+      2000,
+      520
+    ],
+    "sha256": "160ba29e9bc3debdd4adfef3caadd0fa8cf84c75dfa86e029c811561b519b387"
+  },
+  {
+    "group": "分路牌",
+    "file": "6.png",
+    "size": [
+      2000,
+      520
+    ],
+    "sha256": "bba25ce2c6e86782c408540cd85fe8719d1ffb887347eb405aa7a9d0994ad3b2"
+  }
+]

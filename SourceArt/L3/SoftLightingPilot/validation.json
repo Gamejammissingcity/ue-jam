@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "mode": "A",
+      "map": "/Game/WaterMirrorTown/Levels/Tests/L3_SoftLighting_Baseline",
+      "static_geometry": 163,
+      "instances": 2479,
+      "text_actors": 4,
+      "sun_intensity": 100000.0,
+      "exposure": -14.0,
+      "sky_dome": false
+    },
+    {
+      "mode": "B",
+      "map": "/Game/WaterMirrorTown/Levels/Tests/L3_SoftLighting_Animation",
+      "static_geometry": 163,
+      "instances": 2479,
+      "text_actors": 4,
+      "sun_intensity": 55000.0,
+      "exposure": -13.5,
+      "sky_dome": true
+    }
+  ],
+  "geometry_and_instances_identical": true,
+  "original_textures_and_tints_preserved": true,
+  "campaign_maps_and_shared_assets_unchanged": true
+}

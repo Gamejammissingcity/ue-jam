@@ -1,0 +1,10 @@
+{
+  "maps_unchanged": true,
+  "views": [
+    "01_evidence",
+    "02_map_title",
+    "03_west_choice",
+    "04_return",
+    "05_anchor"
+  ]
+}

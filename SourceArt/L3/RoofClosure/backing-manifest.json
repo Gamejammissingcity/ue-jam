@@ -1,0 +1,163 @@
+[
+  {
+    "name": "SM_L3RoofBacking00",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking00.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -301,
+      301,
+      -401,
+      401
+    ],
+    "bottom": 1068,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking01",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking01.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -301,
+      301,
+      -401,
+      401
+    ],
+    "bottom": 888,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking02",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking02.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -501,
+      501,
+      -401,
+      401
+    ],
+    "bottom": 1378,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking03",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking03.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -311,
+      311,
+      -351,
+      351
+    ],
+    "bottom": 1568,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.SM_SM_L2_Building03",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking04",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking04.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -501,
+      501,
+      -601,
+      601
+    ],
+    "bottom": 1138,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking05",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking05.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -501,
+      501,
+      -401,
+      401
+    ],
+    "bottom": 958,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking06",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking06.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -401,
+      401,
+      -401,
+      401
+    ],
+    "bottom": 1238,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3RoofBacking07",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3RoofBacking07.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -311,
+      311,
+      -351,
+      351
+    ],
+    "bottom": 1638,
+    "source_mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.SM_SM_L2_Building07",
+    "ray_checks": 195,
+    "remaining_misses": 0
+  },
+  {
+    "name": "SM_L3ArchiveRoofBacking",
+    "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshSources\\SM_L3ArchiveRoofBacking.obj",
+    "vertices": 578,
+    "triangles": 1152,
+    "boundary_edges": 0,
+    "obj_y_reflected_for_unreal": true,
+    "rect": [
+      -385.2971430091219,
+      385.2971430091219,
+      -406.1880712890626,
+      431.94983886718745
+    ],
+    "bottom": -83.46478045428239,
+    "source_mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+    "archive": true
+  }
+]

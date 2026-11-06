@@ -1,0 +1,16 @@
+{
+  "formal_scene_unchanged": true,
+  "benches": 7,
+  "bench_basic_parts": 28,
+  "street_lamps": 7,
+  "street_lamp_basic_parts": 21,
+  "outdoor_mirror_frames": 14,
+  "outdoor_mirror_frame_parts": 70,
+  "mirror_basins": 14,
+  "checkpoint_marker_groups": 8,
+  "checkpoint_corner_blocks": 32,
+  "bench_candidate": "SM_Bench: backless, verified visually",
+  "lamp_candidate": "SM_Lantern_Wall: requires pole and light core",
+  "secondary_lantern": "SM_FrostedMintLantern: default grid materials need restoring",
+  "preview_only": true
+}

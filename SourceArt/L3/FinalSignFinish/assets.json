@@ -1,0 +1,134 @@
+{
+  "generator": "built-in image_gen",
+  "atlases": [
+    {
+      "atlas": 1,
+      "file": "SignAtlas_1.png",
+      "labels": [
+        "FOUNTAIN GATE",
+        "REST POINT",
+        "FOUNTAIN MIRROR",
+        "SEAL MIRROR",
+        "TERRACE SEAL",
+        "STREET SEAL",
+        "HIGH PLATFORM SEAL",
+        "TERRACE PATH"
+      ],
+      "sha256": "ac6bfc21065106f39efd0be61cd7ba0dfe738e8329cea8949c9bdfc5699b0757",
+      "prompt": "One portrait 1024 x 2048 production game texture atlas, 8 equal horizontal rows, no gutters. Match the supplied archive sign reference: flat orange ochre gouache wood, dark brown bold irregular uppercase sans serif text, centered on one line. No perspective, frames, icons or row numbers. Exact top-to-bottom text: FOUNTAIN GATE; REST POINT; FOUNTAIN MIRROR; SEAL MIRROR; TERRACE SEAL; STREET SEAL; HIGH PLATFORM SEAL; TERRACE PATH"
+    },
+    {
+      "atlas": 2,
+      "file": "SignAtlas_2.png",
+      "labels": [
+        "CLOUD RETURN",
+        "TOWN EXIT",
+        "FOUNTAIN RETURN",
+        "DEAD END",
+        "ROOFTOP ROUTE",
+        "ROOFTOP MIRROR",
+        "CANAL RETURN",
+        "CLOUD GATE"
+      ],
+      "sha256": "becd14da85d46529febf78ec01c3e232bb8c3b3ec07736e7a8ba4b53a0225d88",
+      "prompt": "One portrait 1024 x 2048 production game texture atlas, 8 equal horizontal rows, no gutters. Match the supplied archive sign reference: flat orange ochre gouache wood, dark brown bold irregular uppercase sans serif text, centered on one line. No perspective, frames, icons or row numbers. Exact top-to-bottom text: CLOUD RETURN; TOWN EXIT; FOUNTAIN RETURN; DEAD END; ROOFTOP ROUTE; ROOFTOP MIRROR; CANAL RETURN; CLOUD GATE"
+    },
+    {
+      "atlas": 3,
+      "file": "SignAtlas_3.png",
+      "labels": [
+        "RETURN TO TOWN",
+        "RETURN TO CANAL",
+        "TURNING STAIR",
+        "RISING STAIR",
+        "FIRST ANCHOR",
+        "SECOND ANCHOR",
+        "UPPER DECK MIRROR",
+        "ANCHOR SHORTCUT"
+      ],
+      "sha256": "5469c718d7fd5d439842d6f00c45291ea624260684081030f6e7e8e01af1164c",
+      "prompt": "One portrait 1024 x 2048 production game texture atlas, 8 equal horizontal rows, no gutters. Match the supplied archive sign reference: flat orange ochre gouache wood, dark brown bold irregular uppercase sans serif text, centered on one line. No perspective, frames, icons or row numbers. Exact top-to-bottom text: RETURN TO TOWN; RETURN TO CANAL; TURNING STAIR; RISING STAIR; FIRST ANCHOR; SECOND ANCHOR; UPPER DECK MIRROR; ANCHOR SHORTCUT"
+    },
+    {
+      "atlas": 4,
+      "file": "SignAtlas_4.png",
+      "labels": [
+        "RETURN SHORTCUT",
+        "TEMPORARY RETURN",
+        "OLD STREET",
+        "FOUNTAIN SQUARE",
+        "HIGH TERRACE",
+        "CANAL SEALS",
+        "UPPER DECK",
+        "MEMORY SQUARE"
+      ],
+      "sha256": "5677a917e4564b7da7527f3d14219a871d73c6a85ae9cc6f823c54221be632a0",
+      "prompt": "One portrait 1024 x 2048 production game texture atlas, 8 equal horizontal rows, no gutters. Match the supplied archive sign reference: flat orange ochre gouache wood, dark brown bold irregular uppercase sans serif text, centered on one line. No perspective, frames, icons or row numbers. Exact top-to-bottom text: RETURN SHORTCUT; TEMPORARY RETURN; OLD STREET; FOUNTAIN SQUARE; HIGH TERRACE; CANAL SEALS; UPPER DECK; MEMORY SQUARE"
+    },
+    {
+      "atlas": 5,
+      "file": "SignAtlas_5.png",
+      "labels": [
+        "MIRROR ALLEYS",
+        "ROOFTOPS",
+        "INNER CANAL",
+        "CLOUD ENTRY",
+        "EAST / NORTH",
+        "UP / ACROSS",
+        "ANCHOR CROSSING",
+        "TOWN ARCHIVE"
+      ],
+      "sha256": "72575c8b68cdc5ddf8393903c4cc9b5d72dd8605663274704c37feb83dcc2830",
+      "prompt": "One portrait 1024 x 2048 production game texture atlas, 8 equal horizontal rows, no gutters. Match the supplied archive sign reference: flat orange ochre gouache wood, dark brown bold irregular uppercase sans serif text, centered on one line. No perspective, frames, icons or row numbers. Exact top-to-bottom text: MIRROR ALLEYS; ROOFTOPS; INNER CANAL; CLOUD ENTRY; EAST / NORTH; UP / ACROSS; ANCHOR CROSSING; TOWN ARCHIVE"
+    }
+  ],
+  "mapping": {
+    "FountainLever": "FOUNTAIN GATE",
+    "M5": "FOUNTAIN MIRROR",
+    "M7": "SEAL MIRROR",
+    "N3": "TERRACE SEAL",
+    "N1": "STREET SEAL",
+    "N2": "HIGH PLATFORM SEAL",
+    "TerraceGuide": "TERRACE PATH",
+    "M8b": "CLOUD RETURN",
+    "M8c": "TOWN ARCHIVE",
+    "R5Exit": "TOWN EXIT",
+    "M5Return": "FOUNTAIN RETURN",
+    "WrongWay": "DEAD END",
+    "RouteIntel": "ROOFTOP ROUTE",
+    "M6": "ROOFTOP MIRROR",
+    "M7Return": "CANAL RETURN",
+    "CloudGate": "CLOUD GATE",
+    "M10": "RETURN TO TOWN",
+    "CloudReturn": "RETURN TO CANAL",
+    "StairA": "TURNING STAIR",
+    "StairB": "RISING STAIR",
+    "AnchorA": "FIRST ANCHOR",
+    "AnchorB": "SECOND ANCHOR",
+    "M8": "UPPER DECK MIRROR",
+    "Shortcut": "ANCHOR SHORTCUT",
+    "ShortcutBack": "RETURN SHORTCUT",
+    "TimedReturn": "TEMPORARY RETURN",
+    "R0 OLD STREET": "OLD STREET",
+    "R1 FOUNTAIN": "FOUNTAIN SQUARE",
+    "R2 TERRACE / N3": "HIGH TERRACE",
+    "R3 CANAL SEALS": "CANAL SEALS",
+    "R4 UPPER DECK": "UPPER DECK",
+    "M1 MEMORY HUB": "MEMORY SQUARE",
+    "M2 MIRROR ALLEYS": "MIRROR ALLEYS",
+    "M3 ROOFTOPS": "ROOFTOPS",
+    "M4 CANAL INNER": "INNER CANAL",
+    "C0 CLOUD ENTRY": "CLOUD ENTRY",
+    "C1 STAIR A: EAST / NORTH": "EAST / NORTH",
+    "C2 STAIR B: UP / ACROSS": "UP / ACROSS",
+    "C3 ANCHORS / M8": "ANCHOR CROSSING",
+    "CP1": "REST POINT",
+    "CP2": "REST POINT",
+    "CP3": "REST POINT",
+    "CP4": "REST POINT",
+    "CP5": "REST POINT",
+    "CP6": "REST POINT",
+    "CP7": "REST POINT",
+    "CP8": "REST POINT"
+  }
+}

@@ -1,0 +1,203 @@
+[
+  {
+    "index": 0,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00",
+    "size": [
+      710.0,
+      1085.0,
+      1529.5
+    ],
+    "origin": [
+      0.0,
+      -87.5,
+      759.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+    ]
+  },
+  {
+    "index": 1,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01",
+    "size": [
+      710.0,
+      1165.0,
+      1349.5
+    ],
+    "origin": [
+      0.0,
+      -127.5,
+      669.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+    ]
+  },
+  {
+    "index": 2,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02",
+    "size": [
+      1110.0,
+      985.0,
+      1839.5
+    ],
+    "origin": [
+      0.0,
+      -37.5,
+      914.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red"
+    ]
+  },
+  {
+    "index": 3,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03",
+    "size": [
+      730.0,
+      812.5,
+      2125.5
+    ],
+    "origin": [
+      0.0,
+      -1.25,
+      1057.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+    ]
+  },
+  {
+    "index": 4,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04",
+    "size": [
+      1110.0,
+      1485.0,
+      1599.5
+    ],
+    "origin": [
+      0.0,
+      -87.5,
+      794.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red"
+    ]
+  },
+  {
+    "index": 5,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05",
+    "size": [
+      1110.0,
+      1165.0,
+      1419.5
+    ],
+    "origin": [
+      0.0,
+      -127.5,
+      704.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+    ]
+  },
+  {
+    "index": 6,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06",
+    "size": [
+      910.0,
+      985.0,
+      1699.5
+    ],
+    "origin": [
+      0.0,
+      -37.5,
+      844.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+    ]
+  },
+  {
+    "index": 7,
+    "path": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07",
+    "size": [
+      730.0,
+      810.0,
+      2195.5
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      1092.25
+    ],
+    "materials": [
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+      "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red"
+    ]
+  }
+]

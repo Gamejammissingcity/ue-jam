@@ -1,0 +1,559 @@
+{
+  "original_actors_unchanged": 4073,
+  "replacement_count": 157,
+  "cloud_tops_aligned": 127,
+  "missing_default_materials": [],
+  "instances": {
+    "PCGVolume_0": {
+      "ISM_SM_Bush_Common_0": 114,
+      "ISM_SM_Clover_0": 1127,
+      "ISM_SM_CommonTree_0": 13,
+      "ISM_SM_CommonTree_1": 11,
+      "ISM_SM_CommonTree_2": 12,
+      "ISM_SM_Fern_0": 120,
+      "ISM_SM_Flower_3_Group_0": 564,
+      "ISM_SM_Grass_Common_Short_0": 3431,
+      "ISM_SM_Grass_Common_Tall_0": 1614,
+      "ISM_SM_Pebble_Round_0": 2041,
+      "ISM_SM_Rock_Medium_0": 80
+    },
+    "PCGVolume_1": {
+      "ISM_SM_Bush_Common_0": 93,
+      "ISM_SM_Clover_0": 973,
+      "ISM_SM_CommonTree_0": 9,
+      "ISM_SM_CommonTree_1": 8,
+      "ISM_SM_CommonTree_2": 9,
+      "ISM_SM_Fern_0": 101,
+      "ISM_SM_Flower_3_Group_0": 490,
+      "ISM_SM_Grass_Common_Short_0": 2939,
+      "ISM_SM_Grass_Common_Tall_0": 1465,
+      "ISM_SM_Pebble_Round_0": 1751,
+      "ISM_SM_Rock_Medium_0": 69
+    },
+    "PCGVolume_2": {
+      "ISM_SM_L3_ReusedCanalStone_0": 1186
+    },
+    "PCGVolume_3": {
+      "ISM_SM_L3_ReusedCanalStone_0": 1068
+    },
+    "WML3FountainVisual_0": {
+      "BaseRipple0": 8,
+      "MiddleRipple0": 8,
+      "BaseRipple1": 8,
+      "MiddleRipple1": 8,
+      "BaseRipple2": 8,
+      "MiddleRipple2": 8
+    }
+  },
+  "cloud_alignment": [
+    {
+      "source": "WML3Block_180",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_181",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_182",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_183",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_184",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_185",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_186",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_187",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_188",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_189",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_190",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_191",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_192",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_193",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_194",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_195",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_196",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_198",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_199",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_200",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_201",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_202",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_203",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_204",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_205",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_206",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_207",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_208",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_209",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_210",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_211",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_212",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_213",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_214",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_215",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_216",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_217",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_218",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_219",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_220",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_221",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_222",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_223",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_224",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_225",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_226",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_227",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_228",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_229",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_230",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_231",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_233",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_234",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_235",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_236",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_237",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_238",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_239",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_240",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_241",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_242",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_243",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_244",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_245",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_246",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_247",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_248",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_249",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_250",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_251",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_252",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_253",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_254",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_255",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_256",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_257",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_258",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_259",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_260",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_261",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_262",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_263",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_264",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_265",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_266",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_268",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_270",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_271",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_272",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_273",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_274",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_275",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_276",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_277",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_278",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_279",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_280",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_281",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_282",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_283",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_284",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_285",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_286",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_287",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_288",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_289",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_290",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_291",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_292",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_293",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_294",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_295",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_296",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_297",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_298",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_299",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_300",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_301",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_302",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_303",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_304",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_305",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_306",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_307",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_308",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_309",
+      "top_error_cm": 0.0
+    },
+    {
+      "source": "WML3Block_620",
+      "top_error_cm": 0.0
+    }
+  ],
+  "map_sha256": "55838390451f890bef7d15861fa146041459008d5aacf71d1f688ab579d570c7"
+}

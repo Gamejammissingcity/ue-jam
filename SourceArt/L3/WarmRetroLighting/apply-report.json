@@ -1,0 +1,76 @@
+{
+  "lights_before": [
+    {
+      "actor": "DirectionalLight_0",
+      "label": "DirectionalLight",
+      "type": "DirectionalLight",
+      "intensity": 80000.0,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "cast_shadows": true,
+      "use_temperature": false,
+      "temperature": 6500.0
+    },
+    {
+      "actor": "SkyLight_0",
+      "label": "SkyLight",
+      "type": "SkyLight",
+      "intensity": 1.0,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "cast_shadows": true
+    }
+  ],
+  "lights_after": [
+    {
+      "actor": "DirectionalLight_0",
+      "label": "DirectionalLight",
+      "type": "DirectionalLight",
+      "intensity": 65000.0,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "cast_shadows": true,
+      "use_temperature": true,
+      "temperature": 4800.0
+    },
+    {
+      "actor": "SkyLight_0",
+      "label": "SkyLight",
+      "type": "SkyLight",
+      "intensity": 1.5,
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "cast_shadows": true
+    }
+  ],
+  "runtime_settings": {
+    "reality_sun_temperature": 4800.0,
+    "memory_sun_temperature": 5200.0,
+    "reality_sky_intensity": 1.5,
+    "memory_sky_intensity": 1.0
+  },
+  "runtime_main_intensities_unchanged": {
+    "Reality": 65000,
+    "Memory": 100000
+  },
+  "original_actor_count": 4232,
+  "all_geometry_collision_interactions_and_materials_preserved": true,
+  "all_instance_transforms_preserved": true,
+  "other_maps_unchanged": true,
+  "light_count_unchanged": true,
+  "postprocess_and_exposure_unchanged": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeWarmRetroLighting.umap",
+  "map_sha256": "c8f127aa0c246f0b6aa1bc1647cbd0b4ed87685a82c84dcff13165c44ca5bb54"
+}

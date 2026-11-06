@@ -1,0 +1,56 @@
+[
+  {
+    "name": "ArrowSign",
+    "author": "Quaternius",
+    "page": "https://poly.pizza/m/dwmvPHHCdq",
+    "download": "https://static.poly.pizza/8f3134c7-f206-41e1-9c67-55f3fe566490.glb",
+    "license": "CC0 / Public Domain, per model page",
+    "sha256": "82e18a5f075c91d74b5e0ab1ffbf10ced35ff77819f1e9905b69433cd387b7af",
+    "bytes": 7488
+  },
+  {
+    "name": "InfoSign",
+    "author": "Quaternius",
+    "page": "https://poly.pizza/m/Kg1kxfrItG",
+    "download": "https://static.poly.pizza/e93626ee-d9a9-4c15-8fb0-307a8f86f2a7.glb",
+    "license": "CC0 / Public Domain, per model page",
+    "sha256": "6755f5c2746cb1f8c80a0346495d524755c8e86b23cf101e042b89eece22e758",
+    "bytes": 8004
+  },
+  {
+    "name": "TownSign",
+    "author": "Quaternius",
+    "page": "https://poly.pizza/m/VSZubp0ru3",
+    "download": "https://static.poly.pizza/37de9cf3-cc95-4658-96b1-b5872665ffbb.glb",
+    "license": "CC0 / Public Domain, per model page",
+    "sha256": "0c40f085a16fd07febc025df3df7d0bcf9f2061d5a74a8f0719f13ee7468c7a1",
+    "bytes": 68796
+  },
+  {
+    "name": "BlankSign",
+    "author": "Quaternius",
+    "page": "https://poly.pizza/m/lGC5MHYT85",
+    "download": "https://static.poly.pizza/14407f04-21c3-4527-b123-ca12144b41bc.glb",
+    "license": "CC0 / Public Domain, per model page",
+    "bytes": 13972,
+    "sha256": "7767ceccefc82301306f8b595b82143201c4be5ace8dc6ea1bea4f5a3fea88f7"
+  },
+  {
+    "name": "WoodenSign",
+    "author": "iPoly3D",
+    "page": "https://poly.pizza/m/mxyDWLsKer",
+    "download": "https://static.poly.pizza/e0e1d9e2-b090-46f1-accd-861a510ea8d1.glb",
+    "license": "CC0 / Public Domain, per model page",
+    "bytes": 26908,
+    "sha256": "521f543de00f49c9c4e7509bbea280a760269dc7a060d10f7cebe1c9d614f368"
+  },
+  {
+    "name": "MultiSignpost",
+    "author": "Kenney",
+    "page": "https://poly.pizza/m/3U2lj1gpeH",
+    "download": "https://static.poly.pizza/e9da3a7a-a1c1-4f58-84f5-67e4277a0d01.glb",
+    "license": "CC0 / Public Domain, per model page",
+    "bytes": 6428,
+    "sha256": "22dfa49158f1912622190d4e3c46d40f320e77fe742994e5b1f2839c75163697"
+  }
+]

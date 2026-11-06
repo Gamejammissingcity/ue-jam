@@ -1,0 +1,15 @@
+{
+  "campaign_maps_unchanged": true,
+  "preview_only": true,
+  "water_actors": [
+    "L3Art_ArchiveReturn_Water",
+    "L3Art_M9_Water"
+  ],
+  "state_materials": {
+    "Locked": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Locked.MI_L3StylizedWater_Locked",
+    "Available": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available",
+    "Using": "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Using.MI_L3StylizedWater_Using"
+  },
+  "level_exposure_note": "L3 uses -14 exposure bias; edge intensity is tuned to this existing lighting. Original map materials restored before quitting; no map save.",
+  "runtime_binding": false
+}

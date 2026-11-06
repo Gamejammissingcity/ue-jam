@@ -1,0 +1,485 @@
+{
+  "trees": [
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_CommonTree_0",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+      "count": 13,
+      "slots": [
+        {
+          "name": "Bark_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1"
+        }
+      ]
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_CommonTree_1",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+      "count": 11,
+      "slots": [
+        {
+          "name": "Bark_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1"
+        }
+      ]
+    },
+    {
+      "actor": "PCGVolume_0",
+      "label": "PCG_L3_L2Environment_0",
+      "component": "ISM_SM_CommonTree_2",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+      "count": 12,
+      "slots": [
+        {
+          "name": "Bark_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1"
+        }
+      ]
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_CommonTree_0",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+      "count": 9,
+      "slots": [
+        {
+          "name": "Bark_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1"
+        }
+      ]
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_CommonTree_1",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+      "count": 8,
+      "slots": [
+        {
+          "name": "Bark_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1"
+        }
+      ]
+    },
+    {
+      "actor": "PCGVolume_1",
+      "label": "PCG_L3_L2Environment_1",
+      "component": "ISM_SM_CommonTree_2",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+      "count": 9,
+      "slots": [
+        {
+          "name": "Bark_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0"
+        },
+        {
+          "name": "Leaves_NormalTree",
+          "material": "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1"
+        }
+      ]
+    }
+  ],
+  "graphs": [
+    {
+      "path": "/Game/Art/L3/Environment/PCG_L3_L2Environment_0.PCG_L3_L2Environment_0",
+      "nodes": [
+        {
+          "node": "StaticMeshSpawner_0",
+          "settings": "PCGStaticMeshSpawnerSettings_0",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short.SM_Grass_Common_Short' (0x000001BA7D35F800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass' (0x000001BA7CA0E000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_1",
+          "settings": "PCGStaticMeshSpawnerSettings_1",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Tall.SM_Grass_Common_Tall' (0x000001BA7D7B0000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass' (0x000001BA7CA0E000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_2",
+          "settings": "PCGStaticMeshSpawnerSettings_2",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Clover_2.SM_Clover_2' (0x000001BA7D35A800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass' (0x000001BA7CA0E000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_3",
+          "settings": "PCGStaticMeshSpawnerSettings_3",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_2.SM_Pebble_Round_2' (0x000001BA7D7B1000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_PathRocks.MI_Verge_PathRocks' (0x000001BA41E2F000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_4",
+          "settings": "PCGStaticMeshSpawnerSettings_4",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Flower_3_Group.SM_Flower_3_Group' (0x000001BA7D35E800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Flowers.MI_Verge_Flowers' (0x000001BA7CA0D000) Class 'MaterialInstanceConstant'>",
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Flowers.MI_Verge_Flowers' (0x000001BA7CA0D000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_5",
+          "settings": "PCGStaticMeshSpawnerSettings_5",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Fern_1.SM_Fern_1' (0x000001BA7D35B000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves' (0x000001BA7CA0F800) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_6",
+          "settings": "PCGStaticMeshSpawnerSettings_6",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1' (0x000001BA7D7B2000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Rocks.MI_Verge_Rocks' (0x000001BA2289E800) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_7",
+          "settings": "PCGStaticMeshSpawnerSettings_7",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1' (0x000001BA7D35C800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0' (0x000001BA41F0B600) Class 'Material'>",
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1' (0x000001BA41F0EE00) Class 'Material'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_8",
+          "settings": "PCGStaticMeshSpawnerSettings_8",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Bush_Common.SM_Bush_Common' (0x000001BA7DB01000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves' (0x000001BA7CA0F800) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_9",
+          "settings": "PCGStaticMeshSpawnerSettings_9",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2' (0x000001BA7D35D000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0' (0x000001BA41F0D200) Class 'Material'>",
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1' (0x000001BA6487D200) Class 'Material'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_10",
+          "settings": "PCGStaticMeshSpawnerSettings_10",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3' (0x000001BA7D35D800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0' (0x000001BA41F0E000) Class 'Material'>",
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1' (0x000001BA7C7D0000) Class 'Material'>"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/Game/Art/L3/Environment/PCG_L3_L2Environment_1.PCG_L3_L2Environment_1",
+      "nodes": [
+        {
+          "node": "StaticMeshSpawner_0",
+          "settings": "PCGStaticMeshSpawnerSettings_11",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Short.SM_Grass_Common_Short' (0x000001BA7D35F800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass' (0x000001BA7CA0E000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_1",
+          "settings": "PCGStaticMeshSpawnerSettings_12",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Clover_2.SM_Clover_2' (0x000001BA7D35A800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass' (0x000001BA7CA0E000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_2",
+          "settings": "PCGStaticMeshSpawnerSettings_13",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Pebble_Round_2.SM_Pebble_Round_2' (0x000001BA7D7B1000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_PathRocks.MI_Verge_PathRocks' (0x000001BA41E2F000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_3",
+          "settings": "PCGStaticMeshSpawnerSettings_14",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Bush_Common.SM_Bush_Common' (0x000001BA7DB01000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves' (0x000001BA7CA0F800) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_4",
+          "settings": "PCGStaticMeshSpawnerSettings_15",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Grass_Common_Tall.SM_Grass_Common_Tall' (0x000001BA7D7B0000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass' (0x000001BA7CA0E000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_5",
+          "settings": "PCGStaticMeshSpawnerSettings_16",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Flower_3_Group.SM_Flower_3_Group' (0x000001BA7D35E800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Flowers.MI_Verge_Flowers' (0x000001BA7CA0D000) Class 'MaterialInstanceConstant'>",
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Flowers.MI_Verge_Flowers' (0x000001BA7CA0D000) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_6",
+          "settings": "PCGStaticMeshSpawnerSettings_17",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Fern_1.SM_Fern_1' (0x000001BA7D35B000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves' (0x000001BA7CA0F800) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_7",
+          "settings": "PCGStaticMeshSpawnerSettings_18",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1' (0x000001BA7D7B2000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Rocks.MI_Verge_Rocks' (0x000001BA2289E800) Class 'MaterialInstanceConstant'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_8",
+          "settings": "PCGStaticMeshSpawnerSettings_19",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3' (0x000001BA7D35D800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0' (0x000001BA41F0E000) Class 'Material'>",
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1' (0x000001BA7C7D0000) Class 'Material'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_9",
+          "settings": "PCGStaticMeshSpawnerSettings_20",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1' (0x000001BA7D35C800) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0' (0x000001BA41F0B600) Class 'Material'>",
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1' (0x000001BA41F0EE00) Class 'Material'>"
+              ]
+            }
+          ]
+        },
+        {
+          "node": "StaticMeshSpawner_10",
+          "settings": "PCGStaticMeshSpawnerSettings_21",
+          "entries": [
+            {
+              "mesh": "<Object '/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2' (0x000001BA7D35D000) Class 'StaticMesh'>",
+              "materials": [
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0' (0x000001BA41F0D200) Class 'Material'>",
+                "<Object '/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1' (0x000001BA6487D200) Class 'Material'>"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "palette": [
+    {
+      "name": "Sage",
+      "colors": {
+        "BrightColor": [
+          0.3199999928474426,
+          0.4300000071525574,
+          0.1599999964237213,
+          1.0
+        ],
+        "MiddleColor": [
+          0.1599999964237213,
+          0.26499998569488525,
+          0.08500000089406967,
+          1.0
+        ],
+        "DarkColor": [
+          0.07000000029802322,
+          0.13500000536441803,
+          0.04699999839067459,
+          1.0
+        ]
+      },
+      "scalars": {
+        "ToneCount": 3.0,
+        "CanopyNormalBlend": 0.44999998807907104,
+        "TextureColorStrength": 0.0,
+        "PaintBreakup": 0.30000001192092896,
+        "DarkThreshold": 0.5,
+        "LightThreshold": 0.7799999713897705
+      }
+    },
+    {
+      "name": "CoolGreen",
+      "colors": {
+        "BrightColor": [
+          0.1899999976158142,
+          0.3700000047683716,
+          0.2150000035762787,
+          1.0
+        ],
+        "MiddleColor": [
+          0.07500000298023224,
+          0.2199999988079071,
+          0.11999999731779099,
+          1.0
+        ],
+        "DarkColor": [
+          0.03500000014901161,
+          0.10999999940395355,
+          0.06499999761581421,
+          1.0
+        ]
+      },
+      "scalars": {
+        "ToneCount": 3.0,
+        "CanopyNormalBlend": 0.44999998807907104,
+        "TextureColorStrength": 0.0,
+        "PaintBreakup": 0.30000001192092896,
+        "DarkThreshold": 0.5,
+        "LightThreshold": 0.7799999713897705
+      }
+    },
+    {
+      "name": "Olive",
+      "colors": {
+        "BrightColor": [
+          0.36000001430511475,
+          0.44999998807907104,
+          0.09000000357627869,
+          1.0
+        ],
+        "MiddleColor": [
+          0.17000000178813934,
+          0.2750000059604645,
+          0.04500000178813934,
+          1.0
+        ],
+        "DarkColor": [
+          0.07500000298023224,
+          0.14000000059604645,
+          0.02500000037252903,
+          1.0
+        ]
+      },
+      "scalars": {
+        "ToneCount": 3.0,
+        "CanopyNormalBlend": 0.44999998807907104,
+        "TextureColorStrength": 0.0,
+        "PaintBreakup": 0.30000001192092896,
+        "DarkThreshold": 0.5,
+        "LightThreshold": 0.7799999713897705
+      }
+    }
+  ]
+}

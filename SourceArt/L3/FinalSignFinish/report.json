@@ -1,0 +1,859 @@
+{
+  "signs": [
+    {
+      "original_text": "TextRenderActor_6",
+      "internal_name": "FountainLever",
+      "display": "FOUNTAIN GATE",
+      "board": "StaticMeshActor_2241",
+      "face": "StaticMeshActor_2591",
+      "label": "L3FinalSign_L3_Sign_FountainLever",
+      "position": [
+        4521.68,
+        7991.2,
+        294.44
+      ],
+      "size_cm": [
+        213.44,
+        53.36
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_FOUNTAIN_GATE.MI_FOUNTAIN_GATE"
+    },
+    {
+      "original_text": "TextRenderActor_7",
+      "internal_name": "CP1",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2243",
+      "face": "StaticMeshActor_2592",
+      "label": "L3FinalSign_L3_Sign_CP1",
+      "position": [
+        5020.0,
+        7855.2,
+        230.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_8",
+      "internal_name": "M5",
+      "display": "FOUNTAIN MIRROR",
+      "board": "StaticMeshActor_2245",
+      "face": "StaticMeshActor_2593",
+      "label": "L3FinalSign_L3_Sign_M5",
+      "position": [
+        5500.0,
+        7912.2,
+        244.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_FOUNTAIN_MIRROR.MI_FOUNTAIN_MIRROR"
+    },
+    {
+      "original_text": "TextRenderActor_9",
+      "internal_name": "M7",
+      "display": "SEAL MIRROR",
+      "board": "StaticMeshActor_2247",
+      "face": "StaticMeshActor_2594",
+      "label": "L3FinalSign_L3_Sign_M7",
+      "position": [
+        8500.0,
+        7612.2,
+        344.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_SEAL_MIRROR.MI_SEAL_MIRROR"
+    },
+    {
+      "original_text": "TextRenderActor_10",
+      "internal_name": "CP4",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2249",
+      "face": "StaticMeshActor_2595",
+      "label": "L3FinalSign_L3_Sign_CP4",
+      "position": [
+        8320.0,
+        7255.2,
+        330.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_11",
+      "internal_name": "N3",
+      "display": "TERRACE SEAL",
+      "board": "StaticMeshActor_2251",
+      "face": "StaticMeshActor_2596",
+      "label": "L3FinalSign_L3_Sign_N3",
+      "position": [
+        3200.0,
+        4748.2,
+        1142.0
+      ],
+      "size_cm": [
+        114.0,
+        28.5
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_TERRACE_SEAL.MI_TERRACE_SEAL"
+    },
+    {
+      "original_text": "TextRenderActor_12",
+      "internal_name": "N1",
+      "display": "STREET SEAL",
+      "board": "StaticMeshActor_2253",
+      "face": "StaticMeshActor_2597",
+      "label": "L3FinalSign_L3_Sign_N1",
+      "position": [
+        9000.0,
+        7548.2,
+        182.0
+      ],
+      "size_cm": [
+        114.0,
+        28.5
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_STREET_SEAL.MI_STREET_SEAL"
+    },
+    {
+      "original_text": "TextRenderActor_13",
+      "internal_name": "N2",
+      "display": "HIGH PLATFORM SEAL",
+      "board": "StaticMeshActor_2255",
+      "face": "StaticMeshActor_2598",
+      "label": "L3FinalSign_L3_Sign_N2",
+      "position": [
+        8000.0,
+        8498.2,
+        522.0
+      ],
+      "size_cm": [
+        114.0,
+        28.5
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_HIGH_PLATFORM_SEAL.MI_HIGH_PLATFORM_SEAL"
+    },
+    {
+      "original_text": "TextRenderActor_14",
+      "internal_name": "TerraceGuide",
+      "display": "TERRACE PATH",
+      "board": "StaticMeshActor_2257",
+      "face": "StaticMeshActor_2599",
+      "label": "L3FinalSign_L3_Sign_TerraceGuide",
+      "position": [
+        2476.6754,
+        4511.2,
+        1264.44
+      ],
+      "size_cm": [
+        191.39999999999998,
+        47.849999999999994
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_TERRACE_PATH.MI_TERRACE_PATH"
+    },
+    {
+      "original_text": "TextRenderActor_15",
+      "internal_name": "M8b",
+      "display": "CLOUD RETURN",
+      "board": "StaticMeshActor_2259",
+      "face": "StaticMeshActor_2600",
+      "label": "L3FinalSign_L3_Sign_M8b",
+      "position": [
+        7700.0,
+        4512.2,
+        2444.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_CLOUD_RETURN.MI_CLOUD_RETURN"
+    },
+    {
+      "original_text": "TextRenderActor_16",
+      "internal_name": "M8c",
+      "display": "TOWN ARCHIVE",
+      "board": "StaticMeshActor_2261",
+      "face": "StaticMeshActor_2601",
+      "label": "L3FinalSign_L3_Sign_M8c",
+      "position": [
+        8300.0,
+        4512.2,
+        2444.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_TOWN_ARCHIVE.MI_TOWN_ARCHIVE"
+    },
+    {
+      "original_text": "TextRenderActor_17",
+      "internal_name": "R5Exit",
+      "display": "TOWN EXIT",
+      "board": "StaticMeshActor_2263",
+      "face": "StaticMeshActor_2602",
+      "label": "L3FinalSign_L3_Sign_R5Exit",
+      "position": [
+        8636.16,
+        1811.2,
+        2264.44
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_TOWN_EXIT.MI_TOWN_EXIT"
+    },
+    {
+      "original_text": "TextRenderActor_18",
+      "internal_name": "CP2",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2265",
+      "face": "StaticMeshActor_2603",
+      "label": "L3FinalSign_L3_Sign_CP2",
+      "position": [
+        19020.0,
+        7855.2,
+        230.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_19",
+      "internal_name": "M5Return",
+      "display": "FOUNTAIN RETURN",
+      "board": "StaticMeshActor_2267",
+      "face": "StaticMeshActor_2604",
+      "label": "L3FinalSign_L3_Sign_M5Return",
+      "position": [
+        19400.0,
+        7912.2,
+        244.0
+      ],
+      "size_cm": [
+        170.26924972534178,
+        42.567312431335445
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_FOUNTAIN_RETURN.MI_FOUNTAIN_RETURN"
+    },
+    {
+      "original_text": "TextRenderActor_20",
+      "internal_name": "WrongWay",
+      "display": "DEAD END",
+      "board": "StaticMeshActor_2269",
+      "face": "StaticMeshActor_2605",
+      "label": "L3FinalSign_L3_Sign_WrongWay",
+      "position": [
+        16017.9586,
+        9011.2,
+        264.44
+      ],
+      "size_cm": [
+        191.39999999999998,
+        47.849999999999994
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_DEAD_END.MI_DEAD_END"
+    },
+    {
+      "original_text": "TextRenderActor_21",
+      "internal_name": "RouteIntel",
+      "display": "ROOFTOP ROUTE",
+      "board": "StaticMeshActor_2271",
+      "face": "StaticMeshActor_2606",
+      "label": "L3FinalSign_L3_Sign_RouteIntel",
+      "position": [
+        15397.317,
+        6511.2,
+        264.44
+      ],
+      "size_cm": [
+        191.39999999999998,
+        47.849999999999994
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_ROOFTOP_ROUTE.MI_ROOFTOP_ROUTE"
+    },
+    {
+      "original_text": "TextRenderActor_22",
+      "internal_name": "CP3",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2273",
+      "face": "StaticMeshActor_2607",
+      "label": "L3FinalSign_L3_Sign_CP3",
+      "position": [
+        15920.0,
+        4055.2,
+        1180.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_23",
+      "internal_name": "M6",
+      "display": "ROOFTOP MIRROR",
+      "board": "StaticMeshActor_2275",
+      "face": "StaticMeshActor_2608",
+      "label": "L3FinalSign_L3_Sign_M6",
+      "position": [
+        16100.0,
+        4312.2,
+        1194.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_ROOFTOP_MIRROR.MI_ROOFTOP_MIRROR"
+    },
+    {
+      "original_text": "TextRenderActor_24",
+      "internal_name": "CP5",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2277",
+      "face": "StaticMeshActor_2609",
+      "label": "L3FinalSign_L3_Sign_CP5",
+      "position": [
+        22220.0,
+        7855.2,
+        530.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_25",
+      "internal_name": "M7Return",
+      "display": "CANAL RETURN",
+      "board": "StaticMeshActor_2279",
+      "face": "StaticMeshActor_2610",
+      "label": "L3FinalSign_L3_Sign_M7Return",
+      "position": [
+        22600.0,
+        7912.2,
+        544.0
+      ],
+      "size_cm": [
+        170.26924972534178,
+        42.567312431335445
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_CANAL_RETURN.MI_CANAL_RETURN"
+    },
+    {
+      "original_text": "TextRenderActor_26",
+      "internal_name": "CloudGate",
+      "display": "CLOUD GATE",
+      "board": "StaticMeshActor_2281",
+      "face": "StaticMeshActor_2611",
+      "label": "L3FinalSign_L3_Sign_CloudGate",
+      "position": [
+        22400.0,
+        8412.2,
+        544.0
+      ],
+      "size_cm": [
+        177.21155853271483,
+        44.30288963317871
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_CLOUD_GATE.MI_CLOUD_GATE"
+    },
+    {
+      "original_text": "TextRenderActor_40",
+      "internal_name": "M10",
+      "display": "RETURN TO TOWN",
+      "board": "StaticMeshActor_2283",
+      "face": "StaticMeshActor_2612",
+      "label": "L3FinalSign_L3_Sign_M10",
+      "position": [
+        22800.0,
+        1612.2,
+        2244.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_RETURN_TO_TOWN.MI_RETURN_TO_TOWN"
+    },
+    {
+      "original_text": "TextRenderActor_41",
+      "internal_name": "CP5",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2285",
+      "face": "StaticMeshActor_2613",
+      "label": "L3FinalSign_L3_Sign_CP5",
+      "position": [
+        29880.0,
+        7855.2,
+        1630.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_42",
+      "internal_name": "CloudReturn",
+      "display": "RETURN TO CANAL",
+      "board": "StaticMeshActor_2287",
+      "face": "StaticMeshActor_2614",
+      "label": "L3FinalSign_L3_Sign_CloudReturn",
+      "position": [
+        29400.0,
+        7912.2,
+        1644.0
+      ],
+      "size_cm": [
+        202.9714706814855,
+        50.742867670371375
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_RETURN_TO_CANAL.MI_RETURN_TO_CANAL"
+    },
+    {
+      "original_text": "TextRenderActor_43",
+      "internal_name": "StairA",
+      "display": "TURNING STAIR",
+      "board": "StaticMeshActor_2289",
+      "face": "StaticMeshActor_2615",
+      "label": "L3FinalSign_L3_Sign_StairA",
+      "position": [
+        32000.0,
+        8298.2,
+        1942.0
+      ],
+      "size_cm": [
+        120.28461761474608,
+        30.07115440368652
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_TURNING_STAIR.MI_TURNING_STAIR"
+    },
+    {
+      "original_text": "TextRenderActor_44",
+      "internal_name": "CP6",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2291",
+      "face": "StaticMeshActor_2616",
+      "label": "L3FinalSign_L3_Sign_CP6",
+      "position": [
+        34820.0,
+        7855.2,
+        2630.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_45",
+      "internal_name": "StairB",
+      "display": "RISING STAIR",
+      "board": "StaticMeshActor_2293",
+      "face": "StaticMeshActor_2617",
+      "label": "L3FinalSign_L3_Sign_StairB",
+      "position": [
+        35000.0,
+        8298.2,
+        2542.0
+      ],
+      "size_cm": [
+        120.28461761474608,
+        30.07115440368652
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_RISING_STAIR.MI_RISING_STAIR"
+    },
+    {
+      "original_text": "TextRenderActor_46",
+      "internal_name": "AnchorA",
+      "display": "FIRST ANCHOR",
+      "board": "StaticMeshActor_2295",
+      "face": "StaticMeshActor_2618",
+      "label": "L3FinalSign_L3_Sign_AnchorA",
+      "position": [
+        35000.0,
+        5448.2,
+        3042.0
+      ],
+      "size_cm": [
+        149.44231605529785,
+        37.36057901382446
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_FIRST_ANCHOR.MI_FIRST_ANCHOR"
+    },
+    {
+      "original_text": "TextRenderActor_47",
+      "internal_name": "AnchorB",
+      "display": "SECOND ANCHOR",
+      "board": "StaticMeshActor_2297",
+      "face": "StaticMeshActor_2619",
+      "label": "L3FinalSign_L3_Sign_AnchorB",
+      "position": [
+        38000.0,
+        8248.2,
+        2642.0
+      ],
+      "size_cm": [
+        149.44231605529785,
+        37.36057901382446
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_SECOND_ANCHOR.MI_SECOND_ANCHOR"
+    },
+    {
+      "original_text": "TextRenderActor_48",
+      "internal_name": "CP7",
+      "display": "REST POINT",
+      "board": "StaticMeshActor_2299",
+      "face": "StaticMeshActor_2620",
+      "label": "L3FinalSign_L3_Sign_CP7",
+      "position": [
+        37700.0,
+        5295.2,
+        3035.0
+      ],
+      "size_cm": [
+        133.0,
+        33.25
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_REST_POINT.MI_REST_POINT"
+    },
+    {
+      "original_text": "TextRenderActor_49",
+      "internal_name": "M8",
+      "display": "UPPER DECK MIRROR",
+      "board": "StaticMeshActor_2301",
+      "face": "StaticMeshActor_2621",
+      "label": "L3FinalSign_L3_Sign_M8",
+      "position": [
+        37900.0,
+        4812.2,
+        3044.0
+      ],
+      "size_cm": [
+        142.5,
+        35.625
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_UPPER_DECK_MIRROR.MI_UPPER_DECK_MIRROR"
+    },
+    {
+      "original_text": "TextRenderActor_50",
+      "internal_name": "Shortcut",
+      "display": "ANCHOR SHORTCUT",
+      "board": "StaticMeshActor_2303",
+      "face": "StaticMeshActor_2622",
+      "label": "L3FinalSign_L3_Sign_Shortcut",
+      "position": [
+        38400.0,
+        5012.2,
+        3044.0
+      ],
+      "size_cm": [
+        152.21923522949217,
+        38.05480880737304
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_ANCHOR_SHORTCUT.MI_ANCHOR_SHORTCUT"
+    },
+    {
+      "original_text": "TextRenderActor_51",
+      "internal_name": "ShortcutBack",
+      "display": "RETURN SHORTCUT",
+      "board": "StaticMeshActor_2305",
+      "face": "StaticMeshActor_2623",
+      "label": "L3FinalSign_L3_Sign_ShortcutBack",
+      "position": [
+        29700.0,
+        8112.2,
+        1644.0
+      ],
+      "size_cm": [
+        202.9714706814855,
+        50.742867670371375
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_RETURN_SHORTCUT.MI_RETURN_SHORTCUT"
+    },
+    {
+      "original_text": "TextRenderActor_52",
+      "internal_name": "TimedReturn",
+      "display": "TEMPORARY RETURN",
+      "board": "StaticMeshActor_2307",
+      "face": "StaticMeshActor_2624",
+      "label": "L3FinalSign_L3_Sign_TimedReturn",
+      "position": [
+        34600.0,
+        10112.2,
+        2344.0
+      ],
+      "size_cm": [
+        202.9714706814855,
+        50.742867670371375
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_TEMPORARY_RETURN.MI_TEMPORARY_RETURN"
+    },
+    {
+      "original_text": "TextRenderActor_53",
+      "internal_name": "R0 OLD STREET",
+      "display": "OLD STREET",
+      "board": "StaticMeshActor_2309",
+      "face": "StaticMeshActor_2625",
+      "label": "L3FinalSign_L3_Sign_R0 OLD STREET",
+      "position": [
+        1036.2,
+        8611.2,
+        317.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_OLD_STREET.MI_OLD_STREET"
+    },
+    {
+      "original_text": "TextRenderActor_54",
+      "internal_name": "R1 FOUNTAIN",
+      "display": "FOUNTAIN SQUARE",
+      "board": "StaticMeshActor_2311",
+      "face": "StaticMeshActor_2626",
+      "label": "L3FinalSign_L3_Sign_R1 FOUNTAIN",
+      "position": [
+        4561.4,
+        9011.2,
+        367.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_FOUNTAIN_SQUARE.MI_FOUNTAIN_SQUARE"
+    },
+    {
+      "original_text": "TextRenderActor_55",
+      "internal_name": "R2 TERRACE / N3",
+      "display": "HIGH TERRACE",
+      "board": "StaticMeshActor_2313",
+      "face": "StaticMeshActor_2627",
+      "label": "L3FinalSign_L3_Sign_R2 TERRACE / N3",
+      "position": [
+        1611.0,
+        5411.2,
+        1367.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_HIGH_TERRACE.MI_HIGH_TERRACE"
+    },
+    {
+      "original_text": "TextRenderActor_56",
+      "internal_name": "R3 CANAL SEALS",
+      "display": "CANAL SEALS",
+      "board": "StaticMeshActor_2315",
+      "face": "StaticMeshActor_2628",
+      "label": "L3FinalSign_L3_Sign_R3 CANAL SEALS",
+      "position": [
+        7423.6,
+        8811.2,
+        517.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_CANAL_SEALS.MI_CANAL_SEALS"
+    },
+    {
+      "original_text": "TextRenderActor_57",
+      "internal_name": "R4 UPPER DECK",
+      "display": "UPPER DECK",
+      "board": "StaticMeshActor_2317",
+      "face": "StaticMeshActor_2629",
+      "label": "L3FinalSign_L3_Sign_R4 UPPER DECK",
+      "position": [
+        7236.2,
+        5211.2,
+        2567.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_UPPER_DECK.MI_UPPER_DECK"
+    },
+    {
+      "original_text": "TextRenderActor_58",
+      "internal_name": "M1 MEMORY HUB",
+      "display": "MEMORY SQUARE",
+      "board": "StaticMeshActor_2319",
+      "face": "StaticMeshActor_2630",
+      "label": "L3FinalSign_L3_Sign_M1 MEMORY HUB",
+      "position": [
+        18336.2,
+        8711.2,
+        367.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_MEMORY_SQUARE.MI_MEMORY_SQUARE"
+    },
+    {
+      "original_text": "TextRenderActor_59",
+      "internal_name": "M2 MIRROR ALLEYS",
+      "display": "MIRROR ALLEYS",
+      "board": "StaticMeshActor_2321",
+      "face": "StaticMeshActor_2631",
+      "label": "L3FinalSign_L3_Sign_M2 MIRROR ALLEYS",
+      "position": [
+        15405.82593,
+        7046.75789,
+        417.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_MIRROR_ALLEYS.MI_MIRROR_ALLEYS"
+    },
+    {
+      "original_text": "TextRenderActor_60",
+      "internal_name": "M3 ROOFTOPS",
+      "display": "ROOFTOPS",
+      "board": "StaticMeshActor_2323",
+      "face": "StaticMeshActor_2632",
+      "label": "L3FinalSign_L3_Sign_M3 ROOFTOPS",
+      "position": [
+        15561.4,
+        4611.2,
+        1367.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_ROOFTOPS.MI_ROOFTOPS"
+    },
+    {
+      "original_text": "TextRenderActor_61",
+      "internal_name": "M4 CANAL INNER",
+      "display": "INNER CANAL",
+      "board": "StaticMeshActor_2325",
+      "face": "StaticMeshActor_2633",
+      "label": "L3FinalSign_L3_Sign_M4 CANAL INNER",
+      "position": [
+        21423.6,
+        8711.2,
+        667.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_INNER_CANAL.MI_INNER_CANAL"
+    },
+    {
+      "original_text": "TextRenderActor_63",
+      "internal_name": "C0 CLOUD ENTRY",
+      "display": "CLOUD ENTRY",
+      "board": "StaticMeshActor_2327",
+      "face": "StaticMeshActor_2634",
+      "label": "L3FinalSign_L3_Sign_C0 CLOUD ENTRY",
+      "position": [
+        29250.0,
+        8439.2,
+        1817.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_CLOUD_ENTRY.MI_CLOUD_ENTRY"
+    },
+    {
+      "original_text": "TextRenderActor_64",
+      "internal_name": "C1 STAIR A: EAST / NORTH",
+      "display": "EAST / NORTH",
+      "board": "StaticMeshActor_2329",
+      "face": "StaticMeshActor_2635",
+      "label": "L3FinalSign_L3_Sign_C1 STAIR A: EAST / NORTH",
+      "position": [
+        31600.0,
+        8389.2,
+        2317.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_EAST_NORTH.MI_EAST_NORTH"
+    },
+    {
+      "original_text": "TextRenderActor_65",
+      "internal_name": "C2 STAIR B: UP / ACROSS",
+      "display": "UP / ACROSS",
+      "board": "StaticMeshActor_2331",
+      "face": "StaticMeshActor_2636",
+      "label": "L3FinalSign_L3_Sign_C2 STAIR B: UP / ACROSS",
+      "position": [
+        34600.0,
+        8389.2,
+        2967.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_UP_ACROSS.MI_UP_ACROSS"
+    },
+    {
+      "original_text": "TextRenderActor_66",
+      "internal_name": "C3 ANCHORS / M8",
+      "display": "ANCHOR CROSSING",
+      "board": "StaticMeshActor_2333",
+      "face": "StaticMeshActor_2637",
+      "label": "L3FinalSign_L3_Sign_C3 ANCHORS / M8",
+      "position": [
+        37011.0,
+        5561.2,
+        3267.1
+      ],
+      "size_cm": [
+        231.84,
+        57.96
+      ],
+      "material": "/Game/Art/L3/FinalSigns/Materials/MI_ANCHOR_CROSSING.MI_ANCHOR_CROSSING"
+    }
+  ],
+  "replaced_count": 47,
+  "atlas_count": 5,
+  "visible_debug_text_count": 0,
+  "visible_placeholder_material_count": 0,
+  "original_actor_count": 4263,
+  "final_actor_count": 4310,
+  "original_geometry_collision_interactions_unchanged": true,
+  "instance_layout_unchanged": true,
+  "L1_L2_unchanged": true
+}

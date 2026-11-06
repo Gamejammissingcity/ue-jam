@@ -1,0 +1,11 @@
+{
+  "changes": [
+    "L3Art_Lever_Handle",
+    "L3Art_Lever_Grip",
+    "L3Art_Fountain_Pipe",
+    "L3Art_L3_Recharge0_Cradle_Support",
+    "L3Art_L3_Recharge1_Cradle_Support"
+  ],
+  "handle_matches_original_local_axes": true,
+  "map_sha256": "55838390451f890bef7d15861fa146041459008d5aacf71d1f688ab579d570c7"
+}

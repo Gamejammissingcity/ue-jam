@@ -1,0 +1,25 @@
+{
+  "author": "plaggy",
+  "page": "https://opengameart.org/content/drops",
+  "download": "https://opengameart.org/sites/default/files/drops.zip",
+  "license": "CC0 1.0; author page archived locally",
+  "sha256": "02decd0aeb948dacee593bf3552ffb082d40f2703283fd3304e6af109b23a9d5",
+  "files": [
+    "Drops.mtl",
+    "Drops.obj",
+    "DropsAlbedo.png",
+    "DropsEmission.png",
+    "DropsMetal.png",
+    "DropsNormal.png",
+    "DropsOpacity.png",
+    "DropsRough.png",
+    "DropsUVW.png",
+    "glTF/textures/Drops_baseColor.png",
+    "glTF/textures/Drops_emissive.png",
+    "glTF/textures/Drops_metallicRoughness.png",
+    "glTF/textures/Drops_normal.png",
+    "glTF/textures/Drops_transmission.png",
+    "Read me.txt"
+  ],
+  "reused_ripple_source": "https://godotlearning.com/shaders/stylized-water"
+}

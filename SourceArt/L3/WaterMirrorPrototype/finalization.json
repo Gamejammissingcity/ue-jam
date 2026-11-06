@@ -1,0 +1,15 @@
+{
+  "preferred_candidate": "C Stylized Opaque Unlit for current L3",
+  "state_presets": [
+    "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Locked",
+    "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available",
+    "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Using"
+  ],
+  "runtime_state_binding": false,
+  "transfer_particles": false,
+  "campaign_maps_unchanged": true,
+  "next_gate": "Single-point runtime state binding and local activation/transfer effects, then packaged-level profiling before bulk replacement.",
+  "physical_alternative": "B Single Layer Water",
+  "campaign_level_preview": true,
+  "real_scene_problem": "B reveals the submerged frame sill; temporary liner was tested but reduces the physical-transparency benefit."
+}

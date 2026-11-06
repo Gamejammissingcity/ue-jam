@@ -1,0 +1,703 @@
+{
+  "source_branch": "delivery/l2-cloud-20261028",
+  "source_commit": "7c5c180",
+  "new_actors": 37,
+  "replaced_buildings": 37,
+  "retained_buildings": 18,
+  "template_counts": [
+    6,
+    5,
+    6,
+    2,
+    5,
+    5,
+    7,
+    1
+  ],
+  "palettes": [
+    "Ivory",
+    "Sage",
+    "Ochre",
+    "Rose",
+    "Mist",
+    "Chalk"
+  ],
+  "total_visible_house_mesh_types": 10,
+  "protected_original_actors": 2951,
+  "original_gameplay_unchanged": true,
+  "vegetation_instances": 17034,
+  "protected_maps": {
+    "Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  },
+  "retired_visuals": [
+    "L3Reuse_R_OldStreet_0_1",
+    "L3Reuse_R_OldStreet_1_0",
+    "L3Reuse_R_OldStreet_1_1",
+    "L3Reuse_R_OldStreet_2_1",
+    "L3Reuse_R_OldStreet_3_0",
+    "L3Reuse_R_OldStreet_3_1",
+    "L3Reuse_R_FountainBackdrop_1",
+    "L3Reuse_R_FountainBackdrop_2",
+    "L3Reuse_R_Canal_0",
+    "L3Reuse_R_Canal_2",
+    "L3Reuse_R_Canal_3",
+    "L3Reuse_R_TerraceHouse",
+    "L3Reuse_R_FinalStreet_0",
+    "L3Reuse_R_FinalStreet_1",
+    "L3Reuse_R_FinalStreet_2",
+    "L3Reuse_R_Skyline_1",
+    "L3Reuse_R_Skyline_2",
+    "L3Reuse_R_Skyline_3",
+    "L3Reuse_R_Skyline_5",
+    "L3Reuse_R_Skyline_6",
+    "L3Reuse_M_AlleyHouse_0",
+    "L3Reuse_M_AlleyHouse_2",
+    "L3Reuse_M_AlleyHouse_3",
+    "L3Reuse_M_AlleyHouse_4",
+    "L3Reuse_M_AlleyHouse_6",
+    "L3Reuse_M_AlleyHouse_7",
+    "L3Reuse_M_AlleyHouse_8",
+    "L3Reuse_M_CanalShop_1",
+    "L3Reuse_M_CanalShop_2",
+    "L3Reuse_M_Background_0",
+    "L3Reuse_M_Background_2",
+    "L3Reuse_M_Background_3",
+    "L3Reuse_M_Background_4",
+    "L3Reuse_M_FinalCourt_Backdrop",
+    "L3Reuse_Cloud_TownEcho_0",
+    "L3Reuse_Cloud_TownEcho_1",
+    "L3Reuse_Cloud_TownEcho_3"
+  ],
+  "actors": [
+    {
+      "actor": "L3Variety_R_OldStreet_0_1",
+      "replaces": "L3Reuse_R_OldStreet_0_1",
+      "template": 0,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "palette": "Ivory",
+      "position": [
+        857.73207,
+        9530.0,
+        -57.34316
+      ],
+      "scale": 0.4830620731814844,
+      "yaw": 90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_OldStreet_1_0",
+      "replaces": "L3Reuse_R_OldStreet_1_0",
+      "template": 1,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "palette": "Chalk",
+      "position": [
+        1742.63897,
+        6570.0,
+        -57.5256
+      ],
+      "scale": 0.4498904286711678,
+      "yaw": 90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_OldStreet_1_1",
+      "replaces": "L3Reuse_R_OldStreet_1_1",
+      "template": 2,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "palette": "Mist",
+      "position": [
+        1780.0461,
+        9530.0,
+        -57.07343
+      ],
+      "scale": 0.532103908022244,
+      "yaw": 90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_OldStreet_2_1",
+      "replaces": "L3Reuse_R_OldStreet_2_1",
+      "template": 3,
+      "role": "Tower",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.SM_SM_L2_Building03",
+      "palette": "Rose",
+      "position": [
+        2699.25312,
+        9530.0,
+        -56.71371
+      ],
+      "scale": 0.597506469066102,
+      "yaw": 90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_OldStreet_3_0",
+      "replaces": "L3Reuse_R_OldStreet_3_0",
+      "template": 4,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "palette": "Ochre",
+      "position": [
+        3569.11737,
+        6570.0,
+        -58.0588
+      ],
+      "scale": 0.35294434303158956,
+      "yaw": 90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_OldStreet_3_1",
+      "replaces": "L3Reuse_R_OldStreet_3_1",
+      "template": 5,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "palette": "Sage",
+      "position": [
+        3542.63897,
+        9530.0,
+        -57.5256
+      ],
+      "scale": 0.4498904286711678,
+      "yaw": 90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_FountainBackdrop_1",
+      "replaces": "L3Reuse_R_FountainBackdrop_1",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Sage",
+      "position": [
+        5700.0,
+        10173.25987,
+        -76.58855
+      ],
+      "scale": 0.6202631353868767,
+      "yaw": 0,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_FountainBackdrop_2",
+      "replaces": "L3Reuse_R_FountainBackdrop_2",
+      "template": 7,
+      "role": "Tower",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.SM_SM_L2_Building07",
+      "palette": "Ivory",
+      "position": [
+        6700.0,
+        10150.0,
+        -76.89364
+      ],
+      "scale": 0.5647916192211342,
+      "yaw": 0,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Canal_0",
+      "replaces": "L3Reuse_R_Canal_0",
+      "template": 5,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "palette": "Chalk",
+      "position": [
+        9961.77342,
+        7400.0,
+        2.66474
+      ],
+      "scale": 0.4844973847227948,
+      "yaw": 270,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Canal_2",
+      "replaces": "L3Reuse_R_Canal_2",
+      "template": 4,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "palette": "Mist",
+      "position": [
+        7133.25822,
+        9400.0,
+        2.09052
+      ],
+      "scale": 0.3800939078801736,
+      "yaw": -90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Canal_3",
+      "replaces": "L3Reuse_R_Canal_3",
+      "template": 2,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "palette": "Rose",
+      "position": [
+        8521.48881,
+        9600.0,
+        3.15169
+      ],
+      "scale": 0.5730349778701076,
+      "yaw": -90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_TerraceHouse",
+      "replaces": "L3Reuse_R_TerraceHouse",
+      "template": 1,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "palette": "Ochre",
+      "position": [
+        2000.0,
+        3673.39056,
+        3.30472
+      ],
+      "scale": 0.6008583653911234,
+      "yaw": 180,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_FinalStreet_0",
+      "replaces": "L3Reuse_R_FinalStreet_0",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Ochre",
+      "position": [
+        7100.0,
+        623.41729,
+        3.8988
+      ],
+      "scale": 0.7088721547278579,
+      "yaw": 180,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_FinalStreet_1",
+      "replaces": "L3Reuse_R_FinalStreet_1",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Sage",
+      "position": [
+        8300.0,
+        623.41729,
+        3.8988
+      ],
+      "scale": 0.7088721547278579,
+      "yaw": 180,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_FinalStreet_2",
+      "replaces": "L3Reuse_R_FinalStreet_2",
+      "template": 2,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "palette": "Ivory",
+      "position": [
+        9500.0,
+        628.20697,
+        3.19631
+      ],
+      "scale": 0.5811474421642798,
+      "yaw": 180,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Skyline_1",
+      "replaces": "L3Reuse_R_Skyline_1",
+      "template": 3,
+      "role": "Tower",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.SM_SM_L2_Building03",
+      "palette": "Chalk",
+      "position": [
+        2400.0,
+        12001.05269,
+        -95.36815
+      ],
+      "scale": 0.8421547871089156,
+      "yaw": 0,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Skyline_2",
+      "replaces": "L3Reuse_R_Skyline_2",
+      "template": 0,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "palette": "Mist",
+      "position": [
+        3900.0,
+        12080.64516,
+        -94.93087
+      ],
+      "scale": 0.9216589804880289,
+      "yaw": 0,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Skyline_3",
+      "replaces": "L3Reuse_R_Skyline_3",
+      "template": 1,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "palette": "Rose",
+      "position": [
+        5400.0,
+        12109.44206,
+        -95.27897
+      ],
+      "scale": 0.8583690934158896,
+      "yaw": 0,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Skyline_5",
+      "replaces": "L3Reuse_R_Skyline_5",
+      "template": 0,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "palette": "Rose",
+      "position": [
+        8400.0,
+        12080.64516,
+        -94.93087
+      ],
+      "scale": 0.9216589804880289,
+      "yaw": 0,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_R_Skyline_6",
+      "replaces": "L3Reuse_R_Skyline_6",
+      "template": 4,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "palette": "Ochre",
+      "position": [
+        9947.51174,
+        12000.0,
+        -97.01355
+      ],
+      "scale": 0.5429912969716769,
+      "yaw": -90,
+      "world": 0,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_0",
+      "replaces": "L3Reuse_M_AlleyHouse_0",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Sage",
+      "position": [
+        14775.25381,
+        7400.0,
+        -56.37056
+      ],
+      "scale": 0.6598984878281432,
+      "yaw": 90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_2",
+      "replaces": "L3Reuse_M_AlleyHouse_2",
+      "template": 2,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "palette": "Ivory",
+      "position": [
+        16939.25559,
+        8500.0,
+        -58.42415
+      ],
+      "scale": 0.28651748893505197,
+      "yaw": 90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_3",
+      "replaces": "L3Reuse_M_AlleyHouse_3",
+      "template": 2,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "palette": "Chalk",
+      "position": [
+        14978.51119,
+        9300.0,
+        -56.84831
+      ],
+      "scale": 0.5730349778701076,
+      "yaw": 90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_4",
+      "replaces": "L3Reuse_M_AlleyHouse_4",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Mist",
+      "position": [
+        17000.0,
+        10223.25987,
+        -56.58855
+      ],
+      "scale": 0.6202631353868787,
+      "yaw": 0,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_6",
+      "replaces": "L3Reuse_M_AlleyHouse_6",
+      "template": 2,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "palette": "Mist",
+      "position": [
+        19900.0,
+        6578.20697,
+        -56.80369
+      ],
+      "scale": 0.5811474421642798,
+      "yaw": 180,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_7",
+      "replaces": "L3Reuse_M_AlleyHouse_7",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Rose",
+      "position": [
+        20822.84264,
+        8000.0,
+        -56.64974
+      ],
+      "scale": 0.6091370656875185,
+      "yaw": 270,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_AlleyHouse_8",
+      "replaces": "L3Reuse_M_AlleyHouse_8",
+      "template": 6,
+      "role": "Narrow",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "palette": "Ochre",
+      "position": [
+        18400.0,
+        6573.41729,
+        -56.1012
+      ],
+      "scale": 0.7088721547278579,
+      "yaw": 180,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_CanalShop_1",
+      "replaces": "L3Reuse_M_CanalShop_1",
+      "template": 5,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "palette": "Sage",
+      "position": [
+        22570.59819,
+        9650.0,
+        103.04541
+      ],
+      "scale": 0.5537112968260521,
+      "yaw": -90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_CanalShop_2",
+      "replaces": "L3Reuse_M_CanalShop_2",
+      "template": 5,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "palette": "Ivory",
+      "position": [
+        23770.59819,
+        9650.0,
+        103.04541
+      ],
+      "scale": 0.5537112968260521,
+      "yaw": -90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_Background_0",
+      "replaces": "L3Reuse_M_Background_0",
+      "template": 1,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "palette": "Chalk",
+      "position": [
+        14420.57704,
+        12000.0,
+        -96.57391
+      ],
+      "scale": 0.6229252089293095,
+      "yaw": 90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_Background_2",
+      "replaces": "L3Reuse_M_Background_2",
+      "template": 0,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "palette": "Chalk",
+      "position": [
+        18100.0,
+        12072.58064,
+        -95.43779
+      ],
+      "scale": 0.8294930824392257,
+      "yaw": 0,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_Background_3",
+      "replaces": "L3Reuse_M_Background_3",
+      "template": 4,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "palette": "Mist",
+      "position": [
+        19900.0,
+        12053.0303,
+        -96.66666
+      ],
+      "scale": 0.6060606023209157,
+      "yaw": 0,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_Background_4",
+      "replaces": "L3Reuse_M_Background_4",
+      "template": 5,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "palette": "Rose",
+      "position": [
+        21700.0,
+        12083.35834,
+        -96.40415
+      ],
+      "scale": 0.653790872434819,
+      "yaw": 0,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_M_FinalCourt_Backdrop",
+      "replaces": "L3Reuse_M_FinalCourt_Backdrop",
+      "template": 4,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "palette": "Ochre",
+      "position": [
+        22300.0,
+        458.75421,
+        702.59259
+      ],
+      "scale": 0.47138046847182424,
+      "yaw": 180,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_Cloud_TownEcho_0",
+      "replaces": "L3Reuse_Cloud_TownEcho_0",
+      "template": 0,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "palette": "Sage",
+      "position": [
+        28951.22931,
+        6000.0,
+        303.06559
+      ],
+      "scale": 0.5573793152094058,
+      "yaw": 90,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_Cloud_TownEcho_1",
+      "replaces": "L3Reuse_Cloud_TownEcho_1",
+      "template": 1,
+      "role": "Merchant",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "palette": "Ivory",
+      "position": [
+        31000.0,
+        12082.08154,
+        703.54077
+      ],
+      "scale": 0.6437768200619179,
+      "yaw": 0,
+      "world": 1,
+      "footprint_within_previous": true
+    },
+    {
+      "actor": "L3Variety_Cloud_TownEcho_3",
+      "replaces": "L3Reuse_Cloud_TownEcho_3",
+      "template": 0,
+      "role": "Residential",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "palette": "Ivory",
+      "position": [
+        39048.77069,
+        9500.0,
+        1203.06559
+      ],
+      "scale": 0.557379315209399,
+      "yaw": -90,
+      "world": 1,
+      "footprint_within_previous": true
+    }
+  ]
+}

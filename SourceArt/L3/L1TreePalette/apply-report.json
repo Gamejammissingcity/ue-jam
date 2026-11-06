@@ -1,0 +1,163 @@
+{
+  "main_commit": "26f4d3854f55a96a372e3427f0ddf14ad43e1947",
+  "trees": 62,
+  "components": [
+    {
+      "actor": "PCGVolume_0",
+      "component": "ISM_SM_CommonTree_0",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+      "palette": "CoolGreen",
+      "instances": 13,
+      "before": [
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0",
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1"
+      ],
+      "after": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+      ]
+    },
+    {
+      "actor": "PCGVolume_0",
+      "component": "ISM_SM_CommonTree_1",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+      "palette": "Olive",
+      "instances": 11,
+      "before": [
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0",
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1"
+      ],
+      "after": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+      ]
+    },
+    {
+      "actor": "PCGVolume_0",
+      "component": "ISM_SM_CommonTree_2",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+      "palette": "Sage",
+      "instances": 12,
+      "before": [
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0",
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1"
+      ],
+      "after": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+      ]
+    },
+    {
+      "actor": "PCGVolume_1",
+      "component": "ISM_SM_CommonTree_0",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+      "palette": "Olive",
+      "instances": 9,
+      "before": [
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0",
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1"
+      ],
+      "after": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+      ]
+    },
+    {
+      "actor": "PCGVolume_1",
+      "component": "ISM_SM_CommonTree_1",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+      "palette": "CoolGreen",
+      "instances": 8,
+      "before": [
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0",
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1"
+      ],
+      "after": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+      ]
+    },
+    {
+      "actor": "PCGVolume_1",
+      "component": "ISM_SM_CommonTree_2",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+      "palette": "Sage",
+      "instances": 9,
+      "before": [
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0",
+        "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1"
+      ],
+      "after": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+      ]
+    }
+  ],
+  "pcg_rules": [
+    {
+      "graph": "/Game/Art/L3/Environment/PCG_L3_L2Environment_0",
+      "node": "StaticMeshSpawner_7",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+      "materials": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+      ]
+    },
+    {
+      "graph": "/Game/Art/L3/Environment/PCG_L3_L2Environment_0",
+      "node": "StaticMeshSpawner_9",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+      "materials": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+      ]
+    },
+    {
+      "graph": "/Game/Art/L3/Environment/PCG_L3_L2Environment_0",
+      "node": "StaticMeshSpawner_10",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+      "materials": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+      ]
+    },
+    {
+      "graph": "/Game/Art/L3/Environment/PCG_L3_L2Environment_1",
+      "node": "StaticMeshSpawner_8",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_3.SM_CommonTree_3",
+      "materials": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.MI_Tree_Olive"
+      ]
+    },
+    {
+      "graph": "/Game/Art/L3/Environment/PCG_L3_L2Environment_1",
+      "node": "StaticMeshSpawner_9",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_1.SM_CommonTree_1",
+      "materials": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.MI_Tree_Sage"
+      ]
+    },
+    {
+      "graph": "/Game/Art/L3/Environment/PCG_L3_L2Environment_1",
+      "node": "StaticMeshSpawner_10",
+      "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_CommonTree_2.SM_CommonTree_2",
+      "materials": [
+        "/Game/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.MI_Nature_Bark_NormalTree",
+        "/Game/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.MI_Tree_CoolGreen"
+      ]
+    }
+  ],
+  "palette_counts": {
+    "Sage": 21,
+    "CoolGreen": 21,
+    "Olive": 20
+  },
+  "all_transforms_and_instance_counts_unchanged": true,
+  "all_collision_and_interaction_unchanged": true,
+  "other_maps_unchanged": true,
+  "main_L1_shared_materials_unchanged": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeL1TreePalette.umap",
+  "map_sha256": "9964418a2b9dfb57ac8dba2bddac68cd97c1f48da4f6b7e6b7339ad8c1aca71f"
+}

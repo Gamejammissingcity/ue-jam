@@ -1,0 +1,36 @@
+{
+  "trees": 62,
+  "palettes": {
+    "Sage": {
+      "trees": 21,
+      "luminance_bright_mid_dark": [
+        0.38712000333666796,
+        0.2296809890732169,
+        0.1148274037837982
+      ]
+    },
+    "CoolGreen": {
+      "trees": 21,
+      "luminance_bright_mid_dark": [
+        0.3205410031616687,
+        0.18195299958735703,
+        0.09080599943324923
+      ]
+    },
+    "Olive": {
+      "trees": 20,
+      "luminance_bright_mid_dark": [
+        0.40487399477362634,
+        0.2360710047721863,
+        0.11787800108678638
+      ]
+    }
+  },
+  "actor_count": 4232,
+  "all_instance_transforms_and_counts_preserved": true,
+  "total_preserved_instances": 19504,
+  "collision_and_interactions_unchanged": true,
+  "graph_rules_persisted": 6,
+  "shared_main_materials_unchanged": 9,
+  "map_sha256": "9964418a2b9dfb57ac8dba2bddac68cd97c1f48da4f6b7e6b7339ad8c1aca71f"
+}

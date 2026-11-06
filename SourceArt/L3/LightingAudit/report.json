@@ -1,0 +1,1202 @@
+{
+  "map_sha256": "01c913f4622d1ce9a652529982b976dc7c49af4da5f1241dd07cb246f28c1a88",
+  "read_only": true,
+  "actor_count": 4072,
+  "lights": [
+    {
+      "label": "DirectionalLight",
+      "type": "DirectionalLight",
+      "component": "DirectionalLightComponent",
+      "position": [
+        0.0,
+        0.0,
+        2500.0
+      ],
+      "rotation": [
+        -45.000000000000014,
+        -30.000000000000004,
+        -2.2489917831974725e-15
+      ],
+      "settings": {
+        "intensity": 80000.0,
+        "light_color": "<Struct 'Color' (0x000001B5558802B8) {b: 255, g: 255, r: 255, a: 255}>",
+        "cast_shadows": true,
+        "cast_dynamic_shadows": true,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "atmosphere_sun_light": true,
+        "dynamic_shadow_distance_movable_light": 40000.0,
+        "mobility": "<ComponentMobility.MOVABLE: 2>",
+        "visible": true,
+        "hidden_in_game": false
+      }
+    },
+    {
+      "label": "SkyLight",
+      "type": "SkyLight",
+      "component": "SkyLightComponent",
+      "position": [
+        0.0,
+        0.0,
+        1800.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "settings": {
+        "intensity": 1.0,
+        "light_color": "<Struct 'Color' (0x000001B553FE7AB8) {b: 255, g: 255, r: 255, a: 255}>",
+        "cast_shadows": true,
+        "cast_dynamic_shadows": true,
+        "indirect_lighting_intensity": 1.0,
+        "volumetric_scattering_intensity": 1.0,
+        "mobility": "<ComponentMobility.MOVABLE: 2>",
+        "visible": true,
+        "hidden_in_game": false,
+        "real_time_capture": true,
+        "lower_hemisphere_is_black": true,
+        "lower_hemisphere_color": "<Struct 'LinearColor' (0x000001B553FE7B18) {r: 0.000000, g: 0.000000, b: 0.000000, a: 1.000000}>",
+        "source_type": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>",
+        "cubemap": "None",
+        "sky_distance_threshold": 150000.0
+      }
+    }
+  ],
+  "environment": [
+    {
+      "label": "SkyAtmosphere",
+      "type": "SkyAtmosphere"
+    },
+    {
+      "label": "SkyLight",
+      "type": "SkyLight"
+    }
+  ],
+  "postprocess": [
+    {
+      "label": "PostProcessVolume",
+      "volume": {
+        "unbound": true,
+        "enabled": true,
+        "priority": 0.0,
+        "blend_weight": 1.0,
+        "blend_radius": 100.0
+      },
+      "settings": {
+        "override_auto_exposure_method": true,
+        "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+        "override_auto_exposure_bias": true,
+        "auto_exposure_bias": -14.0,
+        "override_auto_exposure_min_brightness": true,
+        "auto_exposure_min_brightness": 12.0,
+        "override_auto_exposure_max_brightness": true,
+        "auto_exposure_max_brightness": 12.0,
+        "override_auto_exposure_apply_physical_camera_exposure": true,
+        "auto_exposure_apply_physical_camera_exposure": false,
+        "override_dynamic_global_illumination_method": false,
+        "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.LUMEN: 1>",
+        "override_reflection_method": false,
+        "reflection_method": "<ReflectionMethod.LUMEN: 1>",
+        "override_color_saturation": false,
+        "color_saturation": "<Struct 'Vector4' (0x000001B543075910) {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}>",
+        "override_motion_blur_amount": true,
+        "motion_blur_amount": 0.0,
+        "bloom_intensity": 0.675000011920929,
+        "ambient_occlusion_intensity": 0.5,
+        "lumen_scene_lighting_quality": 1.0,
+        "lumen_final_gather_quality": 1.0,
+        "lumen_reflection_quality": 1.0
+      }
+    }
+  ],
+  "cvars": {
+    "r.DynamicGlobalIlluminationMethod": 0,
+    "r.ReflectionMethod": 2,
+    "r.GenerateMeshDistanceFields": 0,
+    "r.Shadow.Virtual.Enable": 0,
+    "r.Lumen.DiffuseIndirect.Allow": 1,
+    "r.Lumen.Reflections.Allow": 1,
+    "r.DefaultFeature.AutoExposure": 1,
+    "r.DefaultFeature.AutoExposure.ExtendDefaultLuminanceRange": 0,
+    "r.SkyAtmosphere": 1,
+    "r.VolumetricFog": 1,
+    "sg.GlobalIlluminationQuality": 3,
+    "sg.ShadowQuality": 3,
+    "sg.ReflectionQuality": 3
+  },
+  "materials": {
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainWater.MI_L3FountainWater": {
+      "base": "/Game/Art/L3/WaterMirrorPrototype/Materials/M_C_StylizedOpaque.M_C_StylizedOpaque",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 3
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Platform.MI_Platform": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 67
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Cloud.MI_Cloud": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 28
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Charge.MI_Charge": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Spring.MI_Spring": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 37
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Stone.MI_Stone": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 14
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Gold.MI_Gold": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 4
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mist.MI_Mist": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 5
+    },
+    "/Game/Art/L3/WaterMirrorPrototype/Materials/MI_L3StylizedWater_Available.MI_L3StylizedWater_Available": {
+      "base": "/Game/Art/L3/WaterMirrorPrototype/Materials/M_C_StylizedOpaque.M_C_StylizedOpaque",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 16
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 35
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 18
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 18
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 23
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 18
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 18
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 18
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Timber.MI_Timber": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 1019
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 576
+    },
+    "/Game/Art/L1/Materials/StructureRepair/MI_Water.MI_Water": {
+      "base": "/Game/Art/L1/Materials/StructureRepair/M_PaintedStructure.M_PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 4
+    },
+    "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm": {
+      "base": "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 164
+    },
+    "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition": {
+      "base": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 322
+    },
+    "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow": {
+      "base": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow_Parent.MI_PilotMeadow_Parent",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 10
+    },
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Leaves.MI_Verge_Leaves": {
+      "base": "/Game/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Leaves.M_VergeParent_Leaves",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 4
+    },
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Grass.MI_Verge_Grass": {
+      "base": "/Game/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Grass.M_VergeParent_Grass",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0": {
+      "base": "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_0.MI_Tree2_0",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1": {
+      "base": "/Game/Art/L2/CentralGreen/Materials/MI_Tree2_1.MI_Tree2_1",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE: 6>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0": {
+      "base": "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_0.MI_Tree3_0",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1": {
+      "base": "/Game/Art/L2/CentralGreen/Materials/MI_Tree3_1.MI_Tree3_1",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE: 6>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0": {
+      "base": "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_0.MI_Tree1_0",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1": {
+      "base": "/Game/Art/L2/CentralGreen/Materials/MI_Tree1_1.MI_Tree1_1",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE: 6>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Flowers.MI_Verge_Flowers": {
+      "base": "/Game/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Flowers.M_VergeParent_Flowers",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 4
+    },
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_PathRocks.MI_Verge_PathRocks": {
+      "base": "/Game/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_PathRocks.M_VergeParent_PathRocks",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/PCGBuildings/RoadVerges/MI_Verge_Rocks.MI_Verge_Rocks": {
+      "base": "/Game/Art/L2/PCGBuildings/RoadVerges/M_VergeParent_Rocks.M_VergeParent_Rocks",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 8
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 54
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 81
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 8
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 8
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 9
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 10
+    },
+    "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine": {
+      "base": "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 15
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 12
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal": {
+      "base": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 17
+    },
+    "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture": {
+      "base": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 17
+    },
+    "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner": {
+      "base": "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 10
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 13
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 12
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 12
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 8
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 12
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 9
+    },
+    "/Game/Art/L3/ArchMarket/Materials/MI_PaintedStone.MI_PaintedStone": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 187
+    },
+    "/Game/Art/L3/ArchMarket/Materials/MI_PaintedMetal.MI_PaintedMetal": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 33
+    },
+    "/Game/Art/L3/ArchMarket/Materials/MI_PaintedWood.MI_PaintedWood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 31
+    },
+    "/Game/Art/L3/ArchiveReuse/Materials/MI_Wood.MI_Wood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 9
+    },
+    "/Game/Art/L3/ArchiveReuse/Materials/MI_Metal.MI_Metal": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 9
+    },
+    "/Game/Art/L3/ArchiveReuse/Materials/MI_Books_Sage.MI_Books_Sage": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 24
+    },
+    "/Game/Art/L3/ArchiveReuse/Materials/MI_Books_Rose.MI_Books_Rose": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 26
+    },
+    "/Game/Art/L3/ArchiveReuse/Materials/MI_Books_Ochre.MI_Books_Ochre": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 27
+    },
+    "/Game/Art/L3/ArchiveReuse/Materials/MI_Paper.MI_Paper": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 3
+    },
+    "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper": {
+      "base": "/Game/Art/L2/MechanismSamples/M_AgedCopper.M_AgedCopper",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 42
+    },
+    "/Game/Art/L2/RemainingProps/M_WeatheredCreamStone.M_WeatheredCreamStone": {
+      "base": "/Game/Art/L2/RemainingProps/M_WeatheredCreamStone.M_WeatheredCreamStone",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 9
+    },
+    "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay": {
+      "base": "/Game/Art/L2/MechanismSamples/M_CreamGoldInlay.M_CreamGoldInlay",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 35
+    },
+    "/Game/Art/L2/RemainingProps/M_GentleRune.M_GentleRune": {
+      "base": "/Game/Art/L2/RemainingProps/M_GentleRune.M_GentleRune",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 9
+    },
+    "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic": {
+      "base": "/Game/Art/L2/MechanismSamples/M_DustyLavenderCeramic.M_DustyLavenderCeramic",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 26
+    },
+    "/Game/Art/L2/PotionTargets/M_MemoryPotion.M_MemoryPotion": {
+      "base": "/Game/Art/L2/PotionTargets/M_MemoryPotion.M_MemoryPotion",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 3
+    },
+    "/Game/WaterMirrorTown/L2Cloud/Materials/MI_Mirror.MI_Mirror": {
+      "base": "/Game/LevelPrototyping/Materials/M_FlatCol.M_FlatCol",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 1
+    },
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainFlow.MI_L3FountainFlow": {
+      "base": "/Game/Art/L3/FountainPrototype/Materials/M_FountainFlow.M_FountainFlow",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 3
+    },
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainLower.MI_L3FountainLower": {
+      "base": "/Game/Art/L3/FountainPrototype/Materials/M_FountainFlow.M_FountainFlow",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 1
+    },
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainRipple0.MI_L3FountainRipple0": {
+      "base": "/Game/Art/L3/Fountain/Materials/M_L3ImpactRipple.M_L3ImpactRipple",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainRipple1.MI_L3FountainRipple1": {
+      "base": "/Game/Art/L3/Fountain/Materials/M_L3ImpactRipple.M_L3ImpactRipple",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L3/Fountain/Materials/MI_L3FountainRipple2.MI_L3FountainRipple2": {
+      "base": "/Game/Art/L3/Fountain/Materials/M_L3ImpactRipple.M_L3ImpactRipple",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+        "two_sided": true
+      },
+      "visible_component_slots": 2
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_RoofTiles_Red.MI_L3RoofClosure_MI_Ivory_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ivory_Plaster.MI_L3RoofClosure_MI_Ivory_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 8
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_RoofTiles_Red.MI_L3RoofClosure_MI_Chalk_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Chalk_Plaster.MI_L3RoofClosure_MI_Chalk_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_RoofTiles_Red.MI_L3RoofClosure_MI_Mist_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Mist_Plaster.MI_L3RoofClosure_MI_Mist_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_RoofTiles_Red.MI_L3RoofClosure_MI_Rose_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Rose_Plaster.MI_L3RoofClosure_MI_Rose_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_RoofTiles_Red.MI_L3RoofClosure_MI_Ochre_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Ochre_Plaster.MI_L3RoofClosure_MI_Ochre_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_RoofTiles_Red.MI_L3RoofClosure_MI_Sage_RoofTiles_Red": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L3/RoofClosure/Materials/MI_L3RoofClosure_MI_Sage_Plaster.MI_L3RoofClosure_MI_Sage_Plaster": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 6
+    },
+    "/Game/Art/L3/Signposts/Materials/MI_L3Sign_DarkWood.MI_L3Sign_DarkWood": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 47
+    },
+    "/Game/Art/L3/Signposts/Materials/MI_L3Sign_Timber.MI_L3Sign_Timber": {
+      "base": "/Game/Art/L2/BuildingStyle/M_L1PaintedStructure.M_L1PaintedStructure",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": true
+      },
+      "visible_component_slots": 47
+    },
+    "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.MI_L1Supp_M_wood_05": {
+      "base": "/Game/Art/L1/Supplement/Materials/M_L1Supp_BaseColor.M_L1Supp_BaseColor",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.MI_L1Supp_M_wood_detail_01": {
+      "base": "/Game/Art/L1/Supplement/Materials/M_L1Supp_BaseColor.M_L1Supp_BaseColor",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/MechanismSamples/M_FrostedMint.M_FrostedMint": {
+      "base": "/Game/Art/L2/MechanismSamples/M_FrostedMint.M_FrostedMint",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L2/MechanismSamples/M_WarmLampCore.M_WarmLampCore": {
+      "base": "/Game/Art/L2/MechanismSamples/M_WarmLampCore.M_WarmLampCore",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 7
+    },
+    "/Game/Art/L3/TargetReuse/M_L3TargetFeedback.M_L3TargetFeedback": {
+      "base": "/Game/Art/L3/TargetReuse/M_L3TargetFeedback.M_L3TargetFeedback",
+      "settings": {
+        "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+        "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+        "two_sided": false
+      },
+      "visible_component_slots": 7
+    }
+  }
+}

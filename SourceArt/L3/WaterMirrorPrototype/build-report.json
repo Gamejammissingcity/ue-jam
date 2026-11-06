@@ -1,0 +1,15 @@
+{
+  "map": "/Game/WaterMirrorTown/Levels/Tests/L3_WaterMirror_AB",
+  "materials": {
+    "A_Surface": "/Game/Art/L3/WaterMirrorPrototype/Materials/M_A_Surface.M_A_Surface",
+    "B_SingleLayerWater": "/Game/Art/L3/WaterMirrorPrototype/Materials/M_B_SingleLayerWater.M_B_SingleLayerWater"
+  },
+  "textures": [
+    "/Game/Art/L3/WaterMirrorPrototype/Textures/T_RippleBroad.T_RippleBroad",
+    "/Game/Art/L3/WaterMirrorPrototype/Textures/T_RippleFine.T_RippleFine",
+    "/Game/Art/L3/WaterMirrorPrototype/Textures/T_WaterReference1K.T_WaterReference1K"
+  ],
+  "surface_cm": 200,
+  "bench_count": 16,
+  "no_campaign_changes": true
+}

@@ -1,0 +1,5697 @@
+{
+  "meshes": [
+    {
+      "kind": "Fountain",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Fountain/Parts/SM_DeliveredFountain.SM_DeliveredFountain",
+      "origin": [
+        -304.692138671875,
+        -2249.8458251953125,
+        517.2504425048828
+      ],
+      "size": [
+        3315.14453125,
+        3309.746826171875,
+        1869.1067810058594
+      ],
+      "slots": [
+        {
+          "name": "材质",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Switch",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Switch/Parts/SM_DeliveredSwitch_Retopo_立方体.SM_DeliveredSwitch_Retopo_立方体",
+      "origin": [
+        14.936768054962158,
+        -6.619129419326782,
+        -16.534234046936035
+      ],
+      "size": [
+        52.88814449310303,
+        17.21812391281128,
+        63.43340873718262
+      ],
+      "slots": [
+        {
+          "name": "Switch_001",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Switch",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Switch/Parts/SM_DeliveredSwitch_SwitchHandle.SM_DeliveredSwitch_SwitchHandle",
+      "origin": [
+        0.01525723934173584,
+        12.771489679813385,
+        -5.948795676231384
+      ],
+      "size": [
+        8.010156869888306,
+        22.646328806877136,
+        6.937701463699341
+      ],
+      "slots": [
+        {
+          "name": "Switch",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Switch",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Switch/Parts/SM_DeliveredSwitch_SwitchMain.SM_DeliveredSwitch_SwitchMain",
+      "origin": [
+        -0.015257120132446289,
+        1.12058687210083,
+        -2.0272634029388428
+      ],
+      "size": [
+        12.969415187835693,
+        3.686263084411621,
+        18.869459629058838
+      ],
+      "slots": [
+        {
+          "name": "Switch",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Switch",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Switch/Parts/SM_DeliveredSwitch_立方体.SM_DeliveredSwitch_立方体",
+      "origin": [
+        14.634713172912598,
+        -6.602070569992065,
+        -16.475111961364746
+      ],
+      "size": [
+        53.49225425720215,
+        18.74492120742798,
+        63.70528602600098
+      ],
+      "slots": [
+        {
+          "name": "Switch",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Switch",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Switch/Parts/SM_DeliveredSwitch_立方体_001.SM_DeliveredSwitch_立方体_001",
+      "origin": [
+        32.2859001159668,
+        -2.4005545377731323,
+        -10.93734073638916
+      ],
+      "size": [
+        12.301773071289062,
+        9.551905870437622,
+        12.719446182250977
+      ],
+      "slots": [
+        {
+          "name": "SIGN",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Switch",
+      "combined": true,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Switch/Combined/SM_DeliveredSwitch.SM_DeliveredSwitch",
+      "origin": [
+        14.634713172912598,
+        4.060061454772949,
+        -16.475111961364746
+      ],
+      "size": [
+        53.49225425720215,
+        40.06918525695801,
+        63.70528602600098
+      ],
+      "slots": [
+        {
+          "name": "Switch_001",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        },
+        {
+          "name": "Switch",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        },
+        {
+          "name": "SIGN",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Well",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Well/Parts/SM_DeliveredWell_Well.SM_DeliveredWell_Well",
+      "origin": [
+        -2.6613693237304688,
+        0.09486961364746094,
+        109.87135984003544
+      ],
+      "size": [
+        224.50680541992188,
+        124.24750137329102,
+        220.29042240977287
+      ],
+      "slots": [
+        {
+          "name": "Well",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Well",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Well/Parts/SM_DeliveredWell_立方体_001.SM_DeliveredWell_立方体_001",
+      "origin": [
+        0.0,
+        7.62939453125e-06,
+        -28.751314163208008
+      ],
+      "size": [
+        289.9532470703125,
+        289.95326232910156,
+        107.9381217956543
+      ],
+      "slots": [
+        {
+          "name": "Well",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Stairs",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_Mesh188.SM_DeliveredStairs_Mesh188",
+      "origin": [
+        -149.18721771240234,
+        -173.6454200744629,
+        -106.72306156158447
+      ],
+      "size": [
+        158.64866638183594,
+        134.67086029052734,
+        166.44096183776855
+      ],
+      "slots": [
+        {
+          "name": "Material",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Stairs",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_SM_Stairs_02_002_M_Stairs_0.SM_DeliveredStairs_SM_Stairs_02_002_M_Stairs_0",
+      "origin": [
+        2.631389617919922,
+        -17.174102783203125,
+        104.62246783077717
+      ],
+      "size": [
+        115.58916473388672,
+        176.36912536621094,
+        209.90203699469566
+      ],
+      "slots": [
+        {
+          "name": "M_Stairs",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Stairs",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_SM_Stairs_08_008_M_Stairs_0.SM_DeliveredStairs_SM_Stairs_08_008_M_Stairs_0",
+      "origin": [
+        -5.178716659545898,
+        -167.17398071289062,
+        204.62277221679688
+      ],
+      "size": [
+        102.15681838989258,
+        176.368896484375,
+        209.90155029296875
+      ],
+      "slots": [
+        {
+          "name": "M_Stairs",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    },
+    {
+      "kind": "Stairs",
+      "combined": false,
+      "path": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_SM_Stairs_11_002_M_Stairs_0.SM_DeliveredStairs_SM_Stairs_11_002_M_Stairs_0",
+      "origin": [
+        -151.3410987854004,
+        -216.07964706420898,
+        -47.71009826660156
+      ],
+      "size": [
+        132.02718353271484,
+        220.50153350830078,
+        243.40811157226562
+      ],
+      "slots": [
+        {
+          "name": "M_Stairs",
+          "material": "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "Fountain": "/Game/Art/L3/DeliveredPack20261106/Textures/T_DeliveredFountain.T_DeliveredFountain",
+    "SwitchBody": "/Game/Art/L3/DeliveredPack20261106/Textures/T_DeliveredSwitchBody.T_DeliveredSwitchBody",
+    "SwitchSigns": "/Game/Art/L3/DeliveredPack20261106/Textures/T_DeliveredSwitchSigns.T_DeliveredSwitchSigns"
+  },
+  "candidates": [
+    {
+      "name": "WML3Block_2",
+      "label": "OldStreet_0",
+      "type": "WML3Block",
+      "position": [
+        1700.0,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        1700.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_3",
+      "label": "OldStreet_1",
+      "type": "WML3Block",
+      "position": [
+        1859.090909090909,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        1859.090909090909,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_4",
+      "label": "OldStreet_2",
+      "type": "WML3Block",
+      "position": [
+        2018.1818181818182,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2018.1818181818185,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090924,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_5",
+      "label": "OldStreet_3",
+      "type": "WML3Block",
+      "position": [
+        2177.272727272727,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2177.272727272727,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_6",
+      "label": "OldStreet_4",
+      "type": "WML3Block",
+      "position": [
+        2336.3636363636365,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2336.3636363636365,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_7",
+      "label": "OldStreet_5",
+      "type": "WML3Block",
+      "position": [
+        2495.4545454545455,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2495.4545454545455,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_8",
+      "label": "OldStreet_6",
+      "type": "WML3Block",
+      "position": [
+        2654.5454545454545,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2654.5454545454545,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_9",
+      "label": "OldStreet_7",
+      "type": "WML3Block",
+      "position": [
+        2813.6363636363635,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2813.6363636363635,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_10",
+      "label": "OldStreet_8",
+      "type": "WML3Block",
+      "position": [
+        2972.727272727273,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        2972.727272727273,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_11",
+      "label": "OldStreet_9",
+      "type": "WML3Block",
+      "position": [
+        3131.818181818182,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        3131.818181818182,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_12",
+      "label": "OldStreet_10",
+      "type": "WML3Block",
+      "position": [
+        3290.909090909091,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        3290.909090909091,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_13",
+      "label": "OldStreet_11",
+      "type": "WML3Block",
+      "position": [
+        3450.0,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        3450.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_14",
+      "label": "OldStreet_12",
+      "type": "WML3Block",
+      "position": [
+        3609.090909090909,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        3609.090909090909,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_12",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_15",
+      "label": "OldStreet_13",
+      "type": "WML3Block",
+      "position": [
+        3768.1818181818185,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        3768.1818181818185,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_13",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_16",
+      "label": "OldStreet_14",
+      "type": "WML3Block",
+      "position": [
+        3927.272727272727,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        3927.272727272727,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.090909090909,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_14",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_17",
+      "label": "OldStreet_15",
+      "type": "WML3Block",
+      "position": [
+        4086.363636363636,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        4086.363636363636,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090946,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_15",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_18",
+      "label": "OldStreet_16",
+      "type": "WML3Block",
+      "position": [
+        4245.454545454546,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        4245.454545454546,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_16",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_19",
+      "label": "OldStreet_17",
+      "type": "WML3Block",
+      "position": [
+        4404.545454545454,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        4404.545454545454,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_17",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_20",
+      "label": "OldStreet_18",
+      "type": "WML3Block",
+      "position": [
+        4563.636363636364,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        4563.636363636364,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_18",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_21",
+      "label": "OldStreet_19",
+      "type": "WML3Block",
+      "position": [
+        4722.727272727273,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        4722.727272727273,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_19",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_22",
+      "label": "OldStreet_20",
+      "type": "WML3Block",
+      "position": [
+        4881.818181818182,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        4881.818181818182,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_20",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_23",
+      "label": "OldStreet_21",
+      "type": "WML3Block",
+      "position": [
+        5040.909090909091,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        5040.909090909091,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_21",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_24",
+      "label": "OldStreet_22",
+      "type": "WML3Block",
+      "position": [
+        5200.0,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        5200.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.09090909090992,
+        900.0,
+        80.0
+      ],
+      "id": "OldStreet_22",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_29",
+      "label": "TerraceReturn_0_0",
+      "type": "WML3Block",
+      "position": [
+        2500.0,
+        4800.0,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        2500.0,
+        4800.0,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376576,
+        80.0
+      ],
+      "id": "TerraceReturn_0_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_30",
+      "label": "TerraceReturn_0_1",
+      "type": "WML3Block",
+      "position": [
+        2628.5714285714284,
+        4851.428571428572,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        2628.5714285714284,
+        4851.428571428572,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376594,
+        80.0
+      ],
+      "id": "TerraceReturn_0_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_31",
+      "label": "TerraceReturn_0_2",
+      "type": "WML3Block",
+      "position": [
+        2757.142857142857,
+        4902.857142857143,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        2757.142857142857,
+        4902.857142857143,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376576,
+        80.0
+      ],
+      "id": "TerraceReturn_0_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_32",
+      "label": "TerraceReturn_0_3",
+      "type": "WML3Block",
+      "position": [
+        2885.714285714286,
+        4954.285714285715,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        2885.714285714286,
+        4954.285714285715,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376594,
+        80.0
+      ],
+      "id": "TerraceReturn_0_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_33",
+      "label": "TerraceReturn_0_4",
+      "type": "WML3Block",
+      "position": [
+        3014.285714285714,
+        5005.714285714285,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3014.285714285714,
+        5005.714285714285,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376594,
+        80.0
+      ],
+      "id": "TerraceReturn_0_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_34",
+      "label": "TerraceReturn_0_5",
+      "type": "WML3Block",
+      "position": [
+        3142.857142857143,
+        5057.142857142857,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3142.857142857143,
+        5057.142857142857,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376576,
+        80.0
+      ],
+      "id": "TerraceReturn_0_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_35",
+      "label": "TerraceReturn_0_6",
+      "type": "WML3Block",
+      "position": [
+        3271.4285714285716,
+        5108.571428571428,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3271.4285714285716,
+        5108.571428571428,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376594,
+        80.0
+      ],
+      "id": "TerraceReturn_0_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_36",
+      "label": "TerraceReturn_0_7",
+      "type": "WML3Block",
+      "position": [
+        3400.0,
+        5160.0,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3400.0,
+        5160.0,
+        960.0
+      ],
+      "size": [
+        416.39919537865535,
+        712.5039766376576,
+        80.0
+      ],
+      "id": "TerraceReturn_0_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_37",
+      "label": "TerraceReturn_1_0",
+      "type": "WML3Block",
+      "position": [
+        3400.0,
+        5160.0,
+        960.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3400.0,
+        5160.0,
+        960.0
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_38",
+      "label": "TerraceReturn_1_1",
+      "type": "WML3Block",
+      "position": [
+        3466.6666666666665,
+        5186.666666666667,
+        932.2222222222222
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3466.6666666666665,
+        5186.666666666667,
+        932.2222222222222
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_39",
+      "label": "TerraceReturn_1_2",
+      "type": "WML3Block",
+      "position": [
+        3533.3333333333335,
+        5213.333333333333,
+        904.4444444444445
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3533.3333333333335,
+        5213.333333333333,
+        904.4444444444445
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_40",
+      "label": "TerraceReturn_1_3",
+      "type": "WML3Block",
+      "position": [
+        3600.0,
+        5240.0,
+        876.6666666666666
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3600.0,
+        5240.0,
+        876.6666666666666
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_41",
+      "label": "TerraceReturn_1_4",
+      "type": "WML3Block",
+      "position": [
+        3666.6666666666665,
+        5266.666666666667,
+        848.8888888888889
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3666.6666666666665,
+        5266.666666666667,
+        848.8888888888889
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_42",
+      "label": "TerraceReturn_1_5",
+      "type": "WML3Block",
+      "position": [
+        3733.3333333333335,
+        5293.333333333333,
+        821.1111111111111
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3733.3333333333335,
+        5293.333333333333,
+        821.1111111111111
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_43",
+      "label": "TerraceReturn_1_6",
+      "type": "WML3Block",
+      "position": [
+        3800.0,
+        5320.0,
+        793.3333333333334
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3800.0,
+        5320.0,
+        793.3333333333334
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_44",
+      "label": "TerraceReturn_1_7",
+      "type": "WML3Block",
+      "position": [
+        3866.6666666666665,
+        5346.666666666667,
+        765.5555555555555
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3866.6666666666665,
+        5346.666666666667,
+        765.5555555555555
+      ],
+      "size": [
+        354.4944331633096,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_45",
+      "label": "TerraceReturn_1_8",
+      "type": "WML3Block",
+      "position": [
+        3933.333333333333,
+        5373.333333333333,
+        737.7777777777778
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        3933.333333333333,
+        5373.333333333333,
+        737.7777777777778
+      ],
+      "size": [
+        354.49443316330917,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_46",
+      "label": "TerraceReturn_1_9",
+      "type": "WML3Block",
+      "position": [
+        4000.0,
+        5400.0,
+        710.0
+      ],
+      "rotation": [
+        0.0,
+        21.801408767700195,
+        -0.0
+      ],
+      "bounds_center": [
+        4000.0,
+        5400.0,
+        710.0
+      ],
+      "size": [
+        354.49443316330917,
+        687.7420726522159,
+        80.0
+      ],
+      "id": "TerraceReturn_1_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_47",
+      "label": "TerraceReturn_2_0",
+      "type": "WML3Block",
+      "position": [
+        4000.0,
+        5400.0,
+        710.0
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4000.0,
+        5400.0,
+        710.0
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_48",
+      "label": "TerraceReturn_2_1",
+      "type": "WML3Block",
+      "position": [
+        4136.363636363636,
+        5472.727272727273,
+        682.7272727272727
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4136.363636363636,
+        5472.727272727273,
+        682.7272727272727
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_49",
+      "label": "TerraceReturn_2_2",
+      "type": "WML3Block",
+      "position": [
+        4272.727272727273,
+        5545.454545454545,
+        655.4545454545455
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4272.727272727273,
+        5545.454545454545,
+        655.4545454545455
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_50",
+      "label": "TerraceReturn_2_3",
+      "type": "WML3Block",
+      "position": [
+        4409.090909090909,
+        5618.181818181818,
+        628.1818181818182
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4409.090909090909,
+        5618.181818181818,
+        628.1818181818182
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_51",
+      "label": "TerraceReturn_2_4",
+      "type": "WML3Block",
+      "position": [
+        4545.454545454546,
+        5690.909090909091,
+        600.9090909090909
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4545.454545454546,
+        5690.909090909091,
+        600.9090909090909
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_52",
+      "label": "TerraceReturn_2_5",
+      "type": "WML3Block",
+      "position": [
+        4681.818181818182,
+        5763.636363636364,
+        573.6363636363636
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4681.818181818182,
+        5763.636363636364,
+        573.6363636363636
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_53",
+      "label": "TerraceReturn_2_6",
+      "type": "WML3Block",
+      "position": [
+        4818.181818181818,
+        5836.363636363636,
+        546.3636363636364
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4818.181818181818,
+        5836.363636363636,
+        546.3636363636364
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_54",
+      "label": "TerraceReturn_2_7",
+      "type": "WML3Block",
+      "position": [
+        4954.545454545454,
+        5909.090909090909,
+        519.0909090909091
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        4954.545454545454,
+        5909.090909090909,
+        519.0909090909091
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_55",
+      "label": "TerraceReturn_2_8",
+      "type": "WML3Block",
+      "position": [
+        5090.909090909091,
+        5981.818181818182,
+        491.81818181818176
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5090.909090909091,
+        5981.818181818182,
+        491.81818181818176
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_56",
+      "label": "TerraceReturn_2_9",
+      "type": "WML3Block",
+      "position": [
+        5227.272727272727,
+        6054.545454545455,
+        464.5454545454545
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5227.272727272727,
+        6054.545454545455,
+        464.5454545454545
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_57",
+      "label": "TerraceReturn_2_10",
+      "type": "WML3Block",
+      "position": [
+        5363.636363636364,
+        6127.272727272727,
+        437.2727272727273
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5363.636363636364,
+        6127.272727272727,
+        437.2727272727273
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_58",
+      "label": "TerraceReturn_2_11",
+      "type": "WML3Block",
+      "position": [
+        5500.0,
+        6200.0,
+        410.0
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5500.0,
+        6200.0,
+        410.0
+      ],
+      "size": [
+        492.2459887636742,
+        704.4919787794479,
+        80.0
+      ],
+      "id": "TerraceReturn_2_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_59",
+      "label": "TerraceReturn_3_0",
+      "type": "WML3Block",
+      "position": [
+        5500.0,
+        6200.0,
+        410.0
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5500.0,
+        6200.0,
+        410.0
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_60",
+      "label": "TerraceReturn_3_1",
+      "type": "WML3Block",
+      "position": [
+        5625.0,
+        6266.666666666667,
+        380.8333333333333
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5625.0,
+        6266.666666666667,
+        380.8333333333333
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_61",
+      "label": "TerraceReturn_3_2",
+      "type": "WML3Block",
+      "position": [
+        5750.0,
+        6333.333333333333,
+        351.6666666666667
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5750.0,
+        6333.333333333333,
+        351.6666666666667
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_62",
+      "label": "TerraceReturn_3_3",
+      "type": "WML3Block",
+      "position": [
+        5875.0,
+        6400.0,
+        322.5
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        5875.0,
+        6400.0,
+        322.5
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_63",
+      "label": "TerraceReturn_3_4",
+      "type": "WML3Block",
+      "position": [
+        6000.0,
+        6466.666666666667,
+        293.33333333333337
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6000.0,
+        6466.666666666667,
+        293.33333333333337
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_64",
+      "label": "TerraceReturn_3_5",
+      "type": "WML3Block",
+      "position": [
+        6125.0,
+        6533.333333333333,
+        264.16666666666663
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6125.0,
+        6533.333333333333,
+        264.16666666666663
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_65",
+      "label": "TerraceReturn_3_6",
+      "type": "WML3Block",
+      "position": [
+        6250.0,
+        6600.0,
+        235.0
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6250.0,
+        6600.0,
+        235.0
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_66",
+      "label": "TerraceReturn_3_7",
+      "type": "WML3Block",
+      "position": [
+        6375.0,
+        6666.666666666667,
+        205.83333333333331
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6375.0,
+        6666.666666666667,
+        205.83333333333331
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_67",
+      "label": "TerraceReturn_3_8",
+      "type": "WML3Block",
+      "position": [
+        6500.0,
+        6733.333333333333,
+        176.66666666666669
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6500.0,
+        6733.333333333333,
+        176.66666666666669
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_68",
+      "label": "TerraceReturn_3_9",
+      "type": "WML3Block",
+      "position": [
+        6625.0,
+        6800.0,
+        147.5
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6625.0,
+        6800.0,
+        147.5
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_69",
+      "label": "TerraceReturn_3_10",
+      "type": "WML3Block",
+      "position": [
+        6750.0,
+        6866.666666666667,
+        118.33333333333331
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6750.0,
+        6866.666666666667,
+        118.33333333333331
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_70",
+      "label": "TerraceReturn_3_11",
+      "type": "WML3Block",
+      "position": [
+        6875.0,
+        6933.333333333333,
+        89.16666666666669
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        6875.0,
+        6933.333333333333,
+        89.16666666666669
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_71",
+      "label": "TerraceReturn_3_12",
+      "type": "WML3Block",
+      "position": [
+        7000.0,
+        7000.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        28.07248687744141,
+        -0.0
+      ],
+      "bounds_center": [
+        7000.0,
+        7000.0,
+        60.0
+      ],
+      "size": [
+        480.88235239385904,
+        698.4313727304252,
+        80.0
+      ],
+      "id": "TerraceReturn_3_12",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_72",
+      "label": "TerraceReturn_4_0",
+      "type": "WML3Block",
+      "position": [
+        7000.0,
+        7000.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7000.0,
+        7000.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_73",
+      "label": "TerraceReturn_4_1",
+      "type": "WML3Block",
+      "position": [
+        7150.0,
+        7040.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7150.0,
+        7040.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_74",
+      "label": "TerraceReturn_4_2",
+      "type": "WML3Block",
+      "position": [
+        7300.0,
+        7080.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7300.0,
+        7080.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_75",
+      "label": "TerraceReturn_4_3",
+      "type": "WML3Block",
+      "position": [
+        7450.0,
+        7120.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7450.0,
+        7120.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_76",
+      "label": "TerraceReturn_4_4",
+      "type": "WML3Block",
+      "position": [
+        7600.0,
+        7160.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7600.0,
+        7160.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_77",
+      "label": "TerraceReturn_4_5",
+      "type": "WML3Block",
+      "position": [
+        7750.0,
+        7200.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7750.0,
+        7200.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_78",
+      "label": "TerraceReturn_4_6",
+      "type": "WML3Block",
+      "position": [
+        7900.0,
+        7240.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        7900.0,
+        7240.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995466,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_79",
+      "label": "TerraceReturn_4_7",
+      "type": "WML3Block",
+      "position": [
+        8050.0,
+        7280.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        8050.0,
+        7280.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995557,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_80",
+      "label": "TerraceReturn_4_8",
+      "type": "WML3Block",
+      "position": [
+        8200.0,
+        7320.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        8200.0,
+        7320.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995557,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_81",
+      "label": "TerraceReturn_4_9",
+      "type": "WML3Block",
+      "position": [
+        8350.0,
+        7360.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        8350.0,
+        7360.0,
+        60.0
+      ],
+      "size": [
+        359.35090672995557,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_82",
+      "label": "TerraceReturn_4_10",
+      "type": "WML3Block",
+      "position": [
+        8500.0,
+        7400.0,
+        60.0
+      ],
+      "rotation": [
+        0.0,
+        14.931417465209961,
+        -0.0
+      ],
+      "bounds_center": [
+        8500.0,
+        7400.0,
+        60.0
+      ],
+      "size": [
+        359.3509067299565,
+        724.0943372307847,
+        80.0
+      ],
+      "id": "TerraceReturn_4_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_0",
+      "label": "FountainLever",
+      "type": "WML3Point",
+      "position": [
+        4900.0,
+        8000.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "FountainLever",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_1",
+      "label": "CP1",
+      "type": "WML3Point",
+      "position": [
+        5200.0,
+        8000.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP1",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_2",
+      "label": "M5",
+      "type": "WML3Point",
+      "position": [
+        5500.0,
+        8000.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M5",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_3",
+      "label": "M7",
+      "type": "WML3Point",
+      "position": [
+        8500.0,
+        7700.0,
+        190.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M7",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_4",
+      "label": "CP4",
+      "type": "WML3Point",
+      "position": [
+        8500.0,
+        7400.0,
+        190.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP4",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_5",
+      "label": "TerraceGuide",
+      "type": "WML3Point",
+      "position": [
+        2600.0,
+        4500.0,
+        1090.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "TerraceGuide",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_6",
+      "label": "M8b",
+      "type": "WML3Point",
+      "position": [
+        7700.0,
+        4600.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M8b",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_7",
+      "label": "M8c",
+      "type": "WML3Point",
+      "position": [
+        8300.0,
+        4600.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M8c",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_8",
+      "label": "R5Exit",
+      "type": "WML3Point",
+      "position": [
+        8700.0,
+        1800.0,
+        2090.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "R5Exit",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_9",
+      "label": "CP2",
+      "type": "WML3Point",
+      "position": [
+        19200.0,
+        8000.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP2",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_10",
+      "label": "M5Return",
+      "type": "WML3Point",
+      "position": [
+        19400.0,
+        8000.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M5Return",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_147",
+      "label": "AlleyToRoof_0",
+      "type": "WML3Block",
+      "position": [
+        16100.0,
+        8000.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        16100.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606762,
+        80.0
+      ],
+      "id": "AlleyToRoof_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_148",
+      "label": "AlleyToRoof_1",
+      "type": "WML3Block",
+      "position": [
+        16045.454545454546,
+        7863.636363636364,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        16045.454545454548,
+        7863.636363636364,
+        -40.0
+      ],
+      "size": [
+        715.6208628444601,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_149",
+      "label": "AlleyToRoof_2",
+      "type": "WML3Block",
+      "position": [
+        15990.90909090909,
+        7727.272727272727,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15990.90909090909,
+        7727.272727272727,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_150",
+      "label": "AlleyToRoof_3",
+      "type": "WML3Block",
+      "position": [
+        15936.363636363636,
+        7590.909090909091,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15936.363636363636,
+        7590.909090909091,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_151",
+      "label": "AlleyToRoof_4",
+      "type": "WML3Block",
+      "position": [
+        15881.818181818182,
+        7454.545454545454,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15881.818181818182,
+        7454.545454545454,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_152",
+      "label": "AlleyToRoof_5",
+      "type": "WML3Block",
+      "position": [
+        15827.272727272728,
+        7318.181818181818,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15827.272727272728,
+        7318.181818181818,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_153",
+      "label": "AlleyToRoof_6",
+      "type": "WML3Block",
+      "position": [
+        15772.727272727272,
+        7181.818181818182,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15772.727272727272,
+        7181.818181818182,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_154",
+      "label": "AlleyToRoof_7",
+      "type": "WML3Block",
+      "position": [
+        15718.181818181818,
+        7045.454545454546,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15718.181818181818,
+        7045.454545454546,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_155",
+      "label": "AlleyToRoof_8",
+      "type": "WML3Block",
+      "position": [
+        15663.636363636364,
+        6909.090909090909,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15663.636363636364,
+        6909.090909090909,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_156",
+      "label": "AlleyToRoof_9",
+      "type": "WML3Block",
+      "position": [
+        15609.09090909091,
+        6772.727272727273,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15609.09090909091,
+        6772.727272727273,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_157",
+      "label": "AlleyToRoof_10",
+      "type": "WML3Block",
+      "position": [
+        15554.545454545454,
+        6636.363636363636,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15554.545454545454,
+        6636.363636363636,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_158",
+      "label": "AlleyToRoof_11",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        6500.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -111.80140686035156,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        6500.0,
+        -40.0
+      ],
+      "size": [
+        715.6208628444583,
+        424.1913837606753,
+        80.0
+      ],
+      "id": "AlleyToRoof_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_159",
+      "label": "RoofApproach_0",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        6500.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        6500.0,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_160",
+      "label": "RoofApproach_1",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        6357.142857142857,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        6357.142857142857,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_161",
+      "label": "RoofApproach_2",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        6214.285714285715,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        6214.285714285715,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_162",
+      "label": "RoofApproach_3",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        6071.428571428572,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        6071.428571428572,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_163",
+      "label": "RoofApproach_4",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        5928.571428571428,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        5928.571428571428,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_164",
+      "label": "RoofApproach_5",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        5785.714285714285,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        5785.714285714285,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_165",
+      "label": "RoofApproach_6",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        5642.857142857143,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        5642.857142857143,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_166",
+      "label": "RoofApproach_7",
+      "type": "WML3Block",
+      "position": [
+        15500.0,
+        5500.0,
+        -40.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        15500.0,
+        5500.0,
+        -40.0
+      ],
+      "size": [
+        700.0,
+        172.85714285714312,
+        80.0
+      ],
+      "id": "RoofApproach_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_11",
+      "label": "WrongWay",
+      "type": "WML3Point",
+      "position": [
+        16100.0,
+        9000.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "WrongWay",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_12",
+      "label": "RouteIntel",
+      "type": "WML3Point",
+      "position": [
+        15500.0,
+        6500.0,
+        90.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "RouteIntel",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_13",
+      "label": "CP3",
+      "type": "WML3Point",
+      "position": [
+        16100.0,
+        4200.0,
+        1040.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP3",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_14",
+      "label": "M6",
+      "type": "WML3Point",
+      "position": [
+        16100.0,
+        4400.0,
+        1040.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M6",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_15",
+      "label": "CP5",
+      "type": "WML3Point",
+      "position": [
+        22400.0,
+        8000.0,
+        390.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP5",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_16",
+      "label": "M7Return",
+      "type": "WML3Point",
+      "position": [
+        22600.0,
+        8000.0,
+        390.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M7Return",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_17",
+      "label": "CloudGate",
+      "type": "WML3Point",
+      "position": [
+        22400.0,
+        8500.0,
+        390.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CloudGate",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_18",
+      "label": "CP8",
+      "type": "WML3Point",
+      "position": [
+        22000.0,
+        4200.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP8",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_19",
+      "label": "ArchiveReturn",
+      "type": "WML3Point",
+      "position": [
+        23200.0,
+        4200.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ArchiveReturn",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_20",
+      "label": "EvidenceL1",
+      "type": "WML3Point",
+      "position": [
+        21700.0,
+        4000.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "EvidenceL1",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_21",
+      "label": "EvidenceL2",
+      "type": "WML3Point",
+      "position": [
+        22300.0,
+        4000.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "EvidenceL2",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_22",
+      "label": "ArchiveMap",
+      "type": "WML3Point",
+      "position": [
+        22000.0,
+        4600.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ArchiveMap",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_23",
+      "label": "ChoiceWest",
+      "type": "WML3Point",
+      "position": [
+        21000.0,
+        4300.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ChoiceWest",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_24",
+      "label": "ChoiceEast",
+      "type": "WML3Point",
+      "position": [
+        23000.0,
+        4300.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ChoiceEast",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_25",
+      "label": "ChoiceMarket",
+      "type": "WML3Point",
+      "position": [
+        22000.0,
+        3500.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ChoiceMarket",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_26",
+      "label": "M9",
+      "type": "WML3Point",
+      "position": [
+        22600.0,
+        3800.0,
+        2290.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M9",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_27",
+      "label": "M10",
+      "type": "WML3Point",
+      "position": [
+        22800.0,
+        1700.0,
+        2090.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M10",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_28",
+      "label": "CP5",
+      "type": "WML3Point",
+      "position": [
+        29700.0,
+        8000.0,
+        1490.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP5",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_29",
+      "label": "CloudReturn",
+      "type": "WML3Point",
+      "position": [
+        29400.0,
+        8000.0,
+        1490.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CloudReturn",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_197",
+      "label": "StairA",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8350.0,
+        2050.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8350.000004959107,
+        2050.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        130.0
+      ],
+      "id": "StairA",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_198",
+      "label": "StairA_East_0",
+      "type": "WML3Block",
+      "position": [
+        32400.0,
+        8000.0,
+        1760.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32400.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_199",
+      "label": "StairA_East_1",
+      "type": "WML3Block",
+      "position": [
+        32510.0,
+        8000.0,
+        1790.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32510.0,
+        8000.0,
+        1790.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_200",
+      "label": "StairA_East_2",
+      "type": "WML3Block",
+      "position": [
+        32620.0,
+        8000.0,
+        1820.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32620.0,
+        8000.0,
+        1820.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_201",
+      "label": "StairA_East_3",
+      "type": "WML3Block",
+      "position": [
+        32730.0,
+        8000.0,
+        1850.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32730.0,
+        8000.0,
+        1850.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_202",
+      "label": "StairA_East_4",
+      "type": "WML3Block",
+      "position": [
+        32840.0,
+        8000.0,
+        1880.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32840.0,
+        8000.0,
+        1880.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_203",
+      "label": "StairA_East_5",
+      "type": "WML3Block",
+      "position": [
+        32950.0,
+        8000.0,
+        1910.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        32950.0,
+        8000.0,
+        1910.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_204",
+      "label": "StairA_East_6",
+      "type": "WML3Block",
+      "position": [
+        33060.0,
+        8000.0,
+        1940.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33060.0,
+        8000.0,
+        1940.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_205",
+      "label": "StairA_East_7",
+      "type": "WML3Block",
+      "position": [
+        33170.0,
+        8000.0,
+        1970.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33170.0,
+        8000.0,
+        1970.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_206",
+      "label": "StairA_East_8",
+      "type": "WML3Block",
+      "position": [
+        33280.0,
+        8000.0,
+        2000.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33280.0,
+        8000.0,
+        2000.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_207",
+      "label": "StairA_East_9",
+      "type": "WML3Block",
+      "position": [
+        33390.0,
+        8000.0,
+        2030.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33390.0,
+        8000.0,
+        2030.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_208",
+      "label": "StairA_East_10",
+      "type": "WML3Block",
+      "position": [
+        33500.0,
+        8000.0,
+        2060.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33500.0,
+        8000.0,
+        2060.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_209",
+      "label": "StairA_East_11",
+      "type": "WML3Block",
+      "position": [
+        33610.0,
+        8000.0,
+        2090.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33610.0,
+        8000.0,
+        2090.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_210",
+      "label": "StairA_East_12",
+      "type": "WML3Block",
+      "position": [
+        33720.0,
+        8000.0,
+        2120.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33720.0,
+        8000.0,
+        2120.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_12",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_211",
+      "label": "StairA_East_13",
+      "type": "WML3Block",
+      "position": [
+        33830.0,
+        8000.0,
+        2150.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33830.0,
+        8000.0,
+        2150.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_13",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_212",
+      "label": "StairA_East_14",
+      "type": "WML3Block",
+      "position": [
+        33940.0,
+        8000.0,
+        2180.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        33940.0,
+        8000.0,
+        2180.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_14",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_213",
+      "label": "StairA_East_15",
+      "type": "WML3Block",
+      "position": [
+        34050.0,
+        8000.0,
+        2210.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        34050.0,
+        8000.0,
+        2210.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_15",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_214",
+      "label": "StairA_East_16",
+      "type": "WML3Block",
+      "position": [
+        34160.0,
+        8000.0,
+        2240.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        34160.0,
+        8000.0,
+        2240.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_16",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_215",
+      "label": "StairA_East_17",
+      "type": "WML3Block",
+      "position": [
+        34270.0,
+        8000.0,
+        2270.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        34270.0,
+        8000.0,
+        2270.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_17",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_216",
+      "label": "StairA_East_18",
+      "type": "WML3Block",
+      "position": [
+        34380.0,
+        8000.0,
+        2300.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        34380.0,
+        8000.0,
+        2300.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_18",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_217",
+      "label": "StairA_East_19",
+      "type": "WML3Block",
+      "position": [
+        34490.0,
+        8000.0,
+        2330.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        34490.0,
+        8000.0,
+        2330.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_19",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_218",
+      "label": "StairA_East_20",
+      "type": "WML3Block",
+      "position": [
+        34600.0,
+        8000.0,
+        2360.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        34600.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        650.0,
+        80.0
+      ],
+      "id": "StairA_East_20",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_219",
+      "label": "StairA_North_0",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8400.0,
+        1760.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8400.0,
+        1760.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_220",
+      "label": "StairA_North_1",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8535.0,
+        1790.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8535.0,
+        1790.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_221",
+      "label": "StairA_North_2",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8670.0,
+        1820.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8670.0,
+        1820.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_222",
+      "label": "StairA_North_3",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8805.0,
+        1850.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8805.0,
+        1850.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_223",
+      "label": "StairA_North_4",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        8940.0,
+        1880.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        8940.0,
+        1880.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_224",
+      "label": "StairA_North_5",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9075.0,
+        1910.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9075.0,
+        1910.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_225",
+      "label": "StairA_North_6",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9210.0,
+        1940.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9210.0,
+        1940.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_226",
+      "label": "StairA_North_7",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9345.0,
+        1970.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9345.0,
+        1970.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_227",
+      "label": "StairA_North_8",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9480.0,
+        2000.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9480.0,
+        2000.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_228",
+      "label": "StairA_North_9",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9615.0,
+        2030.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9615.0,
+        2030.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_229",
+      "label": "StairA_North_10",
+      "type": "WML3Block",
+      "position": [
+        32000.0,
+        9750.0,
+        2060.0
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "bounds_center": [
+        32000.0,
+        9750.0,
+        2060.0
+      ],
+      "size": [
+        650.0,
+        165.0,
+        80.0
+      ],
+      "id": "StairA_North_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_30",
+      "label": "CP6",
+      "type": "WML3Point",
+      "position": [
+        35000.0,
+        8000.0,
+        2490.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_232",
+      "label": "StairB",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        8350.0,
+        2650.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        8350.000004959107,
+        2650.0
+      ],
+      "size": [
+        130.0,
+        130.0,
+        130.0
+      ],
+      "id": "StairB",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_233",
+      "label": "StairB_Up_0",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7600.0,
+        2360.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7600.0,
+        2360.0
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_234",
+      "label": "StairB_Up_1",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7526.470588235294,
+        2389.4117647058824
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7526.470588235294,
+        2389.4117647058824
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_235",
+      "label": "StairB_Up_2",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7452.941176470588,
+        2418.823529411765
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7452.941176470588,
+        2418.823529411765
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_236",
+      "label": "StairB_Up_3",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7379.411764705882,
+        2448.235294117647
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7379.411764705882,
+        2448.235294117647
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_237",
+      "label": "StairB_Up_4",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7305.882352941177,
+        2477.6470588235293
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7305.882352941177,
+        2477.6470588235293
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_238",
+      "label": "StairB_Up_5",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7232.35294117647,
+        2507.0588235294117
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7232.35294117647,
+        2507.0588235294117
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_239",
+      "label": "StairB_Up_6",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7158.823529411765,
+        2536.470588235294
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7158.823529411765,
+        2536.470588235294
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_240",
+      "label": "StairB_Up_7",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7085.294117647059,
+        2565.8823529411766
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7085.294117647059,
+        2565.8823529411766
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_241",
+      "label": "StairB_Up_8",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        7011.764705882353,
+        2595.294117647059
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        7011.764705882353,
+        2595.294117647059
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_242",
+      "label": "StairB_Up_9",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6938.235294117647,
+        2624.705882352941
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6938.235294117647,
+        2624.705882352941
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_243",
+      "label": "StairB_Up_10",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6864.705882352941,
+        2654.1176470588234
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6864.705882352941,
+        2654.1176470588234
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_244",
+      "label": "StairB_Up_11",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6791.176470588235,
+        2683.529411764706
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6791.176470588235,
+        2683.529411764706
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_245",
+      "label": "StairB_Up_12",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6717.64705882353,
+        2712.9411764705883
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6717.64705882353,
+        2712.9411764705883
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_12",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_246",
+      "label": "StairB_Up_13",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6644.117647058823,
+        2742.3529411764707
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6644.117647058823,
+        2742.3529411764707
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_13",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_247",
+      "label": "StairB_Up_14",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6570.588235294118,
+        2771.764705882353
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6570.588235294118,
+        2771.764705882353
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_14",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_248",
+      "label": "StairB_Up_15",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6497.058823529412,
+        2801.176470588235
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6497.058823529412,
+        2801.176470588235
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_15",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_249",
+      "label": "StairB_Up_16",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6423.529411764706,
+        2830.5882352941176
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6423.529411764706,
+        2830.5882352941176
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_16",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_250",
+      "label": "StairB_Up_17",
+      "type": "WML3Block",
+      "position": [
+        35000.0,
+        6350.0,
+        2860.0
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "bounds_center": [
+        35000.0,
+        6350.0,
+        2860.0
+      ],
+      "size": [
+        650.0,
+        103.52941176470631,
+        80.0
+      ],
+      "id": "StairB_Up_17",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_251",
+      "label": "StairB_Across_0",
+      "type": "WML3Block",
+      "position": [
+        35400.0,
+        8000.0,
+        2360.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        35400.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_0",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_252",
+      "label": "StairB_Across_1",
+      "type": "WML3Block",
+      "position": [
+        35557.142857142855,
+        8000.0,
+        2367.1428571428573
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        35557.142857142855,
+        8000.0,
+        2367.1428571428573
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_1",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_253",
+      "label": "StairB_Across_2",
+      "type": "WML3Block",
+      "position": [
+        35714.28571428572,
+        8000.0,
+        2374.285714285714
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        35714.28571428572,
+        8000.0,
+        2374.285714285714
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_2",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_254",
+      "label": "StairB_Across_3",
+      "type": "WML3Block",
+      "position": [
+        35871.42857142857,
+        8000.0,
+        2381.4285714285716
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        35871.42857142857,
+        8000.0,
+        2381.4285714285716
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_3",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_255",
+      "label": "StairB_Across_4",
+      "type": "WML3Block",
+      "position": [
+        36028.57142857143,
+        8000.0,
+        2388.5714285714284
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36028.57142857143,
+        8000.0,
+        2388.5714285714284
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_4",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_256",
+      "label": "StairB_Across_5",
+      "type": "WML3Block",
+      "position": [
+        36185.71428571428,
+        8000.0,
+        2395.714285714286
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36185.71428571428,
+        8000.0,
+        2395.714285714286
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_5",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_257",
+      "label": "StairB_Across_6",
+      "type": "WML3Block",
+      "position": [
+        36342.857142857145,
+        8000.0,
+        2402.8571428571427
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36342.857142857145,
+        8000.0,
+        2402.8571428571427
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_6",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_258",
+      "label": "StairB_Across_7",
+      "type": "WML3Block",
+      "position": [
+        36500.0,
+        8000.0,
+        2410.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36500.0,
+        8000.0,
+        2410.0
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_7",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_259",
+      "label": "StairB_Across_8",
+      "type": "WML3Block",
+      "position": [
+        36657.142857142855,
+        8000.0,
+        2417.1428571428573
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36657.142857142855,
+        8000.0,
+        2417.1428571428573
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_8",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_260",
+      "label": "StairB_Across_9",
+      "type": "WML3Block",
+      "position": [
+        36814.28571428572,
+        8000.0,
+        2424.285714285714
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36814.28571428572,
+        8000.0,
+        2424.285714285714
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_9",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_261",
+      "label": "StairB_Across_10",
+      "type": "WML3Block",
+      "position": [
+        36971.42857142857,
+        8000.0,
+        2431.4285714285716
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        36971.42857142857,
+        8000.0,
+        2431.4285714285716
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_10",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_262",
+      "label": "StairB_Across_11",
+      "type": "WML3Block",
+      "position": [
+        37128.57142857143,
+        8000.0,
+        2438.5714285714284
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        37128.57142857143,
+        8000.0,
+        2438.5714285714284
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_11",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_263",
+      "label": "StairB_Across_12",
+      "type": "WML3Block",
+      "position": [
+        37285.71428571428,
+        8000.0,
+        2445.714285714286
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        37285.71428571428,
+        8000.0,
+        2445.714285714286
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_12",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_264",
+      "label": "StairB_Across_13",
+      "type": "WML3Block",
+      "position": [
+        37442.857142857145,
+        8000.0,
+        2452.8571428571427
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        37442.857142857145,
+        8000.0,
+        2452.8571428571427
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_13",
+      "tags": []
+    },
+    {
+      "name": "WML3Block_265",
+      "label": "StairB_Across_14",
+      "type": "WML3Block",
+      "position": [
+        37600.0,
+        8000.0,
+        2460.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        37600.0,
+        8000.0,
+        2460.0
+      ],
+      "size": [
+        187.14285714285506,
+        650.0,
+        80.0
+      ],
+      "id": "StairB_Across_14",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_31",
+      "label": "CP7",
+      "type": "WML3Point",
+      "position": [
+        38000.0,
+        5000.0,
+        2890.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "CP7",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_32",
+      "label": "M8",
+      "type": "WML3Point",
+      "position": [
+        38000.0,
+        4800.0,
+        2890.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "M8",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_33",
+      "label": "Shortcut",
+      "type": "WML3Point",
+      "position": [
+        38300.0,
+        5200.0,
+        2890.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "Shortcut",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_34",
+      "label": "ShortcutBack",
+      "type": "WML3Point",
+      "position": [
+        29700.0,
+        8200.0,
+        1490.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "ShortcutBack",
+      "tags": []
+    },
+    {
+      "name": "WML3Point_35",
+      "label": "TimedReturn",
+      "type": "WML3Point",
+      "position": [
+        34600.0,
+        10200.0,
+        2190.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "id": "TimedReturn",
+      "tags": []
+    }
+  ],
+  "missing_source_textures": [
+    "Well_color.png",
+    "Image_0.png",
+    "Image_2.png"
+  ]
+}

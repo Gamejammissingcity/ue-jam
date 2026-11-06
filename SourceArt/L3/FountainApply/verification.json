@@ -1,0 +1,19 @@
+{
+  "audit_pass": 266,
+  "audit_fail": 0,
+  "effect_states": [
+    "IDLE",
+    "RISING",
+    "PAUSED",
+    "FULL",
+    "REALITY",
+    "MEMORY"
+  ],
+  "mid_rise_snapshot_written": true,
+  "mid_rise_restored": true,
+  "full_route_complete": true,
+  "resume_fail": 0,
+  "original_actors_verified": 3705,
+  "added_actors": 2,
+  "missing_dependencies": 0
+}

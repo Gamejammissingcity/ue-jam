@@ -1,0 +1,2850 @@
+{
+  "PENQUAN.fbx": {
+    "version": 7400,
+    "objects": [
+      {
+        "type": "Geometry",
+        "props": [
+          242375706,
+          "立方体.001\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 1767,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 2344,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Model",
+        "props": [
+          480038341,
+          "立方体\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.00000933466734,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.0,
+            100.0,
+            100.0
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          408460462,
+          "材质\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929
+          ],
+          [
+            "EmissiveColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Texture",
+        "props": [
+          364765925,
+          "base_color_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\PENQUAN"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\PENQUAN"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Video",
+        "props": [
+          475729675,
+          "PENQUAN\u0000\u0001Video",
+          "Clip"
+        ],
+        "fields": [
+          {
+            "name": "Filename",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\PENQUAN"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\PENQUAN"
+            ]
+          }
+        ],
+        "properties": []
+      }
+    ],
+    "connections": [
+      [
+        "OO",
+        480038341,
+        0
+      ],
+      [
+        "OO",
+        242375706,
+        480038341
+      ],
+      [
+        "OO",
+        408460462,
+        480038341
+      ],
+      [
+        "OP",
+        364765925,
+        408460462,
+        "DiffuseColor"
+      ],
+      [
+        "OO",
+        475729675,
+        364765925
+      ]
+    ],
+    "global_settings": {
+      "name": "GlobalSettings",
+      "props": [],
+      "children": [
+        {
+          "name": "Version",
+          "props": [
+            1000
+          ],
+          "children": []
+        },
+        {
+          "name": "Properties70",
+          "props": [],
+          "children": [
+            {
+              "name": "P",
+              "props": [
+                "UpAxis",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxis",
+                "int",
+                "Integer",
+                "",
+                2
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxis",
+                "int",
+                "Integer",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxis",
+                "int",
+                "Integer",
+                "",
+                -1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "AmbientColor",
+                "ColorRGB",
+                "Color",
+                "",
+                0.0,
+                0.0,
+                0.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "DefaultCamera",
+                "KString",
+                "",
+                "",
+                "Producer Perspective"
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeMode",
+                "enum",
+                "",
+                "",
+                6
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStart",
+                "KTime",
+                "Time",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStop",
+                "KTime",
+                "Time",
+                "",
+                46186158000
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CustomFrameRate",
+                "double",
+                "Number",
+                "",
+                30.0
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SWITCH.fbx": {
+    "version": 7400,
+    "objects": [
+      {
+        "type": "Geometry",
+        "props": [
+          42687597,
+          "mesh\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 603,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 796,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          286064487,
+          "Mesh.001\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 396,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 720,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          16004202,
+          "Mesh\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 1764,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 2796,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          721843976,
+          "立方体\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 816,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 1080,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          816182612,
+          "立方体.001\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 60,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 72,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Model",
+        "props": [
+          85230855,
+          "Retopo_立方体\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            0.0,
+            0.0,
+            1.5859121084213257
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.0000161648565,
+            -0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.0,
+            100.0,
+            100.0
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          466237242,
+          "SwitchHandle\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A+",
+            0.015257063321769238,
+            -8.5,
+            2.483257293701172
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A+",
+            -12.625992294003968,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A+",
+            6.912234306335449,
+            6.912235260009766,
+            6.912235260009766
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          256925657,
+          "SwitchMain\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -0.6741582155227661,
+            -2.5,
+            0.8321175575256348
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.00000933466734,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            6.912234306335449,
+            6.912234306335449,
+            6.912234306335449
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          477341017,
+          "立方体\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            0.0,
+            0.0,
+            1.5859121084213257
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.00000933466734,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.0,
+            100.0,
+            100.0
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          983076492,
+          "立方体.001\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A+",
+            32.727169036865234,
+            -14.869701385498047,
+            -6.926921844482422
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A+",
+            -79.48399054132724,
+            0.16524687537579108,
+            -0.35653374024054996
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A+",
+            66.65131378173828,
+            66.65132141113281,
+            66.65132904052734
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          280099642,
+          "Switch.001\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          618356005,
+          "Switch\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          618075044,
+          "SIGN\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Texture",
+        "props": [
+          934254410,
+          "base_color_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\未命名"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\未命名"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Texture",
+        "props": [
+          54588197,
+          "base_color_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\未命名"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\未命名"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Texture",
+        "props": [
+          582074149,
+          "base_color_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\SIGN"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\SIGN"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Video",
+        "props": [
+          460735214,
+          "未命名\u0000\u0001Video",
+          "Clip"
+        ],
+        "fields": [
+          {
+            "name": "Filename",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\未命名"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\未命名"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Video",
+        "props": [
+          441423718,
+          "SIGN\u0000\u0001Video",
+          "Clip"
+        ],
+        "fields": [
+          {
+            "name": "Filename",
+            "props": [
+              "E:\\TGJ L1\\L3\\textures\\packed\\SIGN"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "textures\\packed\\SIGN"
+            ]
+          }
+        ],
+        "properties": []
+      }
+    ],
+    "connections": [
+      [
+        "OO",
+        85230855,
+        0
+      ],
+      [
+        "OO",
+        466237242,
+        0
+      ],
+      [
+        "OO",
+        256925657,
+        0
+      ],
+      [
+        "OO",
+        477341017,
+        0
+      ],
+      [
+        "OO",
+        983076492,
+        0
+      ],
+      [
+        "OO",
+        42687597,
+        85230855
+      ],
+      [
+        "OO",
+        286064487,
+        466237242
+      ],
+      [
+        "OO",
+        16004202,
+        256925657
+      ],
+      [
+        "OO",
+        721843976,
+        477341017
+      ],
+      [
+        "OO",
+        816182612,
+        983076492
+      ],
+      [
+        "OO",
+        280099642,
+        85230855
+      ],
+      [
+        "OO",
+        618356005,
+        466237242
+      ],
+      [
+        "OO",
+        618356005,
+        256925657
+      ],
+      [
+        "OO",
+        618356005,
+        477341017
+      ],
+      [
+        "OO",
+        618075044,
+        983076492
+      ],
+      [
+        "OP",
+        934254410,
+        280099642,
+        "DiffuseColor"
+      ],
+      [
+        "OP",
+        54588197,
+        618356005,
+        "DiffuseColor"
+      ],
+      [
+        "OP",
+        582074149,
+        618075044,
+        "DiffuseColor"
+      ],
+      [
+        "OO",
+        460735214,
+        934254410
+      ],
+      [
+        "OO",
+        460735214,
+        54588197
+      ],
+      [
+        "OO",
+        441423718,
+        582074149
+      ],
+      [
+        "OO",
+        10974470,
+        980510981
+      ],
+      [
+        "OO",
+        508859088,
+        10974470
+      ],
+      [
+        "OP",
+        508859088,
+        466237242,
+        "Lcl Translation"
+      ],
+      [
+        "OP",
+        672082491,
+        508859088,
+        "d|X"
+      ],
+      [
+        "OP",
+        23121699,
+        508859088,
+        "d|Y"
+      ],
+      [
+        "OP",
+        433469184,
+        508859088,
+        "d|Z"
+      ],
+      [
+        "OO",
+        415614456,
+        10974470
+      ],
+      [
+        "OP",
+        415614456,
+        466237242,
+        "Lcl Rotation"
+      ],
+      [
+        "OP",
+        225333856,
+        415614456,
+        "d|X"
+      ],
+      [
+        "OP",
+        201018495,
+        415614456,
+        "d|Y"
+      ],
+      [
+        "OP",
+        156993607,
+        415614456,
+        "d|Z"
+      ],
+      [
+        "OO",
+        823545185,
+        10974470
+      ],
+      [
+        "OP",
+        823545185,
+        466237242,
+        "Lcl Scaling"
+      ],
+      [
+        "OP",
+        196398270,
+        823545185,
+        "d|X"
+      ],
+      [
+        "OP",
+        886519512,
+        823545185,
+        "d|Y"
+      ],
+      [
+        "OP",
+        784136202,
+        823545185,
+        "d|Z"
+      ],
+      [
+        "OO",
+        26186225,
+        265353315
+      ],
+      [
+        "OO",
+        142411145,
+        26186225
+      ],
+      [
+        "OP",
+        142411145,
+        466237242,
+        "Lcl Translation"
+      ],
+      [
+        "OP",
+        780804412,
+        142411145,
+        "d|X"
+      ],
+      [
+        "OP",
+        693539627,
+        142411145,
+        "d|Y"
+      ],
+      [
+        "OP",
+        200396945,
+        142411145,
+        "d|Z"
+      ],
+      [
+        "OO",
+        629912442,
+        26186225
+      ],
+      [
+        "OP",
+        629912442,
+        466237242,
+        "Lcl Rotation"
+      ],
+      [
+        "OP",
+        180300734,
+        629912442,
+        "d|X"
+      ],
+      [
+        "OP",
+        251709684,
+        629912442,
+        "d|Y"
+      ],
+      [
+        "OP",
+        78552174,
+        629912442,
+        "d|Z"
+      ],
+      [
+        "OO",
+        187966967,
+        26186225
+      ],
+      [
+        "OP",
+        187966967,
+        466237242,
+        "Lcl Scaling"
+      ],
+      [
+        "OP",
+        144623032,
+        187966967,
+        "d|X"
+      ],
+      [
+        "OP",
+        745428257,
+        187966967,
+        "d|Y"
+      ],
+      [
+        "OP",
+        675675451,
+        187966967,
+        "d|Z"
+      ],
+      [
+        "OO",
+        159234198,
+        207610667
+      ],
+      [
+        "OO",
+        983160328,
+        159234198
+      ],
+      [
+        "OP",
+        983160328,
+        983076492,
+        "Lcl Translation"
+      ],
+      [
+        "OP",
+        868573068,
+        983160328,
+        "d|X"
+      ],
+      [
+        "OP",
+        620881059,
+        983160328,
+        "d|Y"
+      ],
+      [
+        "OP",
+        192984567,
+        983160328,
+        "d|Z"
+      ],
+      [
+        "OO",
+        922499893,
+        159234198
+      ],
+      [
+        "OP",
+        922499893,
+        983076492,
+        "Lcl Rotation"
+      ],
+      [
+        "OP",
+        458906996,
+        922499893,
+        "d|X"
+      ],
+      [
+        "OP",
+        918280310,
+        922499893,
+        "d|Y"
+      ],
+      [
+        "OP",
+        958786438,
+        922499893,
+        "d|Z"
+      ],
+      [
+        "OO",
+        49375383,
+        159234198
+      ],
+      [
+        "OP",
+        49375383,
+        983076492,
+        "Lcl Scaling"
+      ],
+      [
+        "OP",
+        261160229,
+        49375383,
+        "d|X"
+      ],
+      [
+        "OP",
+        675527813,
+        49375383,
+        "d|Y"
+      ],
+      [
+        "OP",
+        540742120,
+        49375383,
+        "d|Z"
+      ]
+    ],
+    "global_settings": {
+      "name": "GlobalSettings",
+      "props": [],
+      "children": [
+        {
+          "name": "Version",
+          "props": [
+            1000
+          ],
+          "children": []
+        },
+        {
+          "name": "Properties70",
+          "props": [],
+          "children": [
+            {
+              "name": "P",
+              "props": [
+                "UpAxis",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxis",
+                "int",
+                "Integer",
+                "",
+                2
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxis",
+                "int",
+                "Integer",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxis",
+                "int",
+                "Integer",
+                "",
+                -1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "AmbientColor",
+                "ColorRGB",
+                "Color",
+                "",
+                0.0,
+                0.0,
+                0.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "DefaultCamera",
+                "KString",
+                "",
+                "",
+                "Producer Perspective"
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeMode",
+                "enum",
+                "",
+                "",
+                6
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStart",
+                "KTime",
+                "Time",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStop",
+                "KTime",
+                "Time",
+                "",
+                46186158000
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CustomFrameRate",
+                "double",
+                "Number",
+                "",
+                30.0
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "WELL.fbx": {
+    "version": 7400,
+    "objects": [
+      {
+        "type": "Geometry",
+        "props": [
+          159705901,
+          "Well\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 37614,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 49760,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          730728478,
+          "立方体.001\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 183,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 232,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Model",
+        "props": [
+          530747739,
+          "Well\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.00000933466734,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.0,
+            100.0,
+            100.0
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          515697642,
+          "立方体.001\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.00000933466734,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.0,
+            100.0,
+            100.0
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          129003173,
+          "Well\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929
+          ],
+          [
+            "EmissiveColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Texture",
+        "props": [
+          910621933,
+          "base_color_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "E:\\TGJ L1\\ue fab\\VaultCache\\FabLibrary\\Medieval_Wooden_Well-af501893\\fbx\\medieval-wooden-well_extracted\\textures\\Well_color.png"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "E:\\TGJ L1\\ue fab\\VaultCache\\FabLibrary\\Medieval_Wooden_Well-af501893\\fbx\\medieval-wooden-well_extracted\\textures\\Well_color.png"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Video",
+        "props": [
+          183923221,
+          "Well_color.png.001\u0000\u0001Video",
+          "Clip"
+        ],
+        "fields": [
+          {
+            "name": "Filename",
+            "props": [
+              "E:\\TGJ L1\\ue fab\\VaultCache\\FabLibrary\\Medieval_Wooden_Well-af501893\\fbx\\medieval-wooden-well_extracted\\textures\\Well_color.png"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "E:\\TGJ L1\\ue fab\\VaultCache\\FabLibrary\\Medieval_Wooden_Well-af501893\\fbx\\medieval-wooden-well_extracted\\textures\\Well_color.png"
+            ]
+          }
+        ],
+        "properties": []
+      }
+    ],
+    "connections": [
+      [
+        "OO",
+        530747739,
+        0
+      ],
+      [
+        "OO",
+        515697642,
+        0
+      ],
+      [
+        "OO",
+        159705901,
+        530747739
+      ],
+      [
+        "OO",
+        730728478,
+        515697642
+      ],
+      [
+        "OO",
+        129003173,
+        530747739
+      ],
+      [
+        "OO",
+        129003173,
+        515697642
+      ],
+      [
+        "OP",
+        910621933,
+        129003173,
+        "DiffuseColor"
+      ],
+      [
+        "OO",
+        183923221,
+        910621933
+      ]
+    ],
+    "global_settings": {
+      "name": "GlobalSettings",
+      "props": [],
+      "children": [
+        {
+          "name": "Version",
+          "props": [
+            1000
+          ],
+          "children": []
+        },
+        {
+          "name": "Properties70",
+          "props": [],
+          "children": [
+            {
+              "name": "P",
+              "props": [
+                "UpAxis",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxis",
+                "int",
+                "Integer",
+                "",
+                2
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxis",
+                "int",
+                "Integer",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxis",
+                "int",
+                "Integer",
+                "",
+                -1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "AmbientColor",
+                "ColorRGB",
+                "Color",
+                "",
+                0.0,
+                0.0,
+                0.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "DefaultCamera",
+                "KString",
+                "",
+                "",
+                "Producer Perspective"
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeMode",
+                "enum",
+                "",
+                "",
+                11
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStart",
+                "KTime",
+                "Time",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStop",
+                "KTime",
+                "Time",
+                "",
+                46186158000
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CustomFrameRate",
+                "double",
+                "Number",
+                "",
+                24.0
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "楼梯.fbx": {
+    "version": 7400,
+    "objects": [
+      {
+        "type": "Geometry",
+        "props": [
+          660292854,
+          "Mesh188\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 256539,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 166239,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          22137037,
+          "SM_Stairs_02.002_M_Stairs_0\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 1980,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 1260,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          181442111,
+          "SM_Stairs_08.008_M_Stairs_0\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 1914,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 1194,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Geometry",
+        "props": [
+          948646911,
+          "SM_Stairs_11.002_M_Stairs_0\u0000\u0001Geometry",
+          "Mesh"
+        ],
+        "fields": [
+          {
+            "name": "Vertices",
+            "props": [
+              {
+                "array": "d",
+                "count": 2286,
+                "encoding": 1
+              }
+            ]
+          },
+          {
+            "name": "PolygonVertexIndex",
+            "props": [
+              {
+                "array": "i",
+                "count": 1402,
+                "encoding": 1
+              }
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Model",
+        "props": [
+          811791438,
+          "1e96d3266ad242bb91ac6c636d59f37d.fbx\u0000\u0001Model",
+          "Null"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -90.00000933466734,
+            0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            1.0,
+            1.0000001192092896,
+            1.0000001192092896
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          141390974,
+          "Mesh188\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -144.34739685058594,
+            -166.8744354248047,
+            -150.14378356933594
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -4.325711511636084e-06,
+            -0.0,
+            90.00000933466734
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            9.159750938415527,
+            9.159750938415527,
+            9.159750938415527
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          156520645,
+          "SM_Stairs_02.002\u0000\u0001Model",
+          "Null"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -514.62353515625,
+            0.0,
+            6957.927734375
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            -179.9692145161779,
+            -90.00994042972053,
+            -0.008603271927499012
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            10000.0,
+            9999.9990234375,
+            9999.9990234375
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          892515469,
+          "SM_Stairs_02.002_M_Stairs_0\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -5.146235466003418,
+            0.0,
+            69.57929229736328
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            0.01108608237638501,
+            -89.99005091885746,
+            -179.98891278174423
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.00001525878906,
+            100.0,
+            99.99999237060547
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          287559789,
+          "SM_Stairs_08.008_M_Stairs_0\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -5.120201587677002,
+            100.00001525878906,
+            -80.42070007324219
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            0.01108608237638501,
+            -89.99005091885746,
+            -179.98891278174423
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.00001525878906,
+            100.0,
+            99.99999237060547
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          679216106,
+          "SM_Stairs_11.002\u0000\u0001Model",
+          "Null"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -5.094176292419434,
+            200.00003051757812,
+            -230.42068481445312
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            0.01108608237638501,
+            -89.99005091885746,
+            -179.98891278174423
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.00001525878906,
+            100.0,
+            99.99999237060547
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          664683956,
+          "SM_Stairs_11.002_M_Stairs_0\u0000\u0001Model",
+          "Mesh"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Translation",
+            "Lcl Translation",
+            "",
+            "A",
+            -151.3965301513672,
+            -148.8950958251953,
+            -151.39271545410156
+          ],
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            0.01108608237638501,
+            -89.99005091885746,
+            -179.98891278174423
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.00001525878906,
+            100.0,
+            99.99999237060547
+          ]
+        ]
+      },
+      {
+        "type": "Model",
+        "props": [
+          42356244,
+          "Sketchfab_model\u0000\u0001Model",
+          "Null"
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "Lcl Rotation",
+            "Lcl Rotation",
+            "",
+            "A",
+            179.999991348578,
+            -0.0,
+            0.0
+          ],
+          [
+            "Lcl Scaling",
+            "Lcl Scaling",
+            "",
+            "A",
+            100.0,
+            100.00001525878906,
+            100.00001525878906
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          274904232,
+          "Material\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            0.12959516048431396,
+            0.10214799642562866,
+            0.06460777670145035
+          ],
+          [
+            "EmissiveColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Material",
+        "props": [
+          933318194,
+          "M_Stairs\u0000\u0001Material",
+          ""
+        ],
+        "fields": [],
+        "properties": [
+          [
+            "DiffuseColor",
+            "Color",
+            "",
+            "A",
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929
+          ],
+          [
+            "EmissiveColor",
+            "Color",
+            "",
+            "A",
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            "EmissiveFactor",
+            "Number",
+            "",
+            "A",
+            0.0
+          ]
+        ]
+      },
+      {
+        "type": "Texture",
+        "props": [
+          326863537,
+          "base_color_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_0.png"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_0.png"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Texture",
+        "props": [
+          124537369,
+          "normalmap_texture\u0000\u0001Texture",
+          ""
+        ],
+        "fields": [
+          {
+            "name": "FileName",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_2.png"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_2.png"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Video",
+        "props": [
+          908373035,
+          "Image_0\u0000\u0001Video",
+          "Clip"
+        ],
+        "fields": [
+          {
+            "name": "Filename",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_0.png"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_0.png"
+            ]
+          }
+        ],
+        "properties": []
+      },
+      {
+        "type": "Video",
+        "props": [
+          558627454,
+          "Image_2\u0000\u0001Video",
+          "Clip"
+        ],
+        "fields": [
+          {
+            "name": "Filename",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_2.png"
+            ]
+          },
+          {
+            "name": "RelativeFilename",
+            "props": [
+              "F:\\BaiduNetdiskDownload\\楼梯\\楼梯\\textures\\Image_2.png"
+            ]
+          }
+        ],
+        "properties": []
+      }
+    ],
+    "connections": [
+      [
+        "OO",
+        811791438,
+        0
+      ],
+      [
+        "OO",
+        141390974,
+        0
+      ],
+      [
+        "OO",
+        156520645,
+        0
+      ],
+      [
+        "OO",
+        892515469,
+        0
+      ],
+      [
+        "OO",
+        287559789,
+        0
+      ],
+      [
+        "OO",
+        679216106,
+        0
+      ],
+      [
+        "OO",
+        664683956,
+        0
+      ],
+      [
+        "OO",
+        42356244,
+        0
+      ],
+      [
+        "OO",
+        401644662,
+        811791438
+      ],
+      [
+        "OO",
+        660292854,
+        141390974
+      ],
+      [
+        "OO",
+        814535318,
+        156520645
+      ],
+      [
+        "OO",
+        22137037,
+        892515469
+      ],
+      [
+        "OO",
+        181442111,
+        287559789
+      ],
+      [
+        "OO",
+        483905534,
+        679216106
+      ],
+      [
+        "OO",
+        948646911,
+        664683956
+      ],
+      [
+        "OO",
+        251552603,
+        42356244
+      ],
+      [
+        "OO",
+        274904232,
+        141390974
+      ],
+      [
+        "OO",
+        933318194,
+        892515469
+      ],
+      [
+        "OO",
+        933318194,
+        287559789
+      ],
+      [
+        "OO",
+        933318194,
+        664683956
+      ],
+      [
+        "OP",
+        326863537,
+        933318194,
+        "DiffuseColor"
+      ],
+      [
+        "OP",
+        124537369,
+        933318194,
+        "NormalMap"
+      ],
+      [
+        "OO",
+        908373035,
+        326863537
+      ],
+      [
+        "OO",
+        558627454,
+        124537369
+      ]
+    ],
+    "global_settings": {
+      "name": "GlobalSettings",
+      "props": [],
+      "children": [
+        {
+          "name": "Version",
+          "props": [
+            1000
+          ],
+          "children": []
+        },
+        {
+          "name": "Properties70",
+          "props": [],
+          "children": [
+            {
+              "name": "P",
+              "props": [
+                "UpAxis",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxis",
+                "int",
+                "Integer",
+                "",
+                2
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "FrontAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxis",
+                "int",
+                "Integer",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CoordAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxis",
+                "int",
+                "Integer",
+                "",
+                -1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUpAxisSign",
+                "int",
+                "Integer",
+                "",
+                1
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "UnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "OriginalUnitScaleFactor",
+                "double",
+                "Number",
+                "",
+                1.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "AmbientColor",
+                "ColorRGB",
+                "Color",
+                "",
+                0.0,
+                0.0,
+                0.0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "DefaultCamera",
+                "KString",
+                "",
+                "",
+                "Producer Perspective"
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeMode",
+                "enum",
+                "",
+                "",
+                11
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStart",
+                "KTime",
+                "Time",
+                "",
+                0
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "TimeSpanStop",
+                "KTime",
+                "Time",
+                "",
+                46186158000
+              ],
+              "children": []
+            },
+            {
+              "name": "P",
+              "props": [
+                "CustomFrameRate",
+                "double",
+                "Number",
+                "",
+                24.0
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replaced": 117,
+  "unchanged_other_actors": 4113,
+  "original_gameplay_sources_unchanged": true,
+  "actor_count": 4230,
+  "top_alignment_max_error_cm": 0.0,
+  "closed_meshes": 21,
+  "all_meshes_unstretched": true,
+  "world_and_orientation_links_preserved": true,
+  "material": "/Game/Art/L2/CloudRendering/M_CreamCloud",
+  "map_sha256": "0fe366aa6936c20ed5a9b3d9da0da5b8eb869094270e1222f4ad6f76bf92eee0"
+}

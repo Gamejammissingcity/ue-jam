@@ -1,0 +1,11 @@
+{
+  "original_actors_verified": 4072,
+  "visual_transforms_allowed": 198,
+  "native_collision_interaction_preserved": true,
+  "original_texts_verified": 74,
+  "instances_unchanged": true,
+  "L1_L2_maps_unchanged": true,
+  "cloud_visual_centers_within_near_focus_radius": true,
+  "runtime_safety_pass": 316,
+  "runtime_safety_fail": 0
+}

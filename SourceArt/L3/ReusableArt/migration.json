@@ -1,0 +1,290 @@
+[
+  {
+    "path": "Content/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.uasset",
+    "sha256": "478C973DDC3E70CD70AF7717AE82E21B13B9143AE17801FC720B48889C33D059"
+  },
+  {
+    "path": "Content/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.uasset",
+    "sha256": "72652CB9E3D118EEE3C4CBC5C31F58F3238F3A3938CFD24C29706814076B9805"
+  },
+  {
+    "path": "Content/Art/L1/Materials/TreeCelTest/M_L1_CelPainted.uasset",
+    "sha256": "67576398A2EF5C5273F5806DBAA772B4030747E2A4963AD3A71CD505A1D8A001"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/M_PaintedStructure.uasset",
+    "sha256": "48F32C0D24E37AD0E79E3A0B8735E7D2C13DEE992A3D0E0D866A36E26D7E739D"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Boat.uasset",
+    "sha256": "9AC4F418ED20135AFA0F714FC53DC25A08D0B048DCECC5DE06CA069A8A8EBF0C"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_ChannelStone.uasset",
+    "sha256": "21774DE6C52B8BA81AB79BFB6AF31A46AD144B2B26C57A87F71185569C7C8BB6"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Control.uasset",
+    "sha256": "342CB32EC4B557DDAC4048B5E2F48FF90DB420676173C068AC32D90B6ACC0C2F"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Gate.uasset",
+    "sha256": "3F12CB35F98AE1AF6C625BB506BF3C0FA9EAF57EAFEA5F6186EF92924F4A8D81"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.uasset",
+    "sha256": "87160B470E95DD7E47F8D56B5910843BBF52565F90F9FA73E0398140A0C209B6"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.uasset",
+    "sha256": "EF1A6231EF374B10E1D37AACD29334E1F57796703E08940CB37C8759CD9272F3"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.uasset",
+    "sha256": "3E31F29FCF502B95A9B0E25CD26C5EAC61D12FA76EAD60A39F927E3B8EE1709C"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.uasset",
+    "sha256": "E51F1705EAF6A8F2B8F71118674C452C53BA92BFB2E8E288F58AC30040DB4870"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_Windows.uasset",
+    "sha256": "5B6EC76EF6FA85EB393E2046BEFCC98DCFAEABDC2E1B4A9C956324EDBD0595F5"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.uasset",
+    "sha256": "6773023D446E84AF1CE3A7233569F1F81104F1EC5D38E06640AEA311315BE839"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Inn_Wood.uasset",
+    "sha256": "ED146FF85D78FFAFC1FF550C74EB18F860C899BE687757D9E0AB202A4905F207"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Timber.uasset",
+    "sha256": "58090AEFD3FD6E6F99DA9AB9DC3DEC84919014390536C4B6FE39612677C422A9"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Water.uasset",
+    "sha256": "79FCB74E38E45169B64EA231BE414BA19A058DB3320F46A2DCD62579A116E894"
+  },
+  {
+    "path": "Content/Art/L1/Materials/StructureRepair/MI_Wheel.uasset",
+    "sha256": "D18AE070482132293D8670DB496286AD8A3CDDB2897EA2FAD245892E6C48CFC1"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_31boat.uasset",
+    "sha256": "AE96A9E2C1B9F66DDFE1361B7560D14ECE641295EA05D980B8E4D33C8F55B6F6"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_31bridge.uasset",
+    "sha256": "2CCF59F17274B790D381AE1765CF76746869104DE0B46F354702FADFF6BC36EB"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_31controler.uasset",
+    "sha256": "395B475339741DF4C1968C7C1F108A254BC02C76EC4CB4443360F65D0C62BBBC"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_31house1.uasset",
+    "sha256": "BC62845C70B5774C9B9E935B1105BEB36BDD558E6EACD3E4B16B217F19020C1F"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_31shuikeng.uasset",
+    "sha256": "BD1C76DC7FD7B5F9AC8D77FE8A75ECB5F2B5C686C56C7FE97FC3A90C6DFC6CF5"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_31shuizha.uasset",
+    "sha256": "31586A862F89FC68773A66CFB5DBA508D6CDC0F368E0D2D69BE6DDA959734BD0"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_shuiqu1normal.uasset",
+    "sha256": "EABF5F17BE3CCCB449A152122C99CF7408C4FDABCD5FD44904552B19CA673F0B"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_shuizha_normal.uasset",
+    "sha256": "EC71FD6FEF2BD7C8AE41ED7AA6DEEE1A97B72A1997D92D805687B7A1EDF3D275"
+  },
+  {
+    "path": "Content/Art/L1/Textures/T_L1_wood.uasset",
+    "sha256": "BCDC886DF744A1F917F215EC5886FC771279AF34FD9405E6A30E66E97C4B45AF"
+  },
+  {
+    "path": "Content/Art/L1/Textures/Ground/T_PH_brown_mud_02_diff_1k.uasset",
+    "sha256": "6BC5CE72F7B3ECAFC595896426DE412FDE4BC4D38EFFAC8BB3B3ED52DCDB4635"
+  },
+  {
+    "path": "Content/Art/L1/Textures/Ground/T_PH_brown_mud_02_nor_dx_1k.uasset",
+    "sha256": "8BF8B06D7169F762EE059B2F7BF6FC95204C4251357FF21DF692F0E5F30D9110"
+  },
+  {
+    "path": "Content/Art/L1/Textures/Ground/T_PH_brown_mud_02_rough_1k.uasset",
+    "sha256": "E05B6BB221595E28B83707D4E93D4D41C30C564DFD7875B971975C35B26717B4"
+  },
+  {
+    "path": "Content/Art/L1/Textures/Ground/T_PH_leafy_grass_diff_1k.uasset",
+    "sha256": "CCD62908518A26BCBD0D2D0E4063595D27D4F89ABA9F6B88714D79A0B682DFB7"
+  },
+  {
+    "path": "Content/Art/L1/Textures/Ground/T_PH_leafy_grass_nor_dx_1k.uasset",
+    "sha256": "D980043F85194E3BBEC8757CE284691A174838D7B9503A674AB8307BE444FE40"
+  },
+  {
+    "path": "Content/Art/L1/Textures/Ground/T_PH_leafy_grass_rough_1k.uasset",
+    "sha256": "53A986AE95B19F45BD24CC2F3CC41F18CEE739B8C3D04B2D2071AC14D6B6FBD3"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/M_L1Supp_BaseColor.uasset",
+    "sha256": "47C41AAE1479FA4A050586FE0273A53D2400E0BC606265A09E96ACC8A0C91B42"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_M_metal_02.uasset",
+    "sha256": "2828387293E5527A2A4D3A8B3BBE4AA9BEB9F98E1A0F010D93C162B56A817DC0"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_M_TreeLog.uasset",
+    "sha256": "0CA535EF41272526558BF046851F9E67F6F4D9AD79C74344FB6F6286132F8B23"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_05.uasset",
+    "sha256": "F47DBD451FE280D10A707CC2F4909E3554B92E8B49A1C0F6E2994BE509AD77F1"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_detail_01.uasset",
+    "sha256": "5854285E915D32407C9FF0633AB7A13F2D92190973158507C2286E2209D1BAA2"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_05.uasset",
+    "sha256": "E61F9CEF3203F15B816D74897106148D66AFB40F992A9958F514E5493F4A174D"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_M_wood_planks_07.uasset",
+    "sha256": "C0DD729931F57BFDD937006E586E9CCC8A98417B6775AAAEC5FDC74DB10F12AD"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_w1.uasset",
+    "sha256": "40C9A4ECD3C1A26923CC81D6D4F77EF671F4ACDA2BD859F3EDC5B86452E8F1DA"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/MI_L1Supp_w2.uasset",
+    "sha256": "A3F9565542B042BF1A77F609CD7AD277E9455A027C41D8C8D332196D1EC6143E"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_M_metal_02.uasset",
+    "sha256": "38C220196A5FFF588EF37B986CA43CBCA5B1DE5DDE41C400F6F763F217FBD50D"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_M_TreeLog.uasset",
+    "sha256": "326160DA1DB84F8DAFF10662A3F8199A38B16377CF2051D850FF1C81E1FB77B1"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_M_wood_05.uasset",
+    "sha256": "8F2216D1FB67839174FE4FFDC55D65F5E9C02C0ADA4B929C5C1936F007F53680"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_M_wood_detail_01.uasset",
+    "sha256": "3C7614058B827C3FA64BED7DB943945C139573F866D761092A1B5D6C22169240"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_M_wood_planks_05.uasset",
+    "sha256": "B3BEBC3113C48526CBAC72258B265A2DE5A2301839C459FA5D45DA4CBA61611C"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_M_wood_planks_07.uasset",
+    "sha256": "6AC1C45BF8F774D6990528C6D10D5FF1BA05394A5D7BF9D13101F5558B0F6EA5"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_w1.uasset",
+    "sha256": "FF954F41C3F33A305F6357DC062A5B1A2D7CA540246E4AC3F38B9A0790949B2C"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Materials/Cel/MI_L1Supp_Cel_w2.uasset",
+    "sha256": "E3FA15561CF0B12F1F9CA42588D5C1070A60087A143B818C41371314C4BF4AA6"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.uasset",
+    "sha256": "A508A0F0CECBF995009C279AD50A346D9E90E07E279A0CD992554197C9A18B88"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_002.uasset",
+    "sha256": "4CEBE7D3E540B87D8EEFDDAB3A35C13594DB4E6D4B888CDFD924AC8D8DA4141B"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1.uasset",
+    "sha256": "369BE3783E9CBE632E74B824E6E8F2D85BDAD2BC1B1CA2AD4F068BEDF3BF1A23"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2_001.uasset",
+    "sha256": "B384B53A5B05BC233EB6582E3D05120C6D1541631EB29F3B87AB64DF2ED3E70F"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2_002.uasset",
+    "sha256": "6B6EFEA9810C1B1280E382B5788C09E3A386F4A2BEAEDD041B73F466C43DF031"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_2.uasset",
+    "sha256": "1EC4C6463BBD581BA3055F7274EB756C88AE3208C8EFB132BC88CD43615FD9B3"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_3_001.uasset",
+    "sha256": "7A920A6FEA8A7CE319CBE5802548CBF99D146068C6B41CCED6B91C62989D5B60"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_3.uasset",
+    "sha256": "788E325AF47098AB3DC79B312BBF782C0B09EBCD7FDE11BC30290B3B0AF0BC33"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_box1.uasset",
+    "sha256": "573CDDF2F0CDF01F73FBB575CEAF017331A346EA50078D01502A3BCA8C79232F"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_box2.uasset",
+    "sha256": "621C4D0695D25ABFD660875D2C3269A50E19302687B24A256F04B43126E08B1F"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_diji.uasset",
+    "sha256": "424C776B565B30428989521EC2676CC5765AEC85BA6F44F99A4F0980485439E1"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_SM_PROP_foundation_wood_02.uasset",
+    "sha256": "0E4A84826523E48895A2B84B59421A5BBF2812D408CAC62E9DB07AC91CEB5B4B"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_SM_PROP_foundation_wood_05.uasset",
+    "sha256": "E50884576CB627C823D91789087A2351E8DAFBCA42FA2FD228D8CA0EFD3D519A"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Meshes/Longwood/SM_L1Supp_Log.uasset",
+    "sha256": "EB2FCF9DE97E93E1D8E4E56A903DA51E558D23B1B6F8E9128850D60B8A9D7F01"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_diji.uasset",
+    "sha256": "762A7635403BFD570814F06D25F25A30BF079477D267BCC0E152DE36F9165088"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_long_wood.uasset",
+    "sha256": "73AA66F047E2E918BFA0EE2C4F155B49E9C78C978DEE2F2235FB0B3D5E3F82B6"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_m1.uasset",
+    "sha256": "C02EE8D17CAEFDE88FAD13FBA28E3BABA6C0DF85F8DB49F1E3447394B28AE17F"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_w1.uasset",
+    "sha256": "A034167362C310FA43F6327BF66AB6CC1E3CD3D9F07BCB2C6D538718CF0D65DB"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_w2.uasset",
+    "sha256": "6DDC44FF53EF95BF9334D04C0960DD8721B4082BDDAED9966410294F537F8124"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_w3.uasset",
+    "sha256": "1CFC1D33AF4D66C5C5A3040C99C6AC02EF4A9820AA2E5D8C1821A72DA6954F35"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_w4.uasset",
+    "sha256": "8A86163138579FB1B7B2F388AE74E5615C512AE9282171157A00E1B74304DF75"
+  },
+  {
+    "path": "Content/Art/L1/Supplement/Textures/T_L1Supp_w5.uasset",
+    "sha256": "D12C23EE2DD09B33E5FFA94B7A48D3152F3BF6DF5915C58A69A658D4D0685536"
+  }
+]

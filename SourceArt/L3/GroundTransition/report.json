@@ -1,0 +1,4215 @@
+{
+  "actor_count": 3840,
+  "grass_strips": 322,
+  "new_actors": 0,
+  "new_textures": 0,
+  "shared_material": "/Game/Art/L3/GroundTransition/M_GrassStoneTransition.M_GrassStoneTransition",
+  "custom_primitive_data": true,
+  "road_texture_scale_cm": 200,
+  "blend_width_cm": [
+    85,
+    85
+  ],
+  "original_geometry_collision_and_interactions_unchanged": true,
+  "vegetation_distribution_unchanged": true,
+  "L1_L2_and_shared_materials_unchanged": true,
+  "protected_files": {
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\Art\\L2\\VegetationPilot\\Materials\\MI_PilotMeadow.uasset": "6121fd6dfc12c0da50a9436730eb861e6b5b29bf5a73c27faaa37948bb7b0d0d",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\Art\\L2\\VegetationPilot\\Materials\\MI_PilotMeadow_Parent.uasset": "e415ef52960ee69dab3aa08b18e6731b280bf471825318068b63976db6d83312",
+    "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Content\\Art\\L2\\Detail\\Materials\\M_TerraceStone_World200cm.uasset": "c58356266d16ad4af3f90c4d19186ef700cd5cd729526daaa7512dd5e4c7d427"
+  },
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeGrassStoneTransition.umap",
+  "strips": [
+    {
+      "object": "StaticMeshActor_969",
+      "label": "L3L2_Meadow_R0_OldStreet-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7270.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_970",
+      "label": "L3L2_Meadow_R0_OldStreet1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8730.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_972",
+      "label": "L3L2_Meadow_R1_Fountain-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7070.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_973",
+      "label": "L3L2_Meadow_R1_Fountain1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8930.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_975",
+      "label": "L3L2_Meadow_OldStreet_0-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_976",
+      "label": "L3L2_Meadow_OldStreet_01",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_978",
+      "label": "L3L2_Meadow_OldStreet_1-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_979",
+      "label": "L3L2_Meadow_OldStreet_11",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_981",
+      "label": "L3L2_Meadow_OldStreet_2-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_982",
+      "label": "L3L2_Meadow_OldStreet_21",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_984",
+      "label": "L3L2_Meadow_OldStreet_3-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_985",
+      "label": "L3L2_Meadow_OldStreet_31",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_987",
+      "label": "L3L2_Meadow_OldStreet_4-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_988",
+      "label": "L3L2_Meadow_OldStreet_41",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_990",
+      "label": "L3L2_Meadow_OldStreet_5-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_991",
+      "label": "L3L2_Meadow_OldStreet_51",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_993",
+      "label": "L3L2_Meadow_OldStreet_6-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_994",
+      "label": "L3L2_Meadow_OldStreet_61",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_996",
+      "label": "L3L2_Meadow_OldStreet_7-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_997",
+      "label": "L3L2_Meadow_OldStreet_71",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_999",
+      "label": "L3L2_Meadow_OldStreet_8-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1000",
+      "label": "L3L2_Meadow_OldStreet_81",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1002",
+      "label": "L3L2_Meadow_OldStreet_9-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1003",
+      "label": "L3L2_Meadow_OldStreet_91",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1005",
+      "label": "L3L2_Meadow_OldStreet_10-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1006",
+      "label": "L3L2_Meadow_OldStreet_101",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1008",
+      "label": "L3L2_Meadow_OldStreet_11-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1009",
+      "label": "L3L2_Meadow_OldStreet_111",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1011",
+      "label": "L3L2_Meadow_OldStreet_12-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1012",
+      "label": "L3L2_Meadow_OldStreet_121",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1014",
+      "label": "L3L2_Meadow_OldStreet_13-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1015",
+      "label": "L3L2_Meadow_OldStreet_131",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1017",
+      "label": "L3L2_Meadow_OldStreet_14-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1018",
+      "label": "L3L2_Meadow_OldStreet_141",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1020",
+      "label": "L3L2_Meadow_OldStreet_15-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1021",
+      "label": "L3L2_Meadow_OldStreet_151",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1023",
+      "label": "L3L2_Meadow_OldStreet_16-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1024",
+      "label": "L3L2_Meadow_OldStreet_161",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1026",
+      "label": "L3L2_Meadow_OldStreet_17-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1027",
+      "label": "L3L2_Meadow_OldStreet_171",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1029",
+      "label": "L3L2_Meadow_OldStreet_18-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1030",
+      "label": "L3L2_Meadow_OldStreet_181",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1032",
+      "label": "L3L2_Meadow_OldStreet_19-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1033",
+      "label": "L3L2_Meadow_OldStreet_191",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1035",
+      "label": "L3L2_Meadow_OldStreet_20-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1036",
+      "label": "L3L2_Meadow_OldStreet_201",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1038",
+      "label": "L3L2_Meadow_OldStreet_21-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1039",
+      "label": "L3L2_Meadow_OldStreet_211",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1041",
+      "label": "L3L2_Meadow_OldStreet_22-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7720.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1042",
+      "label": "L3L2_Meadow_OldStreet_221",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1044",
+      "label": "L3L2_Meadow_R2_Terrace-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -4320.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1045",
+      "label": "L3L2_Meadow_R2_Terrace1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        5280.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1047",
+      "label": "L3L2_Meadow_R3_CanalCourt-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -6920.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1048",
+      "label": "L3L2_Meadow_R3_CanalCourt1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8680.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1050",
+      "label": "L3L2_Meadow_R4_UpperDeck-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -3970.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1051",
+      "label": "L3L2_Meadow_R4_UpperDeck1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        5230.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1053",
+      "label": "L3L2_Meadow_R5_TownCenter-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -1270.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1054",
+      "label": "L3L2_Meadow_R5_TownCenter1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        2330.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1056",
+      "label": "L3L2_Meadow_TerraceReturn_0_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.21147683812,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1057",
+      "label": "L3L2_Meadow_TerraceReturn_0_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114768381193,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1059",
+      "label": "L3L2_Meadow_TerraceReturn_0_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114785749977,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1060",
+      "label": "L3L2_Meadow_TerraceReturn_0_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114785749973,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1062",
+      "label": "L3L2_Meadow_TerraceReturn_0_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114803118757,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1063",
+      "label": "L3L2_Meadow_TerraceReturn_0_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114803118748,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1065",
+      "label": "L3L2_Meadow_TerraceReturn_0_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.211482048753,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1066",
+      "label": "L3L2_Meadow_TerraceReturn_0_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114820487527,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1068",
+      "label": "L3L2_Meadow_TerraceReturn_0_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.21148378563,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1069",
+      "label": "L3L2_Meadow_TerraceReturn_0_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114837856298,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1071",
+      "label": "L3L2_Meadow_TerraceReturn_0_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.211485522508,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1072",
+      "label": "L3L2_Meadow_TerraceReturn_0_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114855225072,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1074",
+      "label": "L3L2_Meadow_TerraceReturn_0_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114872593856,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1075",
+      "label": "L3L2_Meadow_TerraceReturn_0_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.211487259385,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1077",
+      "label": "L3L2_Meadow_TerraceReturn_0_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114889962636,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1078",
+      "label": "L3L2_Meadow_TerraceReturn_0_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.211488996263,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1080",
+      "label": "L3L2_Meadow_TerraceReturn_1_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114889962636,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1081",
+      "label": "L3L2_Meadow_TerraceReturn_1_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.211488996263,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1083",
+      "label": "L3L2_Meadow_TerraceReturn_1_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114898968675,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1084",
+      "label": "L3L2_Meadow_TerraceReturn_1_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114898968666,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1086",
+      "label": "L3L2_Meadow_TerraceReturn_1_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.21149079747,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1087",
+      "label": "L3L2_Meadow_TerraceReturn_1_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.211490797469,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1089",
+      "label": "L3L2_Meadow_TerraceReturn_1_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114916980736,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1090",
+      "label": "L3L2_Meadow_TerraceReturn_1_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114916980727,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1092",
+      "label": "L3L2_Meadow_TerraceReturn_1_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.211492598677,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1093",
+      "label": "L3L2_Meadow_TerraceReturn_1_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114925986766,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1095",
+      "label": "L3L2_Meadow_TerraceReturn_1_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114934992796,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1096",
+      "label": "L3L2_Meadow_TerraceReturn_1_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.211493499279,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1098",
+      "label": "L3L2_Meadow_TerraceReturn_1_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.211494399882,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1099",
+      "label": "L3L2_Meadow_TerraceReturn_1_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.211494399883,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1101",
+      "label": "L3L2_Meadow_TerraceReturn_1_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.211495300486,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1102",
+      "label": "L3L2_Meadow_TerraceReturn_1_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114953004857,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1104",
+      "label": "L3L2_Meadow_TerraceReturn_1_8-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.211496201089,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1105",
+      "label": "L3L2_Meadow_TerraceReturn_1_81",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114962010883,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1107",
+      "label": "L3L2_Meadow_TerraceReturn_1_9-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.371390664708372,
+        -0.9284766955435519,
+        -3318.2114971016927,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1108",
+      "label": "L3L2_Meadow_TerraceReturn_1_91",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.371390664708372,
+        0.9284766955435519,
+        3738.2114971016917,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1110",
+      "label": "L3L2_Meadow_TerraceReturn_2_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529473652757,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1111",
+      "label": "L3L2_Meadow_TerraceReturn_2_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529473652766,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1113",
+      "label": "L3L2_Meadow_TerraceReturn_2_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529475228315,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1114",
+      "label": "L3L2_Meadow_TerraceReturn_2_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529475228315,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1116",
+      "label": "L3L2_Meadow_TerraceReturn_2_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352947680385,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1117",
+      "label": "L3L2_Meadow_TerraceReturn_2_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352947680386,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1119",
+      "label": "L3L2_Meadow_TerraceReturn_2_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352947837941,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1120",
+      "label": "L3L2_Meadow_TerraceReturn_2_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529478379414,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1122",
+      "label": "L3L2_Meadow_TerraceReturn_2_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529479954955,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1123",
+      "label": "L3L2_Meadow_TerraceReturn_2_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529479954964,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1125",
+      "label": "L3L2_Meadow_TerraceReturn_2_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529481530513,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1126",
+      "label": "L3L2_Meadow_TerraceReturn_2_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529481530513,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1128",
+      "label": "L3L2_Meadow_TerraceReturn_2_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529483106063,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1129",
+      "label": "L3L2_Meadow_TerraceReturn_2_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529483106063,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1131",
+      "label": "L3L2_Meadow_TerraceReturn_2_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352948468161,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1132",
+      "label": "L3L2_Meadow_TerraceReturn_2_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352948468162,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1134",
+      "label": "L3L2_Meadow_TerraceReturn_2_8-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352948625716,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1135",
+      "label": "L3L2_Meadow_TerraceReturn_2_81",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529486257166,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1137",
+      "label": "L3L2_Meadow_TerraceReturn_2_9-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352948783271,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1138",
+      "label": "L3L2_Meadow_TerraceReturn_2_91",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529487832725,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1140",
+      "label": "L3L2_Meadow_TerraceReturn_2_10-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529489408256,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1141",
+      "label": "L3L2_Meadow_TerraceReturn_2_101",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352948940827,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1143",
+      "label": "L3L2_Meadow_TerraceReturn_2_11-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529490983815,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1144",
+      "label": "L3L2_Meadow_TerraceReturn_2_111",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352949098382,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1146",
+      "label": "L3L2_Meadow_TerraceReturn_3_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529490983815,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1147",
+      "label": "L3L2_Meadow_TerraceReturn_3_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352949098382,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1149",
+      "label": "L3L2_Meadow_TerraceReturn_3_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352949242807,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1150",
+      "label": "L3L2_Meadow_TerraceReturn_3_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529492428074,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1152",
+      "label": "L3L2_Meadow_TerraceReturn_3_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529493872315,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1153",
+      "label": "L3L2_Meadow_TerraceReturn_3_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529493872325,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1155",
+      "label": "L3L2_Meadow_TerraceReturn_3_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352949531658,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1156",
+      "label": "L3L2_Meadow_TerraceReturn_3_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352949531658,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1158",
+      "label": "L3L2_Meadow_TerraceReturn_3_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529496760834,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1159",
+      "label": "L3L2_Meadow_TerraceReturn_3_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529496760843,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1161",
+      "label": "L3L2_Meadow_TerraceReturn_3_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529498205075,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1162",
+      "label": "L3L2_Meadow_TerraceReturn_3_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352949820509,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1164",
+      "label": "L3L2_Meadow_TerraceReturn_3_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352949964934,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1165",
+      "label": "L3L2_Meadow_TerraceReturn_3_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529499649344,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1167",
+      "label": "L3L2_Meadow_TerraceReturn_3_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529501093594,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1168",
+      "label": "L3L2_Meadow_TerraceReturn_3_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352950109361,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1170",
+      "label": "L3L2_Meadow_TerraceReturn_3_8-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352950253785,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1171",
+      "label": "L3L2_Meadow_TerraceReturn_3_81",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529502537854,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1173",
+      "label": "L3L2_Meadow_TerraceReturn_3_9-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529503982104,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1174",
+      "label": "L3L2_Meadow_TerraceReturn_3_91",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529503982104,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1176",
+      "label": "L3L2_Meadow_TerraceReturn_3_10-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.352950542636,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1177",
+      "label": "L3L2_Meadow_TerraceReturn_3_101",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.352950542637,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1179",
+      "label": "L3L2_Meadow_TerraceReturn_3_11-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529506870614,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1180",
+      "label": "L3L2_Meadow_TerraceReturn_3_111",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529506870614,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1182",
+      "label": "L3L2_Meadow_TerraceReturn_3_12-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.4705882343945819,
+        -0.8823529416562229,
+        -2672.3529508314864,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1183",
+      "label": "L3L2_Meadow_TerraceReturn_3_121",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.4705882343945819,
+        0.8823529416562229,
+        3092.3529508314878,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1185",
+      "label": "L3L2_Meadow_TerraceReturn_4_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005980361236,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1186",
+      "label": "L3L2_Meadow_TerraceReturn_4_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005980361236,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1188",
+      "label": "L3L2_Meadow_TerraceReturn_4_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.0059795834195,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1189",
+      "label": "L3L2_Meadow_TerraceReturn_4_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005979583419,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1191",
+      "label": "L3L2_Meadow_TerraceReturn_4_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005978805602,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1192",
+      "label": "L3L2_Meadow_TerraceReturn_4_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005978805602,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1194",
+      "label": "L3L2_Meadow_TerraceReturn_4_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005978027784,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1195",
+      "label": "L3L2_Meadow_TerraceReturn_4_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005978027785,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1197",
+      "label": "L3L2_Meadow_TerraceReturn_4_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005977249968,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1198",
+      "label": "L3L2_Meadow_TerraceReturn_4_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005977249969,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1200",
+      "label": "L3L2_Meadow_TerraceReturn_4_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005976472151,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1201",
+      "label": "L3L2_Meadow_TerraceReturn_4_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005976472152,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1203",
+      "label": "L3L2_Meadow_TerraceReturn_4_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005975694335,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1204",
+      "label": "L3L2_Meadow_TerraceReturn_4_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005975694336,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1206",
+      "label": "L3L2_Meadow_TerraceReturn_4_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.0059749165175,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1207",
+      "label": "L3L2_Meadow_TerraceReturn_4_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.0059749165175,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1209",
+      "label": "L3L2_Meadow_TerraceReturn_4_8-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005974138701,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1210",
+      "label": "L3L2_Meadow_TerraceReturn_4_81",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005974138701,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1212",
+      "label": "L3L2_Meadow_TerraceReturn_4_9-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005973360883,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1213",
+      "label": "L3L2_Meadow_TerraceReturn_4_91",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005973360885,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1215",
+      "label": "L3L2_Meadow_TerraceReturn_4_10-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.257662655401516,
+        -0.966234938310264,
+        -4750.005972583067,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1216",
+      "label": "L3L2_Meadow_TerraceReturn_4_101",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.257662655401516,
+        0.966234938310264,
+        5170.005972583067,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1218",
+      "label": "L3L2_Meadow_M1_Hub-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7270.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1219",
+      "label": "L3L2_Meadow_M1_Hub1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8730.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1221",
+      "label": "L3L2_Meadow_AlleyEntry_0-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1222",
+      "label": "L3L2_Meadow_AlleyEntry_01",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000003,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1224",
+      "label": "L3L2_Meadow_AlleyEntry_1-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1225",
+      "label": "L3L2_Meadow_AlleyEntry_11",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000003,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1227",
+      "label": "L3L2_Meadow_AlleyEntry_2-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1228",
+      "label": "L3L2_Meadow_AlleyEntry_21",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000003,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1230",
+      "label": "L3L2_Meadow_AlleyEntry_3-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1231",
+      "label": "L3L2_Meadow_AlleyEntry_31",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000003,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1233",
+      "label": "L3L2_Meadow_AlleyEntry_4-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1234",
+      "label": "L3L2_Meadow_AlleyEntry_41",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000003,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1236",
+      "label": "L3L2_Meadow_AlleyEntry_5-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1237",
+      "label": "L3L2_Meadow_AlleyEntry_51",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1239",
+      "label": "L3L2_Meadow_AlleyEntry_6-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1240",
+      "label": "L3L2_Meadow_AlleyEntry_61",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1242",
+      "label": "L3L2_Meadow_AlleyEntry_7-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1243",
+      "label": "L3L2_Meadow_AlleyEntry_71",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1245",
+      "label": "L3L2_Meadow_AlleyEntry_8-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1246",
+      "label": "L3L2_Meadow_AlleyEntry_81",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1248",
+      "label": "L3L2_Meadow_AlleyEntry_9-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1249",
+      "label": "L3L2_Meadow_AlleyEntry_91",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1251",
+      "label": "L3L2_Meadow_AlleyEntry_10-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1252",
+      "label": "L3L2_Meadow_AlleyEntry_101",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1254",
+      "label": "L3L2_Meadow_AlleyEntry_11-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1255",
+      "label": "L3L2_Meadow_AlleyEntry_111",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1257",
+      "label": "L3L2_Meadow_AlleyEntry_12-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1258",
+      "label": "L3L2_Meadow_AlleyEntry_121",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1260",
+      "label": "L3L2_Meadow_AlleyEntry_13-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1261",
+      "label": "L3L2_Meadow_AlleyEntry_131",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1263",
+      "label": "L3L2_Meadow_AlleyEntry_14-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1264",
+      "label": "L3L2_Meadow_AlleyEntry_141",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1266",
+      "label": "L3L2_Meadow_AlleyEntry_15-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1267",
+      "label": "L3L2_Meadow_AlleyEntry_151",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1269",
+      "label": "L3L2_Meadow_AlleyEntry_16-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1270",
+      "label": "L3L2_Meadow_AlleyEntry_161",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1272",
+      "label": "L3L2_Meadow_AlleyEntry_17-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1273",
+      "label": "L3L2_Meadow_AlleyEntry_171",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1275",
+      "label": "L3L2_Meadow_AlleyEntry_18-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1276",
+      "label": "L3L2_Meadow_AlleyEntry_181",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1278",
+      "label": "L3L2_Meadow_AlleyEntry_19-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1279",
+      "label": "L3L2_Meadow_AlleyEntry_191",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1281",
+      "label": "L3L2_Meadow_AlleyEntry_20-1",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.2246467991473532E-16,
+        1.0,
+        8240.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1282",
+      "label": "L3L2_Meadow_AlleyEntry_201",
+      "band_cm": 160.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.2246467991473532E-16,
+        -1.0,
+        -7760.000000000002,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1284",
+      "label": "L3L2_Meadow_WrongAlley_0-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1285",
+      "label": "L3L2_Meadow_WrongAlley_01",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1287",
+      "label": "L3L2_Meadow_WrongAlley_1-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1288",
+      "label": "L3L2_Meadow_WrongAlley_11",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1290",
+      "label": "L3L2_Meadow_WrongAlley_2-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1291",
+      "label": "L3L2_Meadow_WrongAlley_21",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1293",
+      "label": "L3L2_Meadow_WrongAlley_3-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1294",
+      "label": "L3L2_Meadow_WrongAlley_31",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1296",
+      "label": "L3L2_Meadow_WrongAlley_4-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1297",
+      "label": "L3L2_Meadow_WrongAlley_41",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1299",
+      "label": "L3L2_Meadow_WrongAlley_5-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1300",
+      "label": "L3L2_Meadow_WrongAlley_51",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1302",
+      "label": "L3L2_Meadow_WrongAlley_6-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1303",
+      "label": "L3L2_Meadow_WrongAlley_61",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1305",
+      "label": "L3L2_Meadow_WrongAlley_7-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1306",
+      "label": "L3L2_Meadow_WrongAlley_71",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1308",
+      "label": "L3L2_Meadow_WrongAlley_8-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -2.83276944882399E-16,
+        16279.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1309",
+      "label": "L3L2_Meadow_WrongAlley_81",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        2.83276944882399E-16,
+        -15919.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1311",
+      "label": "L3L2_Meadow_LoopAlley_0-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1312",
+      "label": "L3L2_Meadow_LoopAlley_01",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1314",
+      "label": "L3L2_Meadow_LoopAlley_1-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1315",
+      "label": "L3L2_Meadow_LoopAlley_11",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1317",
+      "label": "L3L2_Meadow_LoopAlley_2-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1318",
+      "label": "L3L2_Meadow_LoopAlley_21",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1320",
+      "label": "L3L2_Meadow_LoopAlley_3-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1321",
+      "label": "L3L2_Meadow_LoopAlley_31",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1323",
+      "label": "L3L2_Meadow_LoopAlley_4-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1324",
+      "label": "L3L2_Meadow_LoopAlley_41",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1326",
+      "label": "L3L2_Meadow_LoopAlley_5-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1327",
+      "label": "L3L2_Meadow_LoopAlley_51",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1329",
+      "label": "L3L2_Meadow_LoopAlley_6-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1330",
+      "label": "L3L2_Meadow_LoopAlley_61",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1332",
+      "label": "L3L2_Meadow_LoopAlley_7-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1333",
+      "label": "L3L2_Meadow_LoopAlley_71",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1335",
+      "label": "L3L2_Meadow_LoopAlley_8-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1336",
+      "label": "L3L2_Meadow_LoopAlley_81",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1338",
+      "label": "L3L2_Meadow_LoopAlley_9-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1339",
+      "label": "L3L2_Meadow_LoopAlley_91",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1341",
+      "label": "L3L2_Meadow_LoopAlley_10-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1342",
+      "label": "L3L2_Meadow_LoopAlley_101",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1344",
+      "label": "L3L2_Meadow_LoopAlley_11-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1345",
+      "label": "L3L2_Meadow_LoopAlley_111",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1347",
+      "label": "L3L2_Meadow_LoopAlley_12-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -9020.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1348",
+      "label": "L3L2_Meadow_LoopAlley_121",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        9380.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1350",
+      "label": "L3L2_Meadow_LoopHome_0-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1351",
+      "label": "L3L2_Meadow_LoopHome_01",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1353",
+      "label": "L3L2_Meadow_LoopHome_1-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1354",
+      "label": "L3L2_Meadow_LoopHome_11",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.30444827409,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1356",
+      "label": "L3L2_Meadow_LoopHome_2-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1357",
+      "label": "L3L2_Meadow_LoopHome_21",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1359",
+      "label": "L3L2_Meadow_LoopHome_3-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1360",
+      "label": "L3L2_Meadow_LoopHome_31",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1362",
+      "label": "L3L2_Meadow_LoopHome_4-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1363",
+      "label": "L3L2_Meadow_LoopHome_41",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1365",
+      "label": "L3L2_Meadow_LoopHome_5-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1366",
+      "label": "L3L2_Meadow_LoopHome_51",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.30444827409,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1368",
+      "label": "L3L2_Meadow_LoopHome_6-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1369",
+      "label": "L3L2_Meadow_LoopHome_61",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1371",
+      "label": "L3L2_Meadow_LoopHome_7-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1372",
+      "label": "L3L2_Meadow_LoopHome_71",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1374",
+      "label": "L3L2_Meadow_LoopHome_8-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1375",
+      "label": "L3L2_Meadow_LoopHome_81",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1377",
+      "label": "L3L2_Meadow_LoopHome_9-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1378",
+      "label": "L3L2_Meadow_LoopHome_91",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.30444827409,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1380",
+      "label": "L3L2_Meadow_LoopHome_10-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1381",
+      "label": "L3L2_Meadow_LoopHome_101",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1383",
+      "label": "L3L2_Meadow_LoopHome_11-1",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.7071067811865476,
+        -0.7071067811865476,
+        -19053.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1384",
+      "label": "L3L2_Meadow_LoopHome_111",
+      "band_cm": 120.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.7071067811865476,
+        0.7071067811865476,
+        19413.304448274095,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1386",
+      "label": "L3L2_Meadow_AlleyToRoof_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.34992690348,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1387",
+      "label": "L3L2_Meadow_AlleyToRoof_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349926903482,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1389",
+      "label": "L3L2_Meadow_AlleyToRoof_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349920172168,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1390",
+      "label": "L3L2_Meadow_AlleyToRoof_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.34992017217,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1392",
+      "label": "L3L2_Meadow_AlleyToRoof_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349913440856,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1393",
+      "label": "L3L2_Meadow_AlleyToRoof_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349913440856,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1395",
+      "label": "L3L2_Meadow_AlleyToRoof_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349906709544,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1396",
+      "label": "L3L2_Meadow_AlleyToRoof_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349906709545,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1398",
+      "label": "L3L2_Meadow_AlleyToRoof_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349899978231,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1399",
+      "label": "L3L2_Meadow_AlleyToRoof_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349899978233,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1401",
+      "label": "L3L2_Meadow_AlleyToRoof_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349893246923,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1402",
+      "label": "L3L2_Meadow_AlleyToRoof_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349893246923,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1404",
+      "label": "L3L2_Meadow_AlleyToRoof_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349886515609,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1405",
+      "label": "L3L2_Meadow_AlleyToRoof_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.34988651561,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1407",
+      "label": "L3L2_Meadow_AlleyToRoof_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349879784297,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1408",
+      "label": "L3L2_Meadow_AlleyToRoof_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349879784299,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1410",
+      "label": "L3L2_Meadow_AlleyToRoof_8-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349873052986,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1411",
+      "label": "L3L2_Meadow_AlleyToRoof_81",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349873052988,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1413",
+      "label": "L3L2_Meadow_AlleyToRoof_9-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349866321674,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1414",
+      "label": "L3L2_Meadow_AlleyToRoof_91",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349866321676,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1416",
+      "label": "L3L2_Meadow_AlleyToRoof_10-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349859590362,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1417",
+      "label": "L3L2_Meadow_AlleyToRoof_101",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349859590362,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1419",
+      "label": "L3L2_Meadow_AlleyToRoof_11-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.928476707906966,
+        0.3713906337998341,
+        -11767.349852859052,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1420",
+      "label": "L3L2_Meadow_AlleyToRoof_111",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.928476707906966,
+        -0.3713906337998341,
+        12187.349852859053,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1422",
+      "label": "L3L2_Meadow_RoofApproach_0-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15289.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1423",
+      "label": "L3L2_Meadow_RoofApproach_01",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15709.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1425",
+      "label": "L3L2_Meadow_RoofApproach_1-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15289.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1426",
+      "label": "L3L2_Meadow_RoofApproach_11",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15709.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1428",
+      "label": "L3L2_Meadow_RoofApproach_2-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15289.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1429",
+      "label": "L3L2_Meadow_RoofApproach_21",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15709.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1431",
+      "label": "L3L2_Meadow_RoofApproach_3-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15289.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1432",
+      "label": "L3L2_Meadow_RoofApproach_31",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15709.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1434",
+      "label": "L3L2_Meadow_RoofApproach_4-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15289.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1435",
+      "label": "L3L2_Meadow_RoofApproach_41",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15709.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1437",
+      "label": "L3L2_Meadow_RoofApproach_5-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15289.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1438",
+      "label": "L3L2_Meadow_RoofApproach_51",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15709.999999999998,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1440",
+      "label": "L3L2_Meadow_RoofApproach_6-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15290.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1441",
+      "label": "L3L2_Meadow_RoofApproach_61",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15710.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1443",
+      "label": "L3L2_Meadow_RoofApproach_7-1",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -1.0,
+        1.6081226496766366E-16,
+        -15290.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1444",
+      "label": "L3L2_Meadow_RoofApproach_71",
+      "band_cm": 140.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        1.0,
+        -1.6081226496766366E-16,
+        15710.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1446",
+      "label": "L3L2_Meadow_M4_CanalInner-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -7270.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1447",
+      "label": "L3L2_Meadow_M4_CanalInner1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        8730.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1450",
+      "label": "L3L2_Meadow_MF_FinalCourt-1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        0.0,
+        -1.0,
+        -1220.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    },
+    {
+      "object": "StaticMeshActor_1451",
+      "label": "L3L2_Meadow_MF_FinalCourt1",
+      "band_cm": 170.0,
+      "blend_width_cm": 85,
+      "primitive_data": [
+        -0.0,
+        1.0,
+        2180.0,
+        85
+      ],
+      "original_material": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow.MI_PilotMeadow"
+    }
+  ],
+  "map_sha256": "757177d6e5978501dee870f3ff9c62b794f6cea0583a1207be99f3b46b6b65a9",
+  "audit_pass": 266,
+  "audit_fail": 0
+}

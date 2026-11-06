@@ -1,0 +1,13 @@
+{
+  "original_actors": 4232,
+  "new_actors": 18,
+  "well_models": 16,
+  "clockwork_models": 2,
+  "all_gameplay_sources_preserved": true,
+  "all_other_instance_transforms_preserved": true,
+  "original_text_contents_preserved": true,
+  "water_mirror_xy_preserved": true,
+  "visible_default_materials": [],
+  "base_water_surface_bound": true,
+  "map_sha256": "2284af550a37f2231646505ef65e1f4890c4d3b739b4ebdb16b3a53e53f62269"
+}

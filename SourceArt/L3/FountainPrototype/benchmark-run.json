@@ -1,0 +1,91 @@
+{
+  "cases": [
+    {
+      "round": 1,
+      "count": 1,
+      "mode": "Base",
+      "file": "FountainV3_Base_1_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Base_1_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 1,
+      "mode": "Lite",
+      "file": "FountainV3_Lite_1_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Lite_1_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 1,
+      "mode": "Plus",
+      "file": "FountainV3_Plus_1_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Plus_1_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 4,
+      "mode": "Base",
+      "file": "FountainV3_Base_4_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Base_4_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 4,
+      "mode": "Lite",
+      "file": "FountainV3_Lite_4_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Lite_4_R1.csv"
+    },
+    {
+      "round": 1,
+      "count": 4,
+      "mode": "Plus",
+      "file": "FountainV3_Plus_4_R1.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Plus_4_R1.csv"
+    },
+    {
+      "round": 2,
+      "count": 1,
+      "mode": "Plus",
+      "file": "FountainV3_Plus_1_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Plus_1_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 1,
+      "mode": "Lite",
+      "file": "FountainV3_Lite_1_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Lite_1_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 1,
+      "mode": "Base",
+      "file": "FountainV3_Base_1_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Base_1_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 4,
+      "mode": "Plus",
+      "file": "FountainV3_Plus_4_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Plus_4_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 4,
+      "mode": "Lite",
+      "file": "FountainV3_Lite_4_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Lite_4_R2.csv"
+    },
+    {
+      "round": 2,
+      "count": 4,
+      "mode": "Base",
+      "file": "FountainV3_Base_4_R2.csv",
+      "path": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Profiling\\CSV\\FountainV3_Base_4_R2.csv"
+    }
+  ],
+  "campaign_maps_unchanged": true,
+  "context": "Single UE editor, offscreen 1920x1080 window, 100% screen percentage, fixed view, 120fps cap; editor GPUTime includes UI, not packaged-game timing",
+  "frames": 300
+}

@@ -1,0 +1,61 @@
+{
+  "source_ref": "7c5c180",
+  "files": [
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2.uasset",
+      "sha256": "a06a2664f641d3ba3d1a4c09e2dd38110060a7cbdefe470c0074308d4ed1138b"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Book_5.uasset",
+      "sha256": "82bb0b303c01e12ead6952373f144593ae9c532ce0b0f3a03157c1ac5c37395b"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1.uasset",
+      "sha256": "c682bba9488d8dadc56106e7b7b68f4b408adbdd74f359d0a913fbdba3867de0"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Table_Large.uasset",
+      "sha256": "faf22a58b9c8413be85ca3121c42683474a441e8734bba634b3173df2dee74fc"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Workbench_Drawers.uasset",
+      "sha256": "137b46e1ee795386e84b5fa95477352e5934dbfc4b4fa4d087bc93443f55e65b"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Bench.uasset",
+      "sha256": "640b21bebcf6f23753f3de3a42b46714c0cc673c7e3c4f92a7eaa225b3cc11d6"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Chair_1.uasset",
+      "sha256": "a7658f8de3820f7f9b907b2f1a6d6fcd65e7dcb204237ade099d84cf6ae20501"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Stool.uasset",
+      "sha256": "cf8bd41cd25a50d13b04e04ba78a1df37bea3f6444d7678180c6737e14192ed7"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Scroll_1.uasset",
+      "sha256": "c929fbe7c0fdd2998520e2f50b5b6d3528dd2b7cf84d26ad9d9c9b9f20a01e93"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Cabinet.uasset",
+      "sha256": "6b169158a25b354433a5b94451c9504de275e222ecbf966c2450372f73cc2651"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.uasset",
+      "sha256": "470c006bca5a643913be7b0cd4cc5d497971e1736926190b3372cbfd5baaea07"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat.uasset",
+      "sha256": "d445f7b16529470a56af6c1f823eda00e5600cca67f93a322694001f1a0145ae"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.uasset",
+      "sha256": "51bbff013d945c1735f38bf377c951a1cf1f3e71f0d2291a640ea2dc50f402a8"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.uasset",
+      "sha256": "4833a8d53e09491094b74d5de79fb9ab77fb880d7dc52998d8b9e8a31e62c788"
+    }
+  ]
+}

@@ -1,0 +1,4372 @@
+{
+  "actors": [
+    {
+      "name": "StaticMeshActor_0",
+      "label": "L3Reuse_R_OldStreet_0_0",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        900.5949158401738,
+        6570.000024663814,
+        -59.08246802475111
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.6163676672455003,
+        1.6163676672455003,
+        1.6163676672455003
+      ],
+      "bounds": {
+        "origin": [
+          900.0,
+          6570.000000000001,
+          222.1533016311413
+        ],
+        "extent": [
+          325.6263625809445,
+          325.0000003788364,
+          282.1533045521075
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_4",
+      "label": "L3Reuse_R_OldStreet_2_0",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        2700.5949158401736,
+        6570.000024663814,
+        -59.08246802475111
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.6163676672455003,
+        1.6163676672455003,
+        1.6163676672455003
+      ],
+      "bounds": {
+        "origin": [
+          2700.0,
+          6570.000000000001,
+          222.1533016311413
+        ],
+        "extent": [
+          325.62636258094426,
+          325.0000003788364,
+          282.1533045521075
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_8",
+      "label": "L3Reuse_R_FountainBackdrop_0",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        4700.64067859711,
+        10150.000026561029,
+        -79.01188864203971
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7407036416490003,
+        1.7407036416490003,
+        1.7407036416490003
+      ],
+      "bounds": {
+        "origin": [
+          4700.0,
+          10150.0,
+          223.85740175661357
+        ],
+        "extent": [
+          350.67454431793976,
+          350.0000004079775,
+          303.85740490226954
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_12",
+      "label": "L3Reuse_R_Canal_1",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        9900.639446219691,
+        8500.000026509939,
+        0.9862106761981977
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.737355310878016,
+        1.737355310878016,
+        1.737355310878016
+      ],
+      "bounds": {
+        "origin": [
+          9900.0,
+          8500.0,
+          303.27291680239756
+        ],
+        "extent": [
+          350.00000424159043,
+          349.32675785067477,
+          303.27291994200266
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_16",
+      "label": "L3Reuse_R_UpperDeckTower",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        9250.548096759736,
+        4650.000022722804,
+        0.8453234367412961
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4891616950382993,
+        1.4891616950382993,
+        1.4891616950382993
+      ],
+      "bounds": {
+        "origin": [
+          9250.0,
+          4650.0,
+          259.94821440205504
+        ],
+        "extent": [
+          300.0000036356487,
+          299.4229353005776,
+          259.94821709314516
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_20",
+      "label": "L3Reuse_R_Skyline_0",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        900.9152551387289,
+        12000.000037944328,
+        -98.5884123457709
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.4867194880700003,
+        2.4867194880700003,
+        2.4867194880700003
+      ],
+      "bounds": {
+        "origin": [
+          900.0,
+          12000.0,
+          334.08200250944816
+        ],
+        "extent": [
+          500.96363473991454,
+          500.0000005828242,
+          434.0820070032423
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_24",
+      "label": "L3Reuse_R_Skyline_4",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        6900.915255138729,
+        12000.000037944328,
+        -98.5884123457709
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.4867194880700003,
+        2.4867194880700003,
+        2.4867194880700003
+      ],
+      "bounds": {
+        "origin": [
+          6900.0,
+          12000.0,
+          334.08200250944816
+        ],
+        "extent": [
+          500.9636347399146,
+          500.0000005828242,
+          434.0820070032423
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_28",
+      "label": "L3Reuse_M_AlleyHouse_1",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        17200.823729624855,
+        7100.000034149895,
+        -58.72957111119388
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.2380475392630004,
+        2.2380475392630004,
+        2.2380475392630004
+      ],
+      "bounds": {
+        "origin": [
+          17200.0,
+          7100.0,
+          330.67380225850326
+        ],
+        "extent": [
+          450.8672712659245,
+          450.000000524542,
+          390.6738063029181
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_32",
+      "label": "L3Reuse_M_AlleyHouse_5",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        18800.732204110984,
+        10300.000030355463,
+        -58.87072987661679
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.9893755904560004,
+        1.9893755904560004,
+        1.9893755904560004
+      ],
+      "bounds": {
+        "origin": [
+          18800.0,
+          10300.0,
+          287.26560200755847
+        ],
+        "extent": [
+          400.7709077919317,
+          400.00000046625973,
+          347.26560560259384
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_36",
+      "label": "L3Reuse_M_CanalShop_0",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        21400.732204110984,
+        9650.000030355463,
+        101.12927012338321
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.9893755904560004,
+        1.9893755904560004,
+        1.9893755904560004
+      ],
+      "bounds": {
+        "origin": [
+          21400.0,
+          9650.0,
+          447.26560200755847
+        ],
+        "extent": [
+          400.7709077919317,
+          400.00000046625973,
+          347.26560560259384
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_104",
+      "label": "L3Reuse_M_Background_1",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        16300.823729624855,
+        12000.000034149896,
+        -98.72957111119388
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.2380475392630004,
+        2.2380475392630004,
+        2.2380475392630004
+      ],
+      "bounds": {
+        "origin": [
+          16300.0,
+          12000.000000000002,
+          290.67380225850326
+        ],
+        "extent": [
+          450.8672712659236,
+          450.000000524542,
+          390.6738063029181
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_108",
+      "label": "L3Reuse_M_Background_5",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        23500.823729624855,
+        12000.000034149896,
+        -98.72957111119388
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.2380475392630004,
+        2.2380475392630004,
+        2.2380475392630004
+      ],
+      "bounds": {
+        "origin": [
+          23500.0,
+          12000.000000000002,
+          290.67380225850326
+        ],
+        "extent": [
+          450.8672712659245,
+          450.000000524542,
+          390.6738063029181
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_112",
+      "label": "L3Reuse_Cloud_TownEcho_2",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "pos": [
+        34500.68512094967,
+        11900.000028403505,
+        901.0566542959266
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.8614521187978743,
+        1.8614521187978743,
+        1.8614521187978743
+      ],
+      "bounds": {
+        "origin": [
+          34500.0,
+          11900.0,
+          1224.9352680025688
+        ],
+        "extent": [
+          375.0000045445631,
+          374.27866912572244,
+          324.9352713664314
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_963",
+      "label": "L3Reuse_M_RoofBuilding_0",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "pos": [
+        15500.0,
+        4903.537631249111,
+        -787.9719848859792
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.7079624077755486,
+        2.7079624077755486,
+        2.7079624077755486
+      ],
+      "bounds": {
+        "origin": [
+          15500.0,
+          4900.0,
+          -329.0001410156154
+        ],
+        "extent": [
+          290.28314915224655,
+          360.0,
+          459.0001410156154
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_964",
+      "label": "L3Reuse_M_RoofBuilding_1",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "pos": [
+        16400.0,
+        4903.537631249111,
+        -607.9719848859792
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.7079624077755486,
+        2.7079624077755486,
+        2.7079624077755486
+      ],
+      "bounds": {
+        "origin": [
+          16400.0,
+          4900.0,
+          -149.00014101561538
+        ],
+        "extent": [
+          290.28314915224746,
+          360.0,
+          459.0001410156154
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_965",
+      "label": "L3Reuse_M_RoofBuilding_2",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "pos": [
+        17300.0,
+        4903.537631249111,
+        -427.97198488597917
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.7079624077755486,
+        2.7079624077755486,
+        2.7079624077755486
+      ],
+      "bounds": {
+        "origin": [
+          17300.0,
+          4900.0,
+          30.999858984384616
+        ],
+        "extent": [
+          290.28314915224837,
+          360.0,
+          459.0001410156154
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_966",
+      "label": "L3Reuse_M_RoofBuilding_3",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "pos": [
+        17300.0,
+        4103.537631249111,
+        -247.97198488597917
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.7079624077755486,
+        2.7079624077755486,
+        2.7079624077755486
+      ],
+      "bounds": {
+        "origin": [
+          17300.0,
+          4100.0,
+          210.99985898438462
+        ],
+        "extent": [
+          290.28314915224837,
+          360.0,
+          459.0001410156154
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_967",
+      "label": "L3Reuse_M_RoofBuilding_4",
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "pos": [
+        16100.0,
+        3903.5376312491103,
+        -17.971984885979168
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.7079624077755486,
+        2.7079624077755486,
+        2.7079624077755486
+      ],
+      "bounds": {
+        "origin": [
+          16100.0,
+          3900.0,
+          440.9998589843846
+        ],
+        "extent": [
+          290.28314915224746,
+          360.0,
+          459.0001410156154
+        ]
+      },
+      "tags": [
+        "L3_ReusableArt",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood.MI_Inn_Wood",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Windows.MI_Inn_Windows",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Wood_Light.MI_Inn_Wood_Light",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Dark.MI_Inn_Stone_Dark",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Plaster.MI_Inn_Plaster",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_RoofTiles_Red.MI_Inn_RoofTiles_Red",
+        "/Game/Art/L1/Materials/StructureRepair/MI_Inn_Stone_Light.MI_Inn_Stone_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1462",
+      "label": "L3Variety_R_OldStreet_0_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "pos": [
+        857.7320685966201,
+        9530.0,
+        -57.343157139337336
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.4830620731814844,
+        0.4830620731814844,
+        0.4830620731814844
+      ],
+      "bounds": {
+        "origin": [
+          900.0,
+          9530.0,
+          309.42172192370475
+        ],
+        "extent": [
+          262.06117470095546,
+          171.48703597942767,
+          369.42172046554026
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1463",
+      "label": "L3Variety_R_OldStreet_1_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "pos": [
+        1742.638970344426,
+        6570.0,
+        -57.525601184144136
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.4498904286711678,
+        0.4498904286711678,
+        0.4498904286711678
+      ],
+      "bounds": {
+        "origin": [
+          1800.0,
+          6570.0,
+          243.563568204035
+        ],
+        "extent": [
+          262.06117470095523,
+          159.7111021782648,
+          303.5635667458705
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1464",
+      "label": "L3Variety_R_OldStreet_1_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "pos": [
+        1780.046103449166,
+        9530.0,
+        -57.07342704771315
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.532103908022244,
+        0.532103908022244,
+        0.532103908022244
+      ],
+      "bounds": {
+        "origin": [
+          1800.0,
+          9530.0,
+          429.4025708616235
+        ],
+        "extent": [
+          262.06117470095523,
+          295.31766895234614,
+          489.402569403459
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1465",
+      "label": "L3Variety_R_OldStreet_2_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.SM_SM_L2_Building03",
+      "pos": [
+        2699.2531169136673,
+        9530.0,
+        -56.71371296197185
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.597506469066102,
+        0.597506469066102,
+        0.597506469066102
+      ],
+      "bounds": {
+        "origin": [
+          2700.0,
+          9530.0,
+          575.0000014581645
+        ],
+        "extent": [
+          242.73700305810416,
+          218.08986120912778,
+          635.0
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1466",
+      "label": "L3Variety_R_OldStreet_3_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "pos": [
+        3569.117369984736,
+        6570.0,
+        -58.05880465516174
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.35294434303158956,
+        0.35294434303158956,
+        0.35294434303158956
+      ],
+      "bounds": {
+        "origin": [
+          3600.0,
+          6570.0,
+          222.26723979767826
+        ],
+        "extent": [
+          262.06117470095523,
+          195.88411038253253,
+          282.26723833951377
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1467",
+      "label": "L3Variety_R_OldStreet_3_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "pos": [
+        3542.638970344426,
+        9530.0,
+        -57.52560118414408
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.4498904286711678,
+        0.4498904286711678,
+        0.4498904286711678
+      ],
+      "bounds": {
+        "origin": [
+          3600.0,
+          9530.0,
+          259.3097332075259
+        ],
+        "extent": [
+          262.06117470095523,
+          249.6891879124978,
+          319.3097317493614
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1468",
+      "label": "L3Variety_R_FountainBackdrop_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        5700.0,
+        10173.259867577008,
+        -76.58855118504118
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6202631353868767,
+        0.6202631353868767,
+        0.6202631353868767
+      ],
+      "bounds": {
+        "origin": [
+          5700.0,
+          10150.0,
+          447.0686008653295
+        ],
+        "extent": [
+          282.2197266010289,
+          305.4795941780376,
+          527.0685992949985
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1469",
+      "label": "L3Variety_R_FountainBackdrop_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.SM_SM_L2_Building07",
+      "pos": [
+        6700.0,
+        10150.0,
+        -76.89364452395284
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5647916192211342,
+        0.5647916192211342,
+        0.5647916192211342
+      ],
+      "bounds": {
+        "origin": [
+          6700.0,
+          10150.0,
+          540.0000015703309
+        ],
+        "extent": [
+          206.14894101571372,
+          228.7406057845601,
+          620.0
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1470",
+      "label": "L3Variety_R_Canal_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "pos": [
+        9961.773416552156,
+        7400.0,
+        2.664737186306297
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.4844973847227948,
+        0.4844973847227948,
+        0.4844973847227948
+      ],
+      "bounds": {
+        "origin": [
+          9900.0,
+          7400.0,
+          343.87202037733454
+        ],
+        "extent": [
+          282.219726601028,
+          268.896048521151,
+          343.8720188070036
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1471",
+      "label": "L3Variety_R_Canal_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "pos": [
+        7133.2582169395155,
+        9400.0,
+        2.0905180636718796
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.3800939078801736,
+        0.3800939078801736,
+        0.3800939078801736
+      ],
+      "bounds": {
+        "origin": [
+          7100.0,
+          9400.0,
+          303.98010439749976
+        ],
+        "extent": [
+          282.2197266010289,
+          210.95211887349615,
+          303.9801028271688
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1472",
+      "label": "L3Variety_R_Canal_3",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "pos": [
+        8521.48881167013,
+        9600.0,
+        3.1516939486166393
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.5730349778701076,
+        0.5730349778701076,
+        0.5730349778701076
+      ],
+      "bounds": {
+        "origin": [
+          8500.0,
+          9600.0,
+          527.0489224663626
+        ],
+        "extent": [
+          282.219726601028,
+          318.0344127179105,
+          527.0489208960316
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1473",
+      "label": "L3Variety_R_TerraceHouse",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "pos": [
+        2000.0,
+        3673.390558412632,
+        3.3047225799821263
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.6008583653911234,
+        0.6008583653911234,
+        0.6008583653911234
+      ],
+      "bounds": {
+        "origin": [
+          2000.0,
+          3750.0,
+          405.42918361799144
+        ],
+        "extent": [
+          213.30471971384884,
+          349.99999784032934,
+          405.4291820476605
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1474",
+      "label": "L3Variety_R_FinalStreet_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        7100.0,
+        623.4172941977054,
+        3.8987986456671706
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.7088721547278579,
+        0.7088721547278579,
+        0.7088721547278579
+      ],
+      "bounds": {
+        "origin": [
+          7100.0,
+          650.0,
+          602.3641152746612
+        ],
+        "extent": [
+          322.5368304011754,
+          349.1195362034699,
+          602.3641134799973
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1475",
+      "label": "L3Variety_R_FinalStreet_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        8300.0,
+        623.4172941977054,
+        3.8987986456671706
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.7088721547278579,
+        0.7088721547278579,
+        0.7088721547278579
+      ],
+      "bounds": {
+        "origin": [
+          8300.0,
+          650.0,
+          602.3641152746612
+        ],
+        "extent": [
+          322.5368304011754,
+          349.1195362034699,
+          602.3641134799973
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1476",
+      "label": "L3Variety_R_FinalStreet_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "pos": [
+        9500.0,
+        628.2069709188395,
+        3.1963127265674984
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.5811474421642798,
+        0.5811474421642798,
+        0.5811474421642798
+      ],
+      "bounds": {
+        "origin": [
+          9500.0,
+          650.0,
+          534.5103617252602
+        ],
+        "extent": [
+          322.5368304011754,
+          286.2151152659078,
+          534.5103599305962
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1477",
+      "label": "L3Variety_R_Skyline_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.SM_SM_L2_Building03",
+      "pos": [
+        2400.0,
+        12001.052693483885,
+        -95.36814642757099
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8421547871089156,
+        0.8421547871089156,
+        0.8421547871089156
+      ],
+      "bounds": {
+        "origin": [
+          2400.0,
+          12000.0,
+          795.00000224333
+        ],
+        "extent": [
+          307.386497294754,
+          342.12538226299694,
+          895.0
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1478",
+      "label": "L3Variety_R_Skyline_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "pos": [
+        3900.0,
+        12080.645160792703,
+        -94.93087336398594
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9216589804880289,
+        0.9216589804880289,
+        0.9216589804880289
+      ],
+      "bounds": {
+        "origin": [
+          3900.0,
+          12000.0,
+          604.8387075715499
+        ],
+        "extent": [
+          327.18893807325003,
+          499.9999969147557,
+          704.8387053282199
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1479",
+      "label": "L3Variety_R_Skyline_3",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "pos": [
+        5400.0,
+        12109.442059410525,
+        -95.27896774288263
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8583690934158896,
+        0.8583690934158896,
+        0.8583690934158896
+      ],
+      "bounds": {
+        "origin": [
+          5400.0,
+          11999.999999999998,
+          479.1845480257015
+        ],
+        "extent": [
+          304.72102816264123,
+          499.9999969147557,
+          579.1845457823715
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1480",
+      "label": "L3Variety_R_Skyline_5",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "pos": [
+        8400.0,
+        12080.645160792703,
+        -94.93087336398594
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.9216589804880289,
+        0.9216589804880289,
+        0.9216589804880289
+      ],
+      "bounds": {
+        "origin": [
+          8400.0,
+          12000.0,
+          604.8387075715499
+        ],
+        "extent": [
+          327.18893807325003,
+          499.9999969147557,
+          704.8387053282199
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1481",
+      "label": "L3Variety_R_Skyline_6",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "pos": [
+        9947.511738485022,
+        12000.0,
+        -97.01354562332574
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.5429912969716769,
+        0.5429912969716769,
+        0.5429912969716769
+      ],
+      "bounds": {
+        "origin": [
+          9900.0,
+          12000.0,
+          334.2572919964286
+        ],
+        "extent": [
+          403.17103800147015,
+          301.3601698192815,
+          434.2572897530986
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Reality"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1482",
+      "label": "L3Variety_M_AlleyHouse_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        14775.253806706445,
+        7400.0,
+        -56.370556508575646
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.6598984878281432,
+        0.6598984878281432,
+        0.6598984878281432
+      ],
+      "bounds": {
+        "origin": [
+          14800.0,
+          7400.0,
+          500.7487418403342
+        ],
+        "extent": [
+          325.0000052553605,
+          300.2538119618057,
+          560.7487400319646
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1483",
+      "label": "L3Variety_M_AlleyHouse_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "pos": [
+        16939.255594164937,
+        8500.0,
+        -58.42415302569174
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.28651748893505197,
+        0.28651748893505197,
+        0.28651748893505197
+      ],
+      "bounds": {
+        "origin": [
+          16950.0,
+          8500.0,
+          203.52446123317952
+        ],
+        "extent": [
+          141.1098633005131,
+          159.01720635895435,
+          263.52446044801405
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1484",
+      "label": "L3Variety_M_AlleyHouse_3",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "pos": [
+        14978.51118832987,
+        9300.0,
+        -56.84830605138336
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.5730349778701076,
+        0.5730349778701076,
+        0.5730349778701076
+      ],
+      "bounds": {
+        "origin": [
+          15000.0,
+          9300.0,
+          467.04892246636246
+        ],
+        "extent": [
+          282.219726601028,
+          318.0344127179105,
+          527.0489208960315
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1485",
+      "label": "L3Variety_M_AlleyHouse_4",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        17000.0,
+        10223.259867577008,
+        -56.58855118504118
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6202631353868787,
+        0.6202631353868787,
+        0.6202631353868787
+      ],
+      "bounds": {
+        "origin": [
+          17000.0,
+          10200.0,
+          467.0686008653312
+        ],
+        "extent": [
+          282.21972660102983,
+          305.4795941780376,
+          527.0685992950002
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1486",
+      "label": "L3Variety_M_AlleyHouse_6",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "pos": [
+        19900.0,
+        6578.20697091884,
+        -56.8036872734325
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.5811474421642798,
+        0.5811474421642798,
+        0.5811474421642798
+      ],
+      "bounds": {
+        "origin": [
+          19900.0,
+          6600.0,
+          474.5103617252603
+        ],
+        "extent": [
+          322.5368304011754,
+          286.215115265908,
+          534.5103599305963
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1487",
+      "label": "L3Variety_M_AlleyHouse_7",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        20822.84263996328,
+        8000.0,
+        -56.64974446945439
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.6091370656875185,
+        0.6091370656875185,
+        0.6091370656875185
+      ],
+      "bounds": {
+        "origin": [
+          20800.0,
+          8000.0,
+          457.6142232372331
+        ],
+        "extent": [
+          300.00000485110286,
+          277.1573648878207,
+          517.6142215679688
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1488",
+      "label": "L3Variety_M_AlleyHouse_8",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "pos": [
+        18400.0,
+        6573.417294197705,
+        -56.10120135433283
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.7088721547278579,
+        0.7088721547278579,
+        0.7088721547278579
+      ],
+      "bounds": {
+        "origin": [
+          18400.0,
+          6600.0,
+          542.3641152746612
+        ],
+        "extent": [
+          322.5368304011754,
+          349.1195362034696,
+          602.3641134799973
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1489",
+      "label": "L3Variety_M_CanalShop_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "pos": [
+        22570.59819034532,
+        9650.0,
+        103.04541392720711
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.5537112968260521,
+        0.5537112968260521,
+        0.5537112968260521
+      ],
+      "bounds": {
+        "origin": [
+          22500.0,
+          9650.0,
+          492.99659471695435
+        ],
+        "extent": [
+          322.5368304011754,
+          307.3097697384583,
+          392.9965929222905
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1490",
+      "label": "L3Variety_M_CanalShop_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "pos": [
+        23770.59819034532,
+        9650.0,
+        103.04541392720711
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.5537112968260521,
+        0.5537112968260521,
+        0.5537112968260521
+      ],
+      "bounds": {
+        "origin": [
+          23700.0,
+          9650.0,
+          492.99659471695435
+        ],
+        "extent": [
+          322.5368304011754,
+          307.3097697384583,
+          392.9965929222905
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1491",
+      "label": "L3Variety_M_Background_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "pos": [
+        14420.577035861514,
+        12000.0,
+        -96.5739093318918
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.6229252089293095,
+        0.6229252089293095,
+        0.6229252089293095
+      ],
+      "bounds": {
+        "origin": [
+          14500.0,
+          12000.0,
+          320.3187867440485
+        ],
+        "extent": [
+          362.8539342013228,
+          221.13844916990456,
+          420.3187847250515
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1492",
+      "label": "L3Variety_M_Background_2",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "pos": [
+        18100.0,
+        12072.580644713433,
+        -95.43778602758732
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8294930824392257,
+        0.8294930824392257,
+        0.8294930824392257
+      ],
+      "bounds": {
+        "origin": [
+          18100.0,
+          12000.0,
+          534.3548368143948
+        ],
+        "extent": [
+          294.47004426592684,
+          449.99999722327993,
+          634.3548347953979
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Dark.MI_Chalk_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood_Light.MI_Chalk_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Plaster.MI_Chalk_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Stone_Light.MI_Chalk_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Windows.MI_Chalk_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_Wood.MI_Chalk_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Chalk_RoofTiles_Red.MI_Chalk_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1493",
+      "label": "L3Variety_M_Background_3",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "pos": [
+        19900.0,
+        12053.03030270308,
+        -96.66666466823801
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6060606023209157,
+        0.6060606023209157,
+        0.6060606023209157
+      ],
+      "bounds": {
+        "origin": [
+          19900.0,
+          12000.0,
+          384.6969687251493
+        ],
+        "extent": [
+          336.3636342881073,
+          449.99999722327993,
+          484.69696670615235
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Dark.MI_Mist_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood_Light.MI_Mist_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Plaster.MI_Mist_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Stone_Light.MI_Mist_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Windows.MI_Mist_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_Wood.MI_Mist_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Mist_RoofTiles_Red.MI_Mist_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1494",
+      "label": "L3Variety_M_Background_4",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "pos": [
+        21700.0,
+        12083.35833623544,
+        -96.4041481826115
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.653790872434819,
+        0.653790872434819,
+        0.653790872434819
+      ],
+      "bounds": {
+        "origin": [
+          21700.0,
+          12000.0,
+          364.0280737296098
+        ],
+        "extent": [
+          362.8539342013246,
+          380.8331831932828,
+          464.02807171061283
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Dark.MI_Rose_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood_Light.MI_Rose_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Plaster.MI_Rose_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Stone_Light.MI_Rose_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Windows.MI_Rose_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_Wood.MI_Rose_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Rose_RoofTiles_Red.MI_Rose_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1495",
+      "label": "L3Variety_M_FinalCourt_Backdrop",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "pos": [
+        22300.0,
+        458.75420900871546,
+        702.5925941469261
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        0.47138046847182424,
+        0.47138046847182424,
+        0.47138046847182424
+      ],
+      "bounds": {
+        "origin": [
+          22300.0,
+          500.00000000000006,
+          1076.9865312306724
+        ],
+        "extent": [
+          261.61616000186405,
+          349.9999978403294,
+          376.9865296603414
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Dark.MI_Ochre_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood_Light.MI_Ochre_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Plaster.MI_Ochre_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Stone_Light.MI_Ochre_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Windows.MI_Ochre_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_Wood.MI_Ochre_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ochre_RoofTiles_Red.MI_Ochre_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1496",
+      "label": "L3Variety_Cloud_TownEcho_0",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "pos": [
+        28951.229309919177,
+        6000.0,
+        303.0655879161492
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        0.5573793152094058,
+        0.5573793152094058,
+        0.5573793152094058
+      ],
+      "bounds": {
+        "origin": [
+          29000.0,
+          6000.0,
+          726.2558329888905
+        ],
+        "extent": [
+          302.3782785011026,
+          197.86965689933913,
+          426.255831306393
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Dark.MI_Sage_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood_Light.MI_Sage_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Plaster.MI_Sage_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Stone_Light.MI_Sage_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Windows.MI_Sage_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_Wood.MI_Sage_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1497",
+      "label": "L3Variety_Cloud_TownEcho_1",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "pos": [
+        31000.0,
+        12082.081544557894,
+        703.540774192838
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.6437768200619179,
+        0.6437768200619179,
+        0.6437768200619179
+      ],
+      "bounds": {
+        "origin": [
+          31000.0,
+          12000.0,
+          1134.3884110192766
+        ],
+        "extent": [
+          228.54077112198138,
+          374.9999976860672,
+          434.3884093367792
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+        "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_1498",
+      "label": "L3Variety_Cloud_TownEcho_3",
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "pos": [
+        39048.77069008082,
+        9500.0,
+        1203.065587916149
+      ],
+      "rotation": [
+        0.0,
+        -90.00000000000001,
+        0.0
+      ],
+      "scale": [
+        0.557379315209399,
+        0.557379315209399,
+        0.557379315209399
+      ],
+      "bounds": {
+        "origin": [
+          39000.0,
+          9500.0,
+          1626.2558329888852
+        ],
+        "extent": [
+          302.378278501099,
+          197.8696568993364,
+          426.2558313063878
+        ]
+      },
+      "tags": [
+        "L3_HouseVariety",
+        "NoCollision",
+        "Memory"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Dark.MI_Ivory_Stone_Dark",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Stone_Light.MI_Ivory_Stone_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Windows.MI_Ivory_Windows",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood.MI_Ivory_Wood",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_RoofTiles_Red.MI_Ivory_RoofTiles_Red",
+        "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Vine.M_Village_MI_Vine"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2102",
+      "label": "L3ArchiveClosure_Back_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20470.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20470.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2103",
+      "label": "L3ArchiveClosure_Back_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20810.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20810.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2104",
+      "label": "L3ArchiveClosure_Back_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21150.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          21150.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2105",
+      "label": "L3ArchiveClosure_Back_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21490.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          21490.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2106",
+      "label": "L3ArchiveClosure_Back_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21830.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          21830.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2107",
+      "label": "L3ArchiveClosure_Back_5",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        22170.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          22170.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2108",
+      "label": "L3ArchiveClosure_Back_6",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        22510.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          22510.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2109",
+      "label": "L3ArchiveClosure_Back_7",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        22850.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          22850.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2110",
+      "label": "L3ArchiveClosure_Back_8",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23190.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23190.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2111",
+      "label": "L3ArchiveClosure_Back_9",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23530.000013046265,
+        5296.354158587065,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.7099998695373635,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23530.0,
+          5280.0,
+          2610.0
+        ],
+        "extent": [
+          171.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2112",
+      "label": "L3ArchiveClosure_SideSouth_20330_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        3205.0000080871578,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.0599999191284242,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          3205.0,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          106.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2113",
+      "label": "L3ArchiveClosure_SideSouth_20330_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        3415.0000080871578,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.0599999191284242,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          3415.0,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          106.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2114",
+      "label": "L3ArchiveClosure_SideNorth_20330_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        4626.666677169799,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.3766665616353433,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          4626.666666666667,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          137.66666666666697,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2115",
+      "label": "L3ArchiveClosure_SideNorth_20330_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        4900.000010503132,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.3766665616353433,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          4900.0,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          137.66666666666697,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2116",
+      "label": "L3ArchiveClosure_SideNorth_20330_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        5173.333343836465,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.3766665616353433,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          5173.333333333333,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          137.66666666666697,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2117",
+      "label": "L3ArchiveClosure_SideDoorHead_20330_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        3675.0000126647938,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.6599998733520605,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          3675.0,
+          2860.0
+        ],
+        "extent": [
+          30.0,
+          166.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2118",
+      "label": "L3ArchiveClosure_SideDoorHead_20330_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        4005.0000126647938,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.6599998733520605,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          4005.0,
+          2860.0
+        ],
+        "extent": [
+          30.0,
+          166.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2119",
+      "label": "L3ArchiveClosure_SideDoorHead_20330_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20313.645841412934,
+        4335.000012664794,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.6599998733520605,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          20330.0,
+          4335.0,
+          2860.0
+        ],
+        "extent": [
+          30.0,
+          166.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2120",
+      "label": "L3ArchiveClosure_SideSouth_23670_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        3205.0000080871578,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.0599999191284242,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          3205.0,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          106.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2121",
+      "label": "L3ArchiveClosure_SideSouth_23670_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        3415.0000080871578,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.0599999191284242,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          3415.0,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          106.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2122",
+      "label": "L3ArchiveClosure_SideNorth_23670_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        4626.666677169799,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.3766665616353433,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          4626.666666666667,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          137.66666666666697,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2123",
+      "label": "L3ArchiveClosure_SideNorth_23670_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        4900.000010503132,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.3766665616353433,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          4900.0,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          137.66666666666697,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2124",
+      "label": "L3ArchiveClosure_SideNorth_23670_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        5173.333343836465,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.3766665616353433,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          5173.333333333333,
+          2610.0
+        ],
+        "extent": [
+          30.0,
+          137.66666666666697,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2125",
+      "label": "L3ArchiveClosure_SideDoorHead_23670_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        3675.0000126647938,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.6599998733520605,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          3675.0,
+          2860.0
+        ],
+        "extent": [
+          30.0,
+          166.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2126",
+      "label": "L3ArchiveClosure_SideDoorHead_23670_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        4005.0000126647938,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.6599998733520605,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          4005.0,
+          2860.0
+        ],
+        "extent": [
+          30.0,
+          166.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2127",
+      "label": "L3ArchiveClosure_SideDoorHead_23670_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23653.645841412934,
+        4335.000012664794,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        89.99999999999999,
+        -0.0
+      ],
+      "scale": [
+        1.6599998733520605,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          23670.0,
+          4335.0,
+          2860.0
+        ],
+        "extent": [
+          30.0,
+          166.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2128",
+      "label": "L3ArchiveClosure_FrontWest_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20440.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20440.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2129",
+      "label": "L3ArchiveClosure_FrontWest_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        20720.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          20720.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2130",
+      "label": "L3ArchiveClosure_FrontWest_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21000.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          21000.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2131",
+      "label": "L3ArchiveClosure_FrontWest_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21280.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          21280.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2132",
+      "label": "L3ArchiveClosure_FrontWest_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21560.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          21560.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2133",
+      "label": "L3ArchiveClosure_FrontEast_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        22440.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          22440.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2134",
+      "label": "L3ArchiveClosure_FrontEast_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        22720.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          22720.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2135",
+      "label": "L3ArchiveClosure_FrontEast_2",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23000.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23000.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2136",
+      "label": "L3ArchiveClosure_FrontEast_3",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23280.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23280.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2137",
+      "label": "L3ArchiveClosure_FrontEast_4",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        23560.000010757445,
+        3166.3541585870653,
+        2200.549998266418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.4099998924255452,
+        1.4760786312105008,
+        2.6241809769067497
+      ],
+      "bounds": {
+        "origin": [
+          23560.0,
+          3150.0,
+          2610.0
+        ],
+        "extent": [
+          141.0,
+          30.0,
+          410.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2138",
+      "label": "L3ArchiveClosure_FrontDoorHead_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        21845.000011901855,
+        3166.3541585870653,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.5599998809814544,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          21845.0,
+          3150.0,
+          2860.0
+        ],
+        "extent": [
+          156.0,
+          30.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2139",
+      "label": "L3ArchiveClosure_FrontDoorHead_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "pos": [
+        22155.000011901855,
+        3166.3541585870653,
+        2700.2146334698214
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.5599998809814544,
+        1.4760786312105008,
+        1.0240706251343414
+      ],
+      "bounds": {
+        "origin": [
+          22155.0,
+          3150.0,
+          2860.0
+        ],
+        "extent": [
+          156.0,
+          30.0,
+          160.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Plaster.MI_Ivory_Plaster"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2140",
+      "label": "L3ArchiveClosure_ContinuousRoof",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "pos": [
+        22000.0,
+        4196.742665876628,
+        3168.91963318042
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        4.3395079105489645,
+        2.581913995032841,
+        1.9040322434858363
+      ],
+      "bounds": {
+        "origin": [
+          22000.0,
+          4200.0,
+          3560.0
+        ],
+        "extent": [
+          1790.0,
+          1250.0,
+          540.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light",
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Sage_RoofTiles_Red.MI_Sage_RoofTiles_Red"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2141",
+      "label": "L3ArchiveClosure_ContinuousCeiling_0",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "pos": [
+        22000.0,
+        4200.0,
+        2989.9998033115653
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "scale": [
+        17.02,
+        11.02,
+        9.999649536971585
+      ],
+      "bounds": {
+        "origin": [
+          22000.0,
+          4200.0,
+          2989.9999999999995
+        ],
+        "extent": [
+          1702.0,
+          1101.999999999999,
+          10.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+      ]
+    },
+    {
+      "name": "StaticMeshActor_2142",
+      "label": "L3ArchiveClosure_ContinuousCeiling_1",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "pos": [
+        22000.0,
+        4200.0,
+        3005.0001966884347
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        17.02,
+        11.02,
+        9.999649536971585
+      ],
+      "bounds": {
+        "origin": [
+          22000.0,
+          4200.0,
+          3005.0000000000005
+        ],
+        "extent": [
+          1702.0,
+          1102.0,
+          10.0
+        ]
+      },
+      "tags": [
+        "L3_ArchiveClosure",
+        "Memory",
+        "NoCollision"
+      ],
+      "materials": [
+        "/Game/Art/L2/BuildingStyle/Colors/MI_Ivory_Wood_Light.MI_Ivory_Wood_Light"
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_Inn.SM_CC0_Inn",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_CC0_Inn.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L1/Meshes/StructureRepair/SM_CC0_House_1.SM_CC0_House_1",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_CC0_House_1.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building00.SM_SM_L2_Building00",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building00.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building01.SM_SM_L2_Building01",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building01.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building02.SM_SM_L2_Building02",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building02.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building03.SM_SM_L2_Building03",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building03.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building04.SM_SM_L2_Building04",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building04.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building05.SM_SM_L2_Building05",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building05.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building06.SM_SM_L2_Building06",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building06.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/PCGBuildings/Meshes/SM_SM_L2_Building07.SM_SM_L2_Building07",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_SM_L2_Building07.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight.SM_Wall_Plaster_Straight",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_Wall_Plaster_Straight.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8.SM_Roof_RoundTiles_6x8",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_Roof_RoundTiles_6x8.obj",
+      "ok": true
+    },
+    {
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "file": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\SourceArt\\L3\\RoofClosure\\MeshAudit\\SM_Floor_WoodDark.obj",
+      "ok": true
+    }
+  ]
+}

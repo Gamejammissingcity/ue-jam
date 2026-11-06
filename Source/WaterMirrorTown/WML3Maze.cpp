@@ -1,4 +1,10 @@
 #include "WML3Maze.h"
+#include "Engine/DirectionalLight.h"
+#include "Engine/SkyLight.h"
+#include "Components/DirectionalLightComponent.h"
+#include "Components/SkyLightComponent.h"
+#include "WML3TargetVisual.h"
+#include "WML3CloudVisual.h"
 #include "Camera/CameraComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -26,6 +32,7 @@ void AWML3MazeDirector::BeginPlay(){
  if(!Quest||!Quest->State()||!Quest->State()->PendingRestore){Set("L3_Started");if(Has("bL1ClueCollected"))Set("L3_Evidence_L1");if(Has("bL2ClueCollected"))Set("L3_Evidence_L2");}
  if(auto* Water=Block("FountainWater"))FountainHighPoint=Water->GetActorLocation();
  StairAOrientation=Has("L3_StairANorth")?1:0;StairBOrientation=Has("L3_StairBAcross")?1:0;
+ ApplyLightingLook();
  Refresh();
 }
 void AWML3MazeDirector::Refresh(){
@@ -41,6 +48,8 @@ void AWML3MazeDirector::Refresh(){
   B->bEnabled=On;B->SetActorHiddenInGame(!On);B->SetActorEnableCollision(On&&!B->ActorHasTag("NoCollision"));
  }
  ApplyFountainVisual();
+ for(TActorIterator<AWML3TargetVisual> It(GetWorld());It;++It)It->Synchronize(0);
+ for(TActorIterator<AWML3CloudVisual> V(GetWorld());V;++V)V->Synchronize();
 }
 void AWML3MazeDirector::SaveCheckpoint(AWML3Point* N){
  CPIndex=N->CPIndex;CurrentCP=CPIndex;Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=Quest->World;Quest->bCheckpointThird=N->bArrivalThird;
@@ -94,6 +103,7 @@ bool AWML3MazeDirector::ToggleStair(int32 Group){
  ResetAbilities();Refresh();Quest->Notice=Group==1?(StairAOrientation?TEXT("楼梯 A：朝北 → 移动补给支路"):TEXT("楼梯 A：朝东 → 楼梯 B")):(StairBOrientation?TEXT("楼梯 B：横向 → Anchor B"):TEXT("楼梯 B：上升 → Anchor A"));Quest->NoticeTime=4;return true;
 }
 void AWML3MazeDirector::HitTarget(AWML3Block* T){
+ for(TActorIterator<AWML3TargetVisual> It(GetWorld());It;++It)if(It->Target==T)It->ShowHitFeedback();
  FName Id=T->Id;const FVector P=Quest->Player()->GetActorLocation();
  if(Id=="N1"||Id=="N2"||Id=="N3"){
   if(Quest->World!=EWMWorld::Reality)return;
@@ -147,6 +157,8 @@ void AWML3MazeDirector::Tick(float Dt){
 void AWML3MazeDirector::Verify(bool OK,const FString& Name){Quest->TestCheck(OK,Name);if(!OK){bMazeFailed=true;FPlatformMisc::RequestExitWithStatus(false,1);}}
 void AWML3MazeDirector::SafetyAudit(){
  MechanismAudit();
+ TargetVisualAudit();
+ for(TActorIterator<AWML3CloudVisual> V(GetWorld());V;++V)V->Audit();
  auto* P=Quest->Player();
  auto Setup=[&](FVector At,int W){Quest->World=W==0?EWMWorld::Reality:EWMWorld::Memory;Quest->ApplyWorld();Refresh();Verify(Quest->SafeTeleport(At),TEXT("Audit fixture capsule and floor clearance"));MirrorCooldown=0;};
  Verify(!Has("L3_Evidence_L1")&&!Has("L3_Evidence_L2"),TEXT("Standalone starts without assumed L1/L2 evidence"));
@@ -223,3 +235,18 @@ void AWML3MazeDirector::MazeTest(float Dt){
 }
 
 void AWML3MazeDirector::ObserveCompletion(int32 CompletedLevel,int32 NextLevel){if(CompletedLevel==3){++CompletionNotifications;CompletionNext=NextLevel;Verify(!Has("L3_ExitReady")&&!IsExitReady(),TEXT("L3 completion callback observes final exit readiness cleared"));}}
+
+
+
+void AWML3MazeDirector::ApplyLightingLook(){
+ if(!Quest)return;
+ const bool Memory=Quest->World==EWMWorld::Memory;
+ for(TActorIterator<ADirectionalLight> It(GetWorld());It;++It){
+  if(auto* C=Cast<UDirectionalLightComponent>(It->GetLightComponent())){
+   C->SetUseTemperature(true);C->SetTemperature(Memory?MemorySunTemperature:RealitySunTemperature);
+  }
+ }
+ for(TActorIterator<ASkyLight> It(GetWorld());It;++It){
+  if(auto* C=It->GetLightComponent())C->SetIntensity(Memory?MemorySkyIntensity:RealitySkyIntensity);
+ }
+}

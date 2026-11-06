@@ -1,0 +1,1756 @@
+{
+  "replaced": [
+    {
+      "actor": "WML3TownBaseVisual_0",
+      "source": "StaticMeshActor_3256",
+      "source_label": "L3Art_R_TownFoundation",
+      "world": "Reality",
+      "core": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "core_material": "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm",
+      "rock_material": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Rocks.MI_Nature_Rocks",
+      "rock_counts": [
+        28,
+        28,
+        28
+      ],
+      "rocks": [
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5365.31561,
+            -6506.32099,
+            -270.49736
+          ],
+          "scale": 2.689053924533636,
+          "yaw": 2.389414427186221
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -4745.07542,
+            -6437.27153,
+            -276.35603
+          ],
+          "scale": 2.882206992666454,
+          "yaw": 0.9466619037210044
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -4128.21098,
+            -6618.60566,
+            -255.40465
+          ],
+          "scale": 2.5242837116190686,
+          "yaw": 11.746101275437091
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -3593.83659,
+            -6505.69639,
+            -248.38811
+          ],
+          "scale": 2.502408610481691,
+          "yaw": -14.52008616452108
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -2944.68272,
+            -6445.99188,
+            -306.58665
+          ],
+          "scale": 3.0834910817244245,
+          "yaw": -6.24115281927182
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -2423.19824,
+            -6623.37666,
+            -220.30864
+          ],
+          "scale": 2.4514749690005893,
+          "yaw": -14.028452829347842
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -1769.33621,
+            -6500.42362,
+            -233.4798
+          ],
+          "scale": 2.4984145254327257,
+          "yaw": 1.3384539564860456
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -1143.30082,
+            -6433.08738,
+            -278.58639
+          ],
+          "scale": 2.8941696539175332,
+          "yaw": 5.325878854208245
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -599.69934,
+            -6631.57662,
+            -224.65413
+          ],
+          "scale": 2.532302590423775,
+          "yaw": -7.596422617443567
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            26.41932,
+            -6507.13724,
+            -254.0576
+          ],
+          "scale": 2.638520900696124,
+          "yaw": -2.408079600890506
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            664.64016,
+            -6430.70383,
+            -321.8588
+          ],
+          "scale": 3.2348746799931605,
+          "yaw": 9.363843031209758
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            1242.42048,
+            -6628.80015,
+            -246.98322
+          ],
+          "scale": 2.5485673375461095,
+          "yaw": 3.5464468773344113
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            1850.74459,
+            -6494.78215,
+            -238.42876
+          ],
+          "scale": 2.6028039866518218,
+          "yaw": 14.050234696457437
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            2456.37841,
+            -6437.26169,
+            -298.6734
+          ],
+          "scale": 2.947669077744431,
+          "yaw": 1.4716935327374685
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            2992.65304,
+            -6622.47054,
+            -202.2015
+          ],
+          "scale": 2.4273487597955885,
+          "yaw": -9.70407842455553
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            3636.44435,
+            -6496.38345,
+            -217.46623
+          ],
+          "scale": 2.4546586467896114,
+          "yaw": 5.715595816939793
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            4263.63445,
+            -6422.45532,
+            -335.9425
+          ],
+          "scale": 3.1156979930577307,
+          "yaw": 16.33664772949264
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            4850.80598,
+            -6608.1116,
+            -186.04624
+          ],
+          "scale": 2.3347742881042874,
+          "yaw": 7.06402923769032
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5447.42819,
+            -6490.94561,
+            -255.07752
+          ],
+          "scale": 2.4647806087016155,
+          "yaw": 13.57713168995219
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5341.24847,
+            6392.6649,
+            -322.99698
+          ],
+          "scale": 3.056569061059209,
+          "yaw": 2.2039730215991753
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -4804.43515,
+            6213.84031,
+            -226.30267
+          ],
+          "scale": 2.352610884563907,
+          "yaw": -8.93900912334356
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -4169.00085,
+            6332.00081,
+            -200.16847
+          ],
+          "scale": 2.4389191889462074,
+          "yaw": 2.0722959184505036
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -3540.94916,
+            6393.41897,
+            -285.9346
+          ],
+          "scale": 3.057398418161918,
+          "yaw": 2.943274813871888
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -3033.16601,
+            6205.27691,
+            -244.20582
+          ],
+          "scale": 2.4826395552884604,
+          "yaw": -16.66240717243868
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -2387.18859,
+            6320.40377,
+            -249.34188
+          ],
+          "scale": 2.6277764828937635,
+          "yaw": -10.694943872214086
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -1737.29302,
+            6392.89334,
+            -339.14516
+          ],
+          "scale": 3.233379143337094,
+          "yaw": 3.5993275738496955
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -1166.32618,
+            6210.49672,
+            -209.72108
+          ],
+          "scale": 2.423332915240015,
+          "yaw": 1.6745402135690668
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -593.701,
+            6327.25188,
+            -239.29931
+          ],
+          "scale": 2.421707343471682,
+          "yaw": -14.301799409888162
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            55.59073,
+            6395.79851,
+            -261.35231
+          ],
+          "scale": 2.8600900805744054,
+          "yaw": 3.9635476519469677
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            632.95738,
+            6211.85228,
+            -227.96823
+          ],
+          "scale": 2.406339418074384,
+          "yaw": 1.539051099931065
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            1213.72293,
+            6324.17231,
+            -224.80898
+          ],
+          "scale": 2.528641248290994,
+          "yaw": -9.816038818326332
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            1850.248,
+            6375.92042,
+            -315.38434
+          ],
+          "scale": 3.09557638737698,
+          "yaw": -14.854546042675853
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            2398.22294,
+            6189.88706,
+            -264.49502
+          ],
+          "scale": 2.6321921285390584,
+          "yaw": -8.12825012370828
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            3024.21561,
+            6324.16523,
+            -232.55428
+          ],
+          "scale": 2.5877886861927473,
+          "yaw": -3.4804322271791293
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            3656.82785,
+            6399.96957,
+            -256.14262
+          ],
+          "scale": 2.858556623413483,
+          "yaw": 8.203921264978838
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            4236.36315,
+            6217.29385,
+            -219.80466
+          ],
+          "scale": 2.35043386515511,
+          "yaw": 2.7457012072585947
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            4842.25236,
+            6324.95147,
+            -285.96646
+          ],
+          "scale": 2.7381276959892733,
+          "yaw": 6.729065035199827
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5456.32342,
+            6381.00913,
+            -353.04661
+          ],
+          "scale": 3.199128624518365,
+          "yaw": -8.091872308173741
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5389.0337,
+            -6219.20595,
+            -265.07522
+          ],
+          "scale": 2.663357119039048,
+          "yaw": 75.07822612509806
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5520.91305,
+            -5548.31785,
+            -268.20278
+          ],
+          "scale": 2.6669732354656452,
+          "yaw": 85.39270024982656
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5600.85613,
+            -4890.95882,
+            -329.06592
+          ],
+          "scale": 3.0651173695236826,
+          "yaw": 100.05124374385663
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5410.83821,
+            -4294.90665,
+            -249.86159
+          ],
+          "scale": 2.4290558990412263,
+          "yaw": 92.98336329028484
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5531.08148,
+            -3689.9219,
+            -208.09879
+          ],
+          "scale": 2.405460633332053,
+          "yaw": 87.78171052137758
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5591.46206,
+            -3041.63665,
+            -263.80185
+          ],
+          "scale": 2.8468805713675307,
+          "yaw": 89.31121205278724
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5396.92176,
+            -2440.54308,
+            -265.5459
+          ],
+          "scale": 2.5836987749902134,
+          "yaw": 91.60758763853545
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5525.94447,
+            -1824.15725,
+            -266.40611
+          ],
+          "scale": 2.6142398873952186,
+          "yaw": 91.91658114165597
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5581.00077,
+            -1184.1896,
+            -336.06656
+          ],
+          "scale": 3.099275542326075,
+          "yaw": 80.77853016969746
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5387.71257,
+            -623.34318,
+            -260.12418
+          ],
+          "scale": 2.658009774036849,
+          "yaw": 81.24131932837162
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5528.35248,
+            7.12748,
+            -202.73421
+          ],
+          "scale": 2.393251007446921,
+          "yaw": 76.29473679117532
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5584.67411,
+            669.28329,
+            -289.77478
+          ],
+          "scale": 2.853573822359668,
+          "yaw": 81.90065047475784
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5416.09868,
+            1297.12472,
+            -208.91165
+          ],
+          "scale": 2.425889897941362,
+          "yaw": 98.85375369544366
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5533.22804,
+            1891.20594,
+            -210.23963
+          ],
+          "scale": 2.4384738417727987,
+          "yaw": 94.20701617091498
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5578.18014,
+            2530.19125,
+            -333.66858
+          ],
+          "scale": 3.1783920152153438,
+          "yaw": 78.7311666371538
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5422.90831,
+            3176.54301,
+            -203.12864
+          ],
+          "scale": 2.4389150904790418,
+          "yaw": 105.26508059823848
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5539.03742,
+            3767.11032,
+            -244.61182
+          ],
+          "scale": 2.546969511098084,
+          "yaw": 106.40713629308394
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5588.2303,
+            4394.20188,
+            -351.65881
+          ],
+          "scale": 3.233644687409596,
+          "yaw": 89.27920564827214
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5422.42211,
+            5037.9825,
+            -247.2619
+          ],
+          "scale": 2.464125907278337,
+          "yaw": 106.28935102503193
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5523.21609,
+            5583.21497,
+            -228.01579
+          ],
+          "scale": 2.5473342265866554,
+          "yaw": 78.90984011266154
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5601.24296,
+            6254.53453,
+            -337.94773
+          ],
+          "scale": 3.186173349864266,
+          "yaw": 100.89824498386862
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5802.86835,
+            -6109.79595,
+            -196.89567
+          ],
+          "scale": 2.3906257004627194,
+          "yaw": 105.56518623346652
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5705.02684,
+            -5558.48067,
+            -214.92711
+          ],
+          "scale": 2.503719093497401,
+          "yaw": 79.77657842235324
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5639.42452,
+            -4893.14556,
+            -340.25011
+          ],
+          "scale": 3.1158742900908636,
+          "yaw": 90.61106237448652
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5813.35288,
+            -4287.49778,
+            -222.76249
+          ],
+          "scale": 2.380336942133812,
+          "yaw": 95.33560397414027
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5693.6516,
+            -3660.77705,
+            -282.27176
+          ],
+          "scale": 2.6186295353922078,
+          "yaw": 105.82071048022512
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5634.45338,
+            -3035.7502,
+            -319.55954
+          ],
+          "scale": 3.043638191210497,
+          "yaw": 94.91039894198171
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5795.29048,
+            -2389.60151,
+            -226.40833
+          ],
+          "scale": 2.338547078683905,
+          "yaw": 107.97783530674118
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5708.05046,
+            -1848.21143,
+            -262.61038
+          ],
+          "scale": 2.573224630097391,
+          "yaw": 77.07499551108478
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5639.05569,
+            -1180.43442,
+            -299.33214
+          ],
+          "scale": 3.03827325838558,
+          "yaw": 90.37332129509532
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5823.31102,
+            -529.04831,
+            -286.62244
+          ],
+          "scale": 2.6532563085671703,
+          "yaw": 105.69045511438998
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5702.90627,
+            20.2465,
+            -242.73557
+          ],
+          "scale": 2.4831985273240096,
+          "yaw": 84.5624010112596
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5649.60783,
+            673.43363,
+            -328.49756
+          ],
+          "scale": 3.134848039444828,
+          "yaw": 80.54877331119461
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5827.25193,
+            1321.88633,
+            -295.13429
+          ],
+          "scale": 2.668117869089292,
+          "yaw": 103.86674859995335
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5703.89948,
+            1868.64836,
+            -212.49056
+          ],
+          "scale": 2.4675957814137193,
+          "yaw": 78.96658134178455
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5642.72624,
+            2533.55862,
+            -292.70517
+          ],
+          "scale": 3.0985438740578957,
+          "yaw": 87.22422020783729
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5826.40127,
+            3122.78337,
+            -260.64615
+          ],
+          "scale": 2.4926821711817033,
+          "yaw": 89.74776951057096
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5702.72289,
+            3743.83092,
+            -256.94384
+          ],
+          "scale": 2.5480807306307107,
+          "yaw": 90.20587181319104
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5636.3268,
+            4387.80044,
+            -287.12586
+          ],
+          "scale": 2.8445324186243868,
+          "yaw": 91.63585976718355
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5835.45306,
+            4936.90298,
+            -281.07181
+          ],
+          "scale": 2.583970250898808,
+          "yaw": 78.30789984238828
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5694.87422,
+            5624.91424,
+            -242.55944
+          ],
+          "scale": 2.6461717657548025,
+          "yaw": 105.39946856407627
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5637.92505,
+            6245.06417,
+            -247.64477
+          ],
+          "scale": 2.8792002232382403,
+          "yaw": 90.23816260484182
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5435.90524,
+            -6550.9977,
+            -255.66814
+          ],
+          "scale": 2.6194452598491087,
+          "yaw": 43.32035232233371
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5535.7885,
+            6343.70495,
+            -288.32264
+          ],
+          "scale": 2.7392871573412325,
+          "yaw": 29.817028686740468
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5676.05212,
+            -6401.0828,
+            -324.3036
+          ],
+          "scale": 3.241242695860893,
+          "yaw": 30.70745744967614
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5803.80231,
+            6300.12036,
+            -272.67443
+          ],
+          "scale": 2.6048835265841443,
+          "yaw": 52.77220270579226
+        }
+      ]
+    },
+    {
+      "actor": "WML3TownBaseVisual_1",
+      "source": "StaticMeshActor_3263",
+      "source_label": "L3Art_M_TownFoundation",
+      "world": "Memory",
+      "core": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "core_material": "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm",
+      "rock_material": "/Game/Art/L1/Materials/NatureCel/MI_Nature_Rocks.MI_Nature_Rocks",
+      "rock_counts": [
+        28,
+        28,
+        28
+      ],
+      "rocks": [
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5342.42138,
+            -6495.66599,
+            -294.48597
+          ],
+          "scale": 2.7281882319807975,
+          "yaw": 17.11115465556548
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -4749.12277,
+            -6449.08772,
+            -305.76575
+          ],
+          "scale": 2.978141544008603,
+          "yaw": -10.80318878538792
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -4236.21035,
+            -6624.53837,
+            -219.37482
+          ],
+          "scale": 2.4863196889422263,
+          "yaw": -17.48042168120181
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -3578.14146,
+            -6499.54419,
+            -235.97129
+          ],
+          "scale": 2.4038222879557787,
+          "yaw": -3.9115926188105234
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -2939.37964,
+            -6422.98007,
+            -294.92883
+          ],
+          "scale": 2.9733907706188587,
+          "yaw": 15.519573359574196
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -2360.59862,
+            -6620.797,
+            -224.94524
+          ],
+          "scale": 2.4499655432464165,
+          "yaw": 3.162581607478053
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -1798.01681,
+            -6505.68371,
+            -247.43591
+          ],
+          "scale": 2.4968983061160324,
+          "yaw": -17.154912150186867
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -1141.84885,
+            -6429.66506,
+            -297.25757
+          ],
+          "scale": 2.9164200137494274,
+          "yaw": 8.86466607352077
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -565.23253,
+            -6624.16962,
+            -243.38447
+          ],
+          "scale": 2.4792491391393576,
+          "yaw": 1.7612679013694184
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            44.59285,
+            -6502.91328,
+            -275.22805
+          ],
+          "scale": 2.7135623957559276,
+          "yaw": 8.488067441366177
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            660.31324,
+            -6433.88236,
+            -299.33037
+          ],
+          "scale": 3.0734014710738906,
+          "yaw": 5.635024143718841
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            1220.1415,
+            -6642.87742,
+            -274.94307
+          ],
+          "scale": 2.674821060269062,
+          "yaw": -2.624861527212275
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            1831.74692,
+            -6497.12038,
+            -214.52038
+          ],
+          "scale": 2.423617694349592,
+          "yaw": 2.7282735626139107
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            2461.49201,
+            -6425.98121,
+            -277.90353
+          ],
+          "scale": 3.037653814565322,
+          "yaw": 12.893752989822461
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            2970.00213,
+            -6614.32648,
+            -212.77499
+          ],
+          "scale": 2.3568499161997054,
+          "yaw": -16.23452758615654
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            3635.58514,
+            -6504.14576,
+            -249.5571
+          ],
+          "scale": 2.6422542632675756,
+          "yaw": 3.3531303167636786
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            4257.07168,
+            -6437.84255,
+            -271.35959
+          ],
+          "scale": 2.9894333242131554,
+          "yaw": 1.2054523614519894
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            4868.40948,
+            -6613.97695,
+            -250.85733
+          ],
+          "scale": 2.460178495357965,
+          "yaw": 11.29731807222042
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5449.31047,
+            -6500.54934,
+            -293.00432
+          ],
+          "scale": 2.7181584734059823,
+          "yaw": 11.551334624063209
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5341.58256,
+            6400.59685,
+            -267.54362
+          ],
+          "scale": 2.9259029761005753,
+          "yaw": 9.168521603030001
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -4829.74274,
+            6193.37546,
+            -282.7853
+          ],
+          "scale": 2.6145537840758286,
+          "yaw": -15.319574007073541
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -4195.65798,
+            6320.15197,
+            -241.83996
+          ],
+          "scale": 2.6136694112724723,
+          "yaw": -15.786633013386577
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -3554.06252,
+            6376.20689,
+            -261.44168
+          ],
+          "scale": 2.923925976993103,
+          "yaw": -17.16142789586288
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -2976.60219,
+            6188.00512,
+            -266.77336
+          ],
+          "scale": 2.6681769159997186,
+          "yaw": -1.7909064668949737
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -2356.41026,
+            6333.70597,
+            -260.42592
+          ],
+          "scale": 2.539226932122826,
+          "yaw": 9.792410899541498
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -1748.47902,
+            6386.35685,
+            -285.28525
+          ],
+          "scale": 2.8666207380930957,
+          "yaw": -6.053044006528539
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -1229.01195,
+            6200.66851,
+            -254.93531
+          ],
+          "scale": 2.5289033794545386,
+          "yaw": -15.384677789703636
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -565.85538,
+            6324.67116,
+            -289.29382
+          ],
+          "scale": 2.658249601264735,
+          "yaw": 2.299035272133409
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            63.38571,
+            6409.22575,
+            -287.61842
+          ],
+          "scale": 3.095200066848683,
+          "yaw": 17.81376178583718
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            669.68035,
+            6216.80881,
+            -248.59458
+          ],
+          "scale": 2.456380543484154,
+          "yaw": 11.694766156137145
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            1218.13411,
+            6320.4514,
+            -288.69226
+          ],
+          "scale": 2.6501314894444663,
+          "yaw": -7.550440449614921
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            1860.37364,
+            6392.82629,
+            -331.38976
+          ],
+          "scale": 3.127714668210889,
+          "yaw": 2.8518696853766414
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            2374.46237,
+            6197.80781,
+            -230.98594
+          ],
+          "scale": 2.556991901334003,
+          "yaw": -14.382055738340206
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            3036.52039,
+            6329.91736,
+            -259.17313
+          ],
+          "scale": 2.548760008206297,
+          "yaw": 4.822941333786787
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            3663.84369,
+            6407.82758,
+            -341.08878
+          ],
+          "scale": 3.124238562242417,
+          "yaw": 16.60894544005118
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            4182.01673,
+            6192.01907,
+            -271.85636
+          ],
+          "scale": 2.615647044241768,
+          "yaw": -12.28685181820794
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            4824.17863,
+            6325.21074,
+            -250.62949
+          ],
+          "scale": 2.559725417464615,
+          "yaw": -3.336507182593671
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5458.85606,
+            6390.26711,
+            -317.3438
+          ],
+          "scale": 3.1046071191723454,
+          "yaw": 0.2254261418156709
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5418.66651,
+            -6144.82292,
+            -201.4209
+          ],
+          "scale": 2.3568539929901875,
+          "yaw": 95.41435709633099
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5531.1843,
+            -5520.79347,
+            -282.57199
+          ],
+          "scale": 2.695591432292269,
+          "yaw": 102.72946326963373
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5594.95503,
+            -4889.48752,
+            -321.70748
+          ],
+          "scale": 3.210078950035019,
+          "yaw": 95.34110483351596
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5388.94843,
+            -4311.72815,
+            -253.66673
+          ],
+          "scale": 2.6551296374754876,
+          "yaw": 87.78357374045099
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5539.2186,
+            -3670.02879,
+            -217.0787
+          ],
+          "scale": 2.4157682911080536,
+          "yaw": 101.87752792734003
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5575.63287,
+            -3048.72246,
+            -292.08332
+          ],
+          "scale": 2.963418756781439,
+          "yaw": 72.7769557170115
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5409.11813,
+            -2484.99369,
+            -212.03506
+          ],
+          "scale": 2.4094523873129265,
+          "yaw": 79.8756425542677
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5535.90402,
+            -1817.68079,
+            -212.62716
+          ],
+          "scale": 2.4332603838419904,
+          "yaw": 98.10750290614801
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5585.28081,
+            -1183.73634,
+            -309.25447
+          ],
+          "scale": 3.0127424381128804,
+          "yaw": 84.35249088668743
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5401.6938,
+            -549.9414,
+            -242.36421
+          ],
+          "scale": 2.621685065567197,
+          "yaw": 100.27514925043255
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5527.67713,
+            46.0544,
+            -280.79866
+          ],
+          "scale": 2.7176119212850884,
+          "yaw": 99.39959882181617
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5598.24122,
+            682.89738,
+            -313.55979
+          ],
+          "scale": 3.21017620988508,
+          "yaw": 98.31206390839765
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5407.58175,
+            1221.71268,
+            -225.02019
+          ],
+          "scale": 2.432769720361765,
+          "yaw": 77.80800831282573
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5527.12615,
+            1878.88378,
+            -222.30379
+          ],
+          "scale": 2.491887814922616,
+          "yaw": 85.4887953850085
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5576.61489,
+            2530.62411,
+            -347.88511
+          ],
+          "scale": 3.239066935425502,
+          "yaw": 77.82842837452871
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5395.96835,
+            3134.6513,
+            -280.38076
+          ],
+          "scale": 2.6021370422838905,
+          "yaw": 92.5248444189398
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5520.23725,
+            3738.47094,
+            -293.89923
+          ],
+          "scale": 2.6922046149848935,
+          "yaw": 85.90958591835921
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5572.21123,
+            4382.55572,
+            -303.04691
+          ],
+          "scale": 3.1716650657700076,
+          "yaw": 72.01860583559693
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5398.90725,
+            4983.23111,
+            -256.9017
+          ],
+          "scale": 2.552260938345096,
+          "yaw": 90.44888201765319
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5530.07753,
+            5621.22809,
+            -284.00131
+          ],
+          "scale": 2.7100067533280625,
+          "yaw": 101.980123026379
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            -5583.57653,
+            6249.62327,
+            -320.63338
+          ],
+          "scale": 3.25704149490727,
+          "yaw": 85.03820282508602
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5831.85608,
+            -6129.03798,
+            -279.87202
+          ],
+          "scale": 2.635364208790118,
+          "yaw": 98.14216834879404
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5706.51123,
+            -5555.51125,
+            -234.54265
+          ],
+          "scale": 2.5569040175200413,
+          "yaw": 81.45948730585674
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5642.14449,
+            -4894.18061,
+            -324.4361
+          ],
+          "scale": 3.1229677102131808,
+          "yaw": 88.01464752543563
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5825.07069,
+            -4313.1172,
+            -211.70634
+          ],
+          "scale": 2.4675777580197775,
+          "yaw": 87.82096390228821
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5702.84658,
+            -3695.26768,
+            -218.38164
+          ],
+          "scale": 2.4742221040152472,
+          "yaw": 83.80780140018607
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5657.2272,
+            -3044.29579,
+            -338.05577
+          ],
+          "scale": 3.217757249493069,
+          "yaw": 73.36278633900183
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5826.66493,
+            -2502.40162,
+            -238.58558
+          ],
+          "scale": 2.4937741547931918,
+          "yaw": 75.26485410075179
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5687.76974,
+            -1807.6329,
+            -205.14406
+          ],
+          "scale": 2.422843180873522,
+          "yaw": 105.82225234336386
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5627.56312,
+            -1172.82451,
+            -345.61644
+          ],
+          "scale": 3.232365965484765,
+          "yaw": 102.12398666725886
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5842.66618,
+            -617.5626,
+            -295.23384
+          ],
+          "scale": 2.6620203513593768,
+          "yaw": 82.69776093061172
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5705.14729,
+            11.86438,
+            -252.49318
+          ],
+          "scale": 2.502934748882585,
+          "yaw": 79.08993268557514
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5629.87298,
+            684.36989,
+            -352.7643
+          ],
+          "scale": 3.257909791635481,
+          "yaw": 100.1920823519524
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5803.67452,
+            1309.85534,
+            -202.93321
+          ],
+          "scale": 2.360231189058328,
+          "yaw": 103.14775044723132
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5712.67866,
+            1861.77779,
+            -277.70498
+          ],
+          "scale": 2.6918807662759385,
+          "yaw": 74.30896170637557
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5631.02684,
+            2538.01908,
+            -297.22404
+          ],
+          "scale": 3.106086041335424,
+          "yaw": 98.48684713130778
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5834.77031,
+            3105.25248,
+            -233.62057
+          ],
+          "scale": 2.572308386453639,
+          "yaw": 84.93305799514432
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5694.37939,
+            3762.21558,
+            -225.22763
+          ],
+          "scale": 2.5525575788629418,
+          "yaw": 102.7161571000737
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5638.64175,
+            4390.47028,
+            -319.56343
+          ],
+          "scale": 3.007023857672972,
+          "yaw": 90.54039874883267
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5833.88553,
+            4940.791,
+            -264.50099
+          ],
+          "scale": 2.5628820423801075,
+          "yaw": 79.29306443316118
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            5698.62892,
+            5621.68494,
+            -266.39457
+          ],
+          "scale": 2.6858069318912112,
+          "yaw": 102.5958161538172
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5636.08397,
+            6251.7072,
+            -326.25529
+          ],
+          "scale": 3.149235077472686,
+          "yaw": 94.01850254335955
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            -5430.32047,
+            -6511.00314,
+            -203.9827
+          ],
+          "scale": 2.410063024695649,
+          "yaw": 52.982418730445865
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1.SM_Rock_Medium_1",
+          "location": [
+            -5523.94396,
+            6389.07763,
+            -234.1617
+          ],
+          "scale": 2.4379207000343173,
+          "yaw": 57.92735710063655
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2.SM_Rock_Medium_2",
+          "location": [
+            5666.20584,
+            -6378.61597,
+            -315.54516
+          ],
+          "scale": 3.1305124573106125,
+          "yaw": 52.19685208911523
+        },
+        {
+          "mesh": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3.SM_Rock_Medium_3",
+          "location": [
+            5749.82343,
+            6262.64233,
+            -213.48629
+          ],
+          "scale": 2.37516550318861,
+          "yaw": 35.821218093985536
+        }
+      ]
+    }
+  ],
+  "original_actors_preserved": 4230,
+  "final_actor_count": 4232,
+  "all_original_collision_and_interactions_preserved": true,
+  "existing_instances": {
+    "PCGVolume_0:ISM_SM_Bush_Common_0": 114,
+    "PCGVolume_0:ISM_SM_Clover_0": 1127,
+    "PCGVolume_0:ISM_SM_CommonTree_0": 13,
+    "PCGVolume_0:ISM_SM_CommonTree_1": 11,
+    "PCGVolume_0:ISM_SM_CommonTree_2": 12,
+    "PCGVolume_0:ISM_SM_Fern_0": 120,
+    "PCGVolume_0:ISM_SM_Flower_3_Group_0": 564,
+    "PCGVolume_0:ISM_SM_Grass_Common_Short_0": 3431,
+    "PCGVolume_0:ISM_SM_Grass_Common_Tall_0": 1614,
+    "PCGVolume_0:ISM_SM_Pebble_Round_0": 2041,
+    "PCGVolume_0:ISM_SM_Rock_Medium_0": 80,
+    "PCGVolume_1:ISM_SM_Bush_Common_0": 93,
+    "PCGVolume_1:ISM_SM_Clover_0": 973,
+    "PCGVolume_1:ISM_SM_CommonTree_0": 9,
+    "PCGVolume_1:ISM_SM_CommonTree_1": 8,
+    "PCGVolume_1:ISM_SM_CommonTree_2": 9,
+    "PCGVolume_1:ISM_SM_Fern_0": 101,
+    "PCGVolume_1:ISM_SM_Flower_3_Group_0": 490,
+    "PCGVolume_1:ISM_SM_Grass_Common_Short_0": 2939,
+    "PCGVolume_1:ISM_SM_Grass_Common_Tall_0": 1465,
+    "PCGVolume_1:ISM_SM_Pebble_Round_0": 1751,
+    "PCGVolume_1:ISM_SM_Rock_Medium_0": 69,
+    "PCGVolume_2:ISM_SM_L3_ReusedCanalStone_0": 1186,
+    "PCGVolume_3:ISM_SM_L3_ReusedCanalStone_0": 1068,
+    "WML3FountainVisual_0:BaseRipple0": 8,
+    "WML3FountainVisual_0:MiddleRipple0": 8,
+    "WML3FountainVisual_0:BaseRipple1": 8,
+    "WML3FountainVisual_0:MiddleRipple1": 8,
+    "WML3FountainVisual_0:BaseRipple2": 8,
+    "WML3FountainVisual_0:MiddleRipple2": 8
+  },
+  "other_maps_unchanged": true,
+  "no_new_lights": true,
+  "new_tick_actors": 0,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeTownBaseFinish.umap",
+  "map_sha256": "14c3abffd14e90384092c87fcf8b6f893b33209c2dff53ea9e984f309da5b8c7"
+}

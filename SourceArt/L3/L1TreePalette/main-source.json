@@ -1,0 +1,51 @@
+{
+  "branch": "main",
+  "commit": "26f4d3854f55a96a372e3427f0ddf14ad43e1947",
+  "materials": [
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/M_L1_NatureCel.uasset",
+      "main_sha256": "f5b4ff83af827ca04dd8519f18b21045bd21ff182fad6bdde9b1bd2f241b1f69",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Bark_NormalTree.uasset",
+      "main_sha256": "33bdac0bdb5ac4133a6740230fb35469a4b18e9e2c9c270c0b35b3aeef36cac4",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/MI_Nature_Leaves_NormalTree.uasset",
+      "main_sha256": "af1c775a91a9fd01dad7849eed86aec96c011a85b2589a07f0dfdb33030e6b95",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Sage.uasset",
+      "main_sha256": "1bcb3e5aa468e085660d2f059dbde13e49de3e0f97db4f82d057d59af6673a2d",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_CoolGreen.uasset",
+      "main_sha256": "c8f969e99e34b53333b67d443b19021f29767538933f15895bfd2e2c48e81525",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Olive.uasset",
+      "main_sha256": "da6960a19e052d93db4854e76b4df3e7a5cedb60729da31dbf2fe2a35d71b455",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Ochre.uasset",
+      "main_sha256": "712535eed4f609816a3d4d3af1dcd4487c5d35053e946615ced97d73553c0316",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Rust.uasset",
+      "main_sha256": "efb95f2ca6016121586a367e00e81ffaa948d718061370d643ead9e5e77a3241",
+      "local_matches_main": true
+    },
+    {
+      "path": "Content/Art/L1/Materials/NatureCel/WarmPalette/MI_Tree_Terracotta.uasset",
+      "main_sha256": "d35356949c1bc10c90252c17289c689aa3769ca3ce3f3522bb66d7f16a7dc34d",
+      "local_matches_main": true
+    }
+  ]
+}

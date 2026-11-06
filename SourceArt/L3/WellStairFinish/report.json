@@ -1,0 +1,164 @@
+{
+  "changed": [
+    {
+      "actor": "WML3CloudVisual_145",
+      "label": "L3CloudRepair_L3Art_StairA_Bearing",
+      "component": "Display",
+      "kind": "Stairs",
+      "material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+    },
+    {
+      "actor": "WML3CloudVisual_148",
+      "label": "L3CloudRepair_L3Art_StairB_Bearing",
+      "component": "Display",
+      "kind": "Stairs",
+      "material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+    },
+    {
+      "actor": "StaticMeshActor_2562",
+      "label": "L3Delivered_Well_M5",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2563",
+      "label": "L3Delivered_Well_M7",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2564",
+      "label": "L3Delivered_Well_M8b",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2565",
+      "label": "L3Delivered_Well_M8c",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2566",
+      "label": "L3Delivered_Well_M5Return",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2567",
+      "label": "L3Delivered_Well_M6",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2568",
+      "label": "L3Delivered_Well_M7Return",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2569",
+      "label": "L3Delivered_Well_CloudGate",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2570",
+      "label": "L3Delivered_Well_M10",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2571",
+      "label": "L3Delivered_Well_CloudReturn",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2572",
+      "label": "L3Delivered_Well_M8",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2573",
+      "label": "L3Delivered_Well_Shortcut",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2574",
+      "label": "L3Delivered_Well_ShortcutBack",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2575",
+      "label": "L3Delivered_Well_TimedReturn",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2576",
+      "label": "L3Delivered_Well_ArchiveReturn",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "actor": "StaticMeshActor_2577",
+      "label": "L3Delivered_Well_M9",
+      "component": "StaticMeshComponent0",
+      "kind": "Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    }
+  ],
+  "mesh_defaults": [
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Well/Parts/SM_DeliveredWell_Well.SM_DeliveredWell_Well",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Well/Parts/SM_DeliveredWell_立方体_001.SM_DeliveredWell_立方体_001",
+      "material": "/Game/Art/L3/DeliveredPack20261106/Materials/MI_DeliveredWellTextured.MI_DeliveredWellTextured"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_Mesh188.SM_DeliveredStairs_Mesh188",
+      "material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_SM_Stairs_02_002_M_Stairs_0.SM_DeliveredStairs_SM_Stairs_02_002_M_Stairs_0",
+      "material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_SM_Stairs_08_008_M_Stairs_0.SM_DeliveredStairs_SM_Stairs_08_008_M_Stairs_0",
+      "material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+    },
+    {
+      "mesh": "/Game/Art/L3/DeliveredPack20261106/Stairs/Parts/SM_DeliveredStairs_SM_Stairs_11_002_M_Stairs_0.SM_DeliveredStairs_SM_Stairs_11_002_M_Stairs_0",
+      "material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud"
+    }
+  ],
+  "well_texture_sha256": "7f1e46507f142f6b06da9c4ddd5943a8d1e3a09a96338a61effb3c5c1524c8ba",
+  "well_texture": "/Game/Art/L3/DeliveredPack20261106/Textures/T_Well_Color.T_Well_Color",
+  "stair_material": "/Game/Art/L2/CloudRendering/M_CreamCloud.M_CreamCloud",
+  "normal_texture_nodes": 0,
+  "normal_texture_connection": false,
+  "geometry_collision_interactions_unchanged": true,
+  "instance_layout_unchanged": true,
+  "L1_L2_unchanged": true
+}

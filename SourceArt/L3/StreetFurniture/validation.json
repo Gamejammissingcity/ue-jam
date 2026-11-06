@@ -1,0 +1,10 @@
+{
+  "original_actors_verified": 3840,
+  "hidden_parts_verified": 49,
+  "new_visual_actors_verified": 21,
+  "benches": 7,
+  "lamps": 7,
+  "runtime_pass": 266,
+  "runtime_fail": 0,
+  "readback_pass": true
+}

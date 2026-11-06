@@ -1,0 +1,11 @@
+{
+  "original_actors_verified": 3705,
+  "actor_count": 3707,
+  "original_transforms_and_collision_preserved": true,
+  "all_materials_preserved_except_fountain_water": true,
+  "basin_render_only_hidden": true,
+  "effect_components": 12,
+  "ripple_instances": 48,
+  "missing_dependencies": [],
+  "mechanism_requires_flag_preserved": true
+}

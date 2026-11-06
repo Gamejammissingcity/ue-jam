@@ -1,0 +1,11 @@
+{
+  "original_actors_verified": 3708,
+  "new_actors": 38,
+  "actor_count": 3746,
+  "original_collision_and_interactions_unchanged": true,
+  "all_new_components_no_collision": true,
+  "matched_building_transforms": true,
+  "two_sided_materials": true,
+  "hidden_placeholders_preserved": 66,
+  "imported_meshes_exported": 9
+}

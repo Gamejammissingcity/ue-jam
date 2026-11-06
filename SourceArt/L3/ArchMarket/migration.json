@@ -1,0 +1,45 @@
+{
+  "source_ref": "7c5c180",
+  "files": [
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.uasset",
+      "sha256": "571250727b23868f033340d20c068c2579437d5c7665f0c4b5d946f4c50f5194"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.uasset",
+      "sha256": "ee6a11c23ccd4caed2a7637dbfac293edad5b1fb712cb286fba366feee8d55f9"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Barrel.uasset",
+      "sha256": "352171a7bbd78e071e9c91c1c6e84b88a01d47839ee7235f94554dd41e485ce4"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.uasset",
+      "sha256": "b78da881cf5a23a2ddd55faaecbcb4928d9bad0f595960626cc0affd597de594"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Props/SM_Lantern_Wall.uasset",
+      "sha256": "2e7cc9d8b03d15f0fbf0e0b6ea274fdca3cfda872495e7e637ac970923e7b3ab"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.uasset",
+      "sha256": "cb4215d4f0cafc03ef1820d0032f730add2a113ed46e2b3850fd24429ea7511c"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support.uasset",
+      "sha256": "00c21c93317b894ac918a5b16e37537580adc5ee0717012da8a11e5a1334c269"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.uasset",
+      "sha256": "25bcb20fba0fe90d273b0a011e0c1c0fdca13527674dbddf918d3d25b34fb874"
+    },
+    {
+      "path": "Content/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.uasset",
+      "sha256": "6be61f24a9af99376649ecbed046a88ab7b730eccf307e3ec010af70c249ac9b"
+    },
+    {
+      "path": "Content/Art/L2/Town/Meshes/SM_Wall_UnevenBrick_Straight.uasset",
+      "sha256": "a67639184bc1eeb22b9e9550d2ac7d3c663100ee70aa80e03631f3725aedf554"
+    }
+  ]
+}

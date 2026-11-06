@@ -1,0 +1,169 @@
+[
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty",
+    "size": [
+      184.48590087890625,
+      93.22552108764648,
+      262.7182771861553
+    ],
+    "origin": [
+      0.0,
+      0.5415744781494141,
+      130.87734211981297
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Banner.M_Props_MI_Banner"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden",
+    "size": [
+      84.2258529663086,
+      90.82933807373047,
+      93.0928053855896
+    ],
+    "origin": [
+      -0.47154998779296875,
+      -7.62939453125e-06,
+      41.303237199783325
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel",
+    "size": [
+      69.8031005859375,
+      69.80309677124023,
+      89.79584088921547
+    ],
+    "origin": [
+      -7.62939453125e-06,
+      -5.7220458984375e-06,
+      45.2415906637907
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty",
+    "size": [
+      71.3845443725586,
+      41.4160041809082,
+      24.377730131149292
+    ],
+    "origin": [
+      0.0,
+      -1.9073486328125e-06,
+      10.590323090553284
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Lantern_Wall",
+    "size": [
+      35.73414421081543,
+      130.23143482208252,
+      133.70076847076416
+    ],
+    "origin": [
+      9.5367431640625e-07,
+      60.017980098724365,
+      75.03415250778198
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1",
+    "size": [
+      34.56361198425293,
+      25.016594886779785,
+      20.802830696105957
+    ],
+    "origin": [
+      0.4912538528442383,
+      -0.034429073333740234,
+      -0.6360554695129395
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_RockTrim.M_Village_MI_RockTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support",
+    "size": [
+      19.86035442352295,
+      203.62728023529053,
+      170.8636932373047
+    ],
+    "origin": [
+      -6.198883056640625e-06,
+      90.0013165473938,
+      206.5707778930664
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single",
+    "size": [
+      206.40996551513672,
+      11.982013702392578,
+      83.81090211868286
+    ],
+    "origin": [
+      0.059909820556640625,
+      -2.86102294921875e-06,
+      39.08019804954529
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark",
+    "size": [
+      157.39920043945312,
+      38.845218658447266,
+      231.22594541311264
+    ],
+    "origin": [
+      0.07865142822265625,
+      -4.906410217285156,
+      114.75848725438118
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Town/Meshes/SM_Wall_UnevenBrick_Straight",
+    "size": [
+      200.00001525878906,
+      40.64817714691162,
+      312.2688631216963
+    ],
+    "origin": [
+      -7.62939453125e-06,
+      -11.079494953155518,
+      156.1344283024331
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Plaster.M_Village_MI_Plaster",
+      "/Game/Art/L2/Town/Materials/M_Town_MI_UnevenBrick.M_Town_MI_UnevenBrick"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "original_actors_verified": 4065,
+  "target_proxies_preserved": 7,
+  "hidden_parts_verified": 35,
+  "new_visual_actors_verified": 7,
+  "new_components_no_collision": 21,
+  "existing_instances_unchanged": true,
+  "L1_L2_maps_unchanged": true,
+  "runtime_safety_pass": 316,
+  "runtime_safety_fail": 0,
+  "readback_pass": true
+}

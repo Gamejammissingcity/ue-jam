@@ -1,0 +1,13 @@
+{
+  "material": "/Game/Art/L3/WaterMirrorPrototype/Materials/M_C_StylizedOpaque",
+  "shading": "Opaque Unlit",
+  "two_sided": false,
+  "texture_samples": 2,
+  "features": [
+    "dual scrolling ripple textures",
+    "tint variation",
+    "edge glow",
+    "level-specific exposure scale"
+  ],
+  "tradeoff": "No physical transparency, refraction or scene reflection; opaque surface hides submerged frame sill without extra liner geometry."
+}

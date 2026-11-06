@@ -1,0 +1,8 @@
+{
+  "views": [
+    "3_after",
+    "archive_after",
+    "street_after"
+  ],
+  "map_unchanged": true
+}

@@ -1,0 +1,20 @@
+{
+  "commit": "7c5c180cb11d6259ef2a44dd977a3fcd2a34e212",
+  "assets": [
+    {
+      "path": "Content/Art/L2/CloudSample/SM_CloudPlatformSample.uasset",
+      "sha256": "f87687efb926a59c95fbd046c24c54c31e332abedfff0e06dfc644195b850aee",
+      "bytes": 101682
+    },
+    {
+      "path": "Content/Art/L2/CloudRendering/M_CreamCloud.uasset",
+      "sha256": "a808a3ac4b91af02e31be771feb6a27854b18235b2d3a70ee33ce4bc34ff3d7f",
+      "bytes": 7074
+    },
+    {
+      "path": "Content/Art/L2/CloudRendering/M_CreamTimedCloud.uasset",
+      "sha256": "bdfdda46e934c84ed2716369c69e902ac7b9d22ba036a465aa783edc0cb8f803",
+      "bytes": 7660
+    }
+  ]
+}

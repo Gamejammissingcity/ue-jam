@@ -1,0 +1,123 @@
+{
+  "meshes": [
+    {
+      "path": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        50.0,
+        101.0,
+        70.0
+      ],
+      "materials": [
+        "/Game/Art/L1/Materials/StructureRepair/MI_ChannelStone.MI_ChannelStone"
+      ]
+    },
+    {
+      "path": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_1",
+      "origin": [
+        -11.471305847167969,
+        34.46848678588867,
+        85.87669563293457
+      ],
+      "size": [
+        322.5148468017578,
+        298.9136428833008,
+        225.9797019958496
+      ],
+      "materials": [
+        "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+      ]
+    },
+    {
+      "path": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_2",
+      "origin": [
+        -18.926162719726562,
+        8.041038513183594,
+        89.86458373069763
+      ],
+      "size": [
+        304.87603759765625,
+        247.9071502685547,
+        189.89744997024536
+      ],
+      "materials": [
+        "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+      ]
+    },
+    {
+      "path": "/Game/Art/Quaternius/Nature/Meshes/SM_Rock_Medium_3",
+      "origin": [
+        -11.423698425292969,
+        84.75928497314453,
+        84.2497091293335
+      ],
+      "size": [
+        342.0084686279297,
+        347.6110076904297,
+        231.62823677062988
+      ],
+      "materials": [
+        "/Game/Art/Quaternius/Nature/Materials/M_Rocks.M_Rocks"
+      ]
+    }
+  ],
+  "api": {
+    "actor": [
+      "add_tick_prerequisite_component"
+    ],
+    "component": [
+      "add_instance",
+      "add_instance_world_space",
+      "add_instances",
+      "register_as_focal_point_in_physics_replication_lod",
+      "replicate_using_registered_sub_object_list",
+      "unregister_as_focal_point_in_physics_replication_lod"
+    ]
+  },
+  "bases": [
+    {
+      "name": "StaticMeshActor_3256",
+      "label": "L3Art_R_TownFoundation",
+      "center": [
+        5600.0,
+        7000.0,
+        -650.0
+      ],
+      "size": [
+        11400.0,
+        13000.0,
+        600.0
+      ],
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Reality"
+      ],
+      "collision": true
+    },
+    {
+      "name": "StaticMeshActor_3263",
+      "label": "L3Art_M_TownFoundation",
+      "center": [
+        19300.0,
+        7000.0,
+        -650.0
+      ],
+      "size": [
+        11400.0,
+        13000.0,
+        600.0
+      ],
+      "tags": [
+        "L3_SetDress",
+        "NoCollision",
+        "Memory"
+      ],
+      "collision": true
+    }
+  ]
+}

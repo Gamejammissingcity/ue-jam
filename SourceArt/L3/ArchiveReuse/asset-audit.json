@@ -1,0 +1,237 @@
+[
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bookcase_2",
+    "size": [
+      146.1238555908203,
+      42.89800834655762,
+      254.48529863357544
+    ],
+    "origin": [
+      0.0,
+      -8.106231689453125e-05,
+      125.50434470176697
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_5",
+    "size": [
+      21.29251003265381,
+      28.712451934814453,
+      6.364026069641113
+    ],
+    "origin": [
+      -1.4097228050231934,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Book_Stack_1",
+    "size": [
+      28.493120193481445,
+      22.628695487976074,
+      21.371267661452293
+    ],
+    "origin": [
+      -0.33343505859375,
+      0.6070733070373535,
+      10.80115968734026
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Table_Large",
+    "size": [
+      284.8492736816406,
+      109.66622161865234,
+      81.34467713534832
+    ],
+    "origin": [
+      0.0,
+      0.634552001953125,
+      40.79861632734537
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Workbench_Drawers",
+    "size": [
+      42.31062126159668,
+      29.902772903442383,
+      24.233985900878906
+    ],
+    "origin": [
+      51.59571933746338,
+      -34.55074214935303,
+      100.53312301635742
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Bench",
+    "size": [
+      277.66815185546875,
+      53.42670822143555,
+      53.32137882709503
+    ],
+    "origin": [
+      0.0,
+      0.5013179779052734,
+      25.9344682097435
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Chair_1",
+    "size": [
+      58.05182647705078,
+      54.893821716308594,
+      112.32843255996704
+    ],
+    "origin": [
+      0.0,
+      -1.7077960968017578,
+      55.89360690116882
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stool",
+    "size": [
+      47.460805892944336,
+      47.460811614990234,
+      58.87230533361435
+    ],
+    "origin": [
+      -0.03065013885498047,
+      -0.030652999877929688,
+      28.79129484295845
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Scroll_1",
+    "size": [
+      24.38921356201172,
+      6.311645030975342,
+      5.878737881779671
+    ],
+    "origin": [
+      0.12515735626220703,
+      0.6118006706237793,
+      3.038913033902645
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Page_Empty.M_Props_MI_Page_Empty",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Props_Vertex.M_Props_MI_Trim_Props_Vertex"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Cabinet",
+    "size": [
+      136.18283081054688,
+      35.706464767456055,
+      99.74165018461645
+    ],
+    "origin": [
+      0.0,
+      -0.20148372650146484,
+      49.88957377243787
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Furniture.M_Props_MI_Trim_Furniture",
+      "/Game/Art/L2/Quaternius/Materials/M_Props_MI_Trim_Metal.M_Props_MI_Trim_Metal"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Straight",
+    "size": [
+      200.00001525878906,
+      40.64824104309082,
+      312.47844840586185
+    ],
+    "origin": [
+      -7.62939453125e-06,
+      -11.079463005065918,
+      156.02963566035032
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Plaster.M_Village_MI_Plaster"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Wall_Plaster_Window_Wide_Flat",
+    "size": [
+      200.00001525878906,
+      40.64824104309082,
+      312.2688631216963
+    ],
+    "origin": [
+      -7.62939453125e-06,
+      -11.079463005065918,
+      156.1344283024331
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Plaster.M_Village_MI_Plaster",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_Brick.M_Village_MI_Brick",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark",
+    "size": [
+      200.0,
+      200.0,
+      2.000070095062256
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      -1.9669532775878906e-05
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim"
+    ]
+  },
+  {
+    "path": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Roof_RoundTiles_6x8",
+    "size": [
+      824.9783325195312,
+      968.27392578125,
+      567.21728515625
+    ],
+    "origin": [
+      0.0,
+      1.2615966796875,
+      205.3958740234375
+    ],
+    "materials": [
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_WoodTrim.M_Village_MI_WoodTrim",
+      "/Game/Art/L2/Quaternius/Materials/M_Village_MI_RoundTiles.M_Village_MI_RoundTiles"
+    ]
+  }
+]

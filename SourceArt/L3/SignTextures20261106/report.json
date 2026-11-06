@@ -1,0 +1,297 @@
+{
+  "imported_textures": 26,
+  "replaced_signs": [
+    {
+      "original_text": "TextRenderActor_0",
+      "text": "OLD BRIDGE RECORD",
+      "board": "StaticMeshActor_2143",
+      "face": "StaticMeshActor_2578",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_EvidenceL1",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Records_1.T_Records_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Records_1.MI_Records_1",
+      "position": [
+        21700.0,
+        4073.2,
+        2280.0
+      ],
+      "size_cm": [
+        220.8,
+        40.480000000000004
+      ],
+      "source": [
+        "OLD BRIDGE RECORD",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_1",
+      "text": "DELIVERY RECORD",
+      "board": "StaticMeshActor_2144",
+      "face": "StaticMeshActor_2579",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_EvidenceL2",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Records_2.T_Records_2",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Records_2.MI_Records_2",
+      "position": [
+        22300.0,
+        4073.2,
+        2280.0
+      ],
+      "size_cm": [
+        220.8,
+        40.480000000000004
+      ],
+      "source": [
+        "OLD BRIDGE RECORD",
+        "2.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_2",
+      "text": "ARCHIVE MAP",
+      "board": "StaticMeshActor_2145",
+      "face": "StaticMeshActor_2580",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_ArchiveMap",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_ArchiveMap_1.T_ArchiveMap_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_ArchiveMap_1.MI_ArchiveMap_1",
+      "position": [
+        22000.0,
+        4673.2,
+        2320.0
+      ],
+      "size_cm": [
+        211.60000000000002,
+        44.160000000000004
+      ],
+      "source": [
+        "ARCHIVE MAP",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_3",
+      "text": "WEST / OLD SHOP",
+      "board": "StaticMeshActor_2146",
+      "face": "StaticMeshActor_2581",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_ChoiceWest",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Directions_1.T_Directions_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Directions_1.MI_Directions_1",
+      "position": [
+        20750.0,
+        4333.2,
+        2400.0
+      ],
+      "size_cm": [
+        230.00000000000003,
+        59.800000000000004
+      ],
+      "source": [
+        "分路牌",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_4",
+      "text": "EAST / NEW SHOP",
+      "board": "StaticMeshActor_2148",
+      "face": "StaticMeshActor_2582",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_ChoiceEast",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Directions_2.T_Directions_2",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Directions_2.MI_Directions_2",
+      "position": [
+        23250.0,
+        4333.2,
+        2400.0
+      ],
+      "size_cm": [
+        230.00000000000003,
+        59.800000000000004
+      ],
+      "source": [
+        "分路牌",
+        "2.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_5",
+      "text": "MARKET",
+      "board": "StaticMeshActor_2150",
+      "face": "StaticMeshActor_2583",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_ChoiceMarket",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Directions_3.T_Directions_3",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Directions_3.MI_Directions_3",
+      "position": [
+        22220.0,
+        3653.2,
+        2400.0
+      ],
+      "size_cm": [
+        230.00000000000003,
+        59.800000000000004
+      ],
+      "source": [
+        "分路牌",
+        "3.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_67",
+      "text": "WEST: OLD SHOP | CANAL | EAST: NEW SHOP",
+      "board": "StaticMeshActor_2152",
+      "face": "StaticMeshActor_2584",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_MapLegend",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_MapLegend_1.T_MapLegend_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_MapLegend_1.MI_MapLegend_1",
+      "position": [
+        22000.0,
+        5228.2,
+        2500.0
+      ],
+      "size_cm": [
+        616.4,
+        55.2
+      ],
+      "source": [
+        "WEST",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_68",
+      "text": "TOWN ARCHIVE",
+      "board": "StaticMeshActor_2153",
+      "face": "StaticMeshActor_2585",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_RoomTitle",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_TownArchive_1.T_TownArchive_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_TownArchive_1.MI_TownArchive_1",
+      "position": [
+        22000.0,
+        5258.2,
+        2820.0
+      ],
+      "size_cm": [
+        414.0,
+        69.0
+      ],
+      "source": [
+        "TOWN ARCHIVE",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_69",
+      "text": "RETURN",
+      "board": "StaticMeshActor_2169",
+      "face": "StaticMeshActor_2586",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_ArchiveReturn",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Return_1.T_Return_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Return_1.MI_Return_1",
+      "position": [
+        23200.0,
+        4112.2,
+        2444.0
+      ],
+      "size_cm": [
+        142.5,
+        31.28048780487805
+      ],
+      "source": [
+        "RETURN",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_70",
+      "text": "FINAL COURT",
+      "board": "StaticMeshActor_2184",
+      "face": "StaticMeshActor_2587",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_M9",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_FinalCourt_1.T_FinalCourt_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_FinalCourt_1.MI_FinalCourt_1",
+      "position": [
+        22600.0,
+        3712.2,
+        2444.0
+      ],
+      "size_cm": [
+        142.5,
+        31.28048780487805
+      ],
+      "source": [
+        "FINAL COURT",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_71",
+      "text": "WEST ANCHOR",
+      "board": "StaticMeshActor_2189",
+      "face": "StaticMeshActor_2588",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_FinalWest",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Anchor_1.T_Anchor_1",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Anchor_1.MI_Anchor_1",
+      "position": [
+        21000.0,
+        4783.2,
+        2590.0
+      ],
+      "size_cm": [
+        216.2,
+        50.6
+      ],
+      "source": [
+        "anchor",
+        "1.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_72",
+      "text": "EAST ANCHOR",
+      "board": "StaticMeshActor_2194",
+      "face": "StaticMeshActor_2589",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_FinalEast",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Anchor_2.T_Anchor_2",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Anchor_2.MI_Anchor_2",
+      "position": [
+        23000.0,
+        4783.2,
+        2590.0
+      ],
+      "size_cm": [
+        216.2,
+        50.6
+      ],
+      "source": [
+        "anchor",
+        "2.png"
+      ]
+    },
+    {
+      "original_text": "TextRenderActor_73",
+      "text": "MARKET ANCHOR",
+      "board": "StaticMeshActor_2199",
+      "face": "StaticMeshActor_2590",
+      "face_label": "L3SignTexture_L3ArchiveInterior_Text_FinalMarket",
+      "texture": "/Game/Art/L3/SignTextures20261106/Textures/T_Anchor_3.T_Anchor_3",
+      "material": "/Game/Art/L3/SignTextures20261106/Materials/MI_Anchor_3.MI_Anchor_3",
+      "position": [
+        22000.0,
+        3283.2,
+        2590.0
+      ],
+      "size_cm": [
+        216.2,
+        50.6
+      ],
+      "source": [
+        "anchor",
+        "3.png"
+      ]
+    }
+  ],
+  "count": 13,
+  "original_text_retained_hidden": true,
+  "original_geometry_collision_interactions_unchanged": true,
+  "instance_layout_unchanged": true,
+  "shared_L1_L2_unchanged": true,
+  "actor_count": 4263
+}

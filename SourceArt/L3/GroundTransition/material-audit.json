@@ -1,0 +1,222 @@
+{
+  "materials": [
+    {
+      "path": "/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm",
+      "type": "Material",
+      "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+      "two_sided": "False",
+      "expressions": [
+        {
+          "type": "MaterialExpressionWorldPosition",
+          "name": "MaterialExpressionWorldPosition_0"
+        },
+        {
+          "type": "MaterialExpressionVertexNormalWS",
+          "name": "MaterialExpressionVertexNormalWS_0"
+        },
+        {
+          "type": "MaterialExpressionTextureObject",
+          "name": "MaterialExpressionTextureObject_0",
+          "texture": "<Object '/Game/Art/L2/Town/Textures/T_UnevenBrick_BaseColor.T_UnevenBrick_BaseColor' (0x000001CF09FF7800) Class 'Texture2D'>"
+        },
+        {
+          "type": "MaterialExpressionCustom",
+          "name": "MaterialExpressionCustom_0",
+          "code": "float3 w=pow(abs(N),4);w/=max(dot(w,float3(1,1,1)),.001);float3 c=Texture2DSample(Tex,TexSampler,P.yz/200).rgb*w.x+Texture2DSample(Tex,TexSampler,P.xz/200).rgb*w.y+Texture2DSample(Tex,TexSampler,P.xy/200).rgb*w.z;return c*float3(.76,.81,.88);",
+          "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>"
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": "MaterialExpressionConstant_0",
+          "r": "0.9599999785423279"
+        }
+      ],
+      "outputs": {
+        "<MaterialProperty.MP_BASE_COLOR: 5>": "<Object '/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm:MaterialExpressionCustom_0' (0x000001CF09F7B2C0) Class 'MaterialExpressionCustom'>",
+        "<MaterialProperty.MP_EMISSIVE_COLOR: 0>": "None",
+        "<MaterialProperty.MP_NORMAL: 10>": "None",
+        "<MaterialProperty.MP_ROUGHNESS: 8>": "<Object '/Game/Art/L2/Detail/Materials/M_TerraceStone_World200cm.M_TerraceStone_World200cm:MaterialExpressionConstant_0' (0x000001CE80E16C80) Class 'MaterialExpressionConstant'>"
+      }
+    },
+    {
+      "path": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow_Parent",
+      "type": "Material",
+      "shading_model": "<MaterialShadingModel.MSM_UNLIT: 0>",
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>",
+      "two_sided": "True",
+      "expressions": [
+        {
+          "type": "MaterialExpressionWorldPosition",
+          "name": "MaterialExpressionWorldPosition_0"
+        },
+        {
+          "type": "MaterialExpressionVertexNormalWS",
+          "name": "MaterialExpressionVertexNormalWS_0"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_0",
+          "parameter_name": "LightDirection",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA60F8) {r: -0.671010, g: 0.469846, b: 0.573576, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_1",
+          "parameter_name": "GrassColor",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA6278) {r: 0.160000, g: 0.280000, b: 0.045000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_2",
+          "parameter_name": "SoilColor",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA63F8) {r: 0.360000, g: 0.235000, b: 0.105000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_3",
+          "parameter_name": "WetColor",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA6578) {r: 0.150000, g: 0.105000, b: 0.055000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_0",
+          "parameter_name": "GroundMode",
+          "default_value": "0.0"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_1",
+          "parameter_name": "PatchSizeCm",
+          "default_value": "250.0"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_2",
+          "parameter_name": "PathHalfWidthCm",
+          "default_value": "145.0"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_3",
+          "parameter_name": "WetWidthCm",
+          "default_value": "115.0"
+        },
+        {
+          "type": "MaterialExpressionCustom",
+          "name": "MaterialExpressionCustom_0",
+          "code": "\nstruct FGroundPaint {\n float Hash(float2 p){return frac(sin(dot(p,float2(127.1,311.7)))*43758.5453);}\n float Noise(float2 p){float2 i=floor(p),f=frac(p);f=f*f*(3-2*f);return lerp(lerp(Hash(i),Hash(i+float2(1,0)),f.x),lerp(Hash(i+float2(0,1)),Hash(i+1),f.x),f.y);}\n float Segment(float2 p,float2 a,float2 b){float2 d=b-a;float t=saturate(dot(p-a,d)/max(dot(d,d),1));return length(p-a-d*t);}\n};\nFGroundPaint paint;float2 p=P.xy;\nfloat noise=paint.Noise(p/max(PatchSize,30));float small=paint.Noise(p/75+13);\nfloat edge=(noise-.5)*90+(small-.5)*25;\nfloat distance=100000;\nif(p.x>0){\n distance=min(distance,paint.Segment(p,float2(2350,1700),float2(2350,1350)));\n distance=min(distance,paint.Segment(p,float2(2350,1350),float2(1800,1000)));\n distance=min(distance,paint.Segment(p,float2(1800,1000),float2(1100,600)));\n distance=min(distance,paint.Segment(p,float2(1100,600),float2(1700,-150)));\n distance=min(distance,paint.Segment(p,float2(1700,-150),float2(1650,-1150)));\n}else{\n distance=min(distance,paint.Segment(p,float2(-1100,600),float2(-1450,-450)));\n distance=min(distance,paint.Segment(p,float2(-1450,-450),float2(-2150,-1450)));\n distance=min(distance,paint.Segment(p,float2(-2150,-1450),float2(-2350,-1800)));\n}\nfloat playable=(abs(p.x)<3100&&abs(p.y)<2200)?1:0;\nfloat dirt=(1-smoothstep(PathWidth-25,PathWidth+45,distance+edge))*playable;\nfloat river=abs(abs(p.x)-400);\nfloat2 q=abs(p-float2(1150,-800))-float2(475,700);\nfloat canal=abs(length(max(q,0))+min(max(q.x,q.y),0));\nfloat wet=(1-smoothstep(20,WetWidth,min(river,canal)+edge*.45))*playable;\n\n// Coherent 6.5m meadows, with sparse dry sub-patches; shared by surface and blades.\nfloat broad=paint.Noise(P.xy/max(GrassMacroScale,30)+float2(17,41));\nfloat meso=paint.Noise(P.xy/max(GrassMesoScale,20)+float2(61,7));\nfloat sun=smoothstep(.54,.63,broad);\nfloat deep=1-smoothstep(.33,.43,broad);\nfloat dry=smoothstep(.73,.82,meso)*smoothstep(.56,.66,broad);\nfloat3 grassPalette=lerp(GrassMain,GrassSun,sun);\ngrassPalette=lerp(grassPalette,GrassDeep,deep);\ngrassPalette=lerp(grassPalette,GrassDry,dry*.72);\n\nfloat3 variedGrass=Grass*lerp(float3(1,1,1),grassPalette/max(GrassMain,.01),GrassVariation);\nfloat3 base=Mode>1.5?Soil:variedGrass;\nif(Mode>.5&&Mode<1.5){base=lerp(base,Soil,dirt);base=lerp(base,Wet,wet);}\nfloat patch=step(.65,noise)-step(noise,.28);base*=1+patch*.085;\nfloat shade=dot(normalize(N),normalize(L))*.5+.5+(noise-.5)*.16;\nfloat band=step(.42,shade)+step(.76,shade);\nfloat factor=band<.5?.70:(band<1.5?.88:1.0);\nreturn max(base*factor,0);\n",
+          "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>"
+        },
+        {
+          "type": "MaterialExpressionEyeAdaptation",
+          "name": "MaterialExpressionEyeAdaptation_0"
+        },
+        {
+          "type": "MaterialExpressionDivide",
+          "name": "MaterialExpressionDivide_0"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_4",
+          "parameter_name": "GrassMain",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA66F8) {r: 0.160000, g: 0.280000, b: 0.045000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_5",
+          "parameter_name": "GrassSun",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA6878) {r: 0.260000, g: 0.360000, b: 0.055000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_6",
+          "parameter_name": "GrassDeep",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA5C78) {r: 0.065000, g: 0.170000, b: 0.045000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionVectorParameter",
+          "name": "MaterialExpressionVectorParameter_7",
+          "parameter_name": "GrassDry",
+          "default_value": "<Struct 'LinearColor' (0x000001CF09FA69F8) {r: 0.300000, g: 0.260000, b: 0.075000, a: 1.000000}>"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_4",
+          "parameter_name": "GrassMacroScale",
+          "default_value": "650.0"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_5",
+          "parameter_name": "GrassMesoScale",
+          "default_value": "220.0"
+        },
+        {
+          "type": "MaterialExpressionScalarParameter",
+          "name": "MaterialExpressionScalarParameter_6",
+          "parameter_name": "GrassVariation",
+          "default_value": "0.6499999761581421"
+        }
+      ],
+      "outputs": {
+        "<MaterialProperty.MP_BASE_COLOR: 5>": "None",
+        "<MaterialProperty.MP_EMISSIVE_COLOR: 0>": "<Object '/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow_Parent.MI_PilotMeadow_Parent:MaterialExpressionDivide_0' (0x000001CF09F7A3C0) Class 'MaterialExpressionDivide'>",
+        "<MaterialProperty.MP_NORMAL: 10>": "None",
+        "<MaterialProperty.MP_ROUGHNESS: 8>": "None"
+      }
+    },
+    {
+      "path": "/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow",
+      "type": "MaterialInstanceConstant",
+      "parent": "<Object '/Game/Art/L2/VegetationPilot/Materials/MI_PilotMeadow_Parent.MI_PilotMeadow_Parent' (0x000001CF09B9D200) Class 'Material'>"
+    },
+    {
+      "path": "/Game/Art/L2/Detail/Materials/M_RoadEdge_MudMoss",
+      "type": "Material",
+      "shading_model": "<MaterialShadingModel.MSM_DEFAULT_LIT: 1>",
+      "blend_mode": "<BlendMode.BLEND_MASKED: 1>",
+      "two_sided": "True",
+      "expressions": [
+        {
+          "type": "MaterialExpressionTextureCoordinate",
+          "name": "MaterialExpressionTextureCoordinate_0"
+        },
+        {
+          "type": "MaterialExpressionWorldPosition",
+          "name": "MaterialExpressionWorldPosition_0"
+        },
+        {
+          "type": "MaterialExpressionCustom",
+          "name": "MaterialExpressionCustom_0",
+          "code": "float n=.5+.25*sin(P.x*.013+sin(P.y*.01))+.25*sin(P.y*.022);return lerp(float3(.19,.14,.075),float3(.11,.19,.055),smoothstep(.25,.8,n));",
+          "output_type": "<CustomMaterialOutputType.CMOT_FLOAT3: 2>"
+        },
+        {
+          "type": "MaterialExpressionCustom",
+          "name": "MaterialExpressionCustom_1",
+          "code": "float n=.5+.28*sin(P.x*.029+sin(P.y*.035))+.22*sin(P.y*.044);float u=UV.x+.17*sin(P.x*.016+sin(P.y*.017)*2)+.08*sin(P.y*.04);float edge=smoothstep(0,.25,u)*(1-smoothstep(.65,1,u));return edge*(.65+n*.35);",
+          "output_type": "<CustomMaterialOutputType.CMOT_FLOAT1: 0>"
+        },
+        {
+          "type": "MaterialExpressionConstant",
+          "name": "MaterialExpressionConstant_0",
+          "r": "0.9800000190734863"
+        }
+      ],
+      "outputs": {
+        "<MaterialProperty.MP_BASE_COLOR: 5>": "<Object '/Game/Art/L2/Detail/Materials/M_RoadEdge_MudMoss.M_RoadEdge_MudMoss:MaterialExpressionCustom_0' (0x000001CF09F7CA80) Class 'MaterialExpressionCustom'>",
+        "<MaterialProperty.MP_EMISSIVE_COLOR: 0>": "None",
+        "<MaterialProperty.MP_NORMAL: 10>": "None",
+        "<MaterialProperty.MP_ROUGHNESS: 8>": "<Object '/Game/Art/L2/Detail/Materials/M_RoadEdge_MudMoss.M_RoadEdge_MudMoss:MaterialExpressionConstant_0' (0x000001CE80E178C0) Class 'MaterialExpressionConstant'>"
+      }
+    }
+  ],
+  "methods": {
+    "duplicate_material_expression": "X.duplicate_material_expression(material, material_function, expression) -> MaterialExpression\r\nDuplicates the provided material expression adding it to the same material / material function, and copying parameters.\nNote: Does not duplicate transient properties (Ex: GraphNode).\r\n\r\nArgs:\r\n    material (Material): Material asset to add an expression to\r\n    material_function (MaterialFunction): Specified if adding an expression to a MaterialFunction, used as Outer for new expression object\r\n    expression (MaterialExpression): \r\n\r\nReturns:\r\n    MaterialExpression:",
+    "get_inputs_for_material_expression": "X.get_inputs_for_material_expression(material, material_expression) -> Array[MaterialExpression]\r\nGet the set of nodes acting as inputs to a node from an active material editor\r\n\r\nArgs:\r\n    material (Material): \r\n    material_expression (MaterialExpression): \r\n\r\nReturns:\r\n    Array[MaterialExpression]:",
+    "get_material_expression_input_names": "X.get_material_expression_input_names(material_expression) -> Array[str]\r\nGet the array of input pin names for a material expression\r\n\r\nArgs:\r\n    material_expression (MaterialExpression): \r\n\r\nReturns:\r\n    Array[str]:",
+    "get_material_instance_scalar_parameter_value": "X.get_material_instance_scalar_parameter_value(instance, parameter_name, association=MaterialParameterAssociation.GLOBAL_PARAMETER) -> float\r\nGet the current scalar (float) parameter value from a Material Instance\r\n\r\nArgs:\r\n    instance (MaterialInstanceConstant): \r\n    parameter_name (Name): \r\n    association (MaterialParameterAssociation): \r\n\r\nReturns:\r\n    float:",
+    "get_material_instance_vector_parameter_value": "X.get_material_instance_vector_parameter_value(instance, parameter_name, association=MaterialParameterAssociation.GLOBAL_PARAMETER) -> LinearColor\r\nGet the current vector parameter value from a Material Instance\r\n\r\nArgs:\r\n    instance (MaterialInstanceConstant): \r\n    parameter_name (Name): \r\n    association (MaterialParameterAssociation): \r\n\r\nReturns:\r\n    LinearColor:"
+  }
+}

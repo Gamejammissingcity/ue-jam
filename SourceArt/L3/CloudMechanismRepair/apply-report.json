@@ -1,0 +1,2838 @@
+{
+  "created": [
+    {
+      "source": "WML3Block_89",
+      "label": "N2_Ledge",
+      "visual": "WML3CloudVisual_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        14.0,
+        6.43564,
+        1.14286
+      ],
+      "category": "unfinished_roof_route"
+    },
+    {
+      "source": "WML3Block_172",
+      "label": "M3_RoofTop",
+      "visual": "WML3CloudVisual_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        22.0,
+        9.90099,
+        1.14286
+      ],
+      "category": "unfinished_roof_route"
+    },
+    {
+      "source": "WML3Block_180",
+      "label": "C0_Entry",
+      "visual": "WML3CloudVisual_2",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.2,
+        2.2,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML3Block_181",
+      "label": "CloudEntryStairs_0",
+      "visual": "WML3CloudVisual_3",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_182",
+      "label": "CloudEntryStairs_1",
+      "visual": "WML3CloudVisual_4",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_183",
+      "label": "CloudEntryStairs_2",
+      "visual": "WML3CloudVisual_5",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_184",
+      "label": "CloudEntryStairs_3",
+      "visual": "WML3CloudVisual_6",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_185",
+      "label": "CloudEntryStairs_4",
+      "visual": "WML3CloudVisual_7",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_186",
+      "label": "CloudEntryStairs_5",
+      "visual": "WML3CloudVisual_8",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_187",
+      "label": "CloudEntryStairs_6",
+      "visual": "WML3CloudVisual_9",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_188",
+      "label": "CloudEntryStairs_7",
+      "visual": "WML3CloudVisual_10",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_189",
+      "label": "CloudEntryStairs_8",
+      "visual": "WML3CloudVisual_11",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_190",
+      "label": "CloudEntryStairs_9",
+      "visual": "WML3CloudVisual_12",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_191",
+      "label": "CloudEntryStairs_10",
+      "visual": "WML3CloudVisual_13",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_192",
+      "label": "CloudEntryStairs_11",
+      "visual": "WML3CloudVisual_14",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_193",
+      "label": "CloudEntryStairs_12",
+      "visual": "WML3CloudVisual_15",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_194",
+      "label": "CloudEntryStairs_13",
+      "visual": "WML3CloudVisual_16",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_195",
+      "label": "CloudEntryStairs_14",
+      "visual": "WML3CloudVisual_17",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.31714,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_cloud_entry_steps"
+    },
+    {
+      "source": "WML3Block_196",
+      "label": "C1_StableRoot",
+      "visual": "WML3CloudVisual_18",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.0,
+        2.0,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML3Block_198",
+      "label": "StairA_East_0",
+      "visual": "WML3CloudVisual_19",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_199",
+      "label": "StairA_East_1",
+      "visual": "WML3CloudVisual_20",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_200",
+      "label": "StairA_East_2",
+      "visual": "WML3CloudVisual_21",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_201",
+      "label": "StairA_East_3",
+      "visual": "WML3CloudVisual_22",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_202",
+      "label": "StairA_East_4",
+      "visual": "WML3CloudVisual_23",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_203",
+      "label": "StairA_East_5",
+      "visual": "WML3CloudVisual_24",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_204",
+      "label": "StairA_East_6",
+      "visual": "WML3CloudVisual_25",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_205",
+      "label": "StairA_East_7",
+      "visual": "WML3CloudVisual_26",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_206",
+      "label": "StairA_East_8",
+      "visual": "WML3CloudVisual_27",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_207",
+      "label": "StairA_East_9",
+      "visual": "WML3CloudVisual_28",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_208",
+      "label": "StairA_East_10",
+      "visual": "WML3CloudVisual_29",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_209",
+      "label": "StairA_East_11",
+      "visual": "WML3CloudVisual_30",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_210",
+      "label": "StairA_East_12",
+      "visual": "WML3CloudVisual_31",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_211",
+      "label": "StairA_East_13",
+      "visual": "WML3CloudVisual_32",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_212",
+      "label": "StairA_East_14",
+      "visual": "WML3CloudVisual_33",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_213",
+      "label": "StairA_East_15",
+      "visual": "WML3CloudVisual_34",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_214",
+      "label": "StairA_East_16",
+      "visual": "WML3CloudVisual_35",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_215",
+      "label": "StairA_East_17",
+      "visual": "WML3CloudVisual_36",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_216",
+      "label": "StairA_East_18",
+      "visual": "WML3CloudVisual_37",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_217",
+      "label": "StairA_East_19",
+      "visual": "WML3CloudVisual_38",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_218",
+      "label": "StairA_East_20",
+      "visual": "WML3CloudVisual_39",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.28,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_219",
+      "label": "StairA_North_0",
+      "visual": "WML3CloudVisual_40",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_220",
+      "label": "StairA_North_1",
+      "visual": "WML3CloudVisual_41",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_221",
+      "label": "StairA_North_2",
+      "visual": "WML3CloudVisual_42",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_222",
+      "label": "StairA_North_3",
+      "visual": "WML3CloudVisual_43",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_223",
+      "label": "StairA_North_4",
+      "visual": "WML3CloudVisual_44",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_224",
+      "label": "StairA_North_5",
+      "visual": "WML3CloudVisual_45",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_225",
+      "label": "StairA_North_6",
+      "visual": "WML3CloudVisual_46",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_226",
+      "label": "StairA_North_7",
+      "visual": "WML3CloudVisual_47",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_227",
+      "label": "StairA_North_8",
+      "visual": "WML3CloudVisual_48",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_228",
+      "label": "StairA_North_9",
+      "visual": "WML3CloudVisual_49",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_229",
+      "label": "StairA_North_10",
+      "visual": "WML3CloudVisual_50",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.33,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_230",
+      "label": "SupplyStable",
+      "visual": "WML3CloudVisual_51",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.2,
+        1.8,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML2CloudPiece_0",
+      "label": "L3_Recharge0",
+      "visual": "WML3CloudVisual_52",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern.SM_FrostedMintLantern",
+      "offset": [
+        0.0,
+        1e-05,
+        -12.25071
+      ],
+      "scale": [
+        1.40625,
+        1.40625,
+        1.1396
+      ],
+      "category": "moving_recharge_sphere"
+    },
+    {
+      "source": "WML2CloudPiece_1",
+      "label": "L3_Recharge1",
+      "visual": "WML3CloudVisual_53",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_FrostedMintLantern.SM_FrostedMintLantern",
+      "offset": [
+        0.0,
+        1e-05,
+        -12.25071
+      ],
+      "scale": [
+        1.40625,
+        1.40625,
+        1.1396
+      ],
+      "category": "moving_recharge_sphere"
+    },
+    {
+      "source": "WML3Block_231",
+      "label": "C2_StableRoot",
+      "visual": "WML3CloudVisual_54",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.0,
+        2.0,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML3Block_233",
+      "label": "StairB_Up_0",
+      "visual": "WML3CloudVisual_55",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_234",
+      "label": "StairB_Up_1",
+      "visual": "WML3CloudVisual_56",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_235",
+      "label": "StairB_Up_2",
+      "visual": "WML3CloudVisual_57",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_236",
+      "label": "StairB_Up_3",
+      "visual": "WML3CloudVisual_58",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_237",
+      "label": "StairB_Up_4",
+      "visual": "WML3CloudVisual_59",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_238",
+      "label": "StairB_Up_5",
+      "visual": "WML3CloudVisual_60",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_239",
+      "label": "StairB_Up_6",
+      "visual": "WML3CloudVisual_61",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_240",
+      "label": "StairB_Up_7",
+      "visual": "WML3CloudVisual_62",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_241",
+      "label": "StairB_Up_8",
+      "visual": "WML3CloudVisual_63",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_242",
+      "label": "StairB_Up_9",
+      "visual": "WML3CloudVisual_64",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_243",
+      "label": "StairB_Up_10",
+      "visual": "WML3CloudVisual_65",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_244",
+      "label": "StairB_Up_11",
+      "visual": "WML3CloudVisual_66",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_245",
+      "label": "StairB_Up_12",
+      "visual": "WML3CloudVisual_67",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_246",
+      "label": "StairB_Up_13",
+      "visual": "WML3CloudVisual_68",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_247",
+      "label": "StairB_Up_14",
+      "visual": "WML3CloudVisual_69",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_248",
+      "label": "StairB_Up_15",
+      "visual": "WML3CloudVisual_70",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_249",
+      "label": "StairB_Up_16",
+      "visual": "WML3CloudVisual_71",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_250",
+      "label": "StairB_Up_17",
+      "visual": "WML3CloudVisual_72",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        1.3,
+        0.20706,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_251",
+      "label": "StairB_Across_0",
+      "visual": "WML3CloudVisual_73",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_252",
+      "label": "StairB_Across_1",
+      "visual": "WML3CloudVisual_74",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_253",
+      "label": "StairB_Across_2",
+      "visual": "WML3CloudVisual_75",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_254",
+      "label": "StairB_Across_3",
+      "visual": "WML3CloudVisual_76",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_255",
+      "label": "StairB_Across_4",
+      "visual": "WML3CloudVisual_77",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_256",
+      "label": "StairB_Across_5",
+      "visual": "WML3CloudVisual_78",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_257",
+      "label": "StairB_Across_6",
+      "visual": "WML3CloudVisual_79",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_258",
+      "label": "StairB_Across_7",
+      "visual": "WML3CloudVisual_80",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_259",
+      "label": "StairB_Across_8",
+      "visual": "WML3CloudVisual_81",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_260",
+      "label": "StairB_Across_9",
+      "visual": "WML3CloudVisual_82",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_261",
+      "label": "StairB_Across_10",
+      "visual": "WML3CloudVisual_83",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_262",
+      "label": "StairB_Across_11",
+      "visual": "WML3CloudVisual_84",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_263",
+      "label": "StairB_Across_12",
+      "visual": "WML3CloudVisual_85",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_264",
+      "label": "StairB_Across_13",
+      "visual": "WML3CloudVisual_86",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_265",
+      "label": "StairB_Across_14",
+      "visual": "WML3CloudVisual_87",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        29.5
+      ],
+      "scale": [
+        0.37429,
+        1.3,
+        0.35
+      ],
+      "category": "unfinished_switchable_steps"
+    },
+    {
+      "source": "WML3Block_266",
+      "label": "AnchorA_Stable",
+      "visual": "WML3CloudVisual_88",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.2,
+        2.2,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML3Block_268",
+      "label": "AnchorB_Stable",
+      "visual": "WML3CloudVisual_89",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.2,
+        2.2,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML3Block_270",
+      "label": "AnchorA_Permanent_0",
+      "visual": "WML3CloudVisual_90",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_271",
+      "label": "AnchorA_Permanent_1",
+      "visual": "WML3CloudVisual_91",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_272",
+      "label": "AnchorA_Permanent_2",
+      "visual": "WML3CloudVisual_92",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_273",
+      "label": "AnchorA_Permanent_3",
+      "visual": "WML3CloudVisual_93",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_274",
+      "label": "AnchorA_Permanent_4",
+      "visual": "WML3CloudVisual_94",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_275",
+      "label": "AnchorA_Permanent_5",
+      "visual": "WML3CloudVisual_95",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_276",
+      "label": "AnchorA_Permanent_6",
+      "visual": "WML3CloudVisual_96",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_277",
+      "label": "AnchorA_Permanent_7",
+      "visual": "WML3CloudVisual_97",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_278",
+      "label": "AnchorA_Permanent_8",
+      "visual": "WML3CloudVisual_98",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_279",
+      "label": "AnchorA_Permanent_9",
+      "visual": "WML3CloudVisual_99",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_280",
+      "label": "AnchorA_Permanent_10",
+      "visual": "WML3CloudVisual_100",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_281",
+      "label": "AnchorA_Permanent_11",
+      "visual": "WML3CloudVisual_101",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_282",
+      "label": "AnchorA_Permanent_12",
+      "visual": "WML3CloudVisual_102",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_283",
+      "label": "AnchorA_Permanent_13",
+      "visual": "WML3CloudVisual_103",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_284",
+      "label": "AnchorA_Permanent_14",
+      "visual": "WML3CloudVisual_104",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_285",
+      "label": "AnchorA_Permanent_15",
+      "visual": "WML3CloudVisual_105",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_286",
+      "label": "AnchorA_Permanent_16",
+      "visual": "WML3CloudVisual_106",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_287",
+      "label": "AnchorA_Permanent_17",
+      "visual": "WML3CloudVisual_107",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_288",
+      "label": "AnchorA_Permanent_18",
+      "visual": "WML3CloudVisual_108",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_289",
+      "label": "AnchorA_Permanent_19",
+      "visual": "WML3CloudVisual_109",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_290",
+      "label": "AnchorA_Permanent_20",
+      "visual": "WML3CloudVisual_110",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        0.69294,
+        1.35157,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_291",
+      "label": "AnchorB_Permanent_0",
+      "visual": "WML3CloudVisual_111",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_292",
+      "label": "AnchorB_Permanent_1",
+      "visual": "WML3CloudVisual_112",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_293",
+      "label": "AnchorB_Permanent_2",
+      "visual": "WML3CloudVisual_113",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_294",
+      "label": "AnchorB_Permanent_3",
+      "visual": "WML3CloudVisual_114",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_295",
+      "label": "AnchorB_Permanent_4",
+      "visual": "WML3CloudVisual_115",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_296",
+      "label": "AnchorB_Permanent_5",
+      "visual": "WML3CloudVisual_116",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_297",
+      "label": "AnchorB_Permanent_6",
+      "visual": "WML3CloudVisual_117",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_298",
+      "label": "AnchorB_Permanent_7",
+      "visual": "WML3CloudVisual_118",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_299",
+      "label": "AnchorB_Permanent_8",
+      "visual": "WML3CloudVisual_119",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_300",
+      "label": "AnchorB_Permanent_9",
+      "visual": "WML3CloudVisual_120",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_301",
+      "label": "AnchorB_Permanent_10",
+      "visual": "WML3CloudVisual_121",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_302",
+      "label": "AnchorB_Permanent_11",
+      "visual": "WML3CloudVisual_122",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_303",
+      "label": "AnchorB_Permanent_12",
+      "visual": "WML3CloudVisual_123",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_304",
+      "label": "AnchorB_Permanent_13",
+      "visual": "WML3CloudVisual_124",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_305",
+      "label": "AnchorB_Permanent_14",
+      "visual": "WML3CloudVisual_125",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_306",
+      "label": "AnchorB_Permanent_15",
+      "visual": "WML3CloudVisual_126",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.3,
+        0.38,
+        0.65
+      ],
+      "category": "unfinished_permanent_bridge"
+    },
+    {
+      "source": "WML3Block_307",
+      "label": "C3_M8Stable",
+      "visual": "WML3CloudVisual_127",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "WML3Block_308",
+      "label": "TimedCloud1",
+      "visual": "WML3CloudVisual_128",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.65
+      ],
+      "category": "unfinished_timed_platform"
+    },
+    {
+      "source": "WML3Block_309",
+      "label": "TimedCloud2",
+      "visual": "WML3CloudVisual_129",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.65
+      ],
+      "category": "unfinished_timed_platform"
+    },
+    {
+      "source": "WML3Block_620",
+      "label": "TimedReturnStable",
+      "visual": "WML3CloudVisual_130",
+      "mesh": "/Game/Art/L2/CloudSample/SM_CloudPlatformSample.SM_CloudPlatformSample",
+      "offset": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.65
+      ],
+      "category": "unfinished_cloud_stable_platform"
+    },
+    {
+      "source": "StaticMeshActor_3270",
+      "label": "L3Art_Fountain_Coping-3500",
+      "visual": "WML3CloudVisual_131",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.2,
+        7.52475,
+        1.42857
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3271",
+      "label": "L3Art_Fountain_Coping3500",
+      "visual": "WML3CloudVisual_132",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.2,
+        7.52475,
+        1.42857
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3272",
+      "label": "L3Art_Fountain_Coping0-350",
+      "visual": "WML3CloudVisual_133",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        14.0,
+        0.59406,
+        1.42857
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3273",
+      "label": "L3Art_Fountain_Coping0350",
+      "visual": "WML3CloudVisual_134",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        14.0,
+        0.59406,
+        1.42857
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3274",
+      "label": "L3Art_Fountain_Stem",
+      "visual": "WML3CloudVisual_135",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        93.50017,
+        -739.25198,
+        134.7473
+      ],
+      "scale": [
+        2.92441,
+        2.64721,
+        2.56782
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3275",
+      "label": "L3Art_Fountain_Bowl220",
+      "visual": "WML3CloudVisual_136",
+      "mesh": "/Game/Art/L3/Fountain/Meshes/SM_L3FountainBasinLiner.SM_L3FountainBasinLiner",
+      "offset": [
+        0.0,
+        0.0,
+        -22.5
+      ],
+      "scale": [
+        0.46875,
+        0.46875,
+        0.64286
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3276",
+      "label": "L3Art_Fountain_Bowl400",
+      "visual": "WML3CloudVisual_137",
+      "mesh": "/Game/Art/L3/Fountain/Meshes/SM_L3FountainBasinLiner.SM_L3FountainBasinLiner",
+      "offset": [
+        0.0,
+        0.0,
+        -22.5
+      ],
+      "scale": [
+        0.3125,
+        0.3125,
+        0.64286
+      ],
+      "category": "unfinished_fountain_body"
+    },
+    {
+      "source": "StaticMeshActor_3636",
+      "label": "L3Art_Lever_Pedestal",
+      "visual": "WML3CloudVisual_138",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "offset": [
+        0.0,
+        0.0,
+        -151.25
+      ],
+      "scale": [
+        0.55556,
+        0.44444,
+        6.875
+      ],
+      "category": "unfinished_lever"
+    },
+    {
+      "source": "StaticMeshActor_3637",
+      "label": "L3Art_Lever_Pivot",
+      "visual": "WML3CloudVisual_139",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "offset": [
+        0.0,
+        0.0,
+        -1.54762
+      ],
+      "scale": [
+        1.78571,
+        0.69149,
+        0.44218
+      ],
+      "category": "unfinished_lever"
+    },
+    {
+      "source": "StaticMeshActor_3638",
+      "label": "L3Art_Lever_Handle",
+      "visual": "WML3CloudVisual_140",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        72.51354,
+        -147.8504,
+        90.98605
+      ],
+      "scale": [
+        2.45261,
+        0.52944,
+        1.15116
+      ],
+      "category": "unfinished_lever"
+    },
+    {
+      "source": "StaticMeshActor_3639",
+      "label": "L3Art_Lever_Grip",
+      "visual": "WML3CloudVisual_141",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        -13.47473,
+        -246.41733,
+        103.88908
+      ],
+      "scale": [
+        3.24934,
+        0.8824,
+        0.25678
+      ],
+      "category": "unfinished_lever"
+    },
+    {
+      "source": "StaticMeshActor_3640",
+      "label": "L3Art_Fountain_Pipe",
+      "visual": "WML3CloudVisual_142",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        259.7227,
+        -328.55644,
+        17.96631
+      ],
+      "scale": [
+        8.12336,
+        1.17654,
+        0.34238
+      ],
+      "category": "unfinished_lever_pipe"
+    },
+    {
+      "source": "StaticMeshActor_3684",
+      "label": "L3Art_R5Exit_Obelisk",
+      "visual": "WML3CloudVisual_143",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        103.88908,
+        -821.39109,
+        89.83153
+      ],
+      "scale": [
+        3.24934,
+        2.94135,
+        1.71188
+      ],
+      "category": "unfinished_exit_marker"
+    },
+    {
+      "source": "StaticMeshActor_3685",
+      "label": "L3Art_R5Exit_Crown",
+      "visual": "WML3CloudVisual_144",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "offset": [
+        0.0,
+        0.0,
+        -1.66667
+      ],
+      "scale": [
+        4.07609,
+        1.59574,
+        0.47619
+      ],
+      "category": "unfinished_exit_marker"
+    },
+    {
+      "source": "StaticMeshActor_4004",
+      "label": "L3Art_StairA_Bearing",
+      "visual": "WML3CloudVisual_145",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "offset": [
+        0.0,
+        0.0,
+        -192.5
+      ],
+      "scale": [
+        3.44444,
+        3.44444,
+        8.75
+      ],
+      "category": "unfinished_stair_bearing"
+    },
+    {
+      "source": "StaticMeshActor_4005",
+      "label": "L3Art_StairA_GearHub-360",
+      "visual": "WML3CloudVisual_146",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "offset": [
+        0.0,
+        0.0,
+        -2.38095
+      ],
+      "scale": [
+        3.84615,
+        1.48936,
+        0.68027
+      ],
+      "category": "unfinished_stair_bearing"
+    },
+    {
+      "source": "StaticMeshActor_4006",
+      "label": "L3Art_StairA_GearHub360",
+      "visual": "WML3CloudVisual_147",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "offset": [
+        0.0,
+        0.0,
+        -2.38095
+      ],
+      "scale": [
+        3.84615,
+        1.48936,
+        0.68027
+      ],
+      "category": "unfinished_stair_bearing"
+    },
+    {
+      "source": "StaticMeshActor_4007",
+      "label": "L3Art_StairB_Bearing",
+      "visual": "WML3CloudVisual_148",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "offset": [
+        0.0,
+        0.0,
+        -192.5
+      ],
+      "scale": [
+        3.44444,
+        3.44444,
+        8.75
+      ],
+      "category": "unfinished_stair_bearing"
+    },
+    {
+      "source": "StaticMeshActor_4008",
+      "label": "L3Art_StairB_GearHub-360",
+      "visual": "WML3CloudVisual_149",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "offset": [
+        0.0,
+        0.0,
+        -2.38095
+      ],
+      "scale": [
+        3.84615,
+        1.48936,
+        0.68027
+      ],
+      "category": "unfinished_stair_bearing"
+    },
+    {
+      "source": "StaticMeshActor_4009",
+      "label": "L3Art_StairB_GearHub360",
+      "visual": "WML3CloudVisual_150",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "offset": [
+        0.0,
+        0.0,
+        -2.38095
+      ],
+      "scale": [
+        3.84615,
+        1.48936,
+        0.68027
+      ],
+      "category": "unfinished_stair_bearing"
+    },
+    {
+      "source": "StaticMeshActor_4010",
+      "label": "L3Art_L3_Recharge0_Cradle",
+      "visual": "WML3CloudVisual_151",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "offset": [
+        0.0,
+        0.0,
+        -110.0
+      ],
+      "scale": [
+        1.66667,
+        1.66667,
+        5.0
+      ],
+      "category": "unfinished_recharge_mount"
+    },
+    {
+      "source": "StaticMeshActor_4011",
+      "label": "L3Art_L3_Recharge0_TrackEnd-200",
+      "visual": "WML3CloudVisual_152",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        36.36118,
+        -657.11287,
+        80.84838
+      ],
+      "scale": [
+        1.13727,
+        2.35308,
+        1.54069
+      ],
+      "category": "unfinished_recharge_mount"
+    },
+    {
+      "source": "StaticMeshActor_4012",
+      "label": "L3Art_L3_Recharge0_TrackEnd200",
+      "visual": "WML3CloudVisual_153",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        36.36118,
+        -657.11287,
+        80.84838
+      ],
+      "scale": [
+        1.13727,
+        2.35308,
+        1.54069
+      ],
+      "category": "unfinished_recharge_mount"
+    },
+    {
+      "source": "StaticMeshActor_4013",
+      "label": "L3Art_L3_Recharge1_Cradle",
+      "visual": "WML3CloudVisual_154",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "offset": [
+        0.0,
+        0.0,
+        -110.0
+      ],
+      "scale": [
+        1.66667,
+        1.66667,
+        5.0
+      ],
+      "category": "unfinished_recharge_mount"
+    },
+    {
+      "source": "StaticMeshActor_4014",
+      "label": "L3Art_L3_Recharge1_TrackEnd-200",
+      "visual": "WML3CloudVisual_155",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        36.36118,
+        -657.11287,
+        80.84838
+      ],
+      "scale": [
+        1.13727,
+        2.35308,
+        1.54069
+      ],
+      "category": "unfinished_recharge_mount"
+    },
+    {
+      "source": "StaticMeshActor_4015",
+      "label": "L3Art_L3_Recharge1_TrackEnd200",
+      "visual": "WML3CloudVisual_156",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "offset": [
+        36.36118,
+        -657.11287,
+        80.84838
+      ],
+      "scale": [
+        1.13727,
+        2.35308,
+        1.54069
+      ],
+      "category": "unfinished_recharge_mount"
+    }
+  ],
+  "hidden_originals": [
+    "N2_Ledge",
+    "M3_RoofTop",
+    "C0_Entry",
+    "CloudEntryStairs_0",
+    "CloudEntryStairs_1",
+    "CloudEntryStairs_2",
+    "CloudEntryStairs_3",
+    "CloudEntryStairs_4",
+    "CloudEntryStairs_5",
+    "CloudEntryStairs_6",
+    "CloudEntryStairs_7",
+    "CloudEntryStairs_8",
+    "CloudEntryStairs_9",
+    "CloudEntryStairs_10",
+    "CloudEntryStairs_11",
+    "CloudEntryStairs_12",
+    "CloudEntryStairs_13",
+    "CloudEntryStairs_14",
+    "C1_StableRoot",
+    "StairA_East_0",
+    "StairA_East_1",
+    "StairA_East_2",
+    "StairA_East_3",
+    "StairA_East_4",
+    "StairA_East_5",
+    "StairA_East_6",
+    "StairA_East_7",
+    "StairA_East_8",
+    "StairA_East_9",
+    "StairA_East_10",
+    "StairA_East_11",
+    "StairA_East_12",
+    "StairA_East_13",
+    "StairA_East_14",
+    "StairA_East_15",
+    "StairA_East_16",
+    "StairA_East_17",
+    "StairA_East_18",
+    "StairA_East_19",
+    "StairA_East_20",
+    "StairA_North_0",
+    "StairA_North_1",
+    "StairA_North_2",
+    "StairA_North_3",
+    "StairA_North_4",
+    "StairA_North_5",
+    "StairA_North_6",
+    "StairA_North_7",
+    "StairA_North_8",
+    "StairA_North_9",
+    "StairA_North_10",
+    "SupplyStable",
+    "L3_Recharge0",
+    "L3_Recharge1",
+    "C2_StableRoot",
+    "StairB_Up_0",
+    "StairB_Up_1",
+    "StairB_Up_2",
+    "StairB_Up_3",
+    "StairB_Up_4",
+    "StairB_Up_5",
+    "StairB_Up_6",
+    "StairB_Up_7",
+    "StairB_Up_8",
+    "StairB_Up_9",
+    "StairB_Up_10",
+    "StairB_Up_11",
+    "StairB_Up_12",
+    "StairB_Up_13",
+    "StairB_Up_14",
+    "StairB_Up_15",
+    "StairB_Up_16",
+    "StairB_Up_17",
+    "StairB_Across_0",
+    "StairB_Across_1",
+    "StairB_Across_2",
+    "StairB_Across_3",
+    "StairB_Across_4",
+    "StairB_Across_5",
+    "StairB_Across_6",
+    "StairB_Across_7",
+    "StairB_Across_8",
+    "StairB_Across_9",
+    "StairB_Across_10",
+    "StairB_Across_11",
+    "StairB_Across_12",
+    "StairB_Across_13",
+    "StairB_Across_14",
+    "AnchorA_Stable",
+    "AnchorB_Stable",
+    "AnchorA_Permanent_0",
+    "AnchorA_Permanent_1",
+    "AnchorA_Permanent_2",
+    "AnchorA_Permanent_3",
+    "AnchorA_Permanent_4",
+    "AnchorA_Permanent_5",
+    "AnchorA_Permanent_6",
+    "AnchorA_Permanent_7",
+    "AnchorA_Permanent_8",
+    "AnchorA_Permanent_9",
+    "AnchorA_Permanent_10",
+    "AnchorA_Permanent_11",
+    "AnchorA_Permanent_12",
+    "AnchorA_Permanent_13",
+    "AnchorA_Permanent_14",
+    "AnchorA_Permanent_15",
+    "AnchorA_Permanent_16",
+    "AnchorA_Permanent_17",
+    "AnchorA_Permanent_18",
+    "AnchorA_Permanent_19",
+    "AnchorA_Permanent_20",
+    "AnchorB_Permanent_0",
+    "AnchorB_Permanent_1",
+    "AnchorB_Permanent_2",
+    "AnchorB_Permanent_3",
+    "AnchorB_Permanent_4",
+    "AnchorB_Permanent_5",
+    "AnchorB_Permanent_6",
+    "AnchorB_Permanent_7",
+    "AnchorB_Permanent_8",
+    "AnchorB_Permanent_9",
+    "AnchorB_Permanent_10",
+    "AnchorB_Permanent_11",
+    "AnchorB_Permanent_12",
+    "AnchorB_Permanent_13",
+    "AnchorB_Permanent_14",
+    "AnchorB_Permanent_15",
+    "C3_M8Stable",
+    "TimedCloud1",
+    "TimedCloud2",
+    "TimedReturnStable",
+    "L3Art_Fountain_Coping-3500",
+    "L3Art_Fountain_Coping3500",
+    "L3Art_Fountain_Coping0-350",
+    "L3Art_Fountain_Coping0350",
+    "L3Art_Fountain_Stem",
+    "L3Art_Fountain_Bowl220",
+    "L3Art_Fountain_Bowl400",
+    "L3Art_Lever_Pedestal",
+    "L3Art_Lever_Pivot",
+    "L3Art_Lever_Handle",
+    "L3Art_Lever_Grip",
+    "L3Art_Fountain_Pipe",
+    "L3Art_R5Exit_Obelisk",
+    "L3Art_R5Exit_Crown",
+    "L3Art_StairA_Bearing",
+    "L3Art_StairA_GearHub-360",
+    "L3Art_StairA_GearHub360",
+    "L3Art_StairB_Bearing",
+    "L3Art_StairB_GearHub-360",
+    "L3Art_StairB_GearHub360",
+    "L3Art_L3_Recharge0_Cradle",
+    "L3Art_L3_Recharge0_TrackEnd-200",
+    "L3Art_L3_Recharge0_TrackEnd200",
+    "L3Art_L3_Recharge1_Cradle",
+    "L3Art_L3_Recharge1_TrackEnd-200",
+    "L3Art_L3_Recharge1_TrackEnd200"
+  ],
+  "actor_count_before": 4073,
+  "actor_count_after": 4230,
+  "original_properties_preserved": true,
+  "other_maps_preserved": true,
+  "backup": "C:\\Users\\tiany\\.codex-clean\\worktrees\\l3-public-interfaces\\ue-gj\\Saved\\Backups\\L3_BeforeCloudMechanismRepair.umap",
+  "map_sha256": "aea95796212a9f7a2197fca6aa1157c4b86b3229dff45177ff2d06f261098e82"
+}

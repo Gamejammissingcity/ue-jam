@@ -1,4 +1,7 @@
 #include "WML3Maze.h"
+#include "WML3FountainVisual.h"
+#include "WML3DeliveredSwitch.h"
+#include "EngineUtils.h"
 #include "Components/StaticMeshComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
 
@@ -43,21 +46,26 @@ bool AWML3MazeDirector::CanEnterExit() const {
  return Exit&&Exit->Kind==EWMKind::Exit&&Exit->Active(Quest)&&Exit->Contains(Quest->Player()->GetActorLocation())&&!Quest->Player()->GetCharacterMovement()->IsFalling();
 }
 void AWML3MazeDirector::MechanismAudit() {
+ auto CheckVisual=[this](const TCHAR* State){int Count=0;for(TActorIterator<AWML3FountainVisual> I(GetWorld());I;++I){++Count;I->Audit(State);}Verify(Count==1,TEXT("L3 fountain visual coverage"));int SwitchCount=0;for(TActorIterator<AWML3DeliveredSwitch> S(GetWorld());S;++S){++SwitchCount;S->Audit(State);}Verify(SwitchCount==1,TEXT("L3 delivered switch coverage"));};
  auto* Water=Block("FountainWater");Verify(Water!=nullptr,TEXT("L3 fountain water actor exists"));
  auto* P=Quest->Player();const auto OriginalFlags=Quest->State()->Flags;const auto OriginalWorld=Quest->World;const float OriginalTime=Quest->MechanismTime;
  Quest->World=EWMWorld::Reality;Quest->MechanismTime=-1;Quest->State()->Flags.Remove("L3_FountainStarted");Quest->State()->Flags.Remove("L3_M5Active");Refresh();
+ CheckVisual(TEXT("IDLE"));
  Verify(StartFountain(),TEXT("L3 fountain lever starts continuous water rise"));AdvanceFountain(1.2f);
+ CheckVisual(TEXT("RISING"));
  const float Before=Quest->MechanismTime;const int32 Revision=Quest->State()->Revision;
  Verify(!StartFountain()&&Quest->MechanismTime==Before&&Quest->State()->Revision==Revision,TEXT("L3 repeated lever preserves running water and state revision"));
  Verify(FMath::IsNearlyEqual(GetFountainProgress(),.4f)&&!IsMirrorAvailable("M5")&&!Has("L3_M5Active"),TEXT("L3 rising water keeps mirror locked with continuous progress"));
  Verify(Water&&!Water->IsHidden()&&!Water->GetActorEnableCollision()&&Water->Mesh->GetCollisionEnabled()==ECollisionEnabled::NoCollision&&FMath::IsNearlyEqual(Water->GetActorLocation().Z,FountainHighPoint.Z-42),TEXT("L3 rising water position and no collision match template"));
- Quest->bPaused=true;AdvanceFountain(1);Verify(Quest->MechanismTime==Before,TEXT("L3 paused water retains exact timeline"));Quest->bPaused=false;
+ Quest->bPaused=true;AdvanceFountain(1);Verify(Quest->MechanismTime==Before,TEXT("L3 paused water retains exact timeline"));CheckVisual(TEXT("PAUSED"));Quest->bPaused=false;
  AdvanceFountain(1.8f);Verify(Has("L3_M5Active")&&GetFountainProgress()==1&&Quest->MechanismTime==-1&&IsMirrorAvailable("M5"),TEXT("L3 mirror unlocks only at full fountain height"));
+ CheckVisual(TEXT("FULL"));
  const int32 CompletedRevision=Quest->State()->Revision;Verify(!StartFountain()&&Quest->State()->Revision==CompletedRevision,TEXT("L3 completed fountain cannot restart"));
  for(int W=0;W<2;++W){Quest->World=W==0?EWMWorld::Reality:EWMWorld::Memory;Quest->ApplyWorld();Refresh();
   for(FName Id:{FName("BrokenArch"),FName("ClosedMarket")}){
    auto* B=Block(Id);const bool On=W==0;Verify(B&&B->bEnabled==On&&B->IsHidden()!=On&&B->GetActorEnableCollision()==On,TEXT("L3 world blocker visibility and collision: ")+Id.ToString()+FString::FromInt(W));
   }
+  CheckVisual(W==0?TEXT("REALITY"):TEXT("MEMORY"));
   Verify(Water->IsHidden()==(W==1)&&!Water->GetActorEnableCollision(),TEXT("L3 fountain world visibility never enables water collision"));
  }
  Quest->World=EWMWorld::Reality;for(FName Key:ExitRequirements())Set(Key);Refresh();

@@ -1,0 +1,11 @@
+{
+  "file": "WoodenSignCore.glb",
+  "source": "WoodenSign.glb",
+  "author": "iPoly3D",
+  "license": "CC0 1.0",
+  "changes": "Retain original Dark Wood and Light Wood primitives; remove decorative Herbs and Rocks only",
+  "triangles": 92,
+  "materials": 2,
+  "source_triangles": 298,
+  "sha256": "03acc24e2f453f40127b0e931313ec58f07a026ff353ea7979c5179bee5fb012"
+}

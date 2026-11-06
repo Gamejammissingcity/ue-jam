@@ -1,0 +1,4038 @@
+{
+  "new_actors": 236,
+  "arch_parts": 189,
+  "market_parts": 47,
+  "source_commit": "7c5c180",
+  "retired_visuals": [
+    "BrokenArch",
+    "ClosedMarket"
+  ],
+  "protected_original_actors": 3190,
+  "original_gameplay_unchanged": true,
+  "vegetation_instances": 17034,
+  "foundation_instances": 2254,
+  "protected_maps": {
+    "Content\\WaterMirrorTown\\Levels\\L1\\L1_BrokenBridge.umap": "62a02a05a4c4d2e57af0cf000ffc65c5938e30a667f7bb84ed454ed638e2b6d6",
+    "Content\\WaterMirrorTown\\Levels\\L2\\L2_Apothecary.umap": "8ae509fceda8434124e087682e7531062f023aeb24ed78bb5a3d308ba5ac2e90"
+  },
+  "actors": [
+    {
+      "actor": "L3ArchMarket_Pier_-1_0_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4158.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_0_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4252.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_0_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4346.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_0_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4440.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_1_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4158.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_1_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4252.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_1_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4346.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_1_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4440.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_2_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4158.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_2_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4252.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_2_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4346.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_2_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4440.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_3_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4158.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_3_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4252.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_3_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4346.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_3_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4440.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_4_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4158.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_4_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4252.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_4_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4346.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_4_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4440.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_5_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4158.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_5_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4252.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_5_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4346.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_5_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4440.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_6_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4158.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_6_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4252.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_6_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4346.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_6_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4440.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_7_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4158.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_7_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4252.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_7_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4346.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_7_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4440.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_8_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4158.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_8_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4252.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_8_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4346.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_8_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4440.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_9_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4158.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_9_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4252.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_9_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4346.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_9_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4440.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_10_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4158.12739,
+        810.54338
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_10_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4252.12739,
+        810.54338
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_10_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4346.12739,
+        810.54338
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_10_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4547.18236,
+        4440.12739,
+        810.54338
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_11_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4158.12739,
+        887.51385
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_11_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4252.12739,
+        887.51385
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_11_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4346.12739,
+        887.51385
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_-1_11_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4559.18236,
+        4440.12739,
+        887.51385
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_0_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4158.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_0_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4252.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_0_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4346.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_0_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4440.12739,
+        40.83864
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_1_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4158.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_1_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4252.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_1_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4346.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_1_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4440.12739,
+        117.80912
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_2_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4158.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_2_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4252.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_2_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4346.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_2_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4440.12739,
+        194.77959
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_3_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4158.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_3_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4252.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_3_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4346.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_3_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4440.12739,
+        271.75006
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_4_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4158.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_4_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4252.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_4_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4346.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_4_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4440.12739,
+        348.72054
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_5_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4158.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_5_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4252.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_5_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4346.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_5_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4440.12739,
+        425.69101
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_6_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4158.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_6_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4252.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_6_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4346.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_6_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4440.12739,
+        502.66148
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_7_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4158.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_7_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4252.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_7_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4346.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_7_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4440.12739,
+        579.63196
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_8_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4158.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_8_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4252.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_8_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4346.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_8_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5237.18236,
+        4440.12739,
+        656.60243
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_9_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4158.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_9_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4252.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_9_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4346.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Pier_1_9_3",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5249.18236,
+        4440.12739,
+        733.5729
+      ],
+      "scale": 3.7,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_0_-105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5183.41166,
+        4195.1205,
+        739.27292
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -70.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_0_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5183.41166,
+        4300.1205,
+        739.27292
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -70.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_0_105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5183.41166,
+        4405.1205,
+        739.27292
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -70.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_1_-105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5146.583,
+        4195.1205,
+        810.18678
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -55.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_1_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5146.583,
+        4300.1205,
+        810.18678
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -55.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_1_105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5146.583,
+        4405.1205,
+        810.18678
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -55.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_2_-105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5092.95012,
+        4195.1205,
+        864.39157
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -40.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_2_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5092.95012,
+        4300.1205,
+        864.39157
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -40.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_2_105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5092.95012,
+        4405.1205,
+        864.39157
+      ],
+      "scale": 3.5,
+      "rotation": [
+        -40.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_3_-105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4704.41562,
+        4195.1205,
+        862.18117
+      ],
+      "scale": 3.5,
+      "rotation": [
+        40.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_3_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4704.41562,
+        4300.1205,
+        862.18117
+      ],
+      "scale": 3.5,
+      "rotation": [
+        40.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_3_105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4704.41562,
+        4405.1205,
+        862.18117
+      ],
+      "scale": 3.5,
+      "rotation": [
+        40.00000000000001,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_4_-105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4651.44459,
+        4195.1205,
+        807.3699
+      ],
+      "scale": 3.5,
+      "rotation": [
+        55.000000000000014,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_4_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4651.44459,
+        4300.1205,
+        807.3699
+      ],
+      "scale": 3.5,
+      "rotation": [
+        55.000000000000014,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_4_105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4651.44459,
+        4405.1205,
+        807.3699
+      ],
+      "scale": 3.5,
+      "rotation": [
+        55.000000000000014,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_5_-105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4615.41221,
+        4195.1205,
+        736.04153
+      ],
+      "scale": 3.5,
+      "rotation": [
+        70.0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_5_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4615.41221,
+        4300.1205,
+        736.04153
+      ],
+      "scale": 3.5,
+      "rotation": [
+        70.0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ArchVoussoir_5_105",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4615.41221,
+        4405.1205,
+        736.04153
+      ],
+      "scale": 3.5,
+      "rotation": [
+        70.0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_-2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4696.3222,
+        4184.62458,
+        41.63573
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -3.1004765333936746,
+        2.9227650213778205,
+        -4.8952470498379865
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_-2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4678.50479,
+        4326.33376,
+        39.58659
+      ],
+      "scale": 3.2,
+      "rotation": [
+        2.0653084186180823,
+        14.00011911850818,
+        3.475451404784666
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_-2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4680.54502,
+        4437.86671,
+        51.4838
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.319873968076433,
+        15.428564517309333,
+        8.984488742777533
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_-1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4786.07885,
+        4190.83135,
+        43.55137
+      ],
+      "scale": 3.2,
+      "rotation": [
+        4.938181443092496,
+        10.733423671909101,
+        5.639172236806472
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_-1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4785.47223,
+        4316.71874,
+        43.39648
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -5.012226960764321,
+        -12.44463324639878,
+        4.860519560313499
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_-1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4790.09793,
+        4440.15165,
+        35.45169
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -0.04906156870160494,
+        0.8274311497690228,
+        -0.11873155131248936
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_0_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4899.47288,
+        4198.58741,
+        46.03422
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -7.645267771612514,
+        -2.682105362910548,
+        -5.200841101699682
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_0_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4890.53422,
+        4314.80534,
+        46.0333
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.129626400606629,
+        14.494685625492455,
+        0.5868817245954308
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_0_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4903.52498,
+        4440.49651,
+        43.52106
+      ],
+      "scale": 3.2,
+      "rotation": [
+        7.531601878072536,
+        -4.7527049794481115,
+        -2.142882973899356
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4994.79347,
+        4195.68495,
+        46.20392
+      ],
+      "scale": 3.2,
+      "rotation": [
+        8.370488549636441,
+        15.576747779817747,
+        5.20516774073576
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4990.68973,
+        4324.7031,
+        39.28038
+      ],
+      "scale": 3.2,
+      "rotation": [
+        0.814823667271888,
+        1.650482490052024,
+        4.775173410400495
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5013.13259,
+        4438.87875,
+        47.4564
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.041010480276945,
+        0.248127724568576,
+        -2.823244796811836
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5104.66936,
+        4194.13241,
+        45.88484
+      ],
+      "scale": 3.2,
+      "rotation": [
+        5.284156680004866,
+        1.1727678502704286,
+        -8.911864777781377
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5117.87139,
+        4315.94587,
+        49.01495
+      ],
+      "scale": 3.2,
+      "rotation": [
+        9.996723420262576,
+        -13.969090422133068,
+        -7.570254943416202
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_0_2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5111.51835,
+        4437.17932,
+        42.83992
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -4.5278932520354624,
+        15.746341088683483,
+        -4.669493111065629
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_-2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4689.28899,
+        4184.11191,
+        113.27256
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -4.97999149920764,
+        5.875580740178414,
+        4.713830157932319
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_-2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4693.4893,
+        4312.86415,
+        110.13153
+      ],
+      "scale": 3.2,
+      "rotation": [
+        2.27645991873905,
+        0.9303262530847647,
+        4.013852514450754
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_-2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4691.33246,
+        4445.56787,
+        107.68455
+      ],
+      "scale": 3.2,
+      "rotation": [
+        1.5002574261550414,
+        1.8309268038751831,
+        1.4083017898056536
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_-1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4800.6471,
+        4195.09098,
+        111.71736
+      ],
+      "scale": 3.2,
+      "rotation": [
+        5.612812614696125,
+        3.0913172511349387,
+        1.9207609467180617
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_-1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4797.97698,
+        4316.47961,
+        108.97357
+      ],
+      "scale": 3.2,
+      "rotation": [
+        1.0030299789484172,
+        7.888088062999159,
+        4.031530700456878
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_-1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4793.55566,
+        4440.64945,
+        112.26479
+      ],
+      "scale": 3.2,
+      "rotation": [
+        3.2040409905969724,
+        -13.219822716825082,
+        -6.002139374420045
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_0_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4910.14253,
+        4187.14789,
+        110.60409
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -0.3277762819364334,
+        -12.183613921506765,
+        7.584490785177145
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_0_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4903.29368,
+        4313.45593,
+        118.66437
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -8.72820563369423,
+        15.540624858172489,
+        -7.902778663389881
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_0_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4899.80428,
+        4439.6317,
+        113.28822
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -5.681850347500925,
+        -0.8824021467722822,
+        3.732346830732503
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5001.44557,
+        4197.03206,
+        116.72492
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -7.869392604645584,
+        10.749979326815389,
+        6.014934284307541
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5000.9144,
+        4323.43534,
+        119.46021
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.38345039616662,
+        -9.609696779665288,
+        -5.496541392939967
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4996.94448,
+        4446.94159,
+        114.39461
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -3.6154354080634707,
+        -9.73715983176433,
+        8.596439690591499
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5094.38442,
+        4186.32804,
+        117.07662
+      ],
+      "scale": 3.2,
+      "rotation": [
+        9.120922801816747,
+        9.684766058951983,
+        -5.576846811594525
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5096.78957,
+        4316.94271,
+        110.01551
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -1.1464776714354077,
+        3.1335524673876236,
+        -5.314025903616026
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_1_2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5115.5969,
+        4432.8352,
+        111.20787
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -0.4825293710603802,
+        -4.526109750755673,
+        8.330345138345479
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_-2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4688.23279,
+        4182.88446,
+        179.89761
+      ],
+      "scale": 3.2,
+      "rotation": [
+        3.647832130453244,
+        -5.1763200188030964,
+        -1.7852866091820463
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_-2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4691.68441,
+        4312.36973,
+        178.78849
+      ],
+      "scale": 3.2,
+      "rotation": [
+        1.22813203728591,
+        2.6708879463191444,
+        3.4311182829702354
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_-2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4693.99863,
+        4440.70015,
+        188.47027
+      ],
+      "scale": 3.2,
+      "rotation": [
+        9.067562879494332,
+        -11.173999610238557,
+        7.96240498036844
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_-1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4783.27152,
+        4185.33402,
+        180.9635
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -4.3850942305000835,
+        9.48376328688689,
+        -2.0343616674103098
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_-1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4801.98968,
+        4310.75114,
+        188.24688
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -7.841766741305728,
+        11.126629545408392,
+        -8.507976047044599
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_-1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4806.83885,
+        4445.68054,
+        187.57246
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.58919123108517,
+        9.633479307960332,
+        -2.2954896513507865
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_0_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4893.13748,
+        4193.05108,
+        189.04092
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -10.657338191801875,
+        -10.695868671280515,
+        -5.806245849046615
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_0_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4897.73876,
+        4311.7227,
+        184.86653
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -3.829317768056189,
+        -3.305051861663273,
+        -8.993807037950667
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_0_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4891.98246,
+        4439.7441,
+        185.05569
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -5.001474081908727,
+        8.537238470351195,
+        7.537272848660859
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4991.729,
+        4190.27154,
+        184.35457
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -4.561448268755547,
+        -8.07857849329789,
+        7.059809570741695
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5011.89259,
+        4328.60959,
+        181.33884
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -1.4587191227822895,
+        8.148373477638486,
+        6.971993167825234
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4996.39599,
+        4446.34971,
+        190.37473
+      ],
+      "scale": 3.2,
+      "rotation": [
+        11.64100169674682,
+        -8.379324911925721,
+        7.722623790334886
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5095.42932,
+        4182.66731,
+        188.88487
+      ],
+      "scale": 3.2,
+      "rotation": [
+        11.098712302614452,
+        -10.568033907122313,
+        5.964478460342795
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5104.50673,
+        4311.98126,
+        184.03077
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -6.149169802012553,
+        -0.5089567165940956,
+        -4.190140802341921
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_2_2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5112.29159,
+        4433.5536,
+        185.81174
+      ],
+      "scale": 3.2,
+      "rotation": [
+        5.722323087531411,
+        -14.933218777623487,
+        8.208388548001807
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_-2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4686.46225,
+        4182.93632,
+        254.72025
+      ],
+      "scale": 3.2,
+      "rotation": [
+        10.588181995500307,
+        14.07888459904235,
+        0.18858648083829088
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_-2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4684.4064,
+        4327.03179,
+        254.44279
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -5.768095716696149,
+        14.985437107862605,
+        -5.374312400919242
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_-2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4695.19253,
+        4433.18808,
+        250.37889
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -0.4590176182090957,
+        -8.079191623047777,
+        7.005379138615446
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_-1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4799.95606,
+        4191.04782,
+        250.01202
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -3.2025946457490004,
+        -6.993121290975608,
+        2.298385194746233
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_-1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4794.44086,
+        4325.73857,
+        253.76619
+      ],
+      "scale": 3.2,
+      "rotation": [
+        4.5543874413786725,
+        -11.929815769948618,
+        -6.481487506056886
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_-1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4804.60692,
+        4442.87351,
+        254.24503
+      ],
+      "scale": 3.2,
+      "rotation": [
+        9.141751500454866,
+        3.4371726895731705,
+        1.229071723714478
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_0_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4901.43758,
+        4198.36903,
+        258.90579
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -9.038027705227423,
+        -7.30674443796153,
+        7.904967838440015
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_0_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4906.88428,
+        4326.84392,
+        256.49501
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -5.964946785696599,
+        4.2212083971318926,
+        -8.402195266216754
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_0_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4887.74331,
+        4435.26622,
+        261.3044
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.864298295323673,
+        -1.4720387406079283,
+        7.908523440625704
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5012.4,
+        4182.04193,
+        255.17497
+      ],
+      "scale": 3.2,
+      "rotation": [
+        11.103968825055215,
+        9.784911133849285,
+        0.2469029826294431
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5013.07874,
+        4318.68443,
+        261.10228
+      ],
+      "scale": 3.2,
+      "rotation": [
+        11.706810733129515,
+        11.166931216915316,
+        8.87330352039401
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5005.6207,
+        4448.24818,
+        252.51207
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -6.809622448584649,
+        -15.705525459415327,
+        -1.0110427098449932
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_2_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5098.81632,
+        4193.87388,
+        254.67926
+      ],
+      "scale": 3.2,
+      "rotation": [
+        8.117131297227857,
+        5.5448374683000665,
+        -3.1441153314851915
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_2_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5113.8626,
+        4321.57051,
+        253.06869
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -3.0545313526097075,
+        -9.024585896813946,
+        -7.2375622213673765
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_3_2_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5116.42305,
+        4433.63645,
+        250.7925
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -4.897488199945992,
+        -9.322365034409337,
+        -1.077875879420228
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_-1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4788.02184,
+        4198.48413,
+        322.63599
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -5.984523069408421,
+        6.802917143982246,
+        -2.3078092691417114
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_-1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4791.18391,
+        4322.48368,
+        318.9771
+      ],
+      "scale": 3.2,
+      "rotation": [
+        0.029198395260188192,
+        -7.433038537721789,
+        -5.414656740970626
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_-1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4791.96318,
+        4437.15025,
+        321.70459
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -3.3635214372617135,
+        14.784838639902716,
+        -4.613733227607
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_0_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4893.93667,
+        4195.67154,
+        317.0908
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -0.9189331030489143,
+        -13.682339168086568,
+        1.251548550563843
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_0_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4891.71399,
+        4313.34054,
+        327.37509
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -10.231539341088768,
+        -15.71560197536105,
+        -3.7587183153481476
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_0_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4887.22427,
+        4436.99023,
+        323.28186
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -4.416632566828687,
+        -11.143975796887801,
+        -5.521516782617374
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4996.13786,
+        4182.33939,
+        317.39017
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -1.83699464233651,
+        -8.387409076631318,
+        0.38208587509312686
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4995.56257,
+        4328.32196,
+        321.97174
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -2.292468950511516,
+        4.168652209733953,
+        -6.647257929946948
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_4_1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4995.09086,
+        4448.67318,
+        317.14863
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -0.7634855299730372,
+        -13.232594809943038,
+        1.5607862734869808
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_-1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4803.66613,
+        4197.55553,
+        392.1665
+      ],
+      "scale": 3.2,
+      "rotation": [
+        4.7656049245173655,
+        -14.798496657837223,
+        3.717187862866016
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_-1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4805.0267,
+        4320.05288,
+        388.5865
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -1.5423669397964392,
+        -12.804295889676261,
+        2.56233822517342
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_-1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4799.09108,
+        4447.25635,
+        399.17541
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.440992880597326,
+        1.955657354319115,
+        -4.966764123524218
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_0_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4902.36934,
+        4198.08587,
+        392.35576
+      ],
+      "scale": 3.2,
+      "rotation": [
+        6.79208763076506,
+        5.250122365795029,
+        1.357675532435664
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_0_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4900.83651,
+        4314.6966,
+        396.50469
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -11.958699486388216,
+        -3.9172869797971295,
+        -0.24370527761067073
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_0_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4886.76582,
+        4445.90792,
+        394.89802
+      ],
+      "scale": 3.2,
+      "rotation": [
+        7.53904343066684,
+        3.3945236433028896,
+        -4.221443018673149
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_1_-110",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5008.85543,
+        4181.86507,
+        389.32166
+      ],
+      "scale": 3.2,
+      "rotation": [
+        2.2402888393646556,
+        -1.6992893968979956,
+        2.8332994101215245
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_1_20",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4994.67471,
+        4321.52957,
+        397.82468
+      ],
+      "scale": 3.2,
+      "rotation": [
+        -9.388175061329633,
+        8.915818339339971,
+        5.638093178494586
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Rubble_5_1_140",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5012.07379,
+        4433.89897,
+        393.05058
+      ],
+      "scale": 3.2,
+      "rotation": [
+        3.162221172790293,
+        -3.7469581256800666,
+        7.368970249387644
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FallenLintel_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4707.60758,
+        4295.99892,
+        506.94869
+      ],
+      "scale": 5.0,
+      "rotation": [
+        0,
+        -4,
+        12
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FallenLintel_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        4897.54373,
+        4295.28303,
+        497.33039
+      ],
+      "scale": 5.0,
+      "rotation": [
+        0,
+        0,
+        2
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FallenLintel_2",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Brick1.SM_Prop_Brick1",
+      "position": [
+        5087.5687,
+        4294.55718,
+        503.37833
+      ],
+      "scale": 5.0,
+      "rotation": [
+        0,
+        4,
+        -8
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_TimberBrace_0",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support.SM_Prop_Support",
+      "position": [
+        4815.50191,
+        4125.00001,
+        -70.65145
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_TimberBrace_1",
+      "owner": "BrokenArch",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support.SM_Prop_Support",
+      "position": [
+        5245.50191,
+        4125.00001,
+        -70.65145
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Stall_0_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.SM_Stall_Empty",
+      "position": [
+        4290.0,
+        2145.964,
+        0.8576
+      ],
+      "scale": 1.78,
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_EmptyTray_0_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.SM_FarmCrate_Empty",
+      "position": [
+        4310.0,
+        2090.0,
+        110.23796
+      ],
+      "scale": 1.4,
+      "rotation": [
+        0,
+        -8,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Stall_0_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.SM_Stall_Empty",
+      "position": [
+        4700.0,
+        2145.964,
+        0.8576
+      ],
+      "scale": 1.78,
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_EmptyTray_0_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.SM_FarmCrate_Empty",
+      "position": [
+        4720.0,
+        2090.0,
+        110.23796
+      ],
+      "scale": 1.4,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Stall_0_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.SM_Stall_Empty",
+      "position": [
+        5110.0,
+        2145.964,
+        0.8576
+      ],
+      "scale": 1.78,
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_EmptyTray_0_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.SM_FarmCrate_Empty",
+      "position": [
+        5130.0,
+        2090.0,
+        110.23796
+      ],
+      "scale": 1.4,
+      "rotation": [
+        0,
+        8,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Stall_1_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.SM_Stall_Empty",
+      "position": [
+        4290.0,
+        2484.036,
+        0.8576
+      ],
+      "scale": 1.78,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_EmptyTray_1_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.SM_FarmCrate_Empty",
+      "position": [
+        4310.0,
+        2430.0,
+        110.23796
+      ],
+      "scale": 1.4,
+      "rotation": [
+        0,
+        -8,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Stall_1_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.SM_Stall_Empty",
+      "position": [
+        4700.0,
+        2484.036,
+        0.8576
+      ],
+      "scale": 1.78,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_EmptyTray_1_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.SM_FarmCrate_Empty",
+      "position": [
+        4720.0,
+        2430.0,
+        110.23796
+      ],
+      "scale": 1.4,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Stall_1_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Stall_Empty.SM_Stall_Empty",
+      "position": [
+        5110.0,
+        2484.036,
+        0.8576
+      ],
+      "scale": 1.78,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_EmptyTray_1_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_FarmCrate_Empty.SM_FarmCrate_Empty",
+      "position": [
+        5130.0,
+        2430.0,
+        110.23796
+      ],
+      "scale": 1.4,
+      "rotation": [
+        0,
+        8,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_0_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4225.85696,
+        1966.29478,
+        7.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -6.827822991330297,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_0_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4224.38384,
+        1963.27376,
+        139.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        7.398681669520467,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_0_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4228.64363,
+        1960.80568,
+        271.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -3.1638756998233326,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_1_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4474.29375,
+        1966.16996,
+        7.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        3.5247533753668954,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_1_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4465.79742,
+        1958.95018,
+        139.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -5.6704208530393725,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_2_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4695.82076,
+        1954.09243,
+        7.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -3.7785288880754866,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_2_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4693.5714,
+        1953.07878,
+        139.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -4.963128500711369,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_2_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4711.29396,
+        1959.77793,
+        271.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        0.6729852999091896,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_3_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4924.01305,
+        1959.16731,
+        7.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -2.24086813532333,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_3_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        4938.05915,
+        1953.54604,
+        139.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -6.830360402114133,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_4_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        5158.78491,
+        1966.45361,
+        7.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        0.7598149891960215,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_4_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        5180.27575,
+        1961.85689,
+        139.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -4.578984466112837,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Cargo_4_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Crate_Wooden.SM_Crate_Wooden",
+      "position": [
+        5170.16818,
+        1958.61278,
+        271.60259
+      ],
+      "scale": 1.45,
+      "rotation": [
+        0,
+        -4.559149545971357,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Barrel_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel.SM_Barrel",
+      "position": [
+        4180.00001,
+        2360.00001,
+        -0.51551
+      ],
+      "scale": 1.5,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Barrel_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel.SM_Barrel",
+      "position": [
+        4430.00001,
+        2640.00001,
+        -0.51551
+      ],
+      "scale": 1.5,
+      "rotation": [
+        0,
+        31,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_BarrelTop_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel.SM_Barrel",
+      "position": [
+        4430.00001,
+        2640.00001,
+        133.53605
+      ],
+      "scale": 1.35,
+      "rotation": [
+        0,
+        21,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Barrel_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel.SM_Barrel",
+      "position": [
+        4970.0,
+        2640.00001,
+        -0.51551
+      ],
+      "scale": 1.5,
+      "rotation": [
+        0,
+        62,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_BarrelTop_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel.SM_Barrel",
+      "position": [
+        4970.0,
+        2640.00001,
+        133.53605
+      ],
+      "scale": 1.35,
+      "rotation": [
+        0,
+        42,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Barrel_3",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Barrel.SM_Barrel",
+      "position": [
+        5219.99999,
+        2360.00001,
+        -0.51551
+      ],
+      "scale": 1.5,
+      "rotation": [
+        0,
+        93,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FrontFence_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4239.9317,
+        1875.0,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FrontFence_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4469.9317,
+        1875.0,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FrontFence_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4699.9317,
+        1875.0,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FrontFence_3",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4929.9317,
+        1875.0,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_FrontFence_4",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        5159.9317,
+        1875.0,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_SideFence_-1_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4080.0,
+        2079.9317,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_SideFence_-1_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4080.0,
+        2319.9317,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_SideFence_-1_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        4080.0,
+        2559.9317,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_SideFence_1_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        5320.0,
+        2079.9317,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_SideFence_1_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        5320.0,
+        2319.9317,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_SideFence_1_2",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_WoodenFence_Single.SM_Prop_WoodenFence_Single",
+      "position": [
+        5320.0,
+        2559.9317,
+        3.22079
+      ],
+      "scale": 1.14,
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_GateFrame",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "position": [
+        4699.79157,
+        2258.00199,
+        2.26439
+      ],
+      "scale": 2.65,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ClosedSideBrace_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support.SM_Prop_Support",
+      "position": [
+        4140.00001,
+        1915.99789,
+        -48.82229
+      ],
+      "scale": 1.6,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_ClosedSideBrace_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Prop_Support.SM_Prop_Support",
+      "position": [
+        5259.99999,
+        2204.00211,
+        -48.82229
+      ],
+      "scale": 1.6,
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Lantern_0",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Lantern_Wall.SM_Lantern_Wall",
+      "position": [
+        4380.0,
+        2120.01798,
+        301.81623
+      ],
+      "scale": 1.0,
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "within_blocker_bounds": true
+    },
+    {
+      "actor": "L3ArchMarket_Lantern_1",
+      "owner": "ClosedMarket",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Lantern_Wall.SM_Lantern_Wall",
+      "position": [
+        5020.0,
+        2120.01798,
+        301.81623
+      ],
+      "scale": 1.0,
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "within_blocker_bounds": true
+    }
+  ],
+  "painted_materials": {
+    "Stone": "/Game/Art/L3/ArchMarket/Materials/MI_PaintedStone.MI_PaintedStone",
+    "Wood": "/Game/Art/L3/ArchMarket/Materials/MI_PaintedWood.MI_PaintedWood",
+    "Metal": "/Game/Art/L3/ArchMarket/Materials/MI_PaintedMetal.MI_PaintedMetal"
+  },
+  "readability_material_slots_updated": 251
+}

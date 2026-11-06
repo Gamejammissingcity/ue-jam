@@ -1,0 +1,31 @@
+import unreal as u,json,ast,hashlib,shutil
+from pathlib import Path
+R=Path(u.Paths.project_dir()).resolve();O=R/'SourceArt/L3/SignTextures20261106';BASE='/Game/Art/L3/SignTextures20261106';ed=u.get_editor_subsystem(u.LevelEditorSubsystem);sc=u.get_editor_subsystem(u.EditorActorSubsystem);ae=u.get_editor_subsystem(u.EditorAssetSubsystem);tools=u.AssetToolsHelpers.get_asset_tools();lib=u.MaterialEditingLibrary
+assert ed.load_level('/Game/WaterMirrorTown/Levels/L3/L3_MemoryMaze');actors=list(sc.get_all_level_actors());assert not any(a.actor_has_tag('L3_SignTexture') for a in actors)
+for script,names in [('ApplyL3ReusableArt.py',('xyz','sig','load')),('ApplyL3ArchiveInterior.py',('fullsig','norm')),('ApplyL3L1TreePalette.py',('instances_snapshot',))]:
+ tree=ast.parse((R/'Scripts'/script).read_text('utf-8-sig'));exec(compile(ast.Module(body=[n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name in names],type_ignores=[]),script,'exec'))
+for a in actors:fullsig(a)
+before={a.get_name():fullsig(a) for a in actors};snap=instances_snapshot(actors);byname={a.get_name():a for a in actors};mp=R/'Content/WaterMirrorTown/Levels/L3/L3_MemoryMaze.umap';backup=R/'Saved/Backups/L3_BeforeSignTextures20261106.umap'
+assert not backup.exists();shutil.copy2(mp,backup)
+protected={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for folder in ['Content/Art/L1','Content/Art/L2','Content/WaterMirrorTown/Levels'] for p in (R/folder).rglob('*') if p.is_file() and p!=mp}
+source=json.loads((O/'source.json').read_text('utf8'));textures={};materials={}
+groups={'anchor':'Anchor','ARCHIVE MAP':'ArchiveMap','FINAL COURT':'FinalCourt','OLD BRIDGE RECORD':'Records','RETURN':'Return','TOWN ARCHIVE':'TownArchive','WEST':'MapLegend','分路牌':'Directions'}
+parent=ae.duplicate_asset('/Game/Art/L3/ColorStyle/M_L3PaintedStructure',BASE+'/M_SignPainted')
+assert parent
+props=parent.get_editor_property('two_sided');parent.set_editor_property('two_sided',True);lib.recompile_material(parent);assert ae.save_loaded_asset(parent)
+for row in source:
+ group=row['group'];name=groups[group]+'_'+Path(row['file']).stem;t=u.AssetImportTask();t.filename=str(O/'Originals'/group/row['file']);t.destination_path=BASE+'/Textures';t.destination_name='T_'+name;t.automated=True;t.save=True;tools.import_asset_tasks([t]);tex=load(BASE+'/Textures/T_'+name);tex.set_editor_property('srgb',True);tex.set_editor_property('address_x',u.TextureAddress.TA_CLAMP);tex.set_editor_property('address_y',u.TextureAddress.TA_CLAMP);assert ae.save_loaded_asset(tex);textures[(group,row['file'])]=tex
+ m=tools.create_asset('MI_'+name,BASE+'/Materials',u.MaterialInstanceConstant,u.MaterialInstanceConstantFactoryNew());lib.set_material_instance_parent(m,parent);lib.set_material_instance_texture_parameter_value(m,'BaseTexture',tex);lib.set_material_instance_vector_parameter_value(m,'Tint',u.LinearColor(.66,.64,.60,1));lib.update_material_instance(m);assert ae.save_loaded_asset(m);materials[(group,row['file'])]=m
+obj=O/'SignFace.obj';obj.write_text('o SignFace\nv 50 0 -50\nv -50 0 -50\nv -50 0 50\nv 50 0 50\nvt 0 0\nvt 1 0\nvt 1 1\nvt 0 1\nf 1/1 3/3 2/2\nf 1/1 4/4 3/3\n')
+t=u.AssetImportTask();t.filename=str(obj);t.destination_path=BASE;t.destination_name='SM_SignFace';t.automated=True;t.save=True;opts=u.FbxImportUI();opts.import_mesh=True;opts.import_materials=False;opts.import_textures=False;opts.static_mesh_import_data.combine_meshes=True;opts.static_mesh_import_data.auto_generate_collision=False;t.options=opts;tools.import_asset_tasks([t]);mesh=load(BASE+'/SM_SignFace');b=mesh.get_bounds().box_extent*2;assert abs(b.x-100)<.01 and abs(b.z-100)<.01,str(b)
+mapping={'OLD BRIDGE RECORD':('OLD BRIDGE RECORD','1.png'),'DELIVERY RECORD':('OLD BRIDGE RECORD','2.png'),'ARCHIVE MAP':('ARCHIVE MAP','1.png'),'WEST / OLD SHOP':('分路牌','1.png'),'EAST / NEW SHOP':('分路牌','2.png'),'MARKET':('分路牌','3.png'),'WEST: OLD SHOP | CANAL | EAST: NEW SHOP':('WEST','1.png'),'TOWN ARCHIVE':('TOWN ARCHIVE','1.png'),'RETURN':('RETURN','1.png'),'FINAL COURT':('FINAL COURT','1.png'),'WEST ANCHOR':('anchor','1.png'),'EAST ANCHOR':('anchor','2.png'),'MARKET ANCHOR':('anchor','3.png')}
+records=[]
+for row in json.loads((O/'scene-before.json').read_text('utf8')):
+ a=byname[row['name']];board=byname[row['boards'][0]['name']];p,e=board.get_actor_bounds(False);key=mapping[row['text']];src=next(x for x in source if (x['group'],x['file'])==key);aspect=src['size'][0]/src['size'][1];width=min(e.x*1.90,e.z*1.84*aspect);height=width/aspect
+ face=sc.spawn_actor_from_class(u.StaticMeshActor,u.Vector(p.x,p.y-e.y-.8,p.z));face.set_actor_label('L3SignTexture_'+a.get_actor_label());face.set_folder_path('L3/Art/SignTextures');face.tags=[u.Name('L3_SignTexture'),u.Name('NoCollision')]+[t for t in a.tags if str(t) in ['Memory','Reality']];face.set_actor_enable_collision(False);c=face.static_mesh_component;c.set_static_mesh(mesh);c.set_material(0,materials[key]);c.set_collision_profile_name('NoCollision');c.set_collision_enabled(u.CollisionEnabled.NO_COLLISION);c.set_editor_property('generate_overlap_events',False);c.set_cast_shadow(False);face.set_actor_scale3d(u.Vector(width/100,1,height/100));a.text_render.set_visibility(False,False)
+ records.append(dict(original_text=a.get_name(),text=row['text'],board=board.get_name(),face=face.get_name(),face_label=face.get_actor_label(),texture=textures[key].get_path_name(),material=materials[key].get_path_name(),position=xyz(face.get_actor_location()),size_cm=[width,height],source=list(key)))
+assert len(records)==13
+for a in actors:assert fullsig(a)==before[a.get_name()],a.get_actor_label()
+assert instances_snapshot(actors)==snap
+assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==h for p,h in protected.items());assert ed.save_current_level()
+(O/'protected-before.json').write_text(json.dumps(before,ensure_ascii=False),encoding='utf8');(O/'report.json').write_text(json.dumps(dict(imported_textures=26,replaced_signs=records,count=13,original_text_retained_hidden=True,original_geometry_collision_interactions_unchanged=True,instance_layout_unchanged=True,shared_L1_L2_unchanged=True,actor_count=len(sc.get_all_level_actors())),ensure_ascii=False,indent=2),encoding='utf8');u.log('L3_SIGN_TEXTURE_APPLY_OK')

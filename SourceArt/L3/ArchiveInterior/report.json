@@ -1,0 +1,932 @@
+{
+  "original_actors": 3634,
+  "new_actors": 71,
+  "hidden_visuals": [
+    "FinalEast",
+    "FinalMarket",
+    "FinalWest",
+    "L3Archive_MapRiver",
+    "L3Art_ArchiveReturn_Basin",
+    "L3Art_ArchiveReturn_Crest",
+    "L3Art_ArchiveReturn_Lintel",
+    "L3Art_ArchiveReturn_Pillar-1",
+    "L3Art_ArchiveReturn_Pillar1",
+    "L3Art_ArchiveReturn_Rune-1",
+    "L3Art_ArchiveReturn_Rune1",
+    "L3Art_CP8_Corner-100-100",
+    "L3Art_CP8_Corner-100100",
+    "L3Art_CP8_Corner100-100",
+    "L3Art_CP8_Corner100100",
+    "L3Art_ChoiceEast_Arrow",
+    "L3Art_ChoiceEast_Board",
+    "L3Art_ChoiceEast_Post",
+    "L3Art_ChoiceMarket_Arrow",
+    "L3Art_ChoiceMarket_Board",
+    "L3Art_ChoiceMarket_Post",
+    "L3Art_ChoiceWest_Arrow",
+    "L3Art_ChoiceWest_Board",
+    "L3Art_ChoiceWest_Post",
+    "L3Art_FinalEast_Crossbar",
+    "L3Art_FinalEast_RuneFin-100",
+    "L3Art_FinalEast_RuneFin100",
+    "L3Art_FinalEast_Socket",
+    "L3Art_FinalMarket_Crossbar",
+    "L3Art_FinalMarket_RuneFin-100",
+    "L3Art_FinalMarket_RuneFin100",
+    "L3Art_FinalMarket_Socket",
+    "L3Art_FinalWest_Crossbar",
+    "L3Art_FinalWest_RuneFin-100",
+    "L3Art_FinalWest_RuneFin100",
+    "L3Art_FinalWest_Socket",
+    "L3Art_M9_Basin",
+    "L3Art_M9_Crest",
+    "L3Art_M9_Lintel",
+    "L3Art_M9_Pillar-1",
+    "L3Art_M9_Pillar1",
+    "L3Art_M9_Rune-1",
+    "L3Art_M9_Rune1",
+    "L3Art_SignBoard_TextRenderActor_27",
+    "L3Art_SignBoard_TextRenderActor_28",
+    "L3Art_SignBoard_TextRenderActor_29",
+    "L3Art_SignBoard_TextRenderActor_30",
+    "L3Art_SignBoard_TextRenderActor_31",
+    "L3Art_SignBoard_TextRenderActor_32",
+    "L3Art_SignBoard_TextRenderActor_33",
+    "L3Art_SignBoard_TextRenderActor_34",
+    "L3Art_SignBoard_TextRenderActor_35",
+    "L3Art_SignBoard_TextRenderActor_36",
+    "L3Art_SignBoard_TextRenderActor_37",
+    "L3Art_SignBoard_TextRenderActor_38",
+    "L3Art_SignBoard_TextRenderActor_39",
+    "L3Art_SignBoard_TextRenderActor_62",
+    "L3Art_SignPost_TextRenderActor_27",
+    "L3Art_SignPost_TextRenderActor_28",
+    "L3Art_SignPost_TextRenderActor_29",
+    "L3Art_SignPost_TextRenderActor_30",
+    "L3Art_SignPost_TextRenderActor_31",
+    "L3Art_SignPost_TextRenderActor_32",
+    "L3Art_SignPost_TextRenderActor_33",
+    "L3Art_SignPost_TextRenderActor_34",
+    "L3Art_SignPost_TextRenderActor_35",
+    "L3Art_SignPost_TextRenderActor_36",
+    "L3Art_SignPost_TextRenderActor_37",
+    "L3Art_SignPost_TextRenderActor_38",
+    "L3Art_SignPost_TextRenderActor_39",
+    "L3Art_SignPost_TextRenderActor_62",
+    "Marker_ArchiveMap",
+    "Marker_ArchiveReturn",
+    "Marker_CP8",
+    "Marker_ChoiceEast",
+    "Marker_ChoiceMarket",
+    "Marker_ChoiceWest",
+    "Marker_EvidenceL1",
+    "Marker_EvidenceL2",
+    "Marker_M9"
+  ],
+  "hidden_debug_text": [
+    "L3_Sign_CP8",
+    "L3_Sign_ArchiveReturn",
+    "L3_Sign_EvidenceL1",
+    "L3_Sign_EvidenceL2",
+    "L3_Sign_ArchiveMap",
+    "L3_Sign_ChoiceWest",
+    "L3_Sign_ChoiceEast",
+    "L3_Sign_ChoiceMarket",
+    "L3_Sign_FinalWest",
+    "L3_Sign_FinalEast",
+    "L3_Sign_FinalMarket",
+    "L3_Sign_WEST: OLD SHOP | CANAL | EAST: NEW SHOP",
+    "L3_Sign_M9",
+    "L3_Sign_F1 ARCHIVE"
+  ],
+  "unchanged_gameplay": true,
+  "unchanged_collision": true,
+  "evidence_text_unchanged": true,
+  "targets": [
+    "FinalWest",
+    "FinalEast",
+    "FinalMarket"
+  ],
+  "remaining_ta_water": [
+    "L3Art_ArchiveReturn_Water",
+    "L3Art_M9_Water"
+  ],
+  "retained_finished_ground": "L3L2_Surface_F1_Archive",
+  "actors": [
+    {
+      "label": "L3ArchiveInterior_EvidenceL1_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        21700.0,
+        4080.00012,
+        2280.0
+      ],
+      "scale": [
+        1.2,
+        0.22,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_EvidenceL2_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22300.0,
+        4080.00012,
+        2280.0
+      ],
+      "scale": [
+        1.2,
+        0.22,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveMap_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        4680.00012,
+        2320.0
+      ],
+      "scale": [
+        1.15,
+        0.24,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceWest_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        21000.0,
+        4460.00012,
+        2400.0
+      ],
+      "scale": [
+        1.25,
+        0.325,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceWest_Post",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "position": [
+        21034.7112,
+        4087.73228,
+        2370.84838
+      ],
+      "scale": [
+        0.71486,
+        0.70592,
+        1.54069
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceEast_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        23000.0,
+        4460.00012,
+        2400.0
+      ],
+      "scale": [
+        1.25,
+        0.325,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceEast_Post",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "position": [
+        23034.7112,
+        4087.73228,
+        2370.84838
+      ],
+      "scale": [
+        0.71486,
+        0.70592,
+        1.54069
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceMarket_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        3660.00012,
+        2400.0
+      ],
+      "scale": [
+        1.25,
+        0.325,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ChoiceMarket_Post",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "position": [
+        22034.7112,
+        3287.73228,
+        2370.84838
+      ],
+      "scale": [
+        0.71486,
+        0.70592,
+        1.54069
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_MapLegend_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        5235.00012,
+        2500.0
+      ],
+      "scale": [
+        3.35,
+        0.3,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_RoomTitle_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        5265.00012,
+        2820.0
+      ],
+      "scale": [
+        2.25,
+        0.375,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_CheckpointCompass",
+      "mesh": "/Game/Art/L2/RemainingProps/Meshes/SM_CloudCheckpointCompass.SM_CloudCheckpointCompass",
+      "position": [
+        22000.0,
+        4200.0,
+        2174.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "position": [
+        23199.86394,
+        4208.48765,
+        2201.47818
+      ],
+      "scale": [
+        1.72991,
+        1.72991,
+        1.72991
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23310.0,
+        4200.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23295.26279,
+        4255.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23255.0,
+        4295.26279,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23200.0,
+        4310.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23145.0,
+        4295.26279,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23104.73721,
+        4255.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23090.0,
+        4200.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23104.73721,
+        4145.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23145.0,
+        4104.73721,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23200.0,
+        4090.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23255.0,
+        4104.73721,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        23295.26279,
+        4145.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "position": [
+        23200.0,
+        4168.0,
+        2687.69231
+      ],
+      "scale": [
+        0.82418,
+        0.82418,
+        0.82418
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_ArchiveReturn_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        23200.0,
+        4170.00012,
+        2580.0
+      ],
+      "scale": [
+        1.025,
+        0.225,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Frame",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_DoorFrame_Flat_WoodDark.SM_DoorFrame_Flat_WoodDark",
+      "position": [
+        22599.86394,
+        3808.48765,
+        2201.47818
+      ],
+      "scale": [
+        1.72991,
+        1.72991,
+        1.72991
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_0",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22710.0,
+        3800.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_1",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22695.26279,
+        3855.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_2",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22655.0,
+        3895.26279,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_3",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22600.0,
+        3910.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_4",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22545.0,
+        3895.26279,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_5",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22504.73721,
+        3855.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_6",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22490.0,
+        3800.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_7",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22504.73721,
+        3745.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_8",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22545.0,
+        3704.73721,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_9",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22600.0,
+        3690.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_10",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22655.0,
+        3704.73721,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rim_11",
+      "mesh": "/Game/Art/L3/Meshes/SM_L3_ReusedCanalStone.SM_L3_ReusedCanalStone",
+      "position": [
+        22695.26279,
+        3745.0,
+        2215.0
+      ],
+      "scale": [
+        0.54,
+        0.64356,
+        0.42857
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Rune",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicWaterRune.SM_CeramicWaterRune",
+      "position": [
+        22600.0,
+        3768.0,
+        2687.69231
+      ],
+      "scale": [
+        0.82418,
+        0.82418,
+        0.82418
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_M9_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22600.0,
+        3770.00012,
+        2580.0
+      ],
+      "scale": [
+        1.025,
+        0.225,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Pedestal",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "position": [
+        21134.11144,
+        3346.13515,
+        2380.33995
+      ],
+      "scale": [
+        2.76194,
+        2.50014,
+        1.62629
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Cap",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        21000.0,
+        4700.0,
+        2390.00012
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Vessel",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_1.SM_Potion_1",
+      "position": [
+        21000.0,
+        4700.0,
+        2395.36631
+      ],
+      "scale": [
+        9.26043,
+        9.26043,
+        9.26043
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Emblem",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "position": [
+        21000.0,
+        4785.0,
+        2473.26087
+      ],
+      "scale": [
+        0.76087,
+        0.76087,
+        0.76087
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalWest_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        21000.0,
+        4790.00012,
+        2590.0
+      ],
+      "scale": [
+        1.175,
+        0.275,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Pedestal",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "position": [
+        23134.11144,
+        3346.13515,
+        2380.33995
+      ],
+      "scale": [
+        2.76194,
+        2.50014,
+        1.62629
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Cap",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        23000.0,
+        4700.0,
+        2390.00012
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Vessel",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_2.SM_Potion_2",
+      "position": [
+        23000.0,
+        4700.0,
+        2395.08745
+      ],
+      "scale": [
+        4.97099,
+        4.97099,
+        4.97099
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Emblem",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "position": [
+        23000.0,
+        4785.0,
+        2473.26087
+      ],
+      "scale": [
+        0.76087,
+        0.76087,
+        0.76087
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalEast_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        23000.0,
+        4790.00012,
+        2590.0
+      ],
+      "scale": [
+        1.175,
+        0.275,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Pedestal",
+      "mesh": "/Game/Art/L1/Supplement/Meshes/Addition/SM_L1Supp_1_001.SM_L1Supp_1_001",
+      "position": [
+        22134.11144,
+        1846.13515,
+        2380.33995
+      ],
+      "scale": [
+        2.76194,
+        2.50014,
+        1.62629
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Cap",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        3200.0,
+        2390.00012
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Vessel",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Props/SM_Potion_4.SM_Potion_4",
+      "position": [
+        22000.0,
+        3200.00001,
+        2395.11404
+      ],
+      "scale": [
+        6.4819,
+        6.4819,
+        6.4819
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Emblem",
+      "mesh": "/Game/Art/L2/MechanismSamples/Meshes/SM_CeramicMoonRune.SM_CeramicMoonRune",
+      "position": [
+        22000.0,
+        3285.0,
+        2473.26087
+      ],
+      "scale": [
+        0.76087,
+        0.76087,
+        0.76087
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_FinalMarket_Board",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        3290.00012,
+        2590.0
+      ],
+      "scale": [
+        1.175,
+        0.275,
+        5.99979
+      ]
+    },
+    {
+      "label": "L3ArchiveInterior_MapCanal",
+      "mesh": "/Game/Art/L2/Quaternius/Meshes/Village/SM_Floor_WoodDark.SM_Floor_WoodDark",
+      "position": [
+        22000.0,
+        5000.0,
+        2280.00015
+      ],
+      "scale": [
+        0.45,
+        3.0,
+        7.49974
+      ]
+    }
+  ],
+  "before_map_sha256": "da98395ad5512b09c5ee1d3f5bd5f245d74d94eb12ae16b2e7fe11a2c0dcb458",
+  "after_map_sha256": "93efc0f18388e33dc5110f8347ab88d1f791d819304f1d96e7f10bad11c1b86b",
+  "refinement": "Map legend moved inside back wall; water emblems moved above mirror nameplates."
+}
