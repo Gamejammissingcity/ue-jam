@@ -43,3 +43,9 @@ node_modules/
 /UI_Handoff_v9.zip
 /UI_Handoff_v9/
 /npc.zip
+
+# Local raw branch deliveries; imported runtime assets live under Content/.
+/SourceArt/L2/
+/SourceArt/L3/
+/SourceArt/Quaternius/L2MegaKits/
+/outputs/

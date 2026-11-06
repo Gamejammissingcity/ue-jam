@@ -310,6 +310,10 @@ public:
  virtual void DrawHUD() override;
  TSharedPtr<class SWidget> RootWidget;
  TSharedPtr<struct FWMHUDArt> HUDArt;
+ void BuildRuntimeUI();
+ UFUNCTION(BlueprintCallable,Category="UI") void SetUILanguage(const FString& Language);
+ UFUNCTION(BlueprintPure,Category="UI") FString GetUILanguage() const;
+ bool bRebuildLanguageUI=false;
  void BuildReferenceLayout(const TSharedRef<class SOverlay>& Root);
  void BuildArchiveUI(const TSharedRef<class SOverlay>& Root);
  UFUNCTION(BlueprintPure) bool IsArchiveUIOpen() const;

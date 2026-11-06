@@ -1,0 +1,19 @@
+
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Integration pawn-blocking floor accepts safe landing
+PASS | L3 | Integration visible non-supporting floor rejects landing without moving player
+PASS | L3 | Integration stale focus and direct interaction reject a wall close to target
+PASS | L3 | Integration direct interaction cannot bypass obstruction
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Integration decorative no-collision geometry does not block interaction
+PASS | L3 | Integration opposite-world node rejects interaction
+PASS | L3 | Integration modal UI blocks interaction and exit without state changes
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Integration visible decoration remains non-colliding
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Integration opposite-world decoration hides without collision
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | Integration maze mechanism owns its state over generic world tags
+PASS | L3 | Integration maze refresh preserves explicit no-collision rendering
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | LEVEL_INTEGRATION_AUDIT_COMPLETE

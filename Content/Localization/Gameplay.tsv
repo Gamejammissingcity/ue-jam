@@ -1,0 +1,253 @@
+ 交互 · Space 跳跃 · 	 Interact · Space Jump · 
+ 笔记 · Esc 暂停	 Journal · Esc Pause
+Anchor B 尚未开启永久回救捷径。	Activate Anchor B to open the permanent return shortcut.
+CP1 → CP2：Space 二段跳，按住滑翔，Shift 越过两处长间隙	CP1 → CP2: double-jump with Space, hold to glide, and dash with Shift across the two gaps.
+CP2 → CP3：Q 激活浅蓝云台，消失前连续跳过	CP2 → CP3: use Q on the pale-blue clouds. Cross before they disappear.
+CP3 → CP4：滑翔穿过四个移动青色光团，补充能量与冲刺	CP3 → CP4: glide through four moving cyan orbs to recharge energy and dash.
+CP4 → CP5：Q 击中记忆晶体，站上绿色平台弹射，共四次	CP4 → CP5: hit memory crystals with Q, then use the green launch pads. Complete four launches.
+Esc 返回	Esc Back
+L1：现实旧桥已断。使用右岸 M1 进入记忆	L1: the old bridge is broken. Use mirror M1 on this bank to enter memory.
+L2 云端花药铺：与现实庭院的医生交谈	L2: speak to the doctor in the real-world courtyard.
+L2 井边的花药铺：与庭院中的医生交谈	L2: speak to the doctor in the courtyard.
+L3 记忆迷径：开启喷泉水闸	L3: open the fountain sluice.
+L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5	L3: follow the old street to the fountain. Pull the lever to activate M5.
+M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌	M5 → memory streets: explore the alleys and read the rooftop/canal sign.
+M7 → 记忆内街 → 云阶入口，进入云端回廊	M7 → memory streets → cloud steps. Enter the cloud corridor.
+M7 仍被封印：击中 N1 地面、N2 高台、N3 露台视角。	M7 is sealed. Hit N1 from ground level, N2 from the platform and N3 from the terrace.
+M8 → 现实上层台；M8c → 记忆档案室。M8b 可回救云端	M8 leads to the real-world upper platform. M8c leads to the memory archive; M8b returns to the clouds.
+M9 → 最终庭院 → M10 → 现实镇中心金色出口	M9 → final courtyard → M10 → the gold exit in the real town centre.
+Q 击中符文：月(2) → 花(1) → 水(3)，重复两遍 [%d/6]	Hit the runes with Q: Moon (2) → Flower (1) → Water (3), twice [%d/6]
+Q 重构楼梯 A/B，分别激活 Anchor A [%s] 与 B [%s]；青色光团恢复能力	Use Q to rotate stairs A/B and activate Anchor A [%s] and B [%s]. Cyan orbs recharge abilities.
+Space 二段跳 / 按住滑翔；Shift 空中冲刺；Q 记忆冲击	Space: double jump / hold to glide; Shift: air dash; Q: Echo Pulse
+↑↓ 选择路线    Enter 确认    Esc 返回	↑↓ Choose route    Enter Confirm    Esc Back
+下一章地图未安装，当前进度保留	The next chapter is unavailable. Your progress has been kept.
+与证据不符，可重新选择。	That does not match the evidence. Try another route.
+与证据不符：应在旧桥西岸，沿水渠经过旧药铺。可重新选择。	The evidence points to the west bank of the old bridge, along the canal past the old apothecary. Try again.
+东岸屋顶路	East-bank rooftops
+云台剩余 %.1f 秒	Cloud platform: %.1f s remaining
+云端封印未解：使用蓝色水镜回现实读取碑文	The cloud seal is locked. Use the blue mirror to return to reality and read the inscription.
+井边碑文：月(2) → 花(1) → 水(3)，重复两遍。\n\n封印已解除。使用旁边蓝色水镜返回云端，从同样顺序击中三色晶体。	Well inscription: Moon (2) → Flower (1) → Water (3), twice.\n\nThe seal is released. Use the nearby blue mirror to return to the clouds, then strike the crystals in that order.
+交互 / 对话	Interact / Talk
+交谈	Talk
+任务提示	Objective
+你	You
+使用左岸 M2 返回现实，寻找远岸线索	Use M2 on the far bank to return to reality and look for evidence.
+使用旧井 M3 进入记忆庭院	Use M3 at the old well to enter the memory courtyard.
+使用碑文旁蓝色水镜 返回云端	Use the blue mirror beside the inscription to return to the clouds.
+保存 / 读取	Save / Load
+保存失败：请站稳，并等待水镜切换结束后重试	Cannot save yet. Stand on solid ground and wait for the mirror transition to finish.
+保存当前进度	Save Progress
+先使用 M1 返回记忆，前往桥头查看完整旧桥	Use M1 to enter memory, then inspect the intact bridge.
+先拉动喷泉水闸。	Pull the fountain lever first.
+先根据三份证据选路，再击中正确道路锚点。	Read all three pieces of evidence, choose a route, then hit its anchor.
+先进入记忆，到桥头查看完整旧桥，再从 M1 返回现实开启水闸。	Inspect the intact bridge in memory, then return through M1 and open the real-world sluice.
+先通过水镜回现实，查看符文并解除井边封印	Return to reality through the mirror. Read the runes and release the well seal.
+先阅读证据并选择正确道路，再激活对应锚点。	Read the evidence and choose the correct route before activating its anchor.
+出口未开放：	Exit locked: 
+出口未开放：请先通过水镜返回现实	Exit locked: return to reality through a mirror first.
+前往桥头：查看记忆中的完整旧桥与堵路小船	Inspect the intact bridge and the boat blocking it in memory.
+前往紫色旧街出口	Head to the purple exit on the old street.
+前往金色阁楼：通过折叠水镜，再沿限时云阶取得投递记录	Reach the gold attic via the folding mirror and timed cloud steps. Find the delivery record.
+医生	Doctor
+医生对话已完成，旧街出口已开放	Conversation complete. The old-street exit is now open.
+医生：先打开井边拉杆，从水镜进入记忆。庭院南侧的蓝色裂隙通向云端与阁楼。	Doctor: Pull the lever by the well and enter memory. The blue rift south of the courtyard leads to the clouds and the attic.
+医生：原来信寄到的是桥西旧药铺，不是现在的门牌。谢谢你穿过记忆带回记录。确认后，沿旧街继续走吧。	Doctor: The letter was sent to the old apothecary west of the bridge, not the address we use today. Thank you for bringing back the record. Follow the old street when you are ready.
+医生：原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。	Doctor: The record refers to the old address west of the bridge. Thank you for recovering that memory. Follow the old street to the town centre.
+医生：我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。	Doctor: I remember a letter arriving here. The attic records might explain it. Open the sluice by the well first.
+医生：沿庭院南侧蓝色裂隙进入云海。Space 二段跳与滑翔，Shift 冲刺，Q 解除晶体束缚，前往阁楼查看记录。	Doctor: Take the blue rift south of the courtyard. Double-jump and glide with Space, dash with Shift, and use Q on the crystals. Find the record in the attic.
+医生：记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。	Doctor: The trellises and awnings in memory lead to the attic. Copy the delivery record; you do not need to take the paper.
+历史	History
+命中！记忆束缚已解除 / 平台已激活	Hit! Memory binding released / platform activated.
+哪条路符合证据？	Which route matches the evidence?
+喷泉	Fountain
+喷泉正在注水 [%d%%]，水位到顶后开启 M5	Fountain filling [%d%%]. M5 opens when the water reaches the top.
+喷泉正在注水，请等待水位恢复。	The fountain is filling. Wait for the water to rise.
+喷泉水位已恢复，M5 可双向通行。	The fountain is full. M5 is now open in both directions.
+喷泉水位已恢复，M5 可通行。	The fountain is full. M5 is now open.
+喷泉水闸已开启，水位恢复后水镜可用。	Sluice opened. The mirror will activate when the water rises.
+回到现实，与医生谈谈投递地址	Return to reality and discuss the delivery address with the doctor.
+在现实中操作水车旁的黄色拉杆，放走小船	In reality, pull the yellow lever beside the waterwheel to release the boat.
+存档不可用或与当前地图不兼容，原存档保留	This save is unavailable or incompatible with the current map. The original save is kept.
+存档不存在或不兼容；原存档未删除	Save missing or incompatible. No original save was deleted.
+存档位置受阻，已恢复到安全位置；任务进度保留	The saved position is blocked. Restored to a safe point with progress intact.
+存档地图与章节不兼容，原存档保留	The saved map does not match this chapter. The original save is kept.
+存档对应地图不可用，原存档保留	The saved map is unavailable. The original save is kept.
+安全台受阻，保留当前楼梯布局。	The safe platform is blocked. The stairs remain unchanged.
+安全落点不可用，请暂停并重新开始	No safe landing is available. Pause and restart.
+完成	Complete
+对话	Talk
+对话历史	Conversation History
+对话记录	History
+小船已驶离。再次使用 M1 进入记忆，走过完整旧桥	The boat has moved. Use M1 to re-enter memory and cross the intact bridge.
+尚无对话记录	No conversations recorded yet.
+尚未取得，请在档案室阅读原始资料。	Not collected yet. Read the original document in the archive.
+尚未收集线索	No evidence collected yet.
+就绪	Ready
+已保存；游戏中的按键提示同步更新	Saved. In-game key hints have been updated.
+已恢复进度、机关与所在世界	Progress, mechanisms and world restored.
+已收集 %d 份证据	Evidence collected: %d
+已收集线索：远岸渡口记录（可在笔记查看）	Evidence collected: Far-bank Ferry Record. Read it in your journal.
+已获得线索：旧信件投递记录（可在笔记查看）	Evidence collected: Old Delivery Record. Read it in your journal.
+已读  	Read  
+已返回安全点，任务与线索进度保留	Returned to a safe point. Objectives and evidence are kept.
+已选中正确道路：Q 激活对应的 WEST 锚点，开启 M9	Correct route selected. Use Q on the WEST anchor to open M9.
+庭院南侧蓝色裂隙：进入云端	Take the blue rift south of the courtyard to enter the clouds.
+开启旧井旁的拉杆，升高井水	Pull the lever beside the old well to raise the water.
+开始游戏	New Game
+当前目标	Current Objective
+总音量	Master Volume
+打开旧井黄色拉杆，升高井水并激活 M3	Pull the yellow lever by the old well to raise the water and activate M3.
+打开笔记查看投递记录；使用阁楼快捷返回点	Read the delivery record in your journal, then use the attic return shortcut.
+把旧投递记录交给现实庭院医生	Bring the old delivery record to the doctor in the real-world courtyard.
+投递记录	Delivery Record
+提示	Hint
+改变观察高度：N2 需高台，N3 需现实露台视角。	Change your viewing height: N2 needs the platform; N3 needs the real-world terrace.
+旅店老板	Innkeeper
+旅店老板：你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。	Innkeeper: You saw the intact bridge? The sluice is beside the waterwheel in reality. Open it to release the ferry boat.
+旅店老板：现实的桥已经断了。先去岸边水镜看看旧桥从前的样子，再回来告诉我。	Innkeeper: The bridge is broken now. Look through the mirror by the river to see how it used to be, then come back.
+旅店老板：现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。	Innkeeper: The river is flowing again. Once the boat moves away, cross the intact bridge in memory.
+旅程完成	Journey Complete
+旅途记录	Journey Log
+旅途记录\n已收集 %d 份证据	Journey Log\nEvidence collected: %d
+旅途进度	Journey Progress
+旅馆老板	Innkeeper
+旧城区	Old Town
+旧桥	Old Bridge
+旧桥完整，但小船堵路。通过 M1 回现实开启水闸	The bridge is intact, but the boat blocks it. Return through M1 and open the sluice.
+旧桥资料	Old Bridge Notes
+旧集市挡住出口。使用庭院 M6 返回现实	The old market blocks the exit. Use M6 in the courtyard to return to reality.
+暂停	Pause
+暂时无法保存：请站稳并等待切换结束	Cannot save yet. Stand still on solid ground and wait for the transition to finish.
+未完成	Incomplete
+未读  	Unread  
+查看已获得线索	Review Evidence
+查看当前目标	View Objective
+档案副本 • 第 3 号	Archive Copy • No. 3
+档案地图	Archive Map
+档案室	Archive
+档案室：阅读三份证据，判断桥的哪一岸、经过哪座地标；在三条道路中选择	Archive: read all three documents. Work out the bank and landmark, then choose one of the three routes.
+检查点 CP%d 已记录	Checkpoint CP%d reached
+检查点已记录	Checkpoint reached
+楼梯 A：朝东 → 楼梯 B	Stair A: east → Stair B
+楼梯 A：朝北 → 移动补给支路	Stair A: north → moving supply orbs
+楼梯 B：上升 → Anchor A	Stair B: up → Anchor A
+楼梯 B：横向 → Anchor B	Stair B: across → Anchor B
+正确锚点已激活，M9 通向最后的庭院。	Correct anchor activated. M9 leads to the final courtyard.
+此 L2 存档来自旧地图，请从新游戏进入新版 L2；原存档保留	This L2 save uses an older map. Start a new game to enter the updated L2. The original save is kept.
+此存档来自旧版 L3 地图，原存档保留，请从新章节开始	This save uses an older L3 map. Start the chapter again. The original save is kept.
+此按键已被占用，请换一个键	That key is already assigned. Choose another key.
+水渠闸门	Canal Gate
+水镜小镇 | Blockout MVP	MISSING WATER TOWN
+水镜尚未开启 · 先完成附近机关	Mirror locked · Complete the nearby mechanism
+水镜已失效，本次切换已取消	The mirror is unavailable. Transition cancelled.
+水镜已封印 · 解除连接的封印节点后开启	Mirror sealed · Release its connected seal nodes
+水镜已抵达安全落点；进度保留	Arrived at a safe mirror destination. Progress kept.
+水闸已开启，水流正在恢复……	Sluice opened. Water is flowing again...
+沿橙色屋顶：二段跳 + 滑翔 + 冲刺，抵达 M6	Follow the orange rooftops. Double-jump, glide and dash to reach M6.
+沿橙色平台完成屋顶跳跃，青色平台为检查点	Cross the orange rooftop platforms. Cyan platforms are checkpoints.
+沿记忆中的完整旧桥过河，抵达左岸 M2	Cross the intact bridge in memory and reach M2 on the far bank.
+滑翔 %.1f / %.1f 秒   冲刺：%s   CP%d\nSpace 二段跳 / 按住滑翔 · Shift 冲刺 · Q / 左键 记忆冲击	Glide %.1f / %.1f s   Dash: %s   CP%d\nSpace: double jump / hold glide · Shift: dash · Q / LMB: Echo Pulse
+滑翔中	Gliding
+滑翔能量	Glide Energy
+点击人物重读已取得的证据	Select a portrait to review collected evidence.
+点击按键修改，Esc 取消；移动与技能键保持不变	Select a key to rebind. Esc cancels. Movement and ability keys stay unchanged.
+现实  |  	Reality  |  
+现实井边黄色碑文：解除封印并记住顺序	Read the yellow inscription by the real-world well. Release the seal and remember the order.
+现实拱门坍塌了：使用 M5 进入记忆	The real arch has collapsed. Use M5 to enter memory.
+现实水渠：Q 解除 N1 地面 / N2 高台 / N3 露台封印 [%d/3]	Real canal: use Q to release N1 (ground), N2 (platform), N3 (terrace) [%d/3]
+现实水闸已开启，等待小船驶离桥头	Sluice open. Wait for the boat to leave the bridge.
+现实的桥仍然断裂。使用 M1 回记忆过桥	The real bridge is still broken. Use M1 and cross it in memory.
+目标落点受阻，本次切换已取消	The destination is blocked. Transition cancelled.
+瞄准紫色晶体 [Q / 左键]；靠近或寻找合适高度。	Aim at a purple crystal [Q / LMB]. Move closer or find the right height.
+空中冲刺 · 就绪 [左Shift]	Air Dash · Ready [Left Shift]
+空中冲刺 · 落地或补给恢复	Air Dash · Land or collect an orb to recharge
+穿过拱门，路牌指向右侧屋顶；左侧是死胡同	Go through the arch. The sign points to the rooftops on the right; the left is a dead end.
+穿过消失的集市，前往镇中心	Pass through the vanished market and reach the town centre.
+笔记	Journal
+符文共鸣 %d/6：月(2) → 花(1) → 水(3)，重复一遍	Rune sequence %d/6: Moon (2) → Flower (1) → Water (3), then repeat
+符文桥已恢复	Rune bridge restored
+第 %d 关	Chapter %d
+第一关验证完成	Chapter 1 Complete
+线索内容不可用，尚未记录进度	Evidence content is unavailable. Progress was not recorded.
+线索已记入笔记。前往紫色出口完成 L1	Evidence added to your journal. Reach the purple exit to finish L1.
+结束对话  [E]	End Conversation  [E]
+继续 [	Continue [
+继续游戏	Continue
+药铺	Apothecary
+药铺阁楼就在前方：激活浅蓝云阶，沿金色方向下行	The apothecary attic is ahead. Activate the pale-blue cloud steps and follow the gold route down.
+获得线索	Evidence Found
+落地或青色光团恢复	Land or collect a cyan orb
+落点受阻，水镜未切换。可返回安全平台重试。	The landing is blocked. Return to a safe platform and try the mirror again.
+西岸水渠路	West-bank Canal
+西岸水渠路符合证据。再以记忆冲击激活 WEST 锚点，开启 M9。	The west-bank canal matches the evidence. Use Echo Pulse on the WEST anchor to open M9.
+记忆  |  	Memory  |  
+记忆与现实终于重新相连。感谢游玩水镜小镇。	Memory and reality are connected once more. Thank you for playing Missing Water Town.
+记忆冲击 · 冷却 %.1f 秒	Echo Pulse · Recharging %.1f s
+记忆冲击 · 就绪 [Q / 左键]	Echo Pulse · Ready [Q / LMB]
+记忆冲击：瞄准记忆晶体 [Q / 鼠标左键]	Echo Pulse: aim at memory crystals [Q / LMB]
+记忆弹簧已释放！空中调整方向抵达上层	Memory spring released! Steer in the air to reach the upper level.
+记忆档案室	Memory Archive
+记忆桥已展开，前往金色阁楼方向	Memory bridge restored. Follow the gold route to the attic.
+设置	Options
+证据 %d	Evidence %d
+证据内容不可用，尚未记录	Evidence content is unavailable; nothing was recorded.
+请先阅读旧桥资料、投递记录和旧地图；缺失证据可在档案室补读。	Read the old bridge notes, delivery record and old map first. Missing evidence can be read in the archive.
+请在现实出口区域站稳，并结束当前交互后通关	Stand in the real-world exit and finish your current interaction to complete the chapter.
+请按一个键	Press a key
+读取存档	Load Save
+调查现实远岸的黄色记录点，按交互键收集线索	Inspect the yellow record point on the far bank in reality. Press Interact to collect it.
+走进西南紫色出口，完成 L2	Enter the purple exit to the southwest to finish L2.
+跳跃 · 剩余 %d/2 [空格] / 按住滑翔	Jumps · %d/2 left [Space] / Hold to glide
+返回	Back
+返回标题	Title Screen
+返回现实	Return to Reality
+进入记忆	Enter Memory
+进入记忆：木箱 → 花架 → 雨棚 → 阳台 → 屋檐 → 阁楼	In memory: crates → trellis → awning → balcony → roof → attic
+进度已保存	Progress saved
+退出游戏	Quit Game
+重新开始	Restart
+镇中心	Town Centre
+阁楼蓝色返回点：回现实交付医生	Use the blue return point in the attic. Speak to the doctor in reality.
+集市	Market
+集市近路	Market Shortcut
+需要 Anchor A 与 Anchor B，两条通路均已展开后才能离开云端。	Activate both Anchor A and Anchor B to open the way out of the clouds.
+青色充电站：滑翔能量与空中冲刺已恢复	Cyan supply orb: glide energy and air dash restored.
+顺序不符，已重置。月(2) → 花(1) → 水(3)，重复两遍	Wrong order. Reset: Moon (2) → Flower (1) → Water (3), twice.
+M3 / 旧井水镜	M3 / Old Well Mirror
+云端裂隙 [E]	Cloud Rift [E]
+井水拉杆	Well Lever
+先与医生交谈，开闸蓄水；再用 M3 进入记忆，前往庭院南侧蓝色裂隙。	Talk to the Doctor and raise the well water. Enter the memory through M3, then find the blue rift south of the courtyard.
+先从露台击中 N3。沿台阶下降到水渠，N1 在地面，N2 需跳上橙色高台；若漏掉 N3，可沿台阶返回。	Hit N3 from the terrace first. Descend to the canal for N1, then jump onto the orange platform for N2. You can climb back up if you missed N3.
+医生 / Doctor	Doctor
+喷泉拉杆：恢复水面。	Fountain Lever: restore the water.
+回现实解开封印	Return to reality to break the seals
+完成关卡 / 旧街入口	Old Street / Next Chapter
+折叠水镜：阁楼方向	Folded Mirror: Attic
+操作现实水闸	Open the sluice in reality
+收集远岸渡口记录	Collect the far-bank ferry record
+收集远岸线索后完成 L1	Collect the far-bank evidence to finish L1
+旧井说明	Old Well Notes
+旧信件投递记录	Old Delivery Record
+收件地址：桥西旧药铺。\n日期：迁址前最后一个春日。\n\n记忆中的新门牌与纸上的旧址并不相同。你记下记录，准备回去告诉医生。	Delivery address: the old apothecary, west of the bridge.\nDate: the last spring before the move.\n\nThe new house number in the memory differs from this old address. You record the clue to show the Doctor.
+旧地图：蓝线是南北水渠，横跨水面的灰线是旧桥。\nWEST：旧桥西岸 → 临渠旧药铺 → 镇中心。\nEAST：旧桥东岸 → 新药铺 → 集市。\nMARKET：跨桥 → 东岸集市 → 封闭货场。\n对照旧桥资料和投递记录，走到对应道路牌按 E 选择，再用 Q 激活那条路的紫色锚点。	Old map: the blue line is the canal; the grey crossing is the old bridge.\nWEST: west bank > old canal-side apothecary > town center.\nEAST: east bank > new apothecary > market.\nMARKET: across the bridge > east market > closed freight yard.\nCompare both records, choose a route, then use Q on its purple anchor.
+旧桥资料 / 旅店材料：镇中心旧街的入口位于旧桥西岸；旧集市在东岸，不能从集市直达旧街。桥西有沿水渠延伸的小路。	Innkeeper's old bridge notes: the entrance to Old Street is west of the bridge. The east-bank market does not lead directly there. A path follows the canal on the west bank.
+查看小船	Inspect the boat
+检查断桥	Inspect the broken bridge
+现实桥面中央断裂。先进入记忆看看完整旧桥；现实的水闸可以恢复河流。	The bridge is broken in reality. Enter the memory to see it intact. The sluice in reality can restore the river's flow.
+现实的拱桥已断，记忆中的屋顶仍相连。橙色屋顶通向 M6；现实高露台可以看见水渠封印 N3。沿水渠寻找旧药铺，别被新门牌误导。	The real bridge is broken, but the rooftops still connect in memory. Orange rooftops lead to M6. N3 is visible from the high terrace in reality. Follow the canal to the old apothecary; ignore the new house number.
+解除封印 / 读取碑文	Break the Seal / Read the Inscription
+记忆中的桥仍然完整，但渡口的小船挡住窄道。回到现实打开水车旁的水闸，放走小船，再来走过旧桥。	The bridge is intact in memory, but the boat blocks the narrow passage. Return to reality and open the sluice by the waterwheel to release the boat, then cross the old bridge in memory.
+返回云端 CP5	Return to Cloud CP5
+返回现实庭院	Return to the Courtyard
+这里的旧集市路已封闭，但巷道可回到中央广场。记住桥的位置，继续寻找屋顶入口。	The old market road is closed. The alley leads back to the central square. Remember the bridge's position and look for the rooftop entrance.
+远岸渡口记录\n旧桥曾连接旅店与桥西药铺。\n恢复水流后，小船驶向下游，桥头通路重新开放。\n\n你在现实的远岸找到这页记录，并将它记入线索日志。	Far-bank Ferry Record\nThe old bridge connected the inn to the apothecary on the west bank.\nRestoring the flow sent the boat downstream and cleared the passage.\n\nYou found this record on the far bank in reality and added it to your notes.
+阁楼投递记录：信件投递到桥西旧药铺。旧药铺临水渠，位于通往镇中心的小路上；新门牌对应的是东岸新店，并非信件目的地。	Attic delivery record: the letter went to the old apothecary west of the bridge, beside the canal path to the town center. The new house number belongs to the east-bank shop, not the delivery address.
+先打开井边拉杆，从水镜进入记忆。庭院南侧的蓝色裂隙通向云端与阁楼。	Open the lever beside the well, then enter the memory through its mirror. The blue rift south of the courtyard leads to the clouds and the attic.
+原来信寄到的是桥西旧药铺，不是现在的门牌。谢谢你穿过记忆带回记录。确认后，沿旧街继续走吧。	The letter went to the old apothecary west of the bridge, not the current address. Thank you for bringing the record back from the memory. Continue along Old Street when you are ready.
+原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。	The record refers to the old address west of the bridge. Thank you for recovering that memory. Follow the old street to the town centre.
+我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。	I remember a letter arriving here. The attic records might explain it. Open the sluice by the well first.
+沿庭院南侧蓝色裂隙进入云海。Space 二段跳与滑翔，Shift 冲刺，Q 解除晶体束缚，前往阁楼查看记录。	Take the blue rift south of the courtyard. Double-jump and glide with Space, dash with Shift, and use Q on the crystals. Find the record in the attic.
+记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。	The trellises and awnings in memory lead to the attic. Copy the delivery record; you do not need to take the paper.
+你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。	You saw the intact bridge? The sluice is beside the waterwheel in reality. Open it to release the ferry boat.
+现实的桥已经断了。先去岸边水镜看看旧桥从前的样子，再回来告诉我。	The bridge is broken now. Look through the mirror by the river to see how it used to be, then come back.
+现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。	The river is flowing again. Once the boat moves away, cross the intact bridge in memory.

@@ -1,0 +1,120 @@
+﻿Key,en (Source),zh-Hans,Note
+UI_Common_GameName,MISSING WATER TOWN,水镜遗城,角标游戏名
+UI_Common_ComingSoon,Coming soon,暂未开放,禁用按钮上的标签
+UI_Common_Hint_Back,Back,返回,Esc
+UI_Common_Hint_Select,Select,选择,↑ ↓
+UI_Common_Hint_Confirm,Confirm,确认,Enter
+UI_Common_Lang_EN,English,English,语言名永远用该语言自己的写法
+UI_Common_Lang_ZH,中文,中文,语言名永远用该语言自己的写法
+UI_Title_GameTitle,Missing Water Town,水镜遗城,标题（实际用 Logo 贴图 T_UI_Title_Logo_EN / _ZH）
+UI_Title_NewGame,New Game,开始游戏,
+UI_Title_Continue,Continue,继续游戏,无存档或存档未实现时禁用
+UI_Title_Settings,Settings,设置,
+UI_Title_Language,Language,语言,后面接当前语言名，按 Enter 切换
+UI_Title_Quit,Quit,退出游戏,
+UI_Title_Version,[Version],[版本号],占位
+UI_Menu_LevelName,L1 • Broken Bridge,L1 • 河边断桥,关卡名牌；用 • 不用 ·；英文关卡名待确认
+UI_Menu_Title,A Little Rest,小憩一下,暂停菜单标题
+UI_Menu_Continue,Continue,继续游戏,
+UI_Menu_Notebook,Notebook,笔记,
+UI_Menu_History,Dialogue Log,历史对话,
+UI_Menu_Save,Save Game,保存进度,存档实现前禁用
+UI_Menu_Settings,Settings,设置,
+UI_Menu_BackToTitle,Back to Title,返回标题,
+UI_Menu_Hint_Back,Back to game,回到游戏,Esc
+UI_Menu_ProgressTitle,Progress,当前进度,
+UI_Menu_CurrentGoal,Current Goal,当前目标,
+UI_Menu_CurrentGoal_Text,"[Current quest text, filled in by the quest system]",[当前任务描述，由任务系统填入],占位
+UI_Menu_CluesTitle,Clues Found,已收集线索,
+UI_Menu_Clue_Placeholder,[Clue {N}],[线索{N}],占位
+UI_Menu_PlayTime,Explored for…,已经探索了…,
+UI_Menu_LastLocation,Last woke up at:,上次醒来在：,
+UI_Menu_Location_Placeholder,[Location],[地点名],占位
+UI_Ending_Title,Thanks for Playing,感谢游玩,DES-L3-05
+UI_Ending_FinalText,[Final text — written in DES-L3-05],[通关最终文字，见 DES-L3-05],占位
+UI_Ending_LogTitle,Journey Log,旅程记录,
+UI_Ending_PlayTime,Explored for…,已经探索了…,
+UI_Ending_Clues,Clues found,收集线索,后接 [x/y]
+UI_Ending_Continue,Continue,继续,DES-L3-05：具体去向由程序定（自由探索或制作人员名单）
+UI_Ending_BackToTitle,Back to Title,返回标题,DES-L3-05
+UI_Dialog_Next,Continue,继续,对话继续按钮提示（v3 此项为空，v5 补齐）
+UI_HUD_NoteKeyHint,,,笔记入口按键
+UI_Notebook_Title,,,文案待定
+UI_Notebook_Empty,,,文案待定
+UI_History_Title,History,历史对话,
+UI_Save_Title,SAVE,存档,
+UI_Notify_NewClue,,,文案待定
+UI_Ending_Back,,,DES-L3-05
+UI_Menu_LevelName_L3,L3 • Memory Maze,L3 • 记忆迷径,关卡名牌（L3）；用 • 不用 ·
+UI_Menu_CurrentGoal_L3,Find the archive map and choose the road that matches the evidence.,找到档案室的旧地图，选出与证据相符的那条路。,示例任务文本，由任务系统填入
+UI_Clue_OldBridge,Old Bridge Notes,旧桥资料,线索名（L1）
+UI_Clue_Delivery,Delivery Record,投递记录,线索名（L2）
+UI_Clue_ArchiveMap,Archive Map,档案室旧地图,线索名（L3）
+UI_Menu_Location_Archive,Memory Archive,记忆档案室,地点名示例
+UI_Title_Tagline,Some reflections remember.,有些倒影，记得一切。,标题页便签上的短句
+UI_Note_Title,Notebook,笔记,线索菜单标题
+UI_Note_Count,Clues {0} / {1},线索 {0} / {1},计数由程序填入
+UI_Note_Clue_CloudPost,The Cloud Post,云端邮局,线索标题示例
+UI_Note_Clue_CloudPost_Body,"Letters came from the clouds every spring, until the bridge fell. Who stopped writing?",每年春天都有信从云端寄来，直到那座桥塌了。是谁不再写信了？,线索正文示例
+UI_Note_Delivery_Body,Signed: the Cloud Post. Left by the market awning.,署名：云端邮局。放在集市雨棚旁。,证据纸条示例
+UI_Note_Hint_Page,Turn page,翻页,← →
+UI_Ending_FinalText_Draft,"Every reflection remembers the one who looked into it. The town is quiet now, and the water is clear again.",每一面倒影都记得曾凝望它的人。小镇安静下来，水面重新清澈。,暂定文案，待 DES-L3-05 定稿
+UI_Ending_PlayTime_Value,01:12:40,01:12:40,示例数值，程序填入
+UI_Map_Title,Old Town,旧城区,
+UI_Map_Subtitle,ARCHIVE COPY • NO. 3,档案副本 • 第 3 号,
+UI_Map_Header,MEMORY ARCHIVE,记忆档案室,
+UI_Map_Question,Which road leads home?,哪条路通往家？,
+UI_Map_Quote,"""I left the parcel by the <kw>market awning</kw>, then crossed toward the clock tower.""",“我把包裹放在<kw>集市雨棚</kw>旁边，然后朝钟楼走了过去。”,RichTextBlock，<kw> = 高亮关键词
+UI_Map_LM_Archive,Archive,档案室,
+UI_Map_LM_TownCenter,Town Center,镇中心,
+UI_Map_LM_OldBridge,Old Bridge,旧桥,
+UI_Map_LM_Fountain,Fountain,喷泉,
+UI_Map_LM_Market,Market,集市,
+UI_Map_LM_CanalGate,Canal Gate,水渠闸门,未知地点时显示 - - - - -
+UI_Map_LM_Apothecary,Apothecary,药铺,
+UI_Map_Rel_Fountain,Old Bridge: 2 blocks away,距旧桥两个街区,
+UI_Map_Rel_Market,Clock tower in view,能望见钟楼,
+UI_Map_Rel_Gate,within the gate's reach,就在闸门附近,
+UI_Map_Wrong,That doesn't match the evidence,与证据不符,选错路线时的提示，可重试
+UI_Map_Confirm,Confirm Route,确认路线,
+UI_Map_Hint_Choose,Choose route,选择路线,↑ ↓
+UI_HUD_CurrentGoal,Current Goal,当前目标,
+UI_HUD_Checkpoint,Checkpoint reached,已到达检查点,
+UI_HUD_NewEvidence,New evidence,获得新证据,
+UI_HUD_SpringUnlocked,Spring platform unlocked,弹簧平台已解锁,
+UI_HUD_Talk,Talk,交谈,
+UI_HUD_EnterMirror,Enter mirror,进入水镜,
+UI_HUD_SealProgress,Seals {0} / 3,封印 {0} / 3,
+UI_Pause_Title,PAUSE,暂停,暂停卡片界面标题
+UI_Pause_Continue,CONTINUE,继续游戏,
+UI_Pause_Save,SAVE,存档,
+UI_Pause_Options,OPTIONS,设置,
+UI_Pause_TitleScreen,TITLE SCREEN,返回标题,
+UI_Options_Title,OPTIONS,设置,
+UI_Options_Volume,VOLUME,总音量,
+UI_Options_Music,MUSIC,音乐,
+UI_Options_SFX,SFX,音效,
+UI_Options_Language,LANGUAGE,语言,
+UI_Save_Slot,Slot {0},存档 {0},
+UI_Save_Empty,Empty,空存档,
+UI_Save_Meta,{0}  •  {1},{0}  •  {1},地点 • 游玩时间
+UI_Common_Back,BACK,返回,返回箭头上的字
+UI_Dialog_History,HISTORY,历史,对话框右下胶囊按钮
+UI_History_You,YOU,你,玩家标签
+UI_NPC_Doctor,Doctor,医生,NPC 名示例
+UI_NPC_Girl,Girl,女孩,NPC 名示例
+UI_Dialog_Sample1,The water remembers everything it has reflected. Even the people this town forgot.,水会记得它映照过的一切，连这座小镇遗忘的人也不例外。,示例台词
+UI_Dialog_Sample2,Have you seen the puddle by the old well?,你看过老井边那片水洼吗？,示例台词
+UI_Dialog_Choice1,What happened to the bridge?,桥是怎么断的？,玩家选项示例
+UI_Dialog_Choice2,I'll take a look.,我去看看。,玩家选项示例
+UI_Note_Title7,NOTE,笔记,线索界面大标题
+UI_Note_Tab_Clues,Clues,线索,
+UI_Note_Tab_People,People,人物,
+UI_Note_TargetList,TARGET LIST,目标清单,
+UI_Note_Target1,01. Observe surroundings,01. 观察四周,已完成=删除线+勾
+UI_Note_Target2,02. Ask about the situation,02. 打听情况,
+UI_Note_Target3,03. Check the puddle,03. 检查水洼,
+UI_Note_Scribble1,The bridge broke the night the letters stopped.,信停下的那晚，桥断了。,手写便条示例
+UI_Note_Scribble2,Who carried the last parcel?,最后一个包裹是谁送的？,手写便条示例
+UI_Note_Hint_Tab,Switch tab,切换页签,Q / E
+UI_Note_CurrentClue,The Cloud Post,云端邮局,当前线索标题示例

@@ -1,6 +1,6 @@
 # 水镜遗城 · 统一 UE 工程
 
-当前交付分支使用新版 L2 云端白盒，并已迁入 main 公共系统；入口仍为根目录工程。详见 [新版 L2 整合说明](L2_DELIVERY.md)。旧屋顶 L2 验收不适用于新版。
+当前 L3 交付分支保留新版迷宫与灰模，接入新版 L2 的公共状态、通关和续玩系统；唯一入口为根目录工程。详见 [记忆迷径公共接口整合](L3_DELIVERY.md) 和 [三关功能联调](Docs/Integration/三关功能联调.md)。
 
 **唯一工程入口：仓库根目录 `MissingWaterCity.uproject`。本机双击 `OpenProject.cmd`，使用 UE 5.8.4 打开同一个工程。**
 
@@ -10,7 +10,7 @@
 
 ## 团队获取
 
-1. Anchorpoint 拉取 main，并下载 LFS 资源。
+1. 本次交付在 `delivery/l3-memory-maze-20261029`：Anchorpoint 切换该分支、拉取并下载 LFS 资源；尚未合入 main。
 2. 安装 UE **5.8.4 / CL 58902052**、Visual Studio C++ 游戏开发组件及 Windows SDK；安装团队约定的 Anchorpoint UE 插件。
 3. 第一次拉取或 C++ 有更新时，在仓库根目录执行：
 

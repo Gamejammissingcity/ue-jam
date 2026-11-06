@@ -1,0 +1,134 @@
+
+PASS | L3 | Standalone starts without assumed L1/L2 evidence
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | M5 requires the fountain lever
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP1 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP4 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP2 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP3 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP5 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP8 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP5 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP6 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | CP7 wrong-world respawn is safe and retains state
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M5
+PASS | L3 | Destination world: M5
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M7
+PASS | L3 | Destination world: M7
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M8b
+PASS | L3 | Destination world: M8b
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M8c
+PASS | L3 | Destination world: M8c
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M5Return
+PASS | L3 | Destination world: M5Return
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M6
+PASS | L3 | Destination world: M6
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M7Return
+PASS | L3 | Destination world: M7Return
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: CloudGate
+PASS | L3 | Destination world: CloudGate
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: ArchiveReturn
+PASS | L3 | Destination world: ArchiveReturn
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M9
+PASS | L3 | Destination world: M9
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M10
+PASS | L3 | Destination world: M10
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: CloudReturn
+PASS | L3 | Destination world: CloudReturn
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: M8
+PASS | L3 | Destination world: M8
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: Shortcut
+PASS | L3 | Destination world: Shortcut
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: ShortcutBack
+PASS | L3 | Destination world: ShortcutBack
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Safe mirror transfer: TimedReturn
+PASS | L3 | Destination world: TimedReturn
+PASS | L3 | Repeated mirror input cannot bounce or corrupt destination
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Active stair layout exists
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Active stair layout exists
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Active stair layout exists
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Active stair layout exists
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Occupied stair switch succeeds safely
+PASS | L3 | Occupied player relocated to stable root before collision swap
+PASS | L3 | Both stair layouts have visible colliding steps
+PASS | L3 | Permanent anchor paths survive every stair switch
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | M8 rejects incomplete anchors
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Repeated seal hit counted only once
+PASS | L3 | Partial seal progress survives respawn
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Partial seals survive world changes without early unlock
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | N2 rejects ground-height attack
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Three unique seals permanently unlock M7
+PASS | L3 | Audit fixture capsule and floor clearance
+PASS | L3 | Missing evidence does not silently solve archive
+PASS | L3 | Both wrong spatial choices remain retryable
+PASS | L3 | Correct route selection alone does not open M9
+PASS | L3 | Correct route plus corresponding echo anchor opens M9
+PASS | L3 | Archive respawn retains puzzle and permanent shortcut
+PASS | L3 | Expired timed cloud disables visibility and collision
+PASS | L3 | Timed cloud can reset for another attempt
+PASS | L3 | Expired timed cloud disables visibility and collision
+PASS | L3 | Timed cloud can reset for another attempt
+PASS | L3 | L3_SOFTLOCK_AUDIT_COMPLETE

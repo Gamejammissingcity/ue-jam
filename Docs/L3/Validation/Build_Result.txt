@@ -1,0 +1,8 @@
+[1/7] Compile [x64] Module.WaterMirrorTown.gen.cpp
+[2/7] Compile [x64] WMGameplay.cpp
+[3/7] Compile [x64] WML2Cloud.cpp
+[4/7] Compile [x64] WML3Maze.cpp
+[5/7] Link [x64] UnrealEditor-WaterMirrorTown.dll
+[6/7] Link [x64] UnrealEditor-WaterMirrorTown.lib
+Result: Succeeded
+Total execution time: 43.78 seconds

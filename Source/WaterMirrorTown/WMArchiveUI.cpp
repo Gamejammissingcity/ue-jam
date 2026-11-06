@@ -1,4 +1,5 @@
-﻿#include "WMGameplay.h"
+﻿#include "WMLocalization.h"
+#include "WMGameplay.h"
 #include "Engine/Texture2D.h"
 #include "Fonts/CompositeFont.h"
 #include "Misc/Paths.h"
@@ -20,7 +21,8 @@ bool AWMHUD::IsArchiveUIOpen() const {
 void AWMHUD::SelectArchiveRoute(int32 Index){ArchiveRoute=FMath::Clamp(Index,0,2);ArchiveAttempt=-1;}
 void AWMHUD::ConfirmArchiveRoute(){if(!IsArchiveUIOpen())return;static const FName Routes[]={"ChoiceEast","ChoiceMarket","ChoiceWest"};ArchiveAttempt=ArchiveRoute;Director()->SelectTopic(Routes[ArchiveRoute]);}
 namespace {
-FSlateFontInfo ArchiveFont(int32 Size){static const auto Font=MakeShared<FStandaloneCompositeFont>(NAME_None,FPaths::ProjectContentDir()/TEXT("Slate/Fonts/ZCOOLQingKeHuangYou-Regular_webfix.ttf"),EFontHinting::Default,EFontLoadingPolicy::LazyLoad);return Size<=26?FSlateFontInfo(FPaths::ProjectContentDir()/TEXT("Slate/Fonts/NotoSansCJKsc-Regular.otf"),Size):FSlateFontInfo(Font,Size);}
+FSlateFontInfo ArchiveFont(int32 Size){return WMLocalizedFont(Size,Size>30);}
+
 class SWMArchiveUI final:public SCompoundWidget {
 public:
  SLATE_BEGIN_ARGS(SWMArchiveUI){} SLATE_ARGUMENT(TWeakObjectPtr<AWMHUD>,HUD) SLATE_END_ARGS()
@@ -34,7 +36,7 @@ public:
  void Put(float X,float Y,float W,float H,TSharedRef<SWidget> Widget){Canvas->AddSlot().Offset(FMargin(X,Y,W,H)).Alignment(FVector2D::ZeroVector)[Widget];}
  TSharedRef<SImage> Art(const FString& Name){return SNew(SImage).Image(Brush(Name)).Visibility(EVisibility::HitTestInvisible);}
  void Pic(const FString& Name,float X,float Y,float W,float H){Put(X,Y,W,H,Art(Name));}
- void Text(const TCHAR* Value,float X,float Y,float W,float H,int32 Size){Put(X,Y,W,H,SNew(STextBlock).Text(FText::FromString(Value)).Font(ArchiveFont(Size)).ColorAndOpacity(Ink).AutoWrapText(true));}
+ void Text(const TCHAR* Value,float X,float Y,float W,float H,int32 Size){Put(X,Y,W,H,SNew(STextBlock).Text(WMText(Value)).Font(ArchiveFont(Size)).ColorAndOpacity(Ink).AutoWrapText(true));}
  void Action(float X,float Y,float W,float H,TSharedRef<SWidget> Content,TFunction<void()> Fn){Put(X,Y,W,H,SNew(SButton).ButtonStyle(&FCoreStyle::Get().GetWidgetStyle<FButtonStyle>("NoBorder")).IsFocusable(false).ContentPadding(0).HAlign(HAlign_Fill).VAlign(VAlign_Fill).OnClicked_Lambda([Fn](){Fn();return FReply::Handled();})[Content]);}
  bool Solved()const{auto* D=HUD.IsValid()?HUD->Director():nullptr;return D&&D->Has("L3_MapPuzzleSolved");}
  FLinearColor RouteTint(int32 I)const {if(Solved()&&I==2)return FLinearColor(FColor(111,154,123));if(HUD->ArchiveAttempt==I)return FLinearColor(FColor(201,130,107));if(HUD->ArchiveRoute==I)return FLinearColor(FColor(152,191,208));return FLinearColor(.28f,.31f,.31f,.55f);}
@@ -65,18 +67,18 @@ public:
  Text(TEXT("C"),1412.0,567.0,32,36,24);
  Text(TEXT("旧城区"),750,94,400,70,52);Text(TEXT("档案副本 • 第 3 号"),750,166,400,40,24);
  Pic(TEXT("T_UI_Map_ClueSheet"),56,64,500,900);Pic(TEXT("T_UI_Map_Landmark_Archive"),90,94,84,84);
- Text(TEXT("记忆档案室"),190,100,300,40,28);Text(TEXT("哪条路符合证据？"),190,144,320,50,28);
+ Text(TEXT("记忆档案室"),190,100,330,40,26);Text(TEXT("哪条路符合证据？"),190,144,330,55,22);
  Pic(TEXT("T_UI_Map_ClueBubble"),90,204,432,240);
- Put(114,226,380,188,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).Font(ArchiveFont(26)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this](){return FText::FromString(Evidence(Reread?FName("EvidenceL1"):FName("EvidenceL2")));})]);
+ Put(114,226,380,188,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).Font(ArchiveFont(26)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this](){return WMText(Evidence(Reread?FName("EvidenceL1"):FName("EvidenceL2")));})]);
  Action(152,450,96,114,Art(TEXT("T_UI_Note_Photo_Girl")),[this](){Reread=true;});Action(270,434,122,138,Art(TEXT("T_UI_Note_Photo_PlagueDoctor")),[this](){Reread=false;});
- Text(TEXT("点击人物重读已取得的证据"),90,594,432,40,24);
+ Text(TEXT("点击人物重读已取得的证据"),90,574,432,70,22);
  const TCHAR* Titles[]={TEXT("旧桥资料"),TEXT("投递记录"),TEXT("档案地图")};const TCHAR* Flags[]={TEXT("L3_Evidence_L1"),TEXT("L3_Evidence_L2"),TEXT("L3_MapRead")};
- for(int32 I=0;I<3;++I){Put(106,660+I*90,414,82,SNew(STextBlock).Font(ArchiveFont(27)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this,I,Title=FString(Titles[I]),Flag=FName(Flags[I])](){auto* D=HUD->Director();return FText::FromString((D&&D->Has(Flag)?FString(TEXT("已读  ")):FString(TEXT("未读  ")))+Title);}));}
+ for(int32 I=0;I<3;++I){Put(106,660+I*90,414,82,SNew(STextBlock).Font(ArchiveFont(27)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this,I,Title=FString(Titles[I]),Flag=FName(Flags[I])](){auto* D=HUD->Director();return WMText((D&&D->Has(Flag)?FString(TEXT("已读  ")):FString(TEXT("未读  ")))+Title);}));}
  for(int32 I=0;I<3;++I){Action(862+I*105,952,84,84,SNew(SOverlay)+SOverlay::Slot()[SNew(SImage).Image(Brush(TEXT("T_UI_Map_ToolButton_Fill"))).ColorAndOpacity_Lambda([this,I](){return HUD->ArchiveRoute==I?FLinearColor(FColor(152,191,208)):FLinearColor::White;})]+SOverlay::Slot()[Art(TEXT("T_UI_Map_ToolButton_Rim"))]+SOverlay::Slot().Padding(24)[Art(TEXT("T_UI_Map_Glyph_Pin"))],[this,I](){HUD->SelectArchiveRoute(I);});Text(*FString::Chr('A'+I),892+I*105,1040,50,40,24);}
  const TCHAR* Glyphs[]={TEXT("Check"),TEXT("Range"),TEXT("Link")};const float Xs[]={1206,1340,1440};
  for(int32 I=0;I<3;++I){Action(Xs[I],952,84,84,SNew(SOverlay)+SOverlay::Slot()[Art(TEXT("T_UI_Map_ToolButton_Fill"))]+SOverlay::Slot()[Art(TEXT("T_UI_Map_ToolButton_Rim"))]+SOverlay::Slot().Padding(24)[Art(FString(TEXT("T_UI_Map_Glyph_"))+Glyphs[I])],[this,I](){if(I==0)HUD->ConfirmArchiveRoute();else if(I==1)HUD->ArchiveShowRange=!HUD->ArchiveShowRange;else HUD->ArchiveShowLinks=!HUD->ArchiveShowLinks;});}
- Put(650,862,1200,78,SNew(STextBlock).Font(ArchiveFont(26)).ColorAndOpacity(FLinearColor::White).AutoWrapText(true).Text_Lambda([this](){auto* D=HUD->Director();if(HUD->ArchiveAttempt>=0&&D)return FText::FromString(D->Dialogue);return FText::FromString(TEXT("↑↓ 选择路线    Enter 确认    Esc 返回"));}));
- Action(1660,1000,190,58,SNew(STextBlock).Text(FText::FromString(TEXT("Esc 返回"))).Font(ArchiveFont(28)).ColorAndOpacity(FLinearColor::White),[this](){if(auto* D=HUD->Director())D->CloseDialogue(false);});
+ Put(650,862,1200,78,SNew(STextBlock).Font(ArchiveFont(26)).ColorAndOpacity(FLinearColor::White).AutoWrapText(true).Text_Lambda([this](){auto* D=HUD->Director();if(HUD->ArchiveAttempt>=0&&D)return WMText(D->Dialogue);return WMText(TEXT("↑↓ 选择路线    Enter 确认    Esc 返回"));}));
+ Action(1660,1000,190,58,SNew(STextBlock).Text(WMText(TEXT("Esc 返回"))).Font(ArchiveFont(28)).ColorAndOpacity(FLinearColor::White),[this](){if(auto* D=HUD->Director())D->CloseDialogue(false);});
  // Only connect landmarks while the corresponding evidence is actually recorded.
  Put(1080,402,265,32,SNew(SImage).Image(Brush(TEXT("T_UI_Map_LinkArrow"))).ColorAndOpacity(FLinearColor(FColor(201,130,107))).RenderTransform(FSlateRenderTransform(FQuat2D(-.32f))).Visibility_Lambda([this](){auto* D=HUD->Director();return HUD->ArchiveShowLinks&&D&&D->Has("L3_Evidence_L1")?EVisibility::HitTestInvisible:EVisibility::Collapsed;}));
  }

@@ -1,0 +1,151 @@
+
+PASS | L3 | L3 physical step 0  None
+PASS | L3 | Interaction focus: FountainLever
+PASS | L3 | L3 physical step 1 use FountainLever
+PASS | L3 | L3 physical step 2  None
+PASS | L3 | Interaction focus: M5
+PASS | L3 | Mirror arrival/world safe: M5
+PASS | L3 | L3 physical step 3 use M5
+PASS | L3 | Interaction focus: M5Return
+PASS | L3 | Mirror arrival/world safe: M5Return
+PASS | L3 | L3 physical step 4 use M5Return
+PASS | L3 | Interaction focus: M5
+PASS | L3 | Mirror arrival/world safe: M5
+PASS | L3 | L3 physical step 5 use M5
+PASS | L3 | L3 physical step 6  None
+PASS | L3 | Interaction focus: WrongWay
+PASS | L3 | L3 physical step 7 use WrongWay
+PASS | L3 | L3 physical step 8  None
+PASS | L3 | L3 physical step 9  None
+PASS | L3 | L3 physical step 10  None
+PASS | L3 | L3 physical step 11  None
+PASS | L3 | Interaction focus: RouteIntel
+PASS | L3 | L3 physical step 12 use RouteIntel
+PASS | L3 | L3 physical step 13  None
+PASS | L3 | L3 physical step 14 jump None
+PASS | L3 | L3 physical step 15 jump None
+PASS | L3 | L3 physical step 16 jump None
+PASS | L3 | L3 physical step 17 jump None
+PASS | L3 | L3 physical step 18 dash None
+PASS | L3 | L3 physical step 19  None
+PASS | L3 | Physical fall preserves flags and restores matching world checkpoint
+PASS | L3 | L3 physical step 20 fall None
+PASS | L3 | Interaction focus: M6
+PASS | L3 | Mirror arrival/world safe: M6
+PASS | L3 | L3 physical step 21 use M6
+PASS | L3 | Actual echo ray reaches N3
+PASS | L3 | L3 physical step 22 pulse N3
+PASS | L3 | L3 physical step 23  None
+PASS | L3 | L3 physical step 24  None
+PASS | L3 | L3 physical step 25  None
+PASS | L3 | L3 physical step 26  None
+PASS | L3 | Interaction focus: M7
+PASS | L3 | Premature mirror or wrong choice safely rejected
+PASS | L3 | L3 physical step 27 reject M7
+PASS | L3 | Actual echo ray reaches N1
+PASS | L3 | L3 physical step 28 pulse N1
+PASS | L3 | L3 physical step 29  None
+PASS | L3 | L3 physical step 30 jump None
+PASS | L3 | Actual echo ray reaches N2
+PASS | L3 | L3 physical step 31 pulse N2
+PASS | L3 | L3 physical step 32 glide None
+PASS | L3 | L3_M7Unlocked
+PASS | L3 | L3 physical step 33 assert L3_M7Unlocked
+PASS | L3 | Interaction focus: M7
+PASS | L3 | Mirror arrival/world safe: M7
+PASS | L3 | L3 physical step 34 use M7
+PASS | L3 | Interaction focus: M7Return
+PASS | L3 | Mirror arrival/world safe: M7Return
+PASS | L3 | L3 physical step 35 use M7Return
+PASS | L3 | Interaction focus: M7
+PASS | L3 | Mirror arrival/world safe: M7
+PASS | L3 | L3 physical step 36 use M7
+PASS | L3 | Interaction focus: CloudGate
+PASS | L3 | Mirror arrival/world safe: CloudGate
+PASS | L3 | L3 physical step 37 use CloudGate
+PASS | L3 | L3 physical step 38  None
+PASS | L3 | Actual echo ray reaches StairA
+PASS | L3 | L3 physical step 39 pulse StairA
+PASS | L3 | L3 physical step 40  None
+PASS | L3 | L3 physical step 41 jump None
+PASS | L3 | L3 physical step 42 jump None
+PASS | L3 | L3 physical step 43 jump None
+PASS | L3 | L3 physical step 44 jump None
+PASS | L3 | Interaction focus: TimedReturn
+PASS | L3 | Mirror arrival/world safe: TimedReturn
+PASS | L3 | L3 physical step 45 use TimedReturn
+PASS | L3 | L3 physical step 46  None
+PASS | L3 | L3 physical step 47  None
+PASS | L3 | Actual echo ray reaches StairA
+PASS | L3 | L3 physical step 48 pulse StairA
+PASS | L3 | L3 physical step 49  None
+PASS | L3 | L3 physical step 50  None
+PASS | L3 | Actual echo ray reaches AnchorA
+PASS | L3 | L3 physical step 51 pulse AnchorA
+PASS | L3 | L3 physical step 52  None
+PASS | L3 | Actual echo ray reaches StairB
+PASS | L3 | L3 physical step 53 pulse StairB
+PASS | L3 | L3 physical step 54  None
+PASS | L3 | Actual echo ray reaches AnchorB
+PASS | L3 | L3 physical step 55 pulse AnchorB
+PASS | L3 | L3 physical step 56  None
+PASS | L3 | Physical fall preserves flags and restores matching world checkpoint
+PASS | L3 | L3 physical step 57 fall None
+PASS | L3 | Interaction focus: Shortcut
+PASS | L3 | Mirror arrival/world safe: Shortcut
+PASS | L3 | L3 physical step 58 use Shortcut
+PASS | L3 | Interaction focus: ShortcutBack
+PASS | L3 | Mirror arrival/world safe: ShortcutBack
+PASS | L3 | L3 physical step 59 use ShortcutBack
+PASS | L3 | Interaction focus: M8
+PASS | L3 | Mirror arrival/world safe: M8
+PASS | L3 | L3 physical step 60 use M8
+PASS | L3 | Interaction focus: M8b
+PASS | L3 | Mirror arrival/world safe: M8b
+PASS | L3 | L3 physical step 61 use M8b
+PASS | L3 | Interaction focus: ShortcutBack
+PASS | L3 | Mirror arrival/world safe: ShortcutBack
+PASS | L3 | L3 physical step 62 use ShortcutBack
+PASS | L3 | Interaction focus: M8
+PASS | L3 | Mirror arrival/world safe: M8
+PASS | L3 | L3 physical step 63 use M8
+PASS | L3 | Interaction focus: M8c
+PASS | L3 | Mirror arrival/world safe: M8c
+PASS | L3 | L3 physical step 64 use M8c
+PASS | L3 | Interaction focus: M9
+PASS | L3 | Premature mirror or wrong choice safely rejected
+PASS | L3 | L3 physical step 65 reject M9
+PASS | L3 | Interaction focus: EvidenceL1
+PASS | L3 | L3 physical step 66 use EvidenceL1
+PASS | L3 | Interaction focus: EvidenceL2
+PASS | L3 | L3 physical step 67 use EvidenceL2
+PASS | L3 | Interaction focus: ArchiveMap
+PASS | L3 | L3 physical step 68 use ArchiveMap
+PASS | L3 | Interaction focus: ChoiceEast
+PASS | L3 | Premature mirror or wrong choice safely rejected
+PASS | L3 | L3 physical step 69 reject ChoiceEast
+PASS | L3 | Interaction focus: ChoiceMarket
+PASS | L3 | Premature mirror or wrong choice safely rejected
+PASS | L3 | L3 physical step 70 reject ChoiceMarket
+PASS | L3 | Interaction focus: ChoiceWest
+PASS | L3 | L3 physical step 71 use ChoiceWest
+PASS | L3 | Actual echo ray reaches FinalWest
+PASS | L3 | L3 physical step 72 pulse FinalWest
+PASS | L3 | L3_M9Active
+PASS | L3 | L3 physical step 73 assert L3_M9Active
+PASS | L3 | Interaction focus: M9
+PASS | L3 | Mirror arrival/world safe: M9
+PASS | L3 | L3 physical step 74 use M9
+PASS | L3 | Interaction focus: M10
+PASS | L3 | Mirror arrival/world safe: M10
+PASS | L3 | L3 physical step 75 use M10
+PASS | L3 | L3_FULL_ROUTE_COMPLETE
+PASS | L3 | L3 all movement abilities and moving recharge used
+PASS | L3 | CP1 visited
+PASS | L3 | CP2 visited
+PASS | L3 | CP3 visited
+PASS | L3 | CP4 visited
+PASS | L3 | CP5 visited
+PASS | L3 | CP6 visited
+PASS | L3 | CP7 visited
+PASS | L3 | CP8 visited

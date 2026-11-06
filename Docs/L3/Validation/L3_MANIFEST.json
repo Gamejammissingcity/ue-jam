@@ -1,0 +1,6755 @@
+{
+  "actors": [
+    {
+      "id": "R0_OldStreet",
+      "position": [
+        1700,
+        8000,
+        -40
+      ],
+      "size": [
+        2600,
+        1800,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "R1_Fountain",
+      "position": [
+        5200,
+        8000,
+        -40
+      ],
+      "size": [
+        2600,
+        2200,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_0",
+      "position": [
+        1700.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_1",
+      "position": [
+        1859.090909090909,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_2",
+      "position": [
+        2018.1818181818182,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_3",
+      "position": [
+        2177.272727272727,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_4",
+      "position": [
+        2336.3636363636365,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_5",
+      "position": [
+        2495.4545454545455,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_6",
+      "position": [
+        2654.5454545454545,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_7",
+      "position": [
+        2813.6363636363635,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_8",
+      "position": [
+        2972.727272727273,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_9",
+      "position": [
+        3131.818181818182,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_10",
+      "position": [
+        3290.909090909091,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_11",
+      "position": [
+        3450.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_12",
+      "position": [
+        3609.090909090909,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_13",
+      "position": [
+        3768.1818181818185,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_14",
+      "position": [
+        3927.272727272727,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_15",
+      "position": [
+        4086.363636363636,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_16",
+      "position": [
+        4245.454545454546,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_17",
+      "position": [
+        4404.545454545454,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_18",
+      "position": [
+        4563.636363636364,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_19",
+      "position": [
+        4722.727272727273,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_20",
+      "position": [
+        4881.818181818182,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_21",
+      "position": [
+        5040.909090909091,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "OldStreet_22",
+      "position": [
+        5200.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        189.0909090909091,
+        900,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "R2_Terrace",
+      "position": [
+        2500,
+        4800,
+        960
+      ],
+      "size": [
+        1800,
+        1300,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "R3_CanalCourt",
+      "position": [
+        8500,
+        7800,
+        60
+      ],
+      "size": [
+        2700,
+        2100,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "R4_UpperDeck",
+      "position": [
+        8000,
+        4600,
+        2160
+      ],
+      "size": [
+        1800,
+        1600,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "R5_TownCenter",
+      "position": [
+        8300,
+        1800,
+        1960
+      ],
+      "size": [
+        1800,
+        1400,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_0",
+      "position": [
+        2500.0,
+        4800.0,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_1",
+      "position": [
+        2628.5714285714284,
+        4851.428571428572,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_2",
+      "position": [
+        2757.142857142857,
+        4902.857142857143,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_3",
+      "position": [
+        2885.714285714286,
+        4954.285714285715,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_4",
+      "position": [
+        3014.285714285714,
+        5005.714285714285,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_5",
+      "position": [
+        3142.857142857143,
+        5057.142857142857,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_6",
+      "position": [
+        3271.4285714285716,
+        5108.571428571428,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_0_7",
+      "position": [
+        3400.0,
+        5160.0,
+        960.0
+      ],
+      "size": [
+        168.47566646917295,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_0",
+      "position": [
+        3400.0,
+        5160.0,
+        960.0
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_1",
+      "position": [
+        3466.6666666666665,
+        5186.666666666667,
+        932.2222222222222
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_2",
+      "position": [
+        3533.3333333333335,
+        5213.333333333333,
+        904.4444444444445
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_3",
+      "position": [
+        3600.0,
+        5240.0,
+        876.6666666666666
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_4",
+      "position": [
+        3666.6666666666665,
+        5266.666666666667,
+        848.8888888888889
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_5",
+      "position": [
+        3733.3333333333335,
+        5293.333333333333,
+        821.1111111111111
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_6",
+      "position": [
+        3800.0,
+        5320.0,
+        793.3333333333334
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_7",
+      "position": [
+        3866.6666666666665,
+        5346.666666666667,
+        765.5555555555555
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_8",
+      "position": [
+        3933.333333333333,
+        5373.333333333333,
+        737.7777777777778
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_1_9",
+      "position": [
+        4000.0,
+        5400.0,
+        710.0
+      ],
+      "size": [
+        101.80219742846005,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_0",
+      "position": [
+        4000.0,
+        5400.0,
+        710.0
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_1",
+      "position": [
+        4136.363636363636,
+        5472.727272727273,
+        682.7272727272727
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_2",
+      "position": [
+        4272.727272727273,
+        5545.454545454545,
+        655.4545454545455
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_3",
+      "position": [
+        4409.090909090909,
+        5618.181818181818,
+        628.1818181818182
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_4",
+      "position": [
+        4545.454545454546,
+        5690.909090909091,
+        600.9090909090909
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_5",
+      "position": [
+        4681.818181818182,
+        5763.636363636364,
+        573.6363636363636
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_6",
+      "position": [
+        4818.181818181818,
+        5836.363636363636,
+        546.3636363636364
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_7",
+      "position": [
+        4954.545454545454,
+        5909.090909090909,
+        519.0909090909091
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_8",
+      "position": [
+        5090.909090909091,
+        5981.818181818182,
+        491.81818181818176
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_9",
+      "position": [
+        5227.272727272727,
+        6054.545454545455,
+        464.5454545454545
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_10",
+      "position": [
+        5363.636363636364,
+        6127.272727272727,
+        437.2727272727273
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_2_11",
+      "position": [
+        5500.0,
+        6200.0,
+        410.0
+      ],
+      "size": [
+        184.54545454545453,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_0",
+      "position": [
+        5500.0,
+        6200.0,
+        410.0
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_1",
+      "position": [
+        5625.0,
+        6266.666666666667,
+        380.8333333333333
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_2",
+      "position": [
+        5750.0,
+        6333.333333333333,
+        351.6666666666667
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_3",
+      "position": [
+        5875.0,
+        6400.0,
+        322.5
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_4",
+      "position": [
+        6000.0,
+        6466.666666666667,
+        293.33333333333337
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_5",
+      "position": [
+        6125.0,
+        6533.333333333333,
+        264.16666666666663
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_6",
+      "position": [
+        6250.0,
+        6600.0,
+        235.0
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_7",
+      "position": [
+        6375.0,
+        6666.666666666667,
+        205.83333333333331
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_8",
+      "position": [
+        6500.0,
+        6733.333333333333,
+        176.66666666666669
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_9",
+      "position": [
+        6625.0,
+        6800.0,
+        147.5
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_10",
+      "position": [
+        6750.0,
+        6866.666666666667,
+        118.33333333333331
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_11",
+      "position": [
+        6875.0,
+        6933.333333333333,
+        89.16666666666669
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_3_12",
+      "position": [
+        7000.0,
+        7000.0,
+        60.0
+      ],
+      "size": [
+        171.66666666666666,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_0",
+      "position": [
+        7000.0,
+        7000.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_1",
+      "position": [
+        7150.0,
+        7040.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_2",
+      "position": [
+        7300.0,
+        7080.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_3",
+      "position": [
+        7450.0,
+        7120.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_4",
+      "position": [
+        7600.0,
+        7160.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_5",
+      "position": [
+        7750.0,
+        7200.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_6",
+      "position": [
+        7900.0,
+        7240.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_7",
+      "position": [
+        8050.0,
+        7280.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_8",
+      "position": [
+        8200.0,
+        7320.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_9",
+      "position": [
+        8350.0,
+        7360.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TerraceReturn_4_10",
+      "position": [
+        8500.0,
+        7400.0,
+        60.0
+      ],
+      "size": [
+        185.24174696260025,
+        700,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "BrokenArch",
+      "position": [
+        4900,
+        4300,
+        500
+      ],
+      "size": [
+        900,
+        500,
+        1000
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "ClosedMarket",
+      "position": [
+        4700,
+        2300,
+        350
+      ],
+      "size": [
+        1300,
+        900,
+        700
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_FountainLever",
+      "position": [
+        4900,
+        8000,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "FountainBasin",
+      "position": [
+        5400,
+        8500,
+        45
+      ],
+      "size": [
+        700,
+        700,
+        90
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "FountainWater",
+      "position": [
+        5400,
+        8500,
+        95
+      ],
+      "size": [
+        620,
+        620,
+        15
+      ],
+      "world": 0,
+      "flag": "L3_M5Active",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP1",
+      "position": [
+        5200,
+        8000,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M5",
+      "position": [
+        5500,
+        8000,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M7",
+      "position": [
+        8500,
+        7700,
+        60
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP4",
+      "position": [
+        8500,
+        7400,
+        60
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "N3",
+      "position": [
+        3200,
+        4800,
+        1250
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "N1",
+      "position": [
+        9000,
+        7600,
+        290
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "N2_Ledge",
+      "position": [
+        8000,
+        8200,
+        310
+      ],
+      "size": [
+        700,
+        650,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "N2",
+      "position": [
+        8000,
+        8550,
+        630
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "Marker_TerraceGuide",
+      "position": [
+        2600,
+        4500,
+        960
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M8b",
+      "position": [
+        7700,
+        4600,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M8c",
+      "position": [
+        8300,
+        4600,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_R5Exit",
+      "position": [
+        8700,
+        1800,
+        1960
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 0,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "M1_Hub",
+      "position": [
+        19200,
+        8000,
+        -40
+      ],
+      "size": [
+        2600,
+        1800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP2",
+      "position": [
+        19200,
+        8000,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M5Return",
+      "position": [
+        19400,
+        8000,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_0",
+      "position": [
+        19200.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_1",
+      "position": [
+        19045.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_2",
+      "position": [
+        18890.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_3",
+      "position": [
+        18735.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_4",
+      "position": [
+        18580.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_5",
+      "position": [
+        18425.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_6",
+      "position": [
+        18270.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_7",
+      "position": [
+        18115.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_8",
+      "position": [
+        17960.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_9",
+      "position": [
+        17805.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_10",
+      "position": [
+        17650.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_11",
+      "position": [
+        17495.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_12",
+      "position": [
+        17340.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_13",
+      "position": [
+        17185.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_14",
+      "position": [
+        17030.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_15",
+      "position": [
+        16875.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_16",
+      "position": [
+        16720.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_17",
+      "position": [
+        16565.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_18",
+      "position": [
+        16410.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_19",
+      "position": [
+        16255.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyEntry_20",
+      "position": [
+        16100.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        185.0,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_0",
+      "position": [
+        16100.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_1",
+      "position": [
+        16100.0,
+        8150.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_2",
+      "position": [
+        16100.0,
+        8300.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_3",
+      "position": [
+        16100.0,
+        8450.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_4",
+      "position": [
+        16100.0,
+        8600.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_5",
+      "position": [
+        16100.0,
+        8750.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_6",
+      "position": [
+        16100.0,
+        8900.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_7",
+      "position": [
+        16100.0,
+        9050.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "WrongAlley_8",
+      "position": [
+        16100.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        180.0,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_0",
+      "position": [
+        16100.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_1",
+      "position": [
+        16258.333333333334,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_2",
+      "position": [
+        16416.666666666668,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_3",
+      "position": [
+        16575.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_4",
+      "position": [
+        16733.333333333332,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_5",
+      "position": [
+        16891.666666666668,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_6",
+      "position": [
+        17050.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_7",
+      "position": [
+        17208.333333333332,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_8",
+      "position": [
+        17366.666666666668,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_9",
+      "position": [
+        17525.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_10",
+      "position": [
+        17683.333333333332,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_11",
+      "position": [
+        17841.666666666668,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopAlley_12",
+      "position": [
+        18000.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        188.33333333333334,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_0",
+      "position": [
+        18000.0,
+        9200.0,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_1",
+      "position": [
+        18109.090909090908,
+        9090.90909090909,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_2",
+      "position": [
+        18218.18181818182,
+        8981.818181818182,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_3",
+      "position": [
+        18327.272727272728,
+        8872.727272727272,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_4",
+      "position": [
+        18436.363636363636,
+        8763.636363636364,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_5",
+      "position": [
+        18545.454545454544,
+        8654.545454545454,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_6",
+      "position": [
+        18654.545454545456,
+        8545.454545454546,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_7",
+      "position": [
+        18763.636363636364,
+        8436.363636363636,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_8",
+      "position": [
+        18872.727272727272,
+        8327.272727272728,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_9",
+      "position": [
+        18981.81818181818,
+        8218.181818181818,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_10",
+      "position": [
+        19090.909090909092,
+        8109.090909090909,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "LoopHome_11",
+      "position": [
+        19200.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        184.277843167974,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_0",
+      "position": [
+        16100.0,
+        8000.0,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_1",
+      "position": [
+        16045.454545454546,
+        7863.636363636364,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_2",
+      "position": [
+        15990.90909090909,
+        7727.272727272727,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_3",
+      "position": [
+        15936.363636363636,
+        7590.909090909091,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_4",
+      "position": [
+        15881.818181818182,
+        7454.545454545454,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_5",
+      "position": [
+        15827.272727272728,
+        7318.181818181818,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_6",
+      "position": [
+        15772.727272727272,
+        7181.818181818182,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_7",
+      "position": [
+        15718.181818181818,
+        7045.454545454546,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_8",
+      "position": [
+        15663.636363636364,
+        6909.090909090909,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_9",
+      "position": [
+        15609.09090909091,
+        6772.727272727273,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_10",
+      "position": [
+        15554.545454545454,
+        6636.363636363636,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AlleyToRoof_11",
+      "position": [
+        15500.0,
+        6500.0,
+        -40.0
+      ],
+      "size": [
+        176.86813110366828,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_0",
+      "position": [
+        15500.0,
+        6500.0,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_1",
+      "position": [
+        15500.0,
+        6357.142857142857,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_2",
+      "position": [
+        15500.0,
+        6214.285714285715,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_3",
+      "position": [
+        15500.0,
+        6071.428571428572,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_4",
+      "position": [
+        15500.0,
+        5928.571428571428,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_5",
+      "position": [
+        15500.0,
+        5785.714285714285,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_6",
+      "position": [
+        15500.0,
+        5642.857142857143,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "RoofApproach_7",
+      "position": [
+        15500.0,
+        5500.0,
+        -40.0
+      ],
+      "size": [
+        172.85714285714286,
+        700,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_WrongWay",
+      "position": [
+        16100,
+        9000,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_RouteIntel",
+      "position": [
+        15500,
+        6500,
+        -40
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Roof_0",
+      "position": [
+        15500,
+        4900,
+        140
+      ],
+      "size": [
+        800,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Roof_1",
+      "position": [
+        16400,
+        4900,
+        320
+      ],
+      "size": [
+        800,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Roof_2",
+      "position": [
+        17300,
+        4900,
+        500
+      ],
+      "size": [
+        800,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Roof_3",
+      "position": [
+        17300,
+        4100,
+        680
+      ],
+      "size": [
+        800,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Roof_4",
+      "position": [
+        16100,
+        3900,
+        910
+      ],
+      "size": [
+        800,
+        800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "M3_RoofTop",
+      "position": [
+        16100,
+        4200,
+        910
+      ],
+      "size": [
+        1100,
+        1000,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP3",
+      "position": [
+        16100,
+        4200,
+        910
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M6",
+      "position": [
+        16100,
+        4400,
+        910
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "M4_CanalInner",
+      "position": [
+        22400,
+        8000,
+        260
+      ],
+      "size": [
+        2400,
+        1800,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP5",
+      "position": [
+        22400,
+        8000,
+        260
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M7Return",
+      "position": [
+        22600,
+        8000,
+        260
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CloudGate",
+      "position": [
+        22400,
+        8500,
+        260
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "F1_Archive",
+      "position": [
+        22000,
+        4200,
+        2160
+      ],
+      "size": [
+        3400,
+        2200,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP8",
+      "position": [
+        22000,
+        4200,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_ArchiveReturn",
+      "position": [
+        23200,
+        4200,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_EvidenceL1",
+      "position": [
+        21700,
+        4000,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_EvidenceL2",
+      "position": [
+        22300,
+        4000,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_ArchiveMap",
+      "position": [
+        22000,
+        4600,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_ChoiceWest",
+      "position": [
+        21000,
+        4300,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_ChoiceEast",
+      "position": [
+        23000,
+        4300,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_ChoiceMarket",
+      "position": [
+        22000,
+        3500,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "FinalWest",
+      "position": [
+        21000,
+        4700,
+        2460
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "FinalEast",
+      "position": [
+        23000,
+        4700,
+        2460
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "FinalMarket",
+      "position": [
+        22000,
+        3200,
+        2460
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "MapTable",
+      "position": [
+        22000,
+        5000,
+        2210
+      ],
+      "size": [
+        1300,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "MapRiver",
+      "position": [
+        22000,
+        5000,
+        2280
+      ],
+      "size": [
+        90,
+        600,
+        15
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "MapBridge",
+      "position": [
+        22000,
+        5000,
+        2300
+      ],
+      "size": [
+        900,
+        80,
+        40
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "MapOldShop",
+      "position": [
+        21600,
+        4800,
+        2340
+      ],
+      "size": [
+        140,
+        140,
+        100
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "MapNewShop",
+      "position": [
+        22400,
+        4800,
+        2340
+      ],
+      "size": [
+        140,
+        140,
+        100
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M9",
+      "position": [
+        22600,
+        3800,
+        2160
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "MF_FinalCourt",
+      "position": [
+        22300,
+        1700,
+        1960
+      ],
+      "size": [
+        1700,
+        1300,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M10",
+      "position": [
+        22800,
+        1700,
+        1960
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "C0_Entry",
+      "position": [
+        29700,
+        8000,
+        1360
+      ],
+      "size": [
+        1100,
+        1100,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP5",
+      "position": [
+        29700,
+        8000,
+        1360
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CloudReturn",
+      "position": [
+        29400,
+        8000,
+        1360
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_0",
+      "position": [
+        29700.0,
+        8000.0,
+        1360.0
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_1",
+      "position": [
+        29828.571428571428,
+        8000.0,
+        1388.5714285714287
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_2",
+      "position": [
+        29957.14285714286,
+        8000.0,
+        1417.142857142857
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_3",
+      "position": [
+        30085.714285714286,
+        8000.0,
+        1445.7142857142858
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_4",
+      "position": [
+        30214.285714285714,
+        8000.0,
+        1474.2857142857142
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_5",
+      "position": [
+        30342.85714285714,
+        8000.0,
+        1502.857142857143
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_6",
+      "position": [
+        30471.428571428572,
+        8000.0,
+        1531.4285714285713
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_7",
+      "position": [
+        30600.0,
+        8000.0,
+        1560.0
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_8",
+      "position": [
+        30728.571428571428,
+        8000.0,
+        1588.5714285714284
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_9",
+      "position": [
+        30857.14285714286,
+        8000.0,
+        1617.142857142857
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_10",
+      "position": [
+        30985.714285714286,
+        8000.0,
+        1645.7142857142858
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_11",
+      "position": [
+        31114.285714285714,
+        8000.0,
+        1674.2857142857142
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_12",
+      "position": [
+        31242.85714285714,
+        8000.0,
+        1702.857142857143
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_13",
+      "position": [
+        31371.428571428572,
+        8000.0,
+        1731.4285714285716
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "CloudEntryStairs_14",
+      "position": [
+        31500.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        158.57142857142858,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "C1_StableRoot",
+      "position": [
+        32000,
+        8000,
+        1760
+      ],
+      "size": [
+        1000,
+        1000,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA",
+      "position": [
+        32000,
+        8350,
+        2050
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "StairA_East_0",
+      "position": [
+        32400.0,
+        8000.0,
+        1760.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_1",
+      "position": [
+        32510.0,
+        8000.0,
+        1790.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_2",
+      "position": [
+        32620.0,
+        8000.0,
+        1820.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_3",
+      "position": [
+        32730.0,
+        8000.0,
+        1850.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_4",
+      "position": [
+        32840.0,
+        8000.0,
+        1880.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_5",
+      "position": [
+        32950.0,
+        8000.0,
+        1910.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_6",
+      "position": [
+        33060.0,
+        8000.0,
+        1940.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_7",
+      "position": [
+        33170.0,
+        8000.0,
+        1970.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_8",
+      "position": [
+        33280.0,
+        8000.0,
+        2000.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_9",
+      "position": [
+        33390.0,
+        8000.0,
+        2030.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_10",
+      "position": [
+        33500.0,
+        8000.0,
+        2060.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_11",
+      "position": [
+        33610.0,
+        8000.0,
+        2090.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_12",
+      "position": [
+        33720.0,
+        8000.0,
+        2120.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_13",
+      "position": [
+        33830.0,
+        8000.0,
+        2150.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_14",
+      "position": [
+        33940.0,
+        8000.0,
+        2180.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_15",
+      "position": [
+        34050.0,
+        8000.0,
+        2210.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_16",
+      "position": [
+        34160.0,
+        8000.0,
+        2240.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_17",
+      "position": [
+        34270.0,
+        8000.0,
+        2270.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_18",
+      "position": [
+        34380.0,
+        8000.0,
+        2300.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_19",
+      "position": [
+        34490.0,
+        8000.0,
+        2330.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_East_20",
+      "position": [
+        34600.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        140.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairA_North_0",
+      "position": [
+        32000.0,
+        8400.0,
+        1760.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_1",
+      "position": [
+        32000.0,
+        8535.0,
+        1790.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_2",
+      "position": [
+        32000.0,
+        8670.0,
+        1820.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_3",
+      "position": [
+        32000.0,
+        8805.0,
+        1850.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_4",
+      "position": [
+        32000.0,
+        8940.0,
+        1880.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_5",
+      "position": [
+        32000.0,
+        9075.0,
+        1910.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_6",
+      "position": [
+        32000.0,
+        9210.0,
+        1940.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_7",
+      "position": [
+        32000.0,
+        9345.0,
+        1970.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_8",
+      "position": [
+        32000.0,
+        9480.0,
+        2000.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_9",
+      "position": [
+        32000.0,
+        9615.0,
+        2030.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairA_North_10",
+      "position": [
+        32000.0,
+        9750.0,
+        2060.0
+      ],
+      "size": [
+        165.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 1,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "SupplyStable",
+      "position": [
+        32000,
+        10200,
+        2060
+      ],
+      "size": [
+        1100,
+        900,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "C2_StableRoot",
+      "position": [
+        35000,
+        8000,
+        2360
+      ],
+      "size": [
+        1000,
+        1000,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP6",
+      "position": [
+        35000,
+        8000,
+        2360
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB",
+      "position": [
+        35000,
+        8350,
+        2650
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "StairB_Up_0",
+      "position": [
+        35000.0,
+        7600.0,
+        2360.0
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_1",
+      "position": [
+        35000.0,
+        7526.470588235294,
+        2389.4117647058824
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_2",
+      "position": [
+        35000.0,
+        7452.941176470588,
+        2418.823529411765
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_3",
+      "position": [
+        35000.0,
+        7379.411764705882,
+        2448.235294117647
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_4",
+      "position": [
+        35000.0,
+        7305.882352941177,
+        2477.6470588235293
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_5",
+      "position": [
+        35000.0,
+        7232.35294117647,
+        2507.0588235294117
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_6",
+      "position": [
+        35000.0,
+        7158.823529411765,
+        2536.470588235294
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_7",
+      "position": [
+        35000.0,
+        7085.294117647059,
+        2565.8823529411766
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_8",
+      "position": [
+        35000.0,
+        7011.764705882353,
+        2595.294117647059
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_9",
+      "position": [
+        35000.0,
+        6938.235294117647,
+        2624.705882352941
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_10",
+      "position": [
+        35000.0,
+        6864.705882352941,
+        2654.1176470588234
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_11",
+      "position": [
+        35000.0,
+        6791.176470588235,
+        2683.529411764706
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_12",
+      "position": [
+        35000.0,
+        6717.64705882353,
+        2712.9411764705883
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_13",
+      "position": [
+        35000.0,
+        6644.117647058823,
+        2742.3529411764707
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_14",
+      "position": [
+        35000.0,
+        6570.588235294118,
+        2771.764705882353
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_15",
+      "position": [
+        35000.0,
+        6497.058823529412,
+        2801.176470588235
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_16",
+      "position": [
+        35000.0,
+        6423.529411764706,
+        2830.5882352941176
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Up_17",
+      "position": [
+        35000.0,
+        6350.0,
+        2860.0
+      ],
+      "size": [
+        103.52941176470588,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_0",
+      "position": [
+        35400.0,
+        8000.0,
+        2360.0
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_1",
+      "position": [
+        35557.142857142855,
+        8000.0,
+        2367.1428571428573
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_2",
+      "position": [
+        35714.28571428572,
+        8000.0,
+        2374.285714285714
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_3",
+      "position": [
+        35871.42857142857,
+        8000.0,
+        2381.4285714285716
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_4",
+      "position": [
+        36028.57142857143,
+        8000.0,
+        2388.5714285714284
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_5",
+      "position": [
+        36185.71428571428,
+        8000.0,
+        2395.714285714286
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_6",
+      "position": [
+        36342.857142857145,
+        8000.0,
+        2402.8571428571427
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_7",
+      "position": [
+        36500.0,
+        8000.0,
+        2410.0
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_8",
+      "position": [
+        36657.142857142855,
+        8000.0,
+        2417.1428571428573
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_9",
+      "position": [
+        36814.28571428572,
+        8000.0,
+        2424.285714285714
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_10",
+      "position": [
+        36971.42857142857,
+        8000.0,
+        2431.4285714285716
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_11",
+      "position": [
+        37128.57142857143,
+        8000.0,
+        2438.5714285714284
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_12",
+      "position": [
+        37285.71428571428,
+        8000.0,
+        2445.714285714286
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_13",
+      "position": [
+        37442.857142857145,
+        8000.0,
+        2452.8571428571427
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "StairB_Across_14",
+      "position": [
+        37600.0,
+        8000.0,
+        2460.0
+      ],
+      "size": [
+        187.14285714285714,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 2,
+      "orientation": 1,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Stable",
+      "position": [
+        35000,
+        5800,
+        2860
+      ],
+      "size": [
+        1100,
+        1100,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA",
+      "position": [
+        35000,
+        5500,
+        3150
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "AnchorB_Stable",
+      "position": [
+        38000,
+        8000,
+        2460
+      ],
+      "size": [
+        1100,
+        1100,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB",
+      "position": [
+        38000,
+        8300,
+        2750
+      ],
+      "size": [
+        130,
+        130,
+        130
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": true
+    },
+    {
+      "id": "AnchorA_Permanent_0",
+      "position": [
+        35000.0,
+        5800.0,
+        2860.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_1",
+      "position": [
+        35150.0,
+        5760.0,
+        2855.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_2",
+      "position": [
+        35300.0,
+        5720.0,
+        2850.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_3",
+      "position": [
+        35450.0,
+        5680.0,
+        2845.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_4",
+      "position": [
+        35600.0,
+        5640.0,
+        2840.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_5",
+      "position": [
+        35750.0,
+        5600.0,
+        2835.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_6",
+      "position": [
+        35900.0,
+        5560.0,
+        2830.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_7",
+      "position": [
+        36050.0,
+        5520.0,
+        2825.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_8",
+      "position": [
+        36200.0,
+        5480.0,
+        2820.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_9",
+      "position": [
+        36350.0,
+        5440.0,
+        2815.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_10",
+      "position": [
+        36500.0,
+        5400.0,
+        2810.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_11",
+      "position": [
+        36650.0,
+        5360.0,
+        2805.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_12",
+      "position": [
+        36800.0,
+        5320.0,
+        2800.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_13",
+      "position": [
+        36950.0,
+        5280.0,
+        2795.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_14",
+      "position": [
+        37100.0,
+        5240.0,
+        2790.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_15",
+      "position": [
+        37250.0,
+        5200.0,
+        2785.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_16",
+      "position": [
+        37400.0,
+        5160.0,
+        2780.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_17",
+      "position": [
+        37550.0,
+        5120.0,
+        2775.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_18",
+      "position": [
+        37700.0,
+        5080.0,
+        2770.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_19",
+      "position": [
+        37850.0,
+        5040.0,
+        2765.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorA_Permanent_20",
+      "position": [
+        38000.0,
+        5000.0,
+        2760.0
+      ],
+      "size": [
+        185.24174696260025,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorAActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_0",
+      "position": [
+        38000.0,
+        8000.0,
+        2460.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_1",
+      "position": [
+        38000.0,
+        7840.0,
+        2480.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_2",
+      "position": [
+        38000.0,
+        7680.0,
+        2500.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_3",
+      "position": [
+        38000.0,
+        7520.0,
+        2520.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_4",
+      "position": [
+        38000.0,
+        7360.0,
+        2540.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_5",
+      "position": [
+        38000.0,
+        7200.0,
+        2560.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_6",
+      "position": [
+        38000.0,
+        7040.0,
+        2580.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_7",
+      "position": [
+        38000.0,
+        6880.0,
+        2600.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_8",
+      "position": [
+        38000.0,
+        6720.0,
+        2620.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_9",
+      "position": [
+        38000.0,
+        6560.0,
+        2640.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_10",
+      "position": [
+        38000.0,
+        6400.0,
+        2660.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_11",
+      "position": [
+        38000.0,
+        6240.0,
+        2680.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_12",
+      "position": [
+        38000.0,
+        6080.0,
+        2700.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_13",
+      "position": [
+        38000.0,
+        5920.0,
+        2720.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_14",
+      "position": [
+        38000.0,
+        5760.0,
+        2740.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "AnchorB_Permanent_15",
+      "position": [
+        38000.0,
+        5600.0,
+        2760.0
+      ],
+      "size": [
+        190.0,
+        650,
+        80
+      ],
+      "world": 1,
+      "flag": "L3_AnchorBActive",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "C3_M8Stable",
+      "position": [
+        38000,
+        5000,
+        2760
+      ],
+      "size": [
+        1200,
+        1200,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_CP7",
+      "position": [
+        38000,
+        5000,
+        2760
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_M8",
+      "position": [
+        38000,
+        4800,
+        2760
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_Shortcut",
+      "position": [
+        38300,
+        5200,
+        2760
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_ShortcutBack",
+      "position": [
+        29700,
+        8200,
+        1360
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TimedCloud1",
+      "position": [
+        33000,
+        10200,
+        2060
+      ],
+      "size": [
+        600,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TimedCloud2",
+      "position": [
+        33800,
+        10200,
+        2060
+      ],
+      "size": [
+        600,
+        600,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "TimedReturnStable",
+      "position": [
+        34600,
+        10200,
+        2060
+      ],
+      "size": [
+        850,
+        850,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "Marker_TimedReturn",
+      "position": [
+        34600,
+        10200,
+        2060
+      ],
+      "size": [
+        130,
+        130,
+        80
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_0",
+      "position": [
+        28000,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_1",
+      "position": [
+        29900,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_2",
+      "position": [
+        31800,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_3",
+      "position": [
+        33700,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_4",
+      "position": [
+        35600,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_5",
+      "position": [
+        37500,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_6",
+      "position": [
+        39400,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_7",
+      "position": [
+        41300,
+        4000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_8",
+      "position": [
+        28000,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_9",
+      "position": [
+        29900,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_10",
+      "position": [
+        31800,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_11",
+      "position": [
+        33700,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_12",
+      "position": [
+        35600,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_13",
+      "position": [
+        37500,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_14",
+      "position": [
+        39400,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_15",
+      "position": [
+        41300,
+        8000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_16",
+      "position": [
+        28000,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_17",
+      "position": [
+        29900,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_18",
+      "position": [
+        31800,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_19",
+      "position": [
+        33700,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_20",
+      "position": [
+        35600,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_21",
+      "position": [
+        37500,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_22",
+      "position": [
+        39400,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    },
+    {
+      "id": "DistantCloud_23",
+      "position": [
+        41300,
+        12000,
+        650
+      ],
+      "size": [
+        1000,
+        600,
+        180
+      ],
+      "world": 1,
+      "flag": "",
+      "group": 0,
+      "orientation": 0,
+      "target": false
+    }
+  ],
+  "steps": 77
+}

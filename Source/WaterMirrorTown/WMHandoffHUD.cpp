@@ -1,4 +1,5 @@
-﻿#include "WMGameplay.h"
+﻿#include "WMLocalization.h"
+#include "WMGameplay.h"
 #include "WML2Cloud.h"
 #include "Engine/Texture2D.h"
 #include "EngineUtils.h"
@@ -19,19 +20,7 @@
 
 namespace
 {
-FSlateFontInfo HandoffFont(float Size)
-{
- static const TSharedRef<const FCompositeFont> Family = []()
- {
-  const FString Dir = FPaths::ProjectContentDir() / TEXT("Slate/Fonts");
-  auto Font = MakeShared<FStandaloneCompositeFont>(NAME_None, Dir / TEXT("ZCOOLQingKeHuangYou-Regular_webfix.ttf"),
-   EFontHinting::Default, EFontLoadingPolicy::LazyLoad);
-  Font->FallbackTypeface.Typeface = FTypeface(NAME_None, Dir / TEXT("NotoSansCJKsc-Regular.otf"),
-   EFontHinting::Default, EFontLoadingPolicy::LazyLoad);
-  return StaticCastSharedRef<const FCompositeFont>(Font);
- }();
- return FSlateFontInfo(Family, Size);
-}
+FSlateFontInfo HandoffFont(float Size){return WMLocalizedFont(Size);}
 
 /** 只展示任务和技能的现有状态，不在界面另建倒计时或改动玩法。 */
 class SWMHandoffHUD final : public SCompoundWidget
@@ -93,13 +82,13 @@ public:
      +SOverlay::Slot().Padding(37,36,40,40)
      [SNew(SVerticalBox)
       +SVerticalBox::Slot().AutoHeight().Padding(0,0,0,12)
-      [SNew(STextBlock).Text(FText::FromString(TEXT("任务提示"))).Font(HandoffFont(19))
+      [SNew(STextBlock).Text(WMText(TEXT("任务提示"))).Font(HandoffFont(19))
        .ColorAndOpacity(FLinearColor::Black)]
       +SVerticalBox::Slot().FillHeight(1)
       [SNew(STextBlock).AutoWrapText(true).Font(HandoffFont(17))
        .ColorAndOpacity(FLinearColor::Black)
        .Text_Lambda([this]()
-        {const auto* D=Director();return D?FText::FromString(D->Notice):FText::GetEmpty();})]]]]
+        {const auto* D=Director();return D?WMText(D->Notice):FText::GetEmpty();})]]]]
    +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(24,24,24,108)
    [SNew(SBox).WidthOverride(315)
     .Visibility_Lambda([this](){return ShowAbilities()?EVisibility::HitTestInvisible:EVisibility::Collapsed;})
@@ -111,7 +100,7 @@ public:
        .Text_Lambda([this]()
        {
         const auto* C=Cloud();
-        return C?FText::FromString(FString::Printf(TEXT("%s  %.1f / %.1f"),
+        return C?WMText(FString::Printf(TEXT("%s  %.1f / %.1f"),
          C->bGliding?TEXT("滑翔中"):TEXT("滑翔能量"),C->GlideEnergy,C->GlideCapacity)):FText::GetEmpty();
        })]
       +SVerticalBox::Slot().AutoHeight().Padding(0,7,0,11)
@@ -128,7 +117,7 @@ public:
        .Text_Lambda([this]()
        {
         const auto* C=Cloud();
-        return C?FText::FromString(C->bDashReady?TEXT("空中冲刺 · 就绪 [左Shift]"):
+        return C?WMText(C->bDashReady?TEXT("空中冲刺 · 就绪 [左Shift]"):
          TEXT("空中冲刺 · 落地或补给恢复")):FText::GetEmpty();
        })]
       +SVerticalBox::Slot().AutoHeight()
@@ -137,14 +126,14 @@ public:
        {
         const auto* C=Cloud();
         if (!C) return FText::GetEmpty();
-        return FText::FromString(C->PulseCooldown>0.f?
+        return WMText(C->PulseCooldown>0.f?
          FString::Printf(TEXT("记忆冲击 · 冷却 %.1f 秒"),C->PulseCooldown):
          FString(TEXT("记忆冲击 · 就绪 [Q / 左键]")));
        })]
       +SVerticalBox::Slot().AutoHeight().Padding(0,8,0,0)
       [SNew(STextBlock).Font(HandoffFont(13)).ColorAndOpacity(FLinearColor(.7f,.8f,.8f))
        .Text_Lambda([this](){const auto* D=Director();const auto* P=D?D->Player():nullptr;
-        return FText::FromString(FString::Printf(TEXT("跳跃 · 剩余 %d/2 [空格] / 按住滑翔"),P?FMath::Clamp(2-P->JumpCurrentCount,0,2):0));})]]]]
+        return WMText(FString::Printf(TEXT("跳跃 · 剩余 %d/2 [空格] / 按住滑翔"),P?FMath::Clamp(2-P->JumpCurrentCount,0,2):0));})]]]]
    +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(24,0,0,300)
    [SNew(SHorizontalBox)
     +SHorizontalBox::Slot().AutoWidth()[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[0]).ColorAndOpacity_Lambda([this](){const auto* D=Director();return FLinearColor(1,1,1,D&&D->Player()&&D->Player()->JumpCurrentCount<2?1.f:.35f);})]]
@@ -172,7 +161,7 @@ public:
        .Text_Lambda([this]()
        {
         const auto* C=Cloud();
-        return C?FText::FromString(FString::Printf(TEXT("云台剩余 %.1f 秒"),C->GetCloudTimerSeconds())):
+        return C?WMText(FString::Printf(TEXT("云台剩余 %.1f 秒"),C->GetCloudTimerSeconds())):
          FText::GetEmpty();
        })]]]
   ];

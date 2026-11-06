@@ -1,0 +1,1 @@
+Repository checks passed: 594 UE files use LFS storage; Anchorpoint owns locking.

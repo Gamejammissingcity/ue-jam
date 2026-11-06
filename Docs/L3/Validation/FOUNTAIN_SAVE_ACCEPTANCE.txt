@@ -1,0 +1,7 @@
+
+PASS | L3 | World visibility and collision synchronized
+PASS | L3 | L3 physical step 0  None
+PASS | L3 | Interaction focus: FountainLever
+PASS | L3 | L3 physical step 1 use FountainLever
+PASS | L3 | L3 physical step 2  None
+PASS | L3 | L3_FOUNTAIN_SNAPSHOT_WRITTEN
