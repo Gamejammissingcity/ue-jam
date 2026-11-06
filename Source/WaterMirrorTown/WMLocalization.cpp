@@ -40,10 +40,6 @@ FString WMTranslate(const FString& Source){
 FText WMText(const FString& Source){return FText::FromString(WMTranslate(Source));}
 FSlateFontInfo WMLocalizedFont(float Size,bool Display){
  const FString Dir=FPaths::ProjectContentDir()/TEXT("Slate/Fonts");
- if(!WMIsChinese()){
-  static const auto English=[](){const FString Base=FPaths::ProjectContentDir()/TEXT("Slate/Fonts");auto F=MakeShared<FStandaloneCompositeFont>(NAME_None,Base/TEXT("ShareTechMono-Regular.ttf"),EFontHinting::Default,EFontLoadingPolicy::LazyLoad);F->FallbackTypeface.Typeface=FTypeface(NAME_None,Base/TEXT("NotoSansCJKsc-Regular.otf"),EFontHinting::Default,EFontLoadingPolicy::LazyLoad);return F;}();
-  return FSlateFontInfo(English,Size);
- }
  static const auto Family=[](){const FString Base=FPaths::ProjectContentDir()/TEXT("Slate/Fonts");auto F=MakeShared<FStandaloneCompositeFont>(NAME_None,Base/TEXT("ZCOOLQingKeHuangYou-Regular_webfix.ttf"),EFontHinting::Default,EFontLoadingPolicy::LazyLoad);F->FallbackTypeface.Typeface=FTypeface(NAME_None,Base/TEXT("NotoSansCJKsc-Regular.otf"),EFontHinting::Default,EFontLoadingPolicy::LazyLoad);return F;}();
- return Display?FSlateFontInfo(Family,Size):FSlateFontInfo(Dir/TEXT("NotoSansCJKsc-Regular.otf"),Size);
+ return Display?FSlateFontInfo(Family,Size):FSlateFontInfo(Dir/TEXT("NotoSansSC-Light.ttf"),Size);
 }

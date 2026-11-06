@@ -49,6 +49,8 @@ UCLASS() class WATERMIRRORTOWN_API UWMProgressSave : public USaveGame {
  GENERATED_BODY()
 public:
  UPROPERTY() int32 SchemaVersion=2;
+ UPROPERTY() float PlayedSeconds=0;
+ UPROPERTY() FString SavedAt;
  UPROPERTY() TMap<FName,bool> Flags;
  UPROPERTY() TArray<FString> Clues;
  UPROPERTY() TArray<FString> DialogueHistory;
@@ -78,6 +80,8 @@ public:
  UPROPERTY(BlueprintReadOnly) TArray<FString> Clues;
  TArray<FString> DialogueHistory;
  UPROPERTY(BlueprintReadOnly) bool bGameStarted=false;
+ float PlayedSeconds=0;
+ int32 ActiveSaveSlot=1;
  UFUNCTION(BlueprintPure) bool Has(FName Key) const { const bool* V=Flags.Find(Key); return V && *V; }
  UFUNCTION(BlueprintCallable) void Set(FName Key);
  UFUNCTION(BlueprintCallable) void ResetRun();
@@ -314,7 +318,10 @@ public:
  UFUNCTION(BlueprintCallable,Category="UI") void SetUILanguage(const FString& Language);
  UFUNCTION(BlueprintPure,Category="UI") FString GetUILanguage() const;
  bool bRebuildLanguageUI=false;
- void BuildReferenceLayout(const TSharedRef<class SOverlay>& Root);
+ void BuildDeliveryUI(const TSharedRef<class SOverlay>& Root);
+ TFunction<bool(FKey)> DeliveryInput;
+ bool bDeliveryLoadMode=false;
+ UFUNCTION(BlueprintCallable,Category="UI") bool NavigateDeliveryUI(FKey Key) {return DeliveryInput?DeliveryInput(Key):false;}
  void BuildArchiveUI(const TSharedRef<class SOverlay>& Root);
  UFUNCTION(BlueprintPure) bool IsArchiveUIOpen() const;
  UFUNCTION(BlueprintCallable) void SelectArchiveRoute(int32 Index);
@@ -324,14 +331,13 @@ public:
  bool ArchiveShowRange=true, ArchiveShowLinks=true;
  void BuildHandoffHUD(const TSharedRef<class SOverlay>& Root);
  FString KeyRebindStatus;
- bool CloseLayoutPage();
+ UFUNCTION(BlueprintCallable,Category="UI") bool CloseLayoutPage();
  bool IsSelectingKey() const;
  TSharedPtr<class SInputKeySelector> InteractionSelector;
  TSharedPtr<class SInputKeySelector> NotebookSelector;
  UFUNCTION() void OpenHistory();
  UFUNCTION() void OpenOptions();
- TSharedPtr<class SVerticalBox> HistoryRows;
- enum class ELayoutPage { Main, Save, Options, History };
+ enum class ELayoutPage { Main, Save, Options, History, People };
  ELayoutPage LayoutPage = ELayoutPage::Main;
  float MasterVolume = 1.f;
  TSharedPtr<class SWidget> MemoryLookReviewWidget;

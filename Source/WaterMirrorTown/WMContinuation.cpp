@@ -1,4 +1,4 @@
-#include "WMGameplay.h"
+﻿#include "WMGameplay.h"
 #include "WML2Cloud.h"
 #include "WML3Maze.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -37,6 +37,7 @@ FString AWMDirector::ProgressSlot() const {
   Slot=TEXT("__WMRuntimeTest");
   FParse::Value(FCommandLine::Get(),TEXT("WMSaveSlot="),Slot);
  }
+ if(State()&&State()->ActiveSaveSlot==2)Slot+=TEXT("_Slot2");
  return Slot;
 }
 bool AWMDirector::CaptureSave(UWMProgressSave* Save) const {

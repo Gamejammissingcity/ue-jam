@@ -34,6 +34,12 @@ public:
  {
   HUD = InArgs._HUD;
   SetCanTick(true);
+  auto LoadUI=[this](const TCHAR* Name,FSlateBrush& Brush,FMargin Margin){auto* T=LoadObject<UTexture2D>(nullptr,*FString::Printf(TEXT("/Game/UI/Textures/HUD/%s.%s"),Name,Name));if(T){AbilityTextures.Emplace(T);Brush.SetResourceObject(T);Brush.ImageSize=FVector2D(T->GetSizeX(),T->GetSizeY());Brush.DrawAs=ESlateBrushDrawType::Box;Brush.Margin=Margin;}};
+  LoadUI(TEXT("T_UI_HUD_ObjectivePanel"),CardBrush,FMargin(.1333f,.2933f,.075f,.24f));
+  LoadUI(TEXT("T_UI_HUD_Bar_Frame"),BarFrame,FMargin(.055f,0,.055f,0));
+  LoadUI(TEXT("T_UI_HUD_Bar_Fill"),BarFill,FMargin(.0547f,0,.0547f,0));
+  EnergyStyle=FCoreStyle::Get().GetWidgetStyle<FProgressBarStyle>("ProgressBar");EnergyStyle.SetBackgroundImage(BarFrame).SetFillImage(BarFill);
+
   const TCHAR* Names[]={TEXT("DoubleJump"),TEXT("Glide"),TEXT("AirDash"),TEXT("EchoPulse")};
   for(int32 I=0;I<4;++I){const FString Name=FString(TEXT("T_UI_HUD_Ability_"))+Names[I];if(auto* T=LoadObject<UTexture2D>(nullptr,*FString::Printf(TEXT("/Game/UI/Textures/HUD/%s.%s"),*Name,*Name))){AbilityTextures.Emplace(T);AbilityBrush[I].SetResourceObject(T);AbilityBrush[I].ImageSize=FVector2D(64,64);AbilityBrush[I].DrawAs=ESlateBrushDrawType::Image;}}
 
@@ -89,14 +95,14 @@ public:
        .ColorAndOpacity(FLinearColor::Black)
        .Text_Lambda([this]()
         {const auto* D=Director();return D?WMText(D->Notice):FText::GetEmpty();})]]]]
-   +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(24,24,24,108)
+   +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(32,24,24,132)
    [SNew(SBox).WidthOverride(315)
     .Visibility_Lambda([this](){return ShowAbilities()?EVisibility::HitTestInvisible:EVisibility::Collapsed;})
-    [SNew(SBorder).BorderImage(FCoreStyle::Get().GetBrush("WhiteBrush"))
-     .BorderBackgroundColor(FLinearColor(.015f,.035f,.045f,.8f)).Padding(14)
+    [SNew(SBorder).BorderImage(&CardBrush)
+     .BorderBackgroundColor(FLinearColor::White).Padding(FMargin(24,22))
      [SNew(SVerticalBox)
       +SVerticalBox::Slot().AutoHeight()
-      [SNew(STextBlock).Font(HandoffFont(16)).ColorAndOpacity(FLinearColor(.91f,.96f,.94f))
+      [SNew(STextBlock).Font(HandoffFont(16)).ColorAndOpacity(FLinearColor(FColor(59,42,26)))
        .Text_Lambda([this]()
        {
         const auto* C=Cloud();
@@ -104,8 +110,8 @@ public:
          C->bGliding?TEXT("滑翔中"):TEXT("滑翔能量"),C->GlideEnergy,C->GlideCapacity)):FText::GetEmpty();
        })]
       +SVerticalBox::Slot().AutoHeight().Padding(0,7,0,11)
-      [SNew(SBox).HeightOverride(8)
-       [SNew(SProgressBar).FillColorAndOpacity(FLinearColor(.35f,.88f,.81f))
+      [SNew(SBox).HeightOverride(24)
+       [SNew(SProgressBar).Style(&EnergyStyle).FillColorAndOpacity(FLinearColor(FColor(152,191,208)))
         .Percent_Lambda([this]()->TOptional<float>
         {
          const auto* C=Cloud();
@@ -113,7 +119,7 @@ public:
           FMath::Clamp(C->GlideEnergy/C->GlideCapacity,0.f,1.f):0.f;
         })]]
       +SVerticalBox::Slot().AutoHeight().Padding(0,0,0,6)
-      [SNew(STextBlock).Font(HandoffFont(15)).ColorAndOpacity(FLinearColor(.91f,.96f,.94f))
+      [SNew(STextBlock).Font(HandoffFont(15)).ColorAndOpacity(FLinearColor(FColor(59,42,26)))
        .Text_Lambda([this]()
        {
         const auto* C=Cloud();
@@ -121,7 +127,7 @@ public:
          TEXT("空中冲刺 · 落地或补给恢复")):FText::GetEmpty();
        })]
       +SVerticalBox::Slot().AutoHeight()
-      [SNew(STextBlock).Font(HandoffFont(15)).ColorAndOpacity(FLinearColor(.91f,.96f,.94f))
+      [SNew(STextBlock).Font(HandoffFont(15)).ColorAndOpacity(FLinearColor(FColor(59,42,26)))
        .Text_Lambda([this]()
        {
         const auto* C=Cloud();
@@ -131,11 +137,11 @@ public:
          FString(TEXT("记忆冲击 · 就绪 [Q / 左键]")));
        })]
       +SVerticalBox::Slot().AutoHeight().Padding(0,8,0,0)
-      [SNew(STextBlock).Font(HandoffFont(13)).ColorAndOpacity(FLinearColor(.7f,.8f,.8f))
+      [SNew(STextBlock).Font(HandoffFont(13)).ColorAndOpacity(FLinearColor(FColor(79,89,96)))
        .Text_Lambda([this](){const auto* D=Director();const auto* P=D?D->Player():nullptr;
         return WMText(FString::Printf(TEXT("跳跃 · 剩余 %d/2 [空格] / 按住滑翔"),P?FMath::Clamp(2-P->JumpCurrentCount,0,2):0));})]]]]
-   +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(24,0,0,300)
-   [SNew(SHorizontalBox)
+   +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(32,0,0,56)
+   [SNew(SHorizontalBox).Visibility_Lambda([this](){return ShowAbilities()?EVisibility::HitTestInvisible:EVisibility::Collapsed;})
     +SHorizontalBox::Slot().AutoWidth()[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[0]).ColorAndOpacity_Lambda([this](){const auto* D=Director();return FLinearColor(1,1,1,D&&D->Player()&&D->Player()->JumpCurrentCount<2?1.f:.35f);})]]
     +SHorizontalBox::Slot().AutoWidth().Padding(8,0)[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[1]).ColorAndOpacity_Lambda([this](){const auto* C=Cloud();return FLinearColor(1,1,1,C&&C->GlideEnergy>0?1.f:.35f);})]]
     +SHorizontalBox::Slot().AutoWidth()[SNew(SBox).WidthOverride(64).HeightOverride(64)[SNew(SImage).Image(&AbilityBrush[2]).ColorAndOpacity_Lambda([this](){const auto* C=Cloud();return FLinearColor(1,1,1,C&&C->bDashReady?1.f:.35f);})]]
@@ -210,6 +216,7 @@ private:
  TStrongObjectPtr<UTexture2D> StickyTexture;
  TStrongObjectPtr<UMaterialInterface> CrosshairMaterial;
  TStrongObjectPtr<UMaterialInstanceDynamic> CloudRingMaterial;
+ FSlateBrush CardBrush,BarFrame,BarFill;FProgressBarStyle EnergyStyle;
  FSlateBrush AbilityBrush[4];
  TArray<TStrongObjectPtr<UTexture2D>> AbilityTextures;
  FSlateBrush StickyBrush;
