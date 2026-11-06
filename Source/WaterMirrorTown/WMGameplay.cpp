@@ -204,6 +204,9 @@ void AWMDirector::BeginPlay(){
  // labels in the editor; gameplay uses the shared Chinese HUD and focus prompts.
  if(Chapter==2&&ActorHasTag("L2RealityDaylight")&&!FParse::Param(FCommandLine::Get(),TEXT("WMShowL2AuthoringLabels")))
   for(TActorIterator<ATextRenderActor> Label(GetWorld());Label;++Label)Label->SetActorHiddenInGame(true);
+ // L1 TextRender actors are greybox debug annotations; retain them in the editor only.
+ if(Chapter==1&&!FParse::Param(FCommandLine::Get(),TEXT("WMShowL1AuthoringLabels")))
+  for(TActorIterator<ATextRenderActor> Label(GetWorld());Label;++Label)Label->SetActorHiddenInGame(true);
  bHasContinueSave=UGameplayStatics::DoesSaveGameExist(ProgressSlot(),0);
  if(State()&&State()->PendingRestore){State()->ApplySave(State()->PendingRestore);bNeedsRestore=State()->PendingRestore->HasSceneSnapshot;bMainMenu=false;if(!bNeedsRestore){State()->PendingRestore=nullptr;State()->bSaveOnChapterArrival=true;}}
  ApplyWorld();
@@ -819,7 +822,9 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
    .OnClicked_Lambda([Action=MoveTemp(Action)](){Action();return FReply::Handled();})
    [SNew(SOverlay)
     +SOverlay::Slot()[SNew(SImage).Image(Brush).Visibility(EVisibility::HitTestInvisible)]
-    +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Center)[SNew(STextBlock).Text(WMText(Text)).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).Justification(ETextJustify::Center).AutoWrapText(true)]];
+    +SOverlay::Slot().Padding(20,8).HAlign(HAlign_Fill).VAlign(VAlign_Fill)
+    [SNew(SScaleBox).Stretch(EStretch::ScaleToFit).StretchDirection(EStretchDirection::DownOnly).HAlign(HAlign_Center).VAlign(VAlign_Center)
+     [SNew(STextBlock).Text(WMText(Text)).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).Justification(ETextJustify::Center).AutoWrapText(false).Visibility(EVisibility::HitTestInvisible)]]];
  };
  const auto Screen = [&](TFunction<bool(const AWMDirector&)> Visible, bool Backdrop)
  {
@@ -1031,15 +1036,15 @@ void AWMHUD::BuildReferenceLayout(const TSharedRef<SOverlay>& Root)
  Place(Pause,690,40,1180,1000,Art(HUDArt->Notebook));
  Place(Pause,1050,100,760,82,Label(TEXT("旅途进度"),52));
  Place(Pause,1040,210,420,389,Art(HUDArt->Sticky));Place(Pause,1445,240,420,268,Art(HUDArt->Paper));
- Place(Pause,1085,290,325,240,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).Font(WMInterfaceFont(28)).ColorAndOpacity(FLinearColor::Black).AutoWrapText(true).Text_Lambda([this](){auto* D=Director();return D?WMText(D->Objective()):FText::GetEmpty();})]);
+ Place(Pause,1085,280,300,240,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).Font(WMInterfaceFont(26)).ColorAndOpacity(FLinearColor::Black).WrapTextAt(280).Text_Lambda([this](){auto* D=Director();return D?WMText(D->Objective()):FText::GetEmpty();})]);
  Place(Pause,1490,310,300,140,SNew(STextBlock).Font(WMInterfaceFont(30)).ColorAndOpacity(FLinearColor::Black).AutoWrapText(true).Text_Lambda([this](){auto* D=Director();return WMText(FString::Printf(TEXT("已收集 %d 份证据"),D&&D->State()?D->State()->Evidence.Num():0));}));
  Place(Pause,1480,560,185,220,Art(HUDArt->Girl));Place(Pause,1665,560,185,220,Art(HUDArt->Doctor));
- Place(Pause,330,330,560,80,Button(TEXT("继续游戏"),[this](){if(auto* D=Director())D->Escape();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
- Place(Pause,330,428,560,80,Button(TEXT("笔记"),[this](){if(auto* D=Director()){D->Escape();D->Journal();}},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
- Place(Pause,330,526,560,80,Button(TEXT("对话记录"),[this](){if(auto* D=Director()){D->Escape();D->Journal();OpenHistory();}},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
- Place(Pause,330,624,560,80,Button(TEXT("保存 / 读取"),[this](){LayoutPage=ELayoutPage::Save;},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
- Place(Pause,330,722,560,80,Button(TEXT("设置"),[this](){OpenOptions();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
- Place(Pause,330,820,560,80,Button(TEXT("返回标题"),[this](){if(auto* D=Director())D->ReturnToTitle();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,80,330,540,80,Button(TEXT("继续游戏"),[this](){if(auto* D=Director())D->Escape();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,80,428,540,80,Button(TEXT("笔记"),[this](){if(auto* D=Director()){D->Escape();D->Journal();}},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,80,526,540,80,Button(TEXT("对话记录"),[this](){if(auto* D=Director()){D->Escape();D->Journal();OpenHistory();}},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,80,624,540,80,Button(TEXT("保存 / 读取"),[this](){LayoutPage=ELayoutPage::Save;},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,80,722,540,80,Button(TEXT("设置"),[this](){OpenOptions();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
+ Place(Pause,80,820,540,80,Button(TEXT("返回标题"),[this](){if(auto* D=Director())D->ReturnToTitle();},HUDArt->Extra(TEXT("T_UI_Menu_Button_Base"))));
 
  auto Save = Screen([this](const AWMDirector& D){return D.bPaused&&LayoutPage==ELayoutPage::Save;},true);
  Place(Save,0,0,1920,1080,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush"))
