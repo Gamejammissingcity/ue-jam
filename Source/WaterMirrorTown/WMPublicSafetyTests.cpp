@@ -40,6 +40,21 @@ void AWMDirector::RunPublicSafetyTests() {
  // 只在已完成 L1 的隔离回归中逐项移除条件；不触发成功切关，不保存临时状态。
  if(Chapter==1){
   const EWMWorld SavedWorld=World;
+  // 复现：动画未完成就进入记忆，水镜当时无法设置 reentered；完成动画后必须补记。
+  S->Flags.Remove("bL1ReenteredMemory");S->Flags.Remove("bL1ReachedFarBank");S->Flags.Remove("bL1BoatMoved");
+  World=EWMWorld::Memory;UpdateL1BridgeProgress();
+  TestCheck(!Has("bL1ReenteredMemory"),TEXT("L1 bridge waits for boat animation completion"));
+  S->Flags.Add("bL1BoatMoved",true);UpdateL1BridgeProgress();
+  TestCheck(Has("bL1ReenteredMemory"),TEXT("L1 early memory entry reconciles when boat finishes"));
+  const int32 ReconciledRevision=S->Revision;UpdateL1BridgeProgress();
+  TestCheck(S->Revision==ReconciledRevision,TEXT("L1 bridge reconciliation is idempotent"));
+  S->Flags.Remove("bL1ReenteredMemory");World=EWMWorld::Reality;UpdateL1BridgeProgress();
+  TestCheck(!Has("bL1ReenteredMemory"),TEXT("L1 gate alone cannot skip memory entry"));
+  S->Flags.Add("bL1ReachedFarBank",true);UpdateL1BridgeProgress();
+  TestCheck(Has("bL1ReenteredMemory"),TEXT("L1 already-crossed legacy save recovers missing reentry"));
+  S->Flags.Remove("bL1ReenteredMemory");S->Flags.Remove("bL1GateOpened");UpdateL1BridgeProgress();
+  TestCheck(!Has("bL1ReenteredMemory"),TEXT("L1 recovery cannot bypass closed gate"));
+  S->Flags=OriginalFlags;
   S->Flags.Remove("bL1Completed");World=EWMWorld::Reality;
   const int32 BeforeRevision=S->Revision;
   TestCheck(CanCompleteLevel(),TEXT("L1 exit query accepts the completed authored route before completion flag"));

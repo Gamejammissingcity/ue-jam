@@ -246,6 +246,7 @@ public:
  UFUNCTION(BlueprintCallable,Category="B Public") bool TryCompleteLevel();
  // 供出口外观查询；不写状态、不切关，和实际通关共用条件。
  UFUNCTION(BlueprintPure,Category="B Public") bool CanCompleteLevel() const;
+ void UpdateL1BridgeProgress();
  // 同一机关时间轴的归一化进度，供水面/镜面表现查询，不另维护动画时钟。
  UFUNCTION(BlueprintPure,Category="B Public") float GetMechanismProgress() const;
  static constexpr float WaterRiseDuration=3.f;

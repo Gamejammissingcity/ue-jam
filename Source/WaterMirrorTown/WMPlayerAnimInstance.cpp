@@ -10,7 +10,7 @@
 #include "UObject/ConstructorHelpers.h"
 
 namespace {
-const TCHAR* Actions[]={TEXT("IdlePose"),TEXT("Walk"),TEXT("Run"),TEXT("Jump"),TEXT("Attack"),TEXT("SlideStart"),TEXT("SlideLoop"),TEXT("SlideEnd")};
+const TCHAR* PlayerActionNames[]={TEXT("IdlePose"),TEXT("Walk"),TEXT("Run"),TEXT("Jump"),TEXT("Attack"),TEXT("SlideStart"),TEXT("SlideLoop"),TEXT("SlideEnd")};
 // 两个动画播放器交叉淡入，避免状态切换时硬切骨骼。游戏对象只在主线程读取。
 struct FPlayerPose : FAnimNode_Base {
  FAnimNode_SequencePlayer_Standalone Players[2];
@@ -48,7 +48,7 @@ struct FPlayerProxy : FAnimInstanceProxy {
 };
 }
 UWMPlayerAnimInstance::UWMPlayerAnimInstance(){
- for(const TCHAR* Name:Actions){const FString Path=FString(TEXT("/Game/Art/Player/AN_Player_"))+Name;ConstructorHelpers::FObjectFinder<UAnimSequence> Clip(*Path);Clips.Add(Clip.Object);}
+ for(const TCHAR* Name:PlayerActionNames){const FString Path=FString(TEXT("/Game/Art/Player/AN_Player_"))+Name;ConstructorHelpers::FObjectFinder<UAnimSequence> Clip(*Path);Clips.Add(Clip.Object);}
  RootMotionMode=ERootMotionMode::IgnoreRootMotion;
 }
 void UWMPlayerAnimInstance::PlayAttack(){AttackLeft=Clips.IsValidIndex(4)&&Clips[4]?Clips[4]->GetPlayLength():1.f;++Restart;}
@@ -69,7 +69,7 @@ void UWMPlayerAnimInstance::NativeUpdateAnimation(float Dt){
  else if(Speed>450){State=2;Rate=FMath::Clamp(Speed/560.f,.8f,1.3f);}
  else if(Speed>8){State=1;Rate=FMath::Clamp(Speed/420.f,.5f,1.2f);}
  else State=0;
- Action=Actions[State];
+ Action=PlayerActionNames[State];
 }
 FAnimInstanceProxy* UWMPlayerAnimInstance::CreateAnimInstanceProxy(){return new FPlayerProxy(this);}
 void UWMPlayerAnimInstance::DestroyAnimInstanceProxy(FAnimInstanceProxy* Proxy){delete Proxy;}

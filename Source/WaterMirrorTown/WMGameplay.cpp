@@ -495,6 +495,13 @@ void AWMDirector::FinishLevel(){
  State()->bSaveOnChapterArrival=true;
  UGameplayStatics::OpenLevel(this,LevelMap(Chapter+1));
 }
+void AWMDirector::UpdateL1BridgeProgress() {
+ // 玩家可以在放船动画结束前进入记忆，不要求水镜切换与动画恰好按固定顺序完成。
+ // 旧存档若已到达远岸，也证明完成了这次记忆过桥；只补派生标记，不跳过开闸或线索。
+ if(Chapter==1&&!Has("bL1ReenteredMemory")&&Has("bL1BridgeObserved")&&Has("bL1ReturnedForGate")&&
+    Has("bL1GateOpened")&&Has("bL1BoatMoved")&&Has("bL1BridgePathOpen")&&
+    (World==EWMWorld::Memory||Has("bL1ReachedFarBank")))Flag("bL1ReenteredMemory");
+}
 void AWMDirector::Tick(float Dt){
  Super::Tick(Dt);auto* P=Player();if(!P)return;
  if(!bIntegrationTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"))){bIntegrationTestDone=true;StartGame();RunLevelIntegrationTests();return;}
@@ -559,6 +566,7 @@ void AWMDirector::Tick(float Dt){
  }
  if(Has("bL1GateOpened")&&Chapter==1){for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("Wheel"))I->AddActorLocalRotation(FRotator(0,0,Dt*45));if(I->ActorHasTag("Flow")){I->SetActorHiddenInGame(World!=EWMWorld::Reality);}}}
  Focus=nullptr;float Best=310;bool JumpArea=false;FVector Pos=P->GetActorLocation();
+ UpdateL1BridgeProgress();
  for(auto* N:Nodes){if(!IsValid(N))continue;
   const bool MirrorHint=(N->Kind==EWMKind::Mirror||N->Kind==EWMKind::Return)&&(N->WorldFilter<0||N->WorldFilter==int32(World));
   if(!N->Active(this)&&!MirrorHint)continue;
