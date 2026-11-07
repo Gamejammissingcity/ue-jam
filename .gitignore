@@ -49,3 +49,6 @@ node_modules/
 /SourceArt/L3/
 /SourceArt/Quaternius/L2MegaKits/
 /outputs/
+
+# Raw NPC texture delivery; imported runtime assets are tracked.
+/npc贴图.zip
