@@ -3,6 +3,7 @@
 #include "Components/DirectionalLightComponent.h"
 #include "Components/SkyLightComponent.h"
 #include "WML3TargetVisual.h"
+#include "WML3PulsePilot.h"
 #include "WML3CloudVisual.h"
 #include "WML3Maze.h"
 #include "Camera/CameraComponent.h"
@@ -11,7 +12,6 @@
 #include "GameFramework/CharacterMovementComponent.h"
 #include "EngineUtils.h"
 #include "Kismet/GameplayStatics.h"
-#include "DrawDebugHelpers.h"
 #include "Misc/CommandLine.h"
 #include "Misc/Paths.h"
 #include "UnrealClient.h"
@@ -124,14 +124,43 @@ void AWML3MazeDirector::HitTarget(AWML3Block* T){
  }else {Quest->Notify(TEXT("与证据不符，可重新选择。"),3);}
  T->LastPresentationHit=Clock;Set("L3_EchoUsed");Refresh();
 }
-void AWML3MazeDirector::Pulse(){
- if(!Quest||Quest->Locked()||PulseCooldown>0)return;auto* P=Quest->Player();PulseCooldown=.3f;
- FVector A=P->Camera->GetComponentLocation(),B=A+P->Camera->GetForwardVector()*PulseRange;FHitResult H;FCollisionQueryParams Q;Q.AddIgnoredActor(P);
- bool Hit=GetWorld()->LineTraceSingleByChannel(H,A,B,ECC_Visibility,Q);auto* T=Hit?Cast<AWML3Block>(H.GetActor()):nullptr;
- DrawDebugLine(GetWorld(),A,Hit?H.ImpactPoint:B,T&&T->bTarget?FColor::Cyan:FColor::Purple,false,.35f,0,5);
- if(T&&T->bTarget&&T->bEnabled){DrawDebugSphere(GetWorld(),H.ImpactPoint,90,16,FColor::Cyan,false,.6f,0,4);HitTarget(T);}
- else{Quest->Notify(TEXT("瞄准紫色晶体 [Q / 左键]；靠近或寻找合适高度。"),2);}
+void AWML3MazeDirector::Pulse()
+{
+ if (!Quest || Quest->Locked() || PulseCooldown > 0) return;
+ auto* Player = Quest->Player();
+ PulseCooldown = .3f;
+
+ const auto* Camera = Player->Camera;
+ const FVector ViewOrigin = Camera->GetComponentLocation();
+ const FVector RayEnd = ViewOrigin + Camera->GetForwardVector() * PulseRange;
+ FHitResult Hit;
+ FCollisionQueryParams Query;
+ Query.AddIgnoredActor(Player);
+ const bool bBlocked = GetWorld()->LineTraceSingleByChannel(Hit, ViewOrigin, RayEnd, ECC_Visibility, Query);
+ auto* Target = bBlocked ? Cast<AWML3Block>(Hit.GetActor()) : nullptr;
+ const bool bHitTarget = Target && Target->bTarget && Target->bEnabled;
+
+ const FVector End = bBlocked ? Hit.ImpactPoint : RayEnd;
+ const FVector Muzzle = ViewOrigin + Camera->GetForwardVector() * 18.f
+     + Camera->GetRightVector() * 12.f - Camera->GetUpVector() * 8.f;
+ const FVector Start = FVector::DistSquared(ViewOrigin, End) > FMath::Square(24.f)
+     ? Muzzle : ViewOrigin;
+ const bool bEffectPlayed = AWML3PulsePilot::Play(*GetWorld(), Start, End, ViewOrigin,
+     bBlocked ? Hit.ImpactNormal : FVector::ZeroVector, bHitTarget);
+ if (!bEffectPlayed)
+  UE_LOG(LogTemp, Warning, TEXT("L3 pulse effect could not be spawned"));
+ if (bMazeTest)
+  UE_LOG(LogTemp, Display, TEXT("L3_PULSE_EFFECT target=%s played=%d"),
+      bHitTarget ? *Target->Id.ToString() : TEXT("None"), bEffectPlayed);
+
+ if (bHitTarget)
+  HitTarget(Target);
+ else
+ {
+  Quest->Notify(TEXT("瞄准紫色晶体 [Q / 左键]；靠近或寻找合适高度。"),2);
+ }
 }
+
 FString AWML3MazeDirector::Objective()const{
  if(!Has("L3_M5Active"))return Has("L3_FountainStarted")?FString::Printf(TEXT("喷泉正在注水 [%d%%]，水位到顶后开启 M5"),FMath::RoundToInt(GetFountainProgress()*100)):TEXT("L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5");
  if(!Has("L3_RouteIntelKnown"))return TEXT("M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌");
