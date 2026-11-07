@@ -1,11 +1,11 @@
-﻿#include "Engine/DirectionalLight.h"
+#include "WML3Maze.h"
+#include "Engine/DirectionalLight.h"
 #include "Engine/SkyLight.h"
 #include "Components/DirectionalLightComponent.h"
 #include "Components/SkyLightComponent.h"
 #include "WML3TargetVisual.h"
 #include "WML3PulsePilot.h"
 #include "WML3CloudVisual.h"
-#include "WML3Maze.h"
 #include "Camera/CameraComponent.h"
 #include "Camera/PlayerCameraManager.h"
 #include "Components/StaticMeshComponent.h"
@@ -129,6 +129,7 @@ void AWML3MazeDirector::Pulse()
  if (!Quest || Quest->Locked() || PulseCooldown > 0) return;
  auto* Player = Quest->Player();
  PulseCooldown = .3f;
+ Player->PlayPulseAnimation();
 
  const auto* Camera = Player->Camera;
  const FVector ViewOrigin = Camera->GetComponentLocation();

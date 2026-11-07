@@ -37,7 +37,7 @@ void AWML2CloudDirector::JumpPressed(){if(!Quest||Quest->Locked())return;auto* P
 void AWML2CloudDirector::Dash(){if(!Quest||Quest->Locked())return;auto* P=Quest->Player();if(!P||!P->GetCharacterMovement()->IsFalling()||!bDashReady)return;DashDirection=P->GetLastMovementInputVector().GetSafeNormal2D();if(DashDirection.IsNearlyZero())DashDirection=FRotator(0,P->GetController()->GetControlRotation().Yaw,0).Vector();DashLeft=DashDuration;bDashReady=false;++DashCount;Set("bL2DashUsed");P->LaunchCharacter(DashDirection*DashSpeed,true,true);}
 void AWML2CloudDirector::Input(float Dt){if(!Quest||Quest->Locked()||bTest)return;auto* PC=Cast<APlayerController>(Quest->Player()->GetController());if(PC->WasInputKeyJustPressed(EKeys::SpaceBar))JumpPressed();if(PC->WasInputKeyJustReleased(EKeys::SpaceBar))Quest->Player()->StopJumping();bHoldGlide=PC->IsInputKeyDown(EKeys::SpaceBar);if(PC->WasInputKeyJustPressed(EKeys::LeftShift))Dash();if(PC->WasInputKeyJustPressed(EKeys::Q)||PC->WasInputKeyJustPressed(EKeys::LeftMouseButton))Pulse();}
 void AWML2CloudDirector::Pulse(){
- if(!Quest||Quest->Locked()||PulseCooldown>0)return;auto* P=Quest->Player();PulseCooldown=.3f;
+ if(!Quest||Quest->Locked()||PulseCooldown>0)return;auto* P=Quest->Player();PulseCooldown=.3f;P->PlayPulseAnimation();
  FVector A=P->Camera->GetComponentLocation(),B=A+P->Camera->GetForwardVector()*PulseRange;FHitResult H;FCollisionQueryParams Q;Q.AddIgnoredActor(P);
  bool Hit=GetWorld()->LineTraceSingleByChannel(H,A,B,ECC_Visibility,Q);auto* T=Hit?Cast<AWML2CloudPiece>(H.GetActor()):nullptr;
  DrawDebugLine(GetWorld(),A,Hit?H.ImpactPoint:B,T?FColor::Cyan:FColor::Purple,false,.25f,0,4);

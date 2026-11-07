@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 #include "CoreMinimal.h"
 #include "Engine/GameInstance.h"
 #include "GameFramework/SaveGame.h"
@@ -175,6 +175,7 @@ public:
  void MoveForward(); void MoveBack(); void MoveLeft(); void MoveRight();
  void Move(float Forward,float Right);
  void CameraMode(bool Third);
+ UFUNCTION(BlueprintCallable,Category="主角|动画") void PlayPulseAnimation();
 };
 
 UCLASS(Config=Game) class WATERMIRRORTOWN_API AWMController : public APlayerController {

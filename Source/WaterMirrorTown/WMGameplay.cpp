@@ -1,6 +1,7 @@
-﻿#include "WMNPCVisual.h"
-#include "WMLocalization.h"
 #include "WMGameplay.h"
+#include "WMPlayerAnimInstance.h"
+#include "WMNPCVisual.h"
+#include "WMLocalization.h"
 #include "WML2Cloud.h"
 #include "WML3Maze.h"
 #include "Camera/CameraComponent.h"
@@ -11,6 +12,7 @@
 #include "Components/StaticMeshComponent.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "Engine/SkeletalMesh.h"
+#include "Materials/MaterialInterface.h"
 #include "Animation/AnimInstance.h"
 #include "Components/DirectionalLightComponent.h"
 #include "Engine/DirectionalLight.h"
@@ -82,15 +84,16 @@ AWMCharacter::AWMCharacter(){
  Camera=CreateDefaultSubobject<UCameraComponent>(TEXT("Camera"));Camera->SetupAttachment(Arm);Camera->FieldOfView=85;
  Body=CreateDefaultSubobject<UStaticMeshComponent>(TEXT("GrayboxBody"));Body->SetupAttachment(RootComponent);
  static ConstructorHelpers::FObjectFinder<UStaticMesh> BodyMesh(TEXT("/Engine/BasicShapes/Cylinder"));Body->SetStaticMesh(BodyMesh.Object);Body->SetRelativeScale3D(FVector(.55,.55,1.5));Body->SetCollisionEnabled(ECollisionEnabled::NoCollision);Body->SetVisibility(false);
- // 复用仓库 Third Person Template 的 Quinn 和动画，保留 A 的胶囊、输入及跳跃参数。
- static ConstructorHelpers::FObjectFinder<USkeletalMesh> TemplateMesh(TEXT("/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple"));
- static ConstructorHelpers::FClassFinder<UAnimInstance> TemplateAnim(TEXT("/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed"));
- GetMesh()->SetSkeletalMesh(TemplateMesh.Object);GetMesh()->SetAnimInstanceClass(TemplateAnim.Class);
- GetMesh()->SetRelativeLocation(FVector(0,0,-87));GetMesh()->SetRelativeRotation(FRotator(0,-90,0));
+ // 使用美术交付的主角；保留胶囊体、输入、移动和跳跃参数。
+ static ConstructorHelpers::FObjectFinder<USkeletalMesh> PlayerMesh(TEXT("/Game/Art/Player/SK_Player.SK_Player"));
+ GetMesh()->SetSkeletalMeshAsset(PlayerMesh.Object);GetMesh()->SetAnimInstanceClass(UWMPlayerAnimInstance::StaticClass());
+ GetMesh()->SetRelativeLocation(FVector(0,0,-83.6f));GetMesh()->SetRelativeRotation(FRotator(0,-90,0));GetMesh()->SetRelativeScale3D(FVector(1.15f));
+ GetMesh()->VisibilityBasedAnimTickOption=EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
  GetMesh()->SetCollisionEnabled(ECollisionEnabled::NoCollision);GetMesh()->SetVisibility(false);
  bUseControllerRotationYaw=true;
 }
-void AWMCharacter::BeginPlay(){Super::BeginPlay();}
+void AWMCharacter::BeginPlay(){Super::BeginPlay();UE_LOG(LogTemp,Display,TEXT("WM_PLAYER_MATERIAL %s slots=%d"),*GetPathNameSafe(GetMesh()->GetMaterial(0)),GetMesh()->GetNumMaterials());}
+void AWMCharacter::PlayPulseAnimation(){if(auto* A=Cast<UWMPlayerAnimInstance>(GetMesh()->GetAnimInstance()))A->PlayAttack();}
 void AWMCharacter::SetupPlayerInputComponent(UInputComponent* Input){
  Super::SetupPlayerInputComponent(Input);
  UEnhancedInputComponent* E=Cast<UEnhancedInputComponent>(Input); auto* PC=Cast<APlayerController>(Controller);
@@ -651,7 +654,7 @@ void AWMDirector::TestTick(float Dt){
  if(S.Action==TEXT("fall")){const auto Clues=State()->Clues;P->SetActorLocation(FVector(0,0,-500));Respawn();TestCheck(FVector::Dist(P->GetActorLocation(),Checkpoint)<5&&State()->Clues==Clues&&P->bThird,TEXT("B authored jump checkpoint restores third person and preserves evidence"));}
  if(S.Action==TEXT("clue_repeat")){int32 Count=State()->Clues.Num();Dialogue.Empty();Focus=Find("Clue");Interact();TestCheck(State()->Clues.Num()==Count&&Count==2&&State()->Evidence.Contains("L2.Clue"),TEXT("Clue is idempotent across chapters"));}
  if(S.Action==TEXT("use")){auto* N=Find(S.Node);if(N&&(N->Kind==EWMKind::NPC||N->Kind==EWMKind::Clue))FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/FString::Printf(TEXT("WaterMirrorBuild/B07_L%d_%s.png"),Chapter,*N->Id.ToString()),true,false);}
- if(S.Jump){TestCheck(P->bThird,TEXT("Single jump landed with third person camera"));TestCheck(P->GetMesh()->GetSkeletalMeshAsset()&&P->GetMesh()->GetAnimInstance()&&P->GetMesh()->IsVisible()&&!P->Body->IsVisible(),TEXT("B04 template character and animation active in jump area"));}
+ if(S.Jump){TestCheck(P->bThird,TEXT("Single jump landed with third person camera"));TestCheck(P->GetMesh()->GetSkeletalMeshAsset()&&Cast<UWMPlayerAnimInstance>(P->GetMesh()->GetAnimInstance())&&P->GetMesh()->IsVisible()&&!P->Body->IsVisible(),TEXT("B04 delivered player mesh and animation active in jump area"));}
  if(S.Action==TEXT("assert")&&(S.ExpectedFlag=="bL2Returned"||S.ExpectedFlag=="bL1Returned"||S.ExpectedFlag=="bL3ReturnedToReality"))TestCheck(!P->bThird,TEXT("Return restores first person camera"));
  if(S.Jump||S.Action==TEXT("assert"))FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/FString::Printf(TEXT("WaterMirrorBuild/L%d_step%02d.png"),Chapter,TestIndex),true,false);
  TestCheck(true,FString::Printf(TEXT("physical route step %d %s"),TestIndex,*S.Action));++TestIndex;StepTime=0;bJumpSent=false;
