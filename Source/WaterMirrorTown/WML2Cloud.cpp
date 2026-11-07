@@ -21,7 +21,19 @@ void AWML2CloudDirector::Set(FName F){if(Quest&&!Has(F))Quest->Flag(F);}
 AWML2CloudPiece* AWML2CloudDirector::Find(FName Id)const{for(auto* P:Pieces)if(P->Id==Id)return P;return nullptr;}
 void AWML2CloudDirector::BeginPlay(){Super::BeginPlay();for(TActorIterator<AWMDirector>I(GetWorld());I;++I)Quest=*I;for(TActorIterator<AWML2CloudPiece>I(GetWorld());I;++I){Pieces.Add(*I);I->Origin=I->GetActorLocation();}bTest=FParse::Param(FCommandLine::Get(),TEXT("WMTestL2"))||FParse::Param(FCommandLine::Get(),TEXT("WMTest"))||FParse::Param(FCommandLine::Get(),TEXT("WMCloudProbeDash"));if(Quest&&FParse::Param(FCommandLine::Get(),TEXT("WMCloudChain")))Quest->bStandalonePreview=false;RefreshPieces();}
 void AWML2CloudDirector::ResetAbilities(){GlideEnergy=GlideCapacity;bDashReady=true;DashLeft=0;bGliding=false;bHoldGlide=false;JumpHeldTime=0;if(Quest&&Quest->Player()){auto* P=Quest->Player();P->ResetJumpState();P->GetCharacterMovement()->GravityScale=1.3f;}}
-void AWML2CloudDirector::JumpPressed(){if(!Quest||Quest->Locked())return;auto* P=Quest->Player();if(!P)return;bool Air=P->GetCharacterMovement()->IsFalling();if(P->CanJump()){P->StopJumping();P->Jump();if(Air){++DoubleCount;Set("bL2DoubleJumpUsed");}}JumpHeldTime=0;}
+void AWML2CloudDirector::JumpPressed(){if(!Quest||Quest->Locked())return;auto* P=Quest->Player();if(!P)return;bool Air=P->GetCharacterMovement()->IsFalling();if(P->CanJump()){
+ // Let a deliberate second jump interrupt the dash instead of erasing its upward impulse.
+ if(Air){
+  auto* Movement=P->GetCharacterMovement();
+  if(DashLeft>0){
+   // Cancelling the dash must also release its horizontal speed, otherwise the
+   // second jump carries dash momentum far beyond the intended landing cloud.
+   const FVector Horizontal=FVector(Movement->Velocity.X,Movement->Velocity.Y,0).GetClampedToMaxSize(WalkSpeed);
+   Movement->Velocity.X=Horizontal.X;Movement->Velocity.Y=Horizontal.Y;
+  }
+  DashLeft=0;bGliding=false;Movement->GravityScale=1.3f;
+ }
+ P->StopJumping();P->Jump();if(Air){++DoubleCount;Set("bL2DoubleJumpUsed");}}JumpHeldTime=0;}
 void AWML2CloudDirector::Dash(){if(!Quest||Quest->Locked())return;auto* P=Quest->Player();if(!P||!P->GetCharacterMovement()->IsFalling()||!bDashReady)return;DashDirection=P->GetLastMovementInputVector().GetSafeNormal2D();if(DashDirection.IsNearlyZero())DashDirection=FRotator(0,P->GetController()->GetControlRotation().Yaw,0).Vector();DashLeft=DashDuration;bDashReady=false;++DashCount;Set("bL2DashUsed");P->LaunchCharacter(DashDirection*DashSpeed,true,true);}
 void AWML2CloudDirector::Input(float Dt){if(!Quest||Quest->Locked()||bTest)return;auto* PC=Cast<APlayerController>(Quest->Player()->GetController());if(PC->WasInputKeyJustPressed(EKeys::SpaceBar))JumpPressed();if(PC->WasInputKeyJustReleased(EKeys::SpaceBar))Quest->Player()->StopJumping();bHoldGlide=PC->IsInputKeyDown(EKeys::SpaceBar);if(PC->WasInputKeyJustPressed(EKeys::LeftShift))Dash();if(PC->WasInputKeyJustPressed(EKeys::Q)||PC->WasInputKeyJustPressed(EKeys::LeftMouseButton))Pulse();}
 void AWML2CloudDirector::Pulse(){
@@ -144,6 +156,27 @@ void AWML2CloudDirector::TestTick(float Dt){
  if(bTestFailed)return;
  if(Quest->bMainMenu){Quest->StartGame();return;}
  auto* P=Quest->Player();auto* M=P->GetCharacterMovement();auto* PC=Cast<APlayerController>(P->GetController());
+ if(FParse::Param(FCommandLine::Get(),TEXT("WMCloudMovementRegression"))){
+  auto* Platform=Find("DoubleJumpLesson");if(!Platform){Check(false,TEXT("Regression platform exists"));return;}
+  const float Top=Platform->GetActorLocation().Z+Platform->Size.Z*.5f;
+  const FVector Edge=Platform->GetActorLocation()+FVector(Platform->Size.X*.55f,0,0);
+  TestTime+=Dt;
+  if(TestPhase==0){Quest->World=EWMWorld::Memory;Quest->ApplyWorld();RefreshPieces();
+   FHitResult Hit;FCollisionQueryParams Params;Params.AddIgnoredActor(P);
+   const bool HitEdge=GetWorld()->LineTraceSingleByChannel(Hit,FVector(Edge.X,Edge.Y,Top+100),FVector(Edge.X,Edge.Y,Top-150),ECC_Visibility,Params);
+   Check(HitEdge&&Hit.ImpactPoint.Z>Top-35,TEXT("Visible cloud lip outside old cube has collision"));if(bTestFailed)return;
+   P->SetActorLocation(FVector(Edge.X,Edge.Y,Top+250),false,nullptr,ETeleportType::TeleportPhysics);M->StopMovementImmediately();M->SetMovementMode(MOVE_Falling);TestPhase=1;TestTime=0;return;}
+  if(TestPhase==1&&TestTime>1.5f){Check(!M->IsFalling()&&P->GetActorLocation().Z>Top+40,TEXT("Character lands on visible cloud lip without sinking"));if(bTestFailed)return;
+   Quest->SafeTeleport(Platform->GetActorLocation()+FVector(0,0,Platform->Size.Z*.5f+90));ResetAbilities();TestPhase=2;TestTime=0;return;}
+  if(TestPhase==2&&TestTime>.3f){JumpPressed();TestPhase=3;TestTime=0;return;}
+  if(TestPhase==3&&TestTime>.12f){Dash();Check(DashLeft>0,TEXT("Air dash begins"));TestPhase=4;TestTime=0;return;}
+  if(TestPhase==4&&TestTime>.06f){JumpPressed();TestPhase=5;TestTime=0;return;}
+  if(TestPhase==5&&TestTime>.06f){Check(DashLeft<=0&&M->Velocity.Z>300,TEXT("Second jump interrupts dash and retains upward impulse"));
+   Check(M->Velocity.Size2D()<=WalkSpeed+10,TEXT("Cancelling dash releases excess horizontal momentum"));
+   Check(DoubleCount==1,TEXT("Second jump counted once"));const int32 Before=DoubleCount;P->StopJumping();JumpPressed();Check(DoubleCount==Before,TEXT("Third jump remains rejected"));
+   Check(!bTestFailed,TEXT("CLOUD_MOVEMENT_REGRESSION_COMPLETE"));FPlatformMisc::RequestExitWithStatus(false,bTestFailed?1:0);}
+  return;
+ }
  if(FParse::Param(FCommandLine::Get(),TEXT("WMCloudProbeDash"))){
   const FVector Starts[]={FVector(5400,-1400,2530),FVector(7700,-1400,2530)};
   const float Ends[]={7250,9550};
@@ -186,7 +219,7 @@ void AWML2CloudDirector::TestTick(float Dt){
  if(S.Action==TEXT("pulse")||S.Action==TEXT("wrong_rune")){auto* A=Find(S.Target);if(!A){Check(false,TEXT("Missing pulse target"));return;}PC->SetControlRotation((A->GetActorLocation()-P->Arm->GetComponentLocation()).Rotation());if(TestPhase++<15||PulseCooldown>0)return;Pulse();if(A->Index==0)Check(Has(A->SetsFlag),TEXT("Echo ray hit: ")+S.Target.ToString());if(S.Action==TEXT("wrong_rune"))Check(PuzzleProgress==0&&!Has("bL2PuzzleSolved"),TEXT("Wrong rune resets puzzle without locking route"));}
  if(S.Action==TEXT("wait")&&!Has(S.Target))return;
  if(S.Action==TEXT("assert")){Check(Has(S.Target),S.Target.ToString());const FString Shot=S.Target=="bL2ReturnedToRealityMidway"?TEXT("WaterMirrorBuild/L2_Reality_Return.png"):FString::Printf(TEXT("WaterMirrorBuild/Cloud_CP%d.png"),CurrentCP);FScreenshotRequest::RequestScreenshot(FPaths::ProjectSavedDir()/Shot,true,false);}
- if(S.Action==TEXT("expired")){if(TestTime<16)return;bool Hidden=true;for(auto* A:Pieces)if(A->Kind==EL2CloudKind::Timed&&A->RequiresFlag==S.Target)Hidden&=!A->bEnabled;Check(Hidden,TEXT("Timed group disappears after fixed lifetime"));}
+ if(S.Action==TEXT("expired")){float Expiry=0;for(auto* A:Pieces)if(A->Kind==EL2CloudKind::Timed&&A->RequiresFlag==S.Target)Expiry=FMath::Max(Expiry,A->Delay+A->Duration);if(TestTime<Expiry+.5f)return;bool Hidden=true;for(auto* A:Pieces)if(A->Kind==EL2CloudKind::Timed&&A->RequiresFlag==S.Target)Hidden&=!A->bEnabled;Check(Hidden,TEXT("Timed group disappears after fixed lifetime"));}
  if(S.Action==TEXT("negative_exit")){Quest->FinishLevel();Check(!Has("bL2Completed"),TEXT("Cannot exit before quest completion"));}
  if(S.Action==TEXT("clue_repeat")){int32 Before=Quest->State()->Clues.Num();Quest->UseNode(Quest->Find("Clue"));Check(Quest->State()->Clues.Num()==Before,TEXT("Clue remains unique"));}
  Next();

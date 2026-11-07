@@ -52,3 +52,6 @@ node_modules/
 
 # Raw NPC texture delivery; imported runtime assets are tracked.
 /npc贴图.zip
+
+# Source map UI delivery stays local; imported textures are tracked.
+/ui map_layers.zip
