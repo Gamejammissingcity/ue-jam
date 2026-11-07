@@ -77,7 +77,9 @@ public:
   if(K==EKeys::Up||K==EKeys::Down||K==EKeys::Left||K==EKeys::Right){if(Actions.Num())Selected=(Selected+Actions.Num()+((K==EKeys::Down||K==EKeys::Right)?1:-1))%Actions.Num();return true;}
   if(K==EKeys::Enter){if(Actions.IsValidIndex(Selected)&&Enabled[Selected]()){auto Fn=Actions[Selected];Fn();}return true;}return false;
  }
- void Build(){Actions.Empty();Enabled.Empty();PageScroll.Reset();Canvas=SNew(SConstraintCanvas);const bool Empty=Page.IsEmpty();SetVisibility(Empty?EVisibility::Collapsed:EVisibility::SelfHitTestInvisible);auto Overlay=SNew(SOverlay);ChildSlot[Overlay];if(Empty)return;
+ void Build(){Actions.Empty();Enabled.Empty();PageScroll.Reset();Canvas=SNew(SConstraintCanvas);const bool Empty=Page.IsEmpty();// Keep the state observer ticking during gameplay. Collapsing this widget prevents
+  // Tick from noticing the next dialogue/pause/notebook request.
+  SetVisibility(EVisibility::SelfHitTestInvisible);auto Overlay=SNew(SOverlay).Visibility(Empty?EVisibility::Collapsed:EVisibility::SelfHitTestInvisible);ChildSlot[Overlay];if(Empty)return;
   FLinearColor BG=Col(TEXT("#6E806E"),.78f);if(Page==TEXT("Options"))BG=Col(TEXT("#CC4E00"));if(Page==TEXT("Save"))BG=Col(TEXT("#5170FF"));if(Page==TEXT("Ending")||Page==TEXT("Title"))BG=Col(TEXT("#6E806E"));if(Page!=TEXT("Dialogue"))Overlay->AddSlot()[SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(BG).Visibility(EVisibility::HitTestInvisible)];Overlay->AddSlot()[SNew(SScaleBox).Stretch(EStretch::ScaleToFit)[SNew(SBox).WidthOverride(1920).HeightOverride(1080)[Canvas.ToSharedRef()]]];auto P=Canvas.ToSharedRef();if(Page!=TEXT("Options")&&Page!=TEXT("Save")&&Page!=TEXT("Dialogue")){Pic(P,TEXT("T_UI_Menu_BG_Ripple"),0,889,821,191);Pic(P,TEXT("T_UI_Menu_BG_Sparkles"),807,112,130,794);}
   if(Page==TEXT("Title"))Title(P);else if(Page==TEXT("Pause"))Pause(P);else if(Page==TEXT("Notebook"))Notebook(P);else if(Page==TEXT("People")||Page==TEXT("History"))History(P,Page==TEXT("People"));else if(Page==TEXT("Options"))Options(P);else if(Page==TEXT("Save"))Save(P);else if(Page==TEXT("Dialogue"))Dialogue(P);else if(Page==TEXT("Ending"))Ending(P);
  }
