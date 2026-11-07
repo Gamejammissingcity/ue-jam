@@ -242,6 +242,7 @@ public:
  bool bSwitched=false;
  float MechanismTime=-1;
  float NoticeTime=0;
+ FVector WaterLevelOffset(float Progress) const { return FVector(0,0,(Chapter==2 ? 100.f : 70.f)*Progress); }
  TMap<TWeakObjectPtr<AActor>,FVector> InitialLocations;
  bool bTesting=false;
  int32 TestIndex=0;
