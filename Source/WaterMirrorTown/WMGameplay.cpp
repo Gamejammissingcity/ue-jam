@@ -419,9 +419,11 @@ void AWMDirector::ApplyWorld(){
    if(auto* Light=Cast<UDirectionalLightComponent>(I->GetLightComponent())){
     if(I->ActorHasTag("L2RealitySun")){
      Light->SetIntensity(InReality?45000.f:52000.f);
-     Light->SetLightColor(InReality?FLinearColor(1.f,.94f,.83f):FLinearColor(.86f,.91f,1.f));
+     Light->bUseTemperature=InReality;
+     Light->SetTemperature(4300.f);
+     Light->SetLightColor(InReality?FLinearColor::White:FLinearColor(.86f,.91f,1.f));
     }else if(I->ActorHasTag("L2RealityFill")){
-     Light->SetIntensity(InReality?18000.f:26000.f);
+     Light->SetIntensity(InReality?8000.f:26000.f);
      Light->SetLightColor(InReality?FLinearColor(.79f,.88f,1.f):FLinearColor(.78f,.72f,1.f));
     }
    }
@@ -493,6 +495,12 @@ void AWMDirector::FinishLevel(){
 void AWMDirector::Tick(float Dt){
  Super::Tick(Dt);auto* P=Player();if(!P)return;
  if(!bIntegrationTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"))){bIntegrationTestDone=true;StartGame();RunLevelIntegrationTests();return;}
+ // Presentation follows the authoritative mechanism state, including restored saves.
+ if(Chapter==2){
+  const float LeverPitch=FMath::Lerp(-35.f,35.f,GetMechanismProgress());
+  for(TActorIterator<AActor> It(GetWorld());It;++It)
+   if(It->ActorHasTag("L2LeverHandle"))It->SetActorRotation(It->ActorHasTag("L2UserPackLever")?FRotator(0.f,90.f,LeverPitch):FRotator(LeverPitch,0.f,0.f));
+ }
  UpdateMemoryLook(Dt);
  if(bNeedsRestore){bNeedsRestore=false;if(!RestoreSavedScene()){UE_LOG(LogTemp,Error,TEXT("WM_RESTORE_FAILED: scene or safe spawn changed"));if(bTesting){TestCheck(false,TEXT("B resume safe scene restore"));return;}State()->ResetRun();State()->bGameStarted=false;UGameplayStatics::OpenLevel(this,LevelMap(1));}return;}
  if(State()&&State()->bSaveOnChapterArrival&&!bNeedsRestore&&!bMainMenu&&!P->GetCharacterMovement()->IsFalling()){State()->RecordCheckpoint(P->GetActorTransform(),P->bThird);if(State()->SaveProgress(ProgressSlot())){State()->bSaveOnChapterArrival=false;bHasContinueSave=true;if(bTesting)TestCheck(true,TEXT("B new chapter autosave created"));}}
