@@ -20,6 +20,15 @@ for who,filename in [('Doctor','doctor.png'),('Innkeeper','NPC2.png')]:
  sample=lib.create_material_expression(mat,u.MaterialExpressionTextureSample,-350,0);sample.set_editor_property('texture',tex);sample.set_editor_property('sampler_type',u.MaterialSamplerType.SAMPLERTYPE_COLOR);assert lib.connect_material_property(sample,'RGB',u.MaterialProperty.MP_BASE_COLOR)
  for prop,value,y in [(u.MaterialProperty.MP_ROUGHNESS,.85,180),(u.MaterialProperty.MP_SPECULAR,.15,260)]:
   n=lib.create_material_expression(mat,u.MaterialExpressionConstant,-350,y);n.set_editor_property('r',value);assert lib.connect_material_property(n,'',prop)
+ if who=='Innkeeper':
+  # A small color-matched fill keeps the face readable under the existing porch shadow.
+  fill=lib.create_material_expression(mat,u.MaterialExpressionMultiply,-100,400);fill.set_editor_property('const_b',.35)
+  assert lib.connect_material_expressions(sample,'RGB',fill,'A')
+  exposure=lib.create_material_expression(mat,u.MaterialExpressionEyeAdaptation,-350,550)
+  stable=lib.create_material_expression(mat,u.MaterialExpressionDivide,100,400)
+  assert lib.connect_material_expressions(fill,'',stable,'A')
+  assert lib.connect_material_expressions(exposure,'',stable,'B')
+  assert lib.connect_material_property(stable,'',u.MaterialProperty.MP_EMISSIVE_COLOR)
  lib.recompile_material(mat);assert assets.save_loaded_asset(mat)
  mesh=u.load_asset(meshpath);slots=list(mesh.get_editor_property('materials'));assert len(slots)==1,(who,len(slots))
  previous=str(slots[0].material_interface);slots[0].set_editor_property('material_interface',mat);mesh.set_editor_property('materials',slots);assert assets.save_loaded_asset(mesh)
