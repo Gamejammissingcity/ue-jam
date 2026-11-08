@@ -96,10 +96,10 @@ public:
        .Text_Lambda([this]()
         {const auto* D=Director();return D?WMText(D->Notice):FText::GetEmpty();})]]]]
    +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Bottom).Padding(32,24,24,132)
-   [SNew(SBox).WidthOverride(315)
+   [SNew(SBox).WidthOverride(333)
     .Visibility_Lambda([this](){return ShowAbilities()?EVisibility::HitTestInvisible:EVisibility::Collapsed;})
     [SNew(SBorder).BorderImage(&CardBrush)
-     .BorderBackgroundColor(FLinearColor::White).Padding(FMargin(24,22))
+     .BorderBackgroundColor(FLinearColor::White).Padding(FMargin(42,34,24,32))
      [SNew(SVerticalBox)
       +SVerticalBox::Slot().AutoHeight()
       [SNew(STextBlock).Font(HandoffFont(16)).ColorAndOpacity(FLinearColor(FColor(59,42,26)))

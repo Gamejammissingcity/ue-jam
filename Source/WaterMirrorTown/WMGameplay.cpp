@@ -838,7 +838,7 @@ void AWMHUD::BuildRuntimeUI(){
  if (auto* Audio = GetWorld()->GetAudioDeviceRaw()) Audio->SetTransientPrimaryVolume(MasterVolume);
  RootWidget=SNew(SOverlay).Visibility_Lambda([this](){return IsMemoryDialogueReview()?EVisibility::Collapsed:EVisibility::SelfHitTestInvisible;})
  +SOverlay::Slot().HAlign(HAlign_Left).VAlign(VAlign_Top).Padding(24)
- [SNew(SBorder).Visibility_Lambda([this](){const auto* D=Director();return D&&!D->Modal()?EVisibility::HitTestInvisible:EVisibility::Collapsed;}).BorderImage(HUDArt->Extra(TEXT("T_UI_HUD_ObjectivePanel"))).BorderBackgroundColor(FLinearColor::White).Padding(FMargin(28,20))
+ [SNew(SBorder).Visibility_Lambda([this](){const auto* D=Director();return D&&!D->Modal()?EVisibility::HitTestInvisible:EVisibility::Collapsed;}).BorderImage(HUDArt->Extra(TEXT("T_UI_HUD_ObjectivePanel"))).BorderBackgroundColor(FLinearColor::White).Padding(FMargin(44,32,28,30))
  [SNew(STextBlock).WrapTextAt(520).Font(WMLocalizedFont(18)).ColorAndOpacity(FLinearColor(FColor(59,42,26))).Text_Lambda([this](){auto* D=Director();return WMText(D&&!D->bMainMenu?((D->World==EWMWorld::Reality?FString(TEXT("现实  |  ")):FString(TEXT("记忆  |  ")))+D->Objective()):FString(TEXT("水镜小镇 | Blockout MVP")));})]]
  +SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(20,20,20,40)
  [SNew(SBox).WidthOverride(360).HeightOverride(80).Visibility_Lambda([this](){const auto* D=Director();return D&&!D->Modal()&&!D->Prompt().IsEmpty()?EVisibility::HitTestInvisible:EVisibility::Collapsed;})

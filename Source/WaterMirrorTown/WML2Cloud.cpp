@@ -1,4 +1,5 @@
 #include "WML2Cloud.h"
+#include "WML3PulsePilot.h"
 #include "Camera/CameraComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -7,7 +8,6 @@
 #include "Engine/Engine.h"
 #include "EngineUtils.h"
 #include "Kismet/GameplayStatics.h"
-#include "DrawDebugHelpers.h"
 #include "Misc/CommandLine.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
@@ -40,9 +40,16 @@ void AWML2CloudDirector::Pulse(){
  if(!Quest||Quest->Locked()||PulseCooldown>0)return;auto* P=Quest->Player();PulseCooldown=.3f;P->PlayPulseAnimation();
  FVector A=P->Camera->GetComponentLocation(),B=A+P->Camera->GetForwardVector()*PulseRange;FHitResult H;FCollisionQueryParams Q;Q.AddIgnoredActor(P);
  bool Hit=GetWorld()->LineTraceSingleByChannel(H,A,B,ECC_Visibility,Q);auto* T=Hit?Cast<AWML2CloudPiece>(H.GetActor()):nullptr;
- DrawDebugLine(GetWorld(),A,Hit?H.ImpactPoint:B,T?FColor::Cyan:FColor::Purple,false,.25f,0,4);
- if(!T||T->Kind!=EL2CloudKind::Target||!T->bEnabled){UE_LOG(LogTemp,Display,TEXT("CLOUD_PULSE_MISS step=%d hit=%s origin=%s end=%s"),TestIndex,Hit&&H.GetActor()?*H.GetActor()->GetName():TEXT("none"),*A.ToString(),*B.ToString());Quest->Notify(TEXT("记忆冲击：瞄准记忆晶体 [Q / 鼠标左键]"),2);return;}
- DrawDebugSphere(GetWorld(),H.ImpactPoint,75,16,FColor::Cyan,false,.5f,0,3);
+ const bool bHitTarget=T&&T->Kind==EL2CloudKind::Target&&T->bEnabled;
+ const FVector End=Hit?H.ImpactPoint:B;
+ // Keep nearby impacts clear of the camera while leaving their gameplay response intact.
+ constexpr float MinimumEffectDistance=75.f;
+ if(FVector::DistSquared(A,End)>FMath::Square(MinimumEffectDistance)){
+  const FVector Start=A+P->Camera->GetForwardVector()*18.f
+      +P->Camera->GetRightVector()*12.f-P->Camera->GetUpVector()*8.f;
+  AWML3PulsePilot::Play(*GetWorld(),Start,End,A,bHitTarget?H.ImpactNormal:FVector::ZeroVector,bHitTarget);
+ }
+ if(!bHitTarget){UE_LOG(LogTemp,Display,TEXT("CLOUD_PULSE_MISS step=%d hit=%s origin=%s end=%s"),TestIndex,Hit&&H.GetActor()?*H.GetActor()->GetName():TEXT("none"),*A.ToString(),*B.ToString());Quest->Notify(TEXT("记忆冲击：瞄准记忆晶体 [Q / 鼠标左键]"),2);return;}
  FString Message;
  if(T->Index>0){
   if(!Has("bL2ReenteredMemory")||!Has("bL2RealitySeal")){Quest->Notify(TEXT("先通过水镜回现实，查看符文并解除井边封印"),4);return;}
