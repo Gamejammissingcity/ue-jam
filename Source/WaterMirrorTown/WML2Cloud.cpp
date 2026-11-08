@@ -1,4 +1,5 @@
 #include "WML2Cloud.h"
+#include "WMAuthoredCopy.h"
 #include "WML3PulsePilot.h"
 #include "Camera/CameraComponent.h"
 #include "Components/StaticMeshComponent.h"
@@ -234,7 +235,7 @@ void AWML2CloudDirector::TestTick(float Dt){
 
 FString AWML2CloudDirector::DoctorDialogue() const {
  if(Has("bL2ClueCollected")&&Has("bL2Returned")&&Quest->World==EWMWorld::Reality)return TEXT("医生：原来信寄到的是桥西旧药铺，不是现在的门牌。谢谢你穿过记忆带回记录。确认后，沿旧街继续走吧。");
- return Has("bL2MirrorActive")?TEXT("医生：沿庭院南侧蓝色裂隙进入云海。Space 二段跳与滑翔，Shift 冲刺，Q 解除晶体束缚，前往阁楼查看记录。"):TEXT("医生：先打开井边拉杆，从水镜进入记忆。庭院南侧的蓝色裂隙通向云端与阁楼。");
+ return Has("bL2MirrorActive")?TEXT("医生：沿庭院南侧蓝色裂隙进入云海。Space 二段跳与滑翔，Shift 冲刺，Q 解除晶体束缚，前往阁楼查看记录。"):WMCopy(TEXT("D17"));
 }
 
 bool AWML2CloudDirector::UsesThirdPerson() const {return Quest&&Quest->Player()&&Quest->World==EWMWorld::Memory&&(Quest->Player()->GetActorLocation().Z>900||Quest->Player()->GetActorLocation().X>2600);}

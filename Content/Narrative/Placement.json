@@ -1,0 +1,202 @@
+{
+  "policy": "Replace existing surfaces only; omit unmatched and contradictory workbook copy. No prose auto-added to clues.",
+  "surfaces": {
+    "title": "INTRO condensed",
+    "objective_and_sign": "S1/S2/S5/S6/S8/S12/S13/S15 adapted to current route",
+    "dialogue": "D2,D6,D7,D9,D10,D11,D17,D18,D19,D21,D22,D30,D31,D32,D39; one answer per selected question",
+    "ending": "D56",
+    "evidence": "Keep existing collected records and archive route evidence; workbook clocktower route conflicts with current west-bank solution and is omitted."
+  },
+  "replacements": [
+    {
+      "key": "UI_Title_Tagline",
+      "zh": "暴雨初歇，你告别旅馆。水中的旧城，藏着离开的路。",
+      "en": "The rain has stopped. Leave the inn and find your way through the old town reflected in water."
+    },
+    {
+      "key": "L1：现实旧桥已断。使用右岸 M1 进入记忆",
+      "zh": "旧桥已断，水中却有完整的倒影。去右岸水镜看看。",
+      "en": "The bridge is broken, yet its reflection is whole. Investigate the water mirror on the right bank."
+    },
+    {
+      "key": "先使用 M1 返回记忆，前往桥头查看完整旧桥",
+      "zh": "从右岸水镜进入记忆，到桥头查看完整旧桥。",
+      "en": "Enter memory through the right-bank mirror and inspect the old bridge."
+    },
+    {
+      "key": "旧桥完整，但小船堵路。通过 M1 回现实开启水闸",
+      "zh": "小船挡住了旧桥。回到现实，打开水车旁的水闸。",
+      "en": "A boat blocks the old bridge. Return to reality and open the sluice beside the waterwheel."
+    },
+    {
+      "key": "小船已驶离。再次使用 M1 进入记忆，走过完整旧桥",
+      "zh": "小船随水流驶离了。再次进入记忆，走过完整旧桥。",
+      "en": "The current has carried the boat away. Enter memory again and cross the intact bridge."
+    },
+    {
+      "key": "沿记忆中的完整旧桥过河，抵达左岸 M2",
+      "zh": "沿记忆中的旧桥过河，寻找左岸的水镜。",
+      "en": "Cross the old bridge in memory and find the mirror on the left bank."
+    },
+    {
+      "key": "现实的桥仍然断裂。使用 M1 回记忆过桥",
+      "zh": "现实的桥仍然断裂。回到记忆，沿完整旧桥过河。",
+      "en": "The bridge is still broken in reality. Return to memory to cross it."
+    },
+    {
+      "key": "使用左岸 M2 返回现实，寻找远岸线索",
+      "zh": "从左岸水镜返回现实，寻找渡口留下的记录。",
+      "en": "Return to reality through the left-bank mirror and look for the ferry record."
+    },
+    {
+      "key": "线索已记入笔记。前往紫色出口完成 L1",
+      "zh": "渡口记录已记入笔记。沿出口前往花药铺。",
+      "en": "The ferry record is in your notebook. Follow the exit toward the apothecary."
+    },
+    {
+      "key": "L2 云端花药铺：与现实庭院的医生交谈",
+      "zh": "药铺庭院里有人。向医生打听离开小镇的路。",
+      "en": "Someone is in the apothecary courtyard. Ask the doctor about the road out."
+    },
+    {
+      "key": "打开旧井黄色拉杆，升高井水并激活 M3",
+      "zh": "旧井几乎干涸了。打开井边拉杆，让水面重新映出旧景。",
+      "en": "The old well is nearly dry. Pull the lever to raise the water and restore its reflection."
+    },
+    {
+      "key": "使用旧井 M3 进入记忆庭院",
+      "zh": "从旧井水镜进入记忆，寻找通往阁楼的路。",
+      "en": "Enter memory through the well mirror and find a route to the attic."
+    },
+    {
+      "key": "走进西南紫色出口，完成 L2",
+      "zh": "沿西南旧街出口，继续前往镇中心。",
+      "en": "Follow the southwest old-street exit toward the town center."
+    },
+    {
+      "key": "CP1 → CP2：Space 二段跳，按住滑翔，Shift 越过两处长间隙",
+      "zh": "沿云台前进：Space 二段跳，按住滑翔，Shift 冲过远处间隙。",
+      "en": "Follow the cloud platforms: Space to double jump, hold to glide, Shift to dash across the gaps."
+    },
+    {
+      "key": "CP2 → CP3：Q 激活浅蓝云台，消失前连续跳过",
+      "zh": "用 Q 唤醒浅蓝云台，在它们消失前连续跳过。",
+      "en": "Use Q to awaken the pale-blue platforms; jump across before they fade."
+    },
+    {
+      "key": "CP3 → CP4：滑翔穿过四个移动青色光团，补充能量与冲刺",
+      "zh": "滑翔穿过移动的青色光团，恢复能量和冲刺，继续飞向对岸。",
+      "en": "Glide through the moving cyan lights to refill energy and dash, then continue across."
+    },
+    {
+      "key": "CP4 → CP5：Q 击中记忆晶体，站上绿色平台弹射，共四次",
+      "zh": "用 Q 击碎束缚晶体，借绿色弹簧平台逐步升高。",
+      "en": "Break the binding crystals with Q and ride the green spring platforms upward."
+    },
+    {
+      "key": "L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5",
+      "zh": "沿旧街寻找喷泉，拉动水闸，让过去重新浮现。",
+      "en": "Follow the old street to the fountain. Open its sluice to reveal the past."
+    },
+    {
+      "key": "M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌",
+      "zh": "进入记忆小镇，探索巷道，留意屋顶与水渠的路牌。",
+      "en": "Enter the memory town, explore the alleys, and read the rooftop and canal signs."
+    },
+    {
+      "key": "沿橙色屋顶：二段跳 + 滑翔 + 冲刺，抵达 M6",
+      "zh": "沿屋顶组合使用二段跳、滑翔和冲刺，寻找返回现实的水镜。",
+      "en": "Use double jump, glide, and dash across the rooftops to reach the mirror back to reality."
+    },
+    {
+      "key": "M7 → 记忆内街 → 云阶入口，进入云端回廊",
+      "zh": "穿过水镜进入记忆内街，沿云阶走入云端回廊。",
+      "en": "Pass through the mirror into the memory inner street and follow the cloud stairs."
+    },
+    {
+      "key": "M8 → 现实上层台；M8c → 记忆档案室。M8b 可回救云端",
+      "zh": "先从水镜抵达现实高台，再从高台水镜进入记忆档案室。返回水镜可重回云端。",
+      "en": "Take the mirror to the upper deck in reality, then its mirror to the memory archive. The return mirror leads back to the clouds."
+    },
+    {
+      "key": "已选中正确道路：Q 激活对应的 WEST 锚点，开启 M9",
+      "zh": "道路已确认。用 Q 激活西侧锚点，打开前方水镜。",
+      "en": "The route is confirmed. Activate the west anchor with Q to open the next mirror."
+    },
+    {
+      "key": "M9 → 最终庭院 → M10 → 现实镇中心金色出口",
+      "zh": "穿过水镜到达最后的庭院，再返回现实，从镇中心离开。",
+      "en": "Pass through the mirror to the final courtyard, return to reality, and leave through the town center."
+    },
+    {
+      "key": "现实桥面中央断裂。先进入记忆看看完整旧桥；现实的水闸可以恢复河流。",
+      "zh": "一条河挡住了去路，水中却倒映着完整的旧桥。先从右岸水镜看看过去；若有小船挡路，回现实开启水闸。",
+      "en": "A river blocks the road, yet the old bridge is whole in its reflection. Enter through the right-bank mirror. If a boat blocks the way, return to reality and open the sluice."
+    },
+    {
+      "key": "Q_Leave",
+      "zh": "我该往哪里走？",
+      "en": "Which way should I go?"
+    },
+    {
+      "key": "Q_Bridge",
+      "zh": "旧桥曾通向哪里？",
+      "en": "Where did the bridge lead?"
+    },
+    {
+      "key": "Q_Town",
+      "zh": "这里曾经很繁华吗？",
+      "en": "Was the town once prosperous?"
+    },
+    {
+      "key": "Q_Tower",
+      "zh": "钟楼是谁建的？",
+      "en": "Who built the clock tower?"
+    },
+    {
+      "key": "Q_Memory",
+      "zh": "怎样才能找到路？",
+      "en": "How can I find the way?"
+    },
+    {
+      "key": "Q_Help",
+      "zh": "我能帮你做什么？",
+      "en": "How can I help?"
+    },
+    {
+      "key": "Q_Record",
+      "zh": "要把记录带回来吗？",
+      "en": "Should I bring the record back?"
+    },
+    {
+      "key": "Q_Blocked",
+      "zh": "阁楼的路被堵住了。",
+      "en": "The path to the attic is blocked."
+    },
+    {
+      "key": "Q_Water",
+      "zh": "还有别的路吗？",
+      "en": "Is there another way?"
+    },
+    {
+      "key": "Q_Clock",
+      "zh": "那座钟有什么故事？",
+      "en": "What is the story of the clock?"
+    },
+    {
+      "key": "Q_Gift",
+      "zh": "是谁送给你的？",
+      "en": "Who gave it to you?"
+    },
+    {
+      "key": "Q_Trade",
+      "zh": "用什么换来的？",
+      "en": "What was traded for it?"
+    },
+    {
+      "key": "Q_Rain",
+      "zh": "小镇为什么变成这样？",
+      "en": "What happened to the town?"
+    }
+  ]
+}

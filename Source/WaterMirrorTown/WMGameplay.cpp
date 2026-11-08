@@ -1,4 +1,5 @@
 #include "WMGameplay.h"
+#include "WMAuthoredCopy.h"
 #include "WMPlayerAnimInstance.h"
 #include "WMNPCVisual.h"
 #include "WMLocalization.h"
@@ -223,7 +224,7 @@ void AWMDirector::BeginPlay(){
   UGameplayStatics::OpenLevel(this, TitleMap, true, TEXT("WMTitlePreview"));
  if(State()&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeRead"))&&!State()->bResumeCommandHandled){State()->bResumeCommandHandled=true;TestCheck(ContinueGame(),TEXT("B_RESUME_REQUEST_ACCEPTED"));}
  if(bTesting&&Chapter>1&&!bStandalonePreview&&!FParse::Param(FCommandLine::Get(),TEXT("WMTestL3Chain")))TestCheck(Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter-1)))&&!State()->Clues.IsEmpty(),TEXT("B chapter transition retains previous completion and evidence"));
- if (!bMainMenu && !bNeedsRestore) StartLevelMusic();
+ if (!bNeedsRestore) StartLevelMusic();
  UE_LOG(LogTemp,Display,TEXT("WM_LEVEL_READY L%d nodes=%d"),Chapter,Nodes.Num());
 }
 namespace
@@ -272,16 +273,26 @@ void AWMDirector::RestoreTitleSkyNotifications()
  PreviousTitleSkyNotifications.Reset();
 }
 
-void AWMDirector::StartLevelMusic()
+const TCHAR* AWMDirector::ResolveMusicAsset(int32 Level, bool MainMenu, bool Ending)
 {
- if (LevelMusic || Chapter < 1 || Chapter > 3) return;
+ if (MainMenu || Ending) return TEXT("/Game/Audio/Music/SW_MenuEnding.SW_MenuEnding");
  static const TCHAR* Tracks[] = {
   TEXT("/Game/Audio/Music/SW_L1_CreekAndLeaves.SW_L1_CreekAndLeaves"),
   TEXT("/Game/Audio/Music/SW_L2_WeightlessPlatforms.SW_L2_WeightlessPlatforms"),
   TEXT("/Game/Audio/Music/SW_L3_MazeOfMemories.SW_L3_MazeOfMemories")
  };
- USoundWave* Track = LoadObject<USoundWave>(nullptr, Tracks[Chapter - 1]);
- if (!Track) return;
+ return Level>=1 && Level<=3 ? Tracks[Level-1] : nullptr;
+}
+
+void AWMDirector::StartLevelMusic()
+{
+ const TCHAR* Path=ResolveMusicAsset(Chapter,bMainMenu,bWon);
+ if (!Path) return;
+ USoundWave* Track=LoadObject<USoundWave>(nullptr,Path);
+ if (!Track) { UE_LOG(LogTemp,Error,TEXT("WM_LEVEL_MUSIC missing %s"),Path);return; }
+ if (LevelMusic && LevelMusic->Sound==Track && LevelMusic->IsPlaying()) return;
+ if (LevelMusic) { LevelMusic->Stop();LevelMusic->DestroyComponent();LevelMusic=nullptr; }
+ Track->bLooping=true;
  if (USoundClass* MusicClass = Track->GetSoundClass())
  {
   float Volume = 1.f;
@@ -292,7 +303,7 @@ void AWMDirector::StartLevelMusic()
  if (LevelMusic)
  {
   LevelMusic->FadeIn(.4f);
-  if (bTesting) UE_LOG(LogTemp, Display, TEXT("WM_LEVEL_MUSIC L%d %s"), Chapter, *Track->GetName());
+  UE_LOG(LogTemp, Display, TEXT("WM_LEVEL_MUSIC L%d %s looping=%d playing=%d"), Chapter, *Track->GetName(), Track->bLooping, LevelMusic->IsPlaying());
  }
 }
 
@@ -415,7 +426,7 @@ void AWMDirector::UseNode(AWMNode* N){
   if(!Has(N->SetsFlag)){Flag(N->SetsFlag);MechanismTime=0;Notify(TEXT("水闸已开启，水流正在恢复……"),4);}break;
  case EWMKind::NPC:
   DialogueNode=N;
-  if(Chapter==1&&N->Id=="Owner"){Dialogue=Has("bL1GateOpened")?TEXT("旅店老板：现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。"):Has("bL1BridgeObserved")?TEXT("旅店老板：你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。"):TEXT("旅店老板：现实的桥已经断了。先去岸边水镜看看旧桥从前的样子，再回来告诉我。");}
+  if(Chapter==1&&N->Id=="Owner"){Dialogue=Has("bL1GateOpened")?TEXT("旅店老板：现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。"):Has("bL1BridgeObserved")?TEXT("旅店老板：你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。"):WMCopy(TEXT("D2"));}
   else if(Chapter==2&&N->Id=="Doctor"){Flag("bL2Started");if(Has("bL2ClueCollected")&&Has("bL2Returned")&&World==EWMWorld::Reality){bPendingDoctorCompletion=!Has("bL2DoctorFinished");Dialogue=TEXT("医生：原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。");}else Dialogue=Has("bL2MirrorActive")?TEXT("医生：记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。"):TEXT("医生：我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。");}else Dialogue=N->Text.IsEmpty()?Objective():N->Text;if(N->Id=="Doctor")if(auto* Cloud=AWML2CloudDirector::Get(this))Dialogue=Cloud->DoctorDialogue();break;
  case EWMKind::Clue:
   EvidenceTitle=N->DisplayName;
@@ -541,7 +552,7 @@ void AWMDirector::FinishLevel(){
  Flag(Completed);
  if(bTesting&&Chapter==1&&!bStandalonePreview&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety")))RunMirrorPrefabTests();
  if(bTesting)TestCheck(true,TEXT("B public completion API accepted authored conditions"));
- if(bStandalonePreview||Chapter==3){bWon=true;return;}
+ if(bStandalonePreview||Chapter==3){bWon=true;StartLevelMusic();return;}
  constexpr float ChapterMusicFadeOut = .7f;
  ChapterTravelTimeRemaining=ChapterMusicFadeOut;
  if(LevelMusic)LevelMusic->FadeOut(ChapterMusicFadeOut,0.f);
@@ -556,6 +567,7 @@ void AWMDirector::UpdateL1BridgeProgress() {
 }
 void AWMDirector::Tick(float Dt){
  Super::Tick(Dt);
+ WMUpdateAuthoredCopy(*this);
  auto* P=Player();
  if(ChapterTravelTimeRemaining>0.f){
   if(P)P->GetCharacterMovement()->StopMovementImmediately();

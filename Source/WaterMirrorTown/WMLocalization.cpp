@@ -1,4 +1,5 @@
-﻿#include "WMLocalization.h"
+#include "WMLocalization.h"
+#include "WMAuthoredCopy.h"
 #include "Misc/ConfigCacheIni.h"
 #include "Misc/CommandLine.h"
 #include "Misc/Parse.h"
@@ -19,6 +20,7 @@ void WMSetLanguage(bool Value,bool Persist){Initialized=true;Chinese=Value;Cache
 FString WMTranslate(const FString& Source){
  WMInitializeLanguage();if(Source.IsEmpty())return Source;if(const auto* Hit=Cache.Find(Source))return *Hit;
  FString Result=Source;
+ if(WMTranslateAuthoredCopy(Source,Chinese,Result)){Cache.Add(Source,Result);return Result;}
  // Backing gameplay text stays in its authored language; only presentation is translated.
  if(Chinese){for(const auto& E:Catalog())if(Source.Equals(E.EN,ESearchCase::IgnoreCase)){Result=E.ZH;break;}if(Source==TEXT("NOTE"))Result=TEXT("笔记");}
  if(!Chinese){

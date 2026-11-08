@@ -1,3 +1,4 @@
+#include "WMAuthoredCopy.h"
 #include "WMGameplay.h"
 #include "WML2Cloud.h"
 #include "WML3Maze.h"
@@ -172,6 +173,7 @@ TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
   FWMDialogueTopic ObjectiveTopic;ObjectiveTopic.Id="CurrentObjective";ObjectiveTopic.Label=TEXT("查看当前目标");ObjectiveTopic.Text=Objective();Result.Add(ObjectiveTopic);
   if(State()&&!State()->Clues.IsEmpty()){FWMDialogueTopic CluesTopic;CluesTopic.Id="CollectedEvidence";CluesTopic.Label=TEXT("查看已获得线索");CluesTopic.Text=FString::Join(State()->Clues,TEXT("\n\n"));Result.Add(CluesTopic);}
  }
+ WMAppendAuthoredTopics(*this,Result);
  return Result;
 }
 void AWMDirector::CloseDialogue(bool Confirmed) {

@@ -263,6 +263,7 @@ public:
  UPROPERTY() AWMNode* DialogueNode=nullptr;
  bool bPendingDoctorCompletion=false;
  UPROPERTY(Transient) TObjectPtr<UAudioComponent> LevelMusic;
+ static const TCHAR* ResolveMusicAsset(int32 Level, bool MainMenu, bool Ending);
  void StartLevelMusic();
  void PlayMirrorWaterDrop(FName MirrorId);
  float ChapterTravelTimeRemaining=0.f;
