@@ -561,8 +561,21 @@ void AWMDirector::Tick(float Dt){
    TestCheck(CaptureSave(Snapshot)&&FMath::IsNearlyEqual(Snapshot->MechanismTime,Before),TEXT("L2 mid-animation snapshot retains mechanism time"));
   }
   MechanismTime+=Dt;float A=FMath::Clamp(MechanismTime/WaterRiseDuration,0.f,1.f);
-  for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+FVector(0,0,WaterRiseHeight*A));}
-  if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2){Flag("bL2MirrorActive");ApplyWorld();}else Flag("bL3Mirror1Active");MechanismTime=-1;}
+  for(auto& Pair:InitialLocations)if(AActor* V=Pair.Key.Get()){if(V->ActorHasTag("Boat"))V->SetActorLocation(Pair.Value+FVector(0,-1700*A,0));if(V->ActorHasTag("Gate"))V->SetActorLocation(Pair.Value+FVector(0,0,300*A));if(V->ActorHasTag("WaterLevel"))V->SetActorLocation(Pair.Value+WaterLevelOffset(A));}
+  if(A>=1){if(Chapter==1){Flag("bL1BoatMoved");Flag("bL1BridgePathOpen");ApplyWorld();}else if(Chapter==2){
+   Flag("bL2MirrorActive");ApplyWorld();
+   if(bTesting){
+    bool WaterFound=false, WaterCorrect=true;
+    for(const auto& Pair:InitialLocations){
+     if(auto* Water=Pair.Key.Get();Water&&Water->ActorHasTag("WaterLevel")){
+      WaterFound=true;
+      WaterCorrect&=Water->GetActorLocation().Equals(Pair.Value+WaterLevelOffset(1.f),.1f);
+     }
+    }
+    const auto* Mirror=Find("M3");
+    TestCheck(WaterFound&&WaterCorrect&&Mirror&&Mirror->Active(this),TEXT("L2 raised well reaches full height and unlocks M3"));
+   }
+  }else Flag("bL3Mirror1Active");MechanismTime=-1;}
  }
  if(Has("bL1GateOpened")&&Chapter==1){for(TActorIterator<AActor>I(GetWorld());I;++I){if(I->ActorHasTag("Wheel"))I->AddActorLocalRotation(FRotator(0,0,Dt*45));if(I->ActorHasTag("Flow")){I->SetActorHiddenInGame(World!=EWMWorld::Reality);}}}
  Focus=nullptr;float Best=310;bool JumpArea=false;FVector Pos=P->GetActorLocation();
@@ -647,7 +660,7 @@ void AWMDirector::TestTick(float Dt){
  if(Chapter==2&&S.Action==TEXT("wait")&&S.ExpectedFlag=="bL2MirrorActive"){
   auto* Mirror=Find("M3");bool WaterFound=false,WaterCorrect=true;
   for(const auto& Pair:InitialLocations)if(auto* Actor=Pair.Key.Get())if(Actor->ActorHasTag("WaterLevel")){
-   WaterFound=true;WaterCorrect&=Actor->GetActorLocation().Equals(Pair.Value+FVector(0,0,70),.1f)&&!Actor->GetActorEnableCollision();
+   WaterFound=true;WaterCorrect&=Actor->GetActorLocation().Equals(Pair.Value+WaterLevelOffset(1.f),.1f)&&!Actor->GetActorEnableCollision();
   }
   TestCheck(WaterFound&&WaterCorrect&&Mirror&&Mirror->Active(this)&&GetMechanismProgress()==1,TEXT("L2 final water height unlocks mirror without adding collision"));
   const int32 BeforeRevision=State()->Revision;UseNode(Find("GateL2"));

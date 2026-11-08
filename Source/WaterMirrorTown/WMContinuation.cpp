@@ -1,4 +1,4 @@
-﻿#include "WMGameplay.h"
+#include "WMGameplay.h"
 #include "WML2Cloud.h"
 #include "WML3Maze.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -95,8 +95,21 @@ bool AWMDirector::RestoreSavedScene() {
  // 灰盒升级导致机关变更时拒绝静默丢失状态。
  if(Live.Num()!=Save->MechanismTransforms.Num())return false;
  for(const auto& Pair:Save->MechanismTransforms)if(!Live.Contains(Pair.Key))return false;
- for(const auto& Pair:Save->MechanismTransforms)Live[Pair.Key]->SetActorTransform(Pair.Value);
  MechanismTime=Save->MechanismTime;World=Save->InMemory?EWMWorld::Memory:EWMWorld::Reality;
+ auto MechanismTransforms=Save->MechanismTransforms;
+ for(auto& Pair:MechanismTransforms){
+  AActor* Actor=Live[Pair.Key];
+  if(Chapter==2&&Actor->ActorHasTag("WaterLevel")){
+   if(const FVector* Initial=InitialLocations.Find(Actor)){
+    // Recompute the height from progress so older L2 saves use the current rise.
+    FVector Location=Pair.Value.GetLocation();
+    Location.Z=Initial->Z+WaterLevelOffset(GetMechanismProgress()).Z;
+    Pair.Value.SetLocation(Location);
+    Pair.Value.SetScale3D(Actor->GetActorScale3D());
+   }
+  }
+  Actor->SetActorTransform(Pair.Value);
+ }
  if(auto* Cloud=AWML2CloudDirector::Get(this))if(!Cloud->RestoreSave(Save))return false;
  ApplyWorld();
  Checkpoint=Save->HasCheckpoint?Save->CheckpointTransform.GetLocation():SpawnPoint;
@@ -120,7 +133,7 @@ bool AWMDirector::RestoreSavedScene() {
  Notify(Exact?TEXT("已恢复进度、机关与所在世界"):TEXT("存档位置受阻，已恢复到安全位置；任务进度保留"),6);
  if(bTesting){
   TestIndex=Save->ValidationRouteIndex;bControlProbeDone=true;TestWarmup=1;
-  bool TransformsMatch=true;for(const auto& Pair:Save->MechanismTransforms)TransformsMatch&=Live[Pair.Key]->GetActorTransform().Equals(Pair.Value,.01f);
+  bool TransformsMatch=true;for(const auto& Pair:MechanismTransforms)TransformsMatch&=Live[Pair.Key]->GetActorTransform().Equals(Pair.Value,.01f);
   TestCheck(Exact&&TransformsMatch&&S->InMemory==Save->InMemory&&P->GetActorLocation().Equals(Save->PlayerTransform.GetLocation(),1),TEXT("B_RESUME_WORLD_PLAYER_MECHANISMS"));
  }
  S->PendingRestore=nullptr;
