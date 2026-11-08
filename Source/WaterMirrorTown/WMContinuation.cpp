@@ -42,7 +42,7 @@ FString AWMDirector::ProgressSlot() const {
 }
 bool AWMDirector::CaptureSave(UWMProgressSave* Save) const {
  const auto* P=Player();
- if(!Save||!P||Transition>=0||P->GetCharacterMovement()->IsFalling())return false;
+ if(!Save||!P||Transition>=0||ChapterTravelTimeRemaining>0.f||P->GetCharacterMovement()->IsFalling())return false;
  const FName Scene=CurrentSceneMap();if(Scene.IsNone())return false;
  Save->SceneMap=Scene;
  Save->HasSceneSnapshot=true;Save->PlayerTransform=P->GetActorTransform();
@@ -61,7 +61,7 @@ bool AWMDirector::SaveGame() {
  return OK;
 }
 bool AWMDirector::ContinueGame() {
- auto* S=State();if(!S||Transition>=0)return false;
+ auto* S=State();if(!S||Transition>=0||ChapterTravelTimeRemaining>0.f)return false;
  auto* Save=Cast<UWMProgressSave>(UGameplayStatics::LoadGameFromSlot(ProgressSlot(),0));
  if(!Save||Save->SchemaVersion!=2||LevelMap(Save->CurrentLevel).IsNone()||!Save->HasSceneSnapshot||
     Save->PlayerTransform.ContainsNaN()||Save->ViewRotation.ContainsNaN()||

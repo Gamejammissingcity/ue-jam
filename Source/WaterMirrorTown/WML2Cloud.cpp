@@ -73,7 +73,7 @@ bool AWML2CloudDirector::Interact(AWMNode* N){
  }
  if(N->Id=="CloudFold"){
   if(!Has("bL2PuzzleSolved"))return true;
-  if(Quest->SafeTeleport(N->SafePoint)){Quest->Player()->GetController()->SetControlRotation(FRotator(-15,180,0));Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=EWMWorld::Memory;Quest->bCheckpointThird=true;if(Quest->State())Quest->State()->RecordCheckpoint(FTransform(Quest->Player()->GetControlRotation(),Quest->Checkpoint),true,Quest->World==EWMWorld::Memory);ResetAbilities();Quest->Notify(TEXT("药铺阁楼就在前方：激活浅蓝云阶，沿金色方向下行"),5);}return true;
+  if(Quest->SafeTeleport(N->SafePoint)){Quest->PlayMirrorWaterDrop(N->Id);Quest->Player()->GetController()->SetControlRotation(FRotator(-15,180,0));Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=EWMWorld::Memory;Quest->bCheckpointThird=true;if(Quest->State())Quest->State()->RecordCheckpoint(FTransform(Quest->Player()->GetControlRotation(),Quest->Checkpoint),true,Quest->World==EWMWorld::Memory);ResetAbilities();Quest->Notify(TEXT("药铺阁楼就在前方：激活浅蓝云阶，沿金色方向下行"),5);}return true;
  }
  if(N->Kind==EWMKind::Clue&&!Has("bL2CP6"))return true;
  return false;

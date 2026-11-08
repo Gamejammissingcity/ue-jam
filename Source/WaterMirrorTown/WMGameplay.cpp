@@ -193,7 +193,7 @@ AWMCharacter* AWMDirector::Player()const{return Cast<AWMCharacter>(UGameplayStat
 bool AWMDirector::Has(FName F)const{return State()&&State()->Has(F);}
 void AWMDirector::Flag(FName F){if(!F.IsNone()&&State()){bool Changed=!State()->Has(F);State()->Set(F);UE_LOG(LogTemp,Display,TEXT("WM_STATE %s"),*F.ToString());if(Changed&&(F=="bL1Completed"||F=="bL2Completed"||F=="bL3Completed")){if(!bTesting&&Chapter==3)State()->SaveProgress(ProgressSlot());State()->OnLevelCompleted.Broadcast(Chapter,Chapter<3?Chapter+1:0);}}}
 bool AWMDirector::Modal()const{return bMainMenu||bPaused||bWon||bJournal||!Dialogue.IsEmpty();}
-bool AWMDirector::Locked()const{return Modal()||Transition>=0;}
+bool AWMDirector::Locked()const{return Modal()||Transition>=0||ChapterTravelTimeRemaining>0.f;}
 AWMNode* AWMDirector::Find(FName Id)const{for(auto* N:Nodes)if(IsValid(N)&&N->Id==Id)return N;return nullptr;}
 void AWMDirector::BeginPlay(){
  Super::BeginPlay();
@@ -296,6 +296,20 @@ void AWMDirector::StartLevelMusic()
  }
 }
 
+void AWMDirector::PlayMirrorWaterDrop(FName MirrorId)
+{
+ auto* Drop = LoadObject<USoundWave>(nullptr, TEXT("/Game/Audio/SFX/SW_MirrorWaterDrop.SW_MirrorWaterDrop"));
+ if (!Drop) return;
+ if (USoundClass* SFXClass = Drop->GetSoundClass())
+ {
+  float Volume = 1.f;
+  GConfig->GetFloat(TEXT("WaterMirror.UI"), TEXT("SFXVolume"), Volume, GGameUserSettingsIni);
+  SFXClass->Properties.Volume = FMath::Clamp(Volume, 0.f, 1.f);
+ }
+ UGameplayStatics::PlaySound2D(this, Drop, .42f);
+ if (bTesting) UE_LOG(LogTemp, Display, TEXT("WM_MIRROR_WATER_DROP L%d %s"), Chapter, *MirrorId.ToString());
+}
+
 void AWMDirector::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
  if (LevelMusic)
@@ -340,8 +354,8 @@ void AWMDirector::ReturnToTitle()
  }
  UGameplayStatics::OpenLevel(this, FName(*UGameMapsSettings::GetGameDefaultMap()), true, TEXT("WMTitlePreview"));
 }
-void AWMDirector::Escape(){if(Transition>=0)return;if(!Dialogue.IsEmpty()){CloseDialogue(false);return;}if(bJournal){bJournal=false;return;}if(!bMainMenu&&!bWon){bPaused=!bPaused;UGameplayStatics::SetGamePaused(this,bPaused);}}
-void AWMDirector::Journal(){if(Transition>=0||bMainMenu||bWon||bPaused)return;bJournal=!bJournal;CloseDialogue(false);}
+void AWMDirector::Escape(){if(Transition>=0||ChapterTravelTimeRemaining>0.f)return;if(!Dialogue.IsEmpty()){CloseDialogue(false);return;}if(bJournal){bJournal=false;return;}if(!bMainMenu&&!bWon){bPaused=!bPaused;UGameplayStatics::SetGamePaused(this,bPaused);}}
+void AWMDirector::Journal(){if(Transition>=0||ChapterTravelTimeRemaining>0.f||bMainMenu||bWon||bPaused)return;bJournal=!bJournal;CloseDialogue(false);}
 FString AWMDirector::Objective()const{
  if(auto* Cloud=AWML2CloudDirector::Get(this))return Cloud->Objective();
  if(Chapter==1){
@@ -528,8 +542,10 @@ void AWMDirector::FinishLevel(){
  if(bTesting&&Chapter==1&&!bStandalonePreview&&FParse::Param(FCommandLine::Get(),TEXT("WMCoreSafety")))RunMirrorPrefabTests();
  if(bTesting)TestCheck(true,TEXT("B public completion API accepted authored conditions"));
  if(bStandalonePreview||Chapter==3){bWon=true;return;}
- State()->bSaveOnChapterArrival=true;
- UGameplayStatics::OpenLevel(this,LevelMap(Chapter+1));
+ constexpr float ChapterMusicFadeOut = .7f;
+ ChapterTravelTimeRemaining=ChapterMusicFadeOut;
+ if(LevelMusic)LevelMusic->FadeOut(ChapterMusicFadeOut,0.f);
+ if(bTesting)UE_LOG(LogTemp,Display,TEXT("WM_CHAPTER_MUSIC_FADE L%d to L%d"),Chapter,Chapter+1);
 }
 void AWMDirector::UpdateL1BridgeProgress() {
  // 玩家可以在放船动画结束前进入记忆，不要求水镜切换与动画恰好按固定顺序完成。
@@ -539,7 +555,18 @@ void AWMDirector::UpdateL1BridgeProgress() {
     (World==EWMWorld::Memory||Has("bL1ReachedFarBank")))Flag("bL1ReenteredMemory");
 }
 void AWMDirector::Tick(float Dt){
- Super::Tick(Dt);auto* P=Player();if(!P)return;
+ Super::Tick(Dt);
+ auto* P=Player();
+ if(ChapterTravelTimeRemaining>0.f){
+  if(P)P->GetCharacterMovement()->StopMovementImmediately();
+  ChapterTravelTimeRemaining-=Dt;
+  if(ChapterTravelTimeRemaining<=0.f){
+   State()->bSaveOnChapterArrival=true;
+   UGameplayStatics::OpenLevel(this,LevelMap(Chapter+1));
+  }
+  return;
+ }
+ if(!P)return;
  if(!bIntegrationTestDone&&FParse::Param(FCommandLine::Get(),TEXT("WMIntegrationAudit"))){bIntegrationTestDone=true;StartGame();RunLevelIntegrationTests();return;}
  // Presentation follows the authoritative mechanism state, including restored saves.
  if(Chapter==2){
@@ -569,6 +596,7 @@ void AWMDirector::Tick(float Dt){
    bSwitched=true;EWMWorld Old=World;World=PendingMirror->Kind==EWMKind::Return?EWMWorld::Reality:(World==EWMWorld::Reality?EWMWorld::Memory:EWMWorld::Reality);ApplyWorld();
    if(!SafeTeleport(PendingMirror->SafePoint)){World=Old;ApplyWorld();Notify(TEXT("目标落点受阻，本次切换已取消"),4);}
    else{
+    PlayMirrorWaterDrop(PendingMirror->Id);
     if(PendingMirror->bUseDestinationRotation&&P->GetController()){FRotator R=PendingMirror->DestinationRotation;R.Roll=0;P->GetController()->SetControlRotation(R);}
     P->CameraMode(false);Checkpoint=PendingMirror->SafePoint;CheckpointWorld=World;bCheckpointThird=false;
     if(State()){State()->SetWorldState(World==EWMWorld::Memory);State()->RecordCheckpoint(P->GetActorTransform(),false,World==EWMWorld::Memory);}

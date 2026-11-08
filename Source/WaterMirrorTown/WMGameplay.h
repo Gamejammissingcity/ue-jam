@@ -264,6 +264,8 @@ public:
  bool bPendingDoctorCompletion=false;
  UPROPERTY(Transient) TObjectPtr<UAudioComponent> LevelMusic;
  void StartLevelMusic();
+ void PlayMirrorWaterDrop(FName MirrorId);
+ float ChapterTravelTimeRemaining=0.f;
  bool bNeedsRestore=false;
  bool bHasContinueSave=false;
  bool bRecoveryTestDone=false;

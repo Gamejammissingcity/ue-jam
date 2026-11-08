@@ -65,6 +65,7 @@ bool AWML3MazeDirector::Transfer(AWML3Point* N){
  if(MirrorCooldown>0)return false;
  EWMWorld Old=Quest->World;Quest->World=N->DestinationWorld==0?EWMWorld::Reality:EWMWorld::Memory;Quest->ApplyWorld();Refresh();
  if(!Quest->SafeTeleport(N->SafePoint)){Quest->World=Old;Quest->ApplyWorld();Refresh();Quest->Notify(TEXT("落点受阻，水镜未切换。可返回安全平台重试。"),4);return false;}
+ Quest->PlayMirrorWaterDrop(N->Id);
  Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=Quest->World;Quest->bCheckpointThird=N->bArrivalThird;
  Quest->Player()->CameraMode(N->bArrivalThird);Quest->Player()->GetController()->SetControlRotation(FRotator(-5,N->ArrivalYaw,0));
  if(auto* PC=Cast<APlayerController>(Quest->Player()->GetController()))
