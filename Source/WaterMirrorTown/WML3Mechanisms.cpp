@@ -1,4 +1,4 @@
-﻿#include "WML3FountainVisual.h"
+#include "WML3FountainVisual.h"
 #include "WML3DeliveredSwitch.h"
 #include "EngineUtils.h"
 #include "WML3Maze.h"
@@ -12,17 +12,17 @@ float AWML3MazeDirector::GetFountainProgress() const {
 bool AWML3MazeDirector::StartFountain() {
  if(!Quest||Quest->Locked()||Quest->World!=EWMWorld::Reality||!Block("FountainWater"))return false;
  if(Has("L3_FountainStarted")||Has("L3_M5Active")){
-  Quest->Notify(Has("L3_M5Active")?TEXT("喷泉水位已恢复，M5 可通行。"):TEXT("喷泉正在注水，请等待水位恢复。"),3);return false;
+  Quest->Notify(Has("L3_M5Active")?TEXT("泉水已经蓄满，倒影中的路正等着你。"):TEXT("再等一会儿，泉池里的倒影就清晰了。"),3);return false;
  }
  Quest->MechanismTime=0;Set("L3_FountainStarted");Refresh();
- Quest->Notify(TEXT("喷泉水闸已开启，水位恢复后水镜可用。"),4);return true;
+ Quest->Notify(TEXT("水又流起来了。等喷泉蓄满，旧街的倒影便会回来。"),4);return true;
 }
 void AWML3MazeDirector::AdvanceFountain(float Dt) {
  if(!Quest||Quest->bPaused||Quest->bWon||Quest->MechanismTime<0||!Has("L3_FountainStarted")||Has("L3_M5Active"))return;
  Quest->MechanismTime=FMath::Min(AWMDirector::WaterRiseDuration,Quest->MechanismTime+FMath::Max(0.f,Dt));
  if(Quest->MechanismTime>=AWMDirector::WaterRiseDuration){
   Quest->MechanismTime=-1;Set("L3_M5Active");
-  Quest->Notify(TEXT("喷泉水位已恢复，M5 可双向通行。"),3);
+  Quest->Notify(TEXT("水面重新映出了旧街。现在可以穿过倒影，也能沿它回来。"),3);
  }
  ApplyFountainVisual();
 }

@@ -1,4 +1,6 @@
 #include "WML3Maze.h"
+#include "WMAuthoredCopy.h"
+#include "WMLocalization.h"
 #include "Engine/DirectionalLight.h"
 #include "Engine/SkyLight.h"
 #include "Components/DirectionalLightComponent.h"
@@ -59,7 +61,7 @@ void AWML3MazeDirector::SaveCheckpoint(AWML3Point* N){
  const FName CheckpointFlag(*FString::Printf(TEXT("L3_CP%d"),CPIndex));
  const bool bFirstVisit=!Has(CheckpointFlag);
  Set(CheckpointFlag);
- if(bFirstVisit)Quest->Notify(FString::Printf(TEXT("检查点 CP%d 已记录"),CPIndex),3);
+ if(bFirstVisit)Quest->Notify(WMTranslate(TEXT("在这里歇一歇吧。若跌落，会回到这处歇脚地。")),3);
 }
 bool AWML3MazeDirector::Transfer(AWML3Point* N){
  if(MirrorCooldown>0)return false;
@@ -73,8 +75,11 @@ bool AWML3MazeDirector::Transfer(AWML3Point* N){
  Quest->State()->SetWorldState(Quest->World==EWMWorld::Memory);Quest->State()->RecordCheckpoint(FTransform(Quest->Player()->GetControlRotation(),Quest->Checkpoint),Quest->bCheckpointThird,Quest->World==EWMWorld::Memory);
  ResetAbilities();MirrorCooldown=.7f;Set(FName(*(TEXT("L3_Used_")+N->Id.ToString())));
  if(N->Id=="M6")Set("L3_M6Reached");if(N->Id=="CloudGate")Set("L3_CloudEntered");
+ if(N->Id=="M6"&&Quest->World==EWMWorld::Reality)WMStoryBeat(*Quest,TEXT("bStoryL3OtherSide"),{TEXT("S39")});
+ if(N->Id=="CloudGate")WMStoryBeat(*Quest,TEXT("bStoryL3Tower"),{TEXT("S36")});
+ if(N->Id=="M9")WMStoryBeat(*Quest,TEXT("bStoryL3Epilogue"),{TEXT("D53"),TEXT("D54"),TEXT("D55")});
  if(N->Id=="M10")Set("L3_ReturnedToReality");
- Quest->Notify(TEXT("水镜已抵达安全落点；进度保留"),2);return true;
+ Quest->Notify(TEXT("脚下又是稳固的路了。水记住了你走到的地方。"),2);return true;
 }
 bool AWML3MazeDirector::Interact(AWMNode* Base){
  auto* N=Cast<AWML3Point>(Base);if(!N)return false;
@@ -91,11 +96,11 @@ bool AWML3MazeDirector::Interact(AWMNode* Base){
  if(Id.ToString().StartsWith(TEXT("Choice"))){
   Quest->Notify(ChooseArchiveRoute(Id),4);return true;
  }
- if(Id=="M5"||Id=="M5Return"){if(!Has("L3_M5Active")){Reject(TEXT("先拉动喷泉水闸。"));return true;}}
- if(Id=="M7"||Id=="M7Return"){if(!Has("L3_M7Unlocked")){Reject(TEXT("M7 仍被封印：击中 N1 地面、N2 高台、N3 露台视角。"));return true;}}
- if(Id=="M8"){if(!Has("L3_M8Available")){Reject(TEXT("需要 Anchor A 与 Anchor B，两条通路均已展开后才能离开云端。"));return true;}}
- if(Id=="Shortcut"||Id=="ShortcutBack"){if(!Has("L3_AnchorBActive")){Reject(TEXT("Anchor B 尚未开启永久回救捷径。"));return true;}}
- if(Id=="M9"&&!Has("L3_M9Active")){Reject(TEXT("先根据三份证据选路，再击中正确道路锚点。"));return true;}
+ if(Id=="M5"||Id=="M5Return"){if(!Has("L3_M5Active")){Reject(TEXT("水面还没有醒来。先拉动喷泉旁的水闸吧。"));return true;}}
+ if(Id=="M7"||Id=="M7Return"){if(!Has("L3_M7Unlocked")){WMStoryBeat(*Quest,TEXT("bStoryL3Bound"),{TEXT("S37")});Reject(TEXT("三束光牵住了水面。用记忆冲击解开封印：一处在街面，一处需登上高台，最后一处要从露台看过去。"));return true;}}
+ if(Id=="M8"){if(!Has("L3_M8Available")){Reject(TEXT("归路还缺两枚记忆印记。让云阶带你去高处和对岸，把它们都唤醒。"));return true;}}
+ if(Id=="Shortcut"||Id=="ShortcutBack"){if(!Has("L3_AnchorBActive")){Reject(TEXT("对岸的记忆印记还未醒来。点亮它，这条归路就不会再消失。"));return true;}}
+ if(Id=="M9"&&!Has("L3_M9Active")){Reject(TEXT("先读完桌上的手记、便笺和地图。选出那条旧路，再用记忆冲击唤醒它的印记。"));return true;}
  if(Id=="M10"&&!Has("L3_M9Active"))return true;
  if(N->Kind==EWMKind::Mirror||N->Kind==EWMKind::Return){if(IsMirrorAvailable(Id))Transfer(N);return true;}
  Quest->Dialogue=N->Text;return true;
@@ -106,23 +111,23 @@ bool AWML3MazeDirector::ToggleStair(int32 Group){
  for(auto* B:Blocks)if(B->StairGroup==Group&&B->bEnabled){FVector O,E;B->GetActorBounds(true,O,E);if(FMath::Abs(P->GetActorLocation().X-O.X)<E.X+50&&FMath::Abs(P->GetActorLocation().Y-O.Y)<E.Y+50&&P->GetActorLocation().Z>O.Z-E.Z&&P->GetActorLocation().Z<O.Z+E.Z+400)Occupied=true;}
  if(Occupied&&!Quest->SafeTeleport(Group==1?StairASafe:StairBSafe)){Quest->Notify(TEXT("安全台受阻，保留当前楼梯布局。"),3);return false;}
  if(Group==1){StairAOrientation=1-StairAOrientation;Quest->State()->SetState("L3_StairANorth",StairAOrientation==1);}else{StairBOrientation=1-StairBOrientation;Quest->State()->SetState("L3_StairBAcross",StairBOrientation==1);}
- ResetAbilities();Refresh();Quest->Notify(Group==1?(StairAOrientation?TEXT("楼梯 A：朝北 → 移动补给支路"):TEXT("楼梯 A：朝东 → 楼梯 B")):(StairBOrientation?TEXT("楼梯 B：横向 → Anchor B"):TEXT("楼梯 B：上升 → Anchor A")),4);return true;
+ WMStoryBeat(*Quest,TEXT("bStoryL3StairTurn"),{TEXT("S38")});ResetAbilities();Refresh();Quest->Notify(Group==1?(StairAOrientation?TEXT("齿轮转了，云阶朝向北侧。那里的青色光团，能让你在空中多停留一会儿。"):TEXT("云阶转向东侧，通往另一座会变换方向的楼梯。")):(StairBOrientation?TEXT("楼梯铺向对岸。去唤醒那里的第二枚记忆印记。"):TEXT("楼梯重新向上延伸。第一枚记忆印记，正在高处等你。")),4);return true;
 }
 void AWML3MazeDirector::HitTarget(AWML3Block* T){
  for(TActorIterator<AWML3TargetVisual> It(GetWorld());It;++It)if(It->Target==T)It->ShowHitFeedback();
  FName Id=T->Id;const FVector P=Quest->Player()->GetActorLocation();
  if(Id=="N1"||Id=="N2"||Id=="N3"){
   if(Quest->World!=EWMWorld::Reality)return;
-  if((Id=="N2"&&P.Z<400)||(Id=="N3"&&(P.Z<950||P.X>4200))){Quest->Notify(TEXT("改变观察高度：N2 需高台，N3 需现实露台视角。"),4);return;}
-  Set(FName(*(TEXT("L3_")+Id.ToString())));
+  if((Id=="N2"&&P.Z<400)||(Id=="N3"&&(P.Z<950||P.X>4200))){Quest->Notify(TEXT("有些光，从低处看不真切。登上高台试试；更远的那一处，要回到现实露台才能触及。"),4);return;}
+  Set(FName(*(TEXT("L3_")+Id.ToString())));WMStoryBeat(*Quest,TEXT("bStoryL3Strike"),{TEXT("S40")});
  }else if(Id=="StairA")ToggleStair(1);
  else if(Id=="StairB")ToggleStair(2);
  else if(Id=="AnchorA")Set("L3_AnchorAActive");
  else if(Id=="AnchorB")Set("L3_AnchorBActive");
  else if(Id=="FinalWest"){
-  if(Has("L3_MapPuzzleSolved")){Set("L3_M9Active");Quest->Notify(TEXT("正确锚点已激活，M9 通向最后的庭院。"),4);}
-  else Quest->Notify(TEXT("先阅读证据并选择正确道路，再激活对应锚点。"),4);
- }else {Quest->Notify(TEXT("与证据不符，可重新选择。"),3);}
+  if(Has("L3_MapPuzzleSolved")){Set("L3_M9Active");WMStoryBeat(*Quest,TEXT("bStoryL3Chosen"),{TEXT("D50")});Quest->Notify(TEXT("旧路的印记亮了，水面也有了回应。穿过去，就是最后的庭院。"),4);}
+  else Quest->Notify(TEXT("这条路还没有被记起。先对照桌上的旧记录，选好方向，再唤醒印记。"),4);
+ }else {Quest->Notify(TEXT("这道印记没有回应。回头看看旧记录，仍可以重新选择。"),3);}
  T->LastPresentationHit=Clock;Set("L3_EchoUsed");Refresh();
 }
 void AWML3MazeDirector::Pulse()
@@ -159,21 +164,21 @@ void AWML3MazeDirector::Pulse()
   HitTarget(Target);
  else
  {
-  Quest->Notify(TEXT("瞄准紫色晶体 [Q / 左键]；靠近或寻找合适高度。"),2);
+  Quest->Notify(TEXT("让准星对准发光的记忆节点，按 Q 或鼠标左键。若没有回应，靠近些，或换个高度试试。"),2);
  }
 }
 
 FString AWML3MazeDirector::Objective()const{
- if(!Has("L3_M5Active"))return Has("L3_FountainStarted")?FString::Printf(TEXT("喷泉正在注水 [%d%%]，水位到顶后开启 M5"),FMath::RoundToInt(GetFountainProgress()*100)):TEXT("L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5");
- if(!Has("L3_RouteIntelKnown"))return TEXT("M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌");
- if(!Has("L3_M6Reached"))return TEXT("沿橙色屋顶：二段跳 + 滑翔 + 冲刺，抵达 M6");
- if(!Has("L3_M7Unlocked"))return FString::Printf(TEXT("现实水渠：Q 解除 N1 地面 / N2 高台 / N3 露台封印 [%d/3]"),SealCount);
- if(!Has("L3_CloudEntered"))return TEXT("M7 → 记忆内街 → 云阶入口，进入云端回廊");
- if(!Has("L3_M8Available"))return FString::Printf(TEXT("Q 重构楼梯 A/B，分别激活 Anchor A [%s] 与 B [%s]；青色光团恢复能力"),Has("L3_AnchorAActive")?TEXT("完成"):TEXT("未完成"),Has("L3_AnchorBActive")?TEXT("完成"):TEXT("未完成"));
- if(!Has("L3_Used_M8c"))return TEXT("M8 → 现实上层台；M8c → 记忆档案室。M8b 可回救云端");
- if(!Has("L3_MapPuzzleSolved"))return TEXT("档案室：阅读三份证据，判断桥的哪一岸、经过哪座地标；在三条道路中选择");
- if(!Has("L3_M9Active"))return TEXT("已选中正确道路：Q 激活对应的 WEST 锚点，开启 M9");
- return TEXT("M9 → 最终庭院 → M10 → 现实镇中心金色出口");
+ if(!Has("L3_M5Active"))return Has("L3_FountainStarted")?WMTranslate(TEXT("水正在漫回泉池。等倒影清晰起来……（%d%%）")).Replace(TEXT("%d"),*FString::FromInt(FMath::RoundToInt(GetFountainProgress()*100))).Replace(TEXT("%%"),TEXT("%")):TEXT("旧街尽头传来微弱的水声。去喷泉旁拉动水闸，让水面重新记起这座小镇。");
+ if(!Has("L3_RouteIntelKnown"))return TEXT("倒影里的街道还很完整。穿过巷子，读读旧路牌，寻找屋顶上的去路。");
+ if(!Has("L3_M6Reached"))return TEXT("沿相连的旧屋顶前进，借二段跳、滑翔和冲刺跨过空隙。尽头的水镜通往现实露台。");
+ if(!Has("L3_M7Unlocked"))return WMTranslate(TEXT("现实水渠被三束光牵住。分别从街面、高台和露台发出记忆冲击，解开封印。（%d/3）")).Replace(TEXT("%d"),*FString::FromInt(SealCount));
+ if(!Has("L3_CloudEntered"))return TEXT("水渠的封印散了。穿过水镜，沿内街尽头的云阶继续往上走。");
+ if(!Has("L3_M8Available"))return TEXT("用记忆冲击改变云阶方向，寻找高处与对岸的两枚印记。青色光团能补充滑翔与冲刺。");
+ if(!Has("L3_Used_M8c"))return TEXT("两枚印记照亮了归路。先借水镜回到现实高台，再进入档案室的倒影。");
+ if(!Has("L3_MapPuzzleSolved"))return TEXT("旧桥手记、送药便笺和地图都在这里。把零散的地名连起来，找出通往镇中心的旧路。");
+ if(!Has("L3_M9Active"))return TEXT("旧记录指向西岸。对西侧印记发出记忆冲击，让庭院水镜回应你。");
+ return TEXT("路终于接上了。穿过最后的庭院，借水镜回到现实，沿镇中心的出口离开。");
 }
 void AWML3MazeDirector::Tick(float Dt){
  if(Quest&&Quest->bNeedsRestore)return;

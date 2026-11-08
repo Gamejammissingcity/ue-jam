@@ -423,19 +423,19 @@ void AWMDirector::UseNode(AWMNode* N){
  case EWMKind::Lever:
   if(N->Id=="GateL2"&&(World!=EWMWorld::Reality||!Has("bL2Started")))return;
   if(N->Id=="GateL1"&&(World!=EWMWorld::Reality||!Has("bL1BridgeObserved")||!Has("bL1ReturnedForGate"))){Dialogue=TEXT("先进入记忆，到桥头查看完整旧桥，再从 M1 返回现实开启水闸。");break;}
-  if(!Has(N->SetsFlag)){Flag(N->SetsFlag);MechanismTime=0;Notify(TEXT("水闸已开启，水流正在恢复……"),4);}break;
+  if(!Has(N->SetsFlag)){Flag(N->SetsFlag);MechanismTime=0;if(N->Id=="GateL1")WMStoryBeat(*this,TEXT("bStoryL1Sluice"),{TEXT("S7")});else if(N->Id=="GateL2")WMStoryBeat(*this,TEXT("bStoryL2Well"),{TEXT("S15")});Notify(TEXT("水闸已开启，水流正在恢复……"),4);}break;
  case EWMKind::NPC:
   DialogueNode=N;
-  if(Chapter==1&&N->Id=="Owner"){Dialogue=Has("bL1GateOpened")?TEXT("旅店老板：现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。"):Has("bL1BridgeObserved")?TEXT("旅店老板：你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。"):WMCopy(TEXT("D2"));}
-  else if(Chapter==2&&N->Id=="Doctor"){Flag("bL2Started");if(Has("bL2ClueCollected")&&Has("bL2Returned")&&World==EWMWorld::Reality){bPendingDoctorCompletion=!Has("bL2DoctorFinished");Dialogue=TEXT("医生：原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。");}else Dialogue=Has("bL2MirrorActive")?TEXT("医生：记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。"):TEXT("医生：我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。");}else Dialogue=N->Text.IsEmpty()?Objective():N->Text;if(N->Id=="Doctor")if(auto* Cloud=AWML2CloudDirector::Get(this))Dialogue=Cloud->DoctorDialogue();break;
+  if(Chapter==1&&N->Id=="Owner"){Dialogue=Has("bL1GateOpened")?TEXT("旅店老板：现实里的水流终于恢复了。小船驶离后，再去记忆里走过那座完整的桥吧。"):Has("bL1BridgeObserved")?TEXT("旅店老板：你看到了完整旧桥？水闸还在现实的水车旁，打开它便能放走渡口小船。"):WMCopyGroup({TEXT("D2"),TEXT("D3"),TEXT("D4"),TEXT("D5")});}
+  else if(Chapter==2&&N->Id=="Doctor"){Flag("bL2Started");if(Has("bL2ClueCollected")&&Has("bL2Returned")&&World==EWMWorld::Reality){bPendingDoctorCompletion=!Has("bL2DoctorFinished");Dialogue=WMCopy(TEXT("D24"))+TEXT("\n\n")+TEXT("医生：原来记录写的是桥西旧址，不是现在的门牌。谢谢你帮我找回这段记忆。沿旧街去镇中心吧。");}else Dialogue=Has("bL2MirrorActive")?TEXT("医生：记忆里的花架与雨棚能通往阁楼。只需记下投递记录，不必带走那张纸。"):TEXT("医生：我记得那封信送到这里，可阁楼的记录也许能说得更清楚。先打开井边水闸吧。");}else Dialogue=N->Text.IsEmpty()?Objective():N->Text;if(N->Id=="Doctor")if(auto* Cloud=AWML2CloudDirector::Get(this))Dialogue=Cloud->DoctorDialogue();break;
  case EWMKind::Clue:
   EvidenceTitle=N->DisplayName;
-  if(Chapter==1){if(World!=EWMWorld::Reality||!Has("bL1Returned")||!Has("bL1ReachedFarBank"))break;if(!Has("bL1ClueCollected")){Flag("bL1ClueCollected");if(State())State()->AddEvidence(FName(*FString::Printf(TEXT("L%d.%s"),Chapter,*N->Id.ToString())),N->Text);Notify(TEXT("已收集线索：远岸渡口记录（可在笔记查看）"),7);}Dialogue=N->Text;break;}
+  if(Chapter==1){if(World!=EWMWorld::Reality||!Has("bL1Returned")||!Has("bL1ReachedFarBank"))break;if(!Has("bL1ClueCollected")){Flag("bL1ClueCollected");if(State())State()->AddEvidence(FName(*FString::Printf(TEXT("L%d.%s"),Chapter,*N->Id.ToString())),N->Text);Notify(TEXT("已收集线索：远岸渡口记录（可在笔记查看）"),7);WMStoryBeat(*this,TEXT("bStoryL1Rule"),{TEXT("S9"),TEXT("S10"),TEXT("S11")});}Dialogue=N->Text;break;}
   if(Chapter!=2||World!=EWMWorld::Memory)break;
   if(!Has("bL2ClueCollected")){
    const FName EvidenceId(*FString::Printf(TEXT("L2.%s"),*N->Id.ToString()));
    if(!State()||(!State()->Evidence.Contains(EvidenceId)&&!State()->AddEvidence(EvidenceId,N->Text))){Notify(TEXT("线索内容不可用，尚未记录进度"),4);break;}
-   Flag("bL2ClueCollected");Notify(TEXT("已获得线索：旧信件投递记录（可在笔记查看）"),7);
+   Flag("bL2ClueCollected");WMStoryBeat(*this,TEXT("bStoryL2Attic"),{TEXT("S18")});Notify(TEXT("已获得线索：旧信件投递记录（可在笔记查看）"),7);WMStoryBeat(*this,TEXT("bStoryL2Curious"),{TEXT("S19")});
   }Dialogue=N->Text;break;
  case EWMKind::Readable:Dialogue=N->Text;break;
  default:break;
@@ -618,6 +618,8 @@ void AWMDirector::Tick(float Dt){
     if(PendingMirror->Id=="M2"&&World==EWMWorld::Reality)Flag("bL1Returned");
     if(Chapter==2&&World==EWMWorld::Reality&&Has("bL2ClueCollected"))Flag("bL2Returned");
     if(Chapter==3&&World==EWMWorld::Memory)Flag("bL3EnteredMemory");
+    if(Chapter==1&&World==EWMWorld::Memory){if(Has("bL1BoatMoved"))WMStoryBeat(*this,TEXT("bStoryL1Clear"),{TEXT("S8")});else WMStoryBeat(*this,TEXT("bStoryL1Flooded"),{TEXT("S3"),TEXT("S4"),TEXT("S5")});}
+    if(Chapter==2&&World==EWMWorld::Memory)WMStoryBeat(*this,TEXT("bStoryL2Reflection"),{TEXT("S16")});
     if(PendingMirror->Id=="M6"&&World==EWMWorld::Reality)Flag("bL3ReturnedToReality");
     if(auto* Cloud=AWML2CloudDirector::Get(this))Cloud->AfterMirror(PendingMirror);
    }

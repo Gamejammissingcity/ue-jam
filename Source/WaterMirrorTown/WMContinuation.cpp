@@ -162,7 +162,7 @@ TArray<FWMDialogueTopic> AWMDirector::AvailableTopics() const {
  if(!IsValid(DialogueNode)||Dialogue.IsEmpty())return Result;
  if(Chapter==3&&DialogueNode->Id=="ArchiveMap") {
   const FName Ids[]={"ChoiceWest","ChoiceEast","ChoiceMarket"};
-  const TCHAR* Labels[]={TEXT("西岸水渠路"),TEXT("东岸屋顶路"),TEXT("集市近路")};
+  const TCHAR* Labels[]={TEXT("沿西岸水渠"),TEXT("往东岸新店"),TEXT("穿过旧集市")};
   for(int32 I=0;I<3;++I){FWMDialogueTopic Topic;Topic.Id=Ids[I];Topic.Label=Labels[I];Result.Add(Topic);}
   return Result;
  }

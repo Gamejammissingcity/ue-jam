@@ -1,4 +1,4 @@
-﻿#include "WMLocalization.h"
+#include "WMLocalization.h"
 #include "WMGameplay.h"
 #include "Engine/Texture2D.h"
 #include "Fonts/CompositeFont.h"
@@ -74,8 +74,8 @@ public:
  Put(114,226,380,164,SNew(SScrollBox)+SScrollBox::Slot()[SNew(STextBlock).Font(ArchiveFont(26)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this](){return WMText(Evidence(Reread?FName("EvidenceL1"):FName("EvidenceL2")));})]);
  Action(152,450,96,114,Art(TEXT("T_UI_Note_Photo_Girl")),[this](){Reread=true;});Action(270,434,122,138,Art(TEXT("T_UI_Note_Photo_PlagueDoctor")),[this](){Reread=false;});
 
- const TCHAR* Titles[]={TEXT("旧桥资料"),TEXT("投递记录"),TEXT("档案地图")};const TCHAR* Flags[]={TEXT("L3_Evidence_L1"),TEXT("L3_Evidence_L2"),TEXT("L3_MapRead")};
- for(int32 I=0;I<3;++I){const TCHAR* Icons[]={TEXT("T_UI_Map_Landmark_OldBridge"),TEXT("T_UI_Map_Landmark_Market"),TEXT("T_UI_Map_Landmark_Archive")};Pic(Icons[I],96,654+I*96,72,72);Put(184,660+I*90,326,82,SNew(STextBlock).Font(ArchiveFont(27)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this,I,Title=FString(Titles[I]),Flag=FName(Flags[I])](){auto* D=HUD->Director();return WMText((D&&D->Has(Flag)?FString(TEXT("已读  ")):FString(TEXT("未读  ")))+Title);}));}
+ const TCHAR* Titles[]={TEXT("旧桥手记"),TEXT("送药人的便笺"),TEXT("雨前的小镇地图")};const TCHAR* Flags[]={TEXT("L3_Evidence_L1"),TEXT("L3_Evidence_L2"),TEXT("L3_MapRead")};
+ for(int32 I=0;I<3;++I){const TCHAR* Icons[]={TEXT("T_UI_Map_Landmark_OldBridge"),TEXT("T_UI_Map_Landmark_Market"),TEXT("T_UI_Map_Landmark_Archive")};Pic(Icons[I],96,654+I*96,72,72);Put(184,660+I*90,326,82,SNew(STextBlock).Font(ArchiveFont(27)).ColorAndOpacity(Ink).AutoWrapText(true).Text_Lambda([this,I,Title=FString(Titles[I]),Flag=FName(Flags[I])](){auto* D=HUD->Director();return FText::FromString(WMTranslate(D&&D->Has(Flag)?TEXT("已读  "):TEXT("未读  "))+WMTranslate(Title));}));}
  Put(90,624,432,4,SNew(SImage).Image(FCoreStyle::Get().GetBrush("WhiteBrush")).ColorAndOpacity(FLinearColor(FColor(228,220,198))).Visibility(EVisibility::HitTestInvisible));
  for(int I=0;I<2;++I)Put(194+I*40,586,14,14,SNew(SImage).Image(Brush(TEXT("T_UI_Menu_Dot"))).ColorAndOpacity_Lambda([this,I](){return FLinearColor(.27f,.3f,.32f,Reread==(I==0)?1.f:.3f);}).Visibility(EVisibility::HitTestInvisible));
  auto Sheet=Canvas;Canvas=MainCanvas;LocalOffset=FVector2D::ZeroVector;Sheet->SetRenderTransformPivot(FVector2D(.5,.5));Sheet->SetRenderTransform(FSlateRenderTransform(FQuat2D(FMath::DegreesToRadians(-2.f))));Put(56,64,500,900,Sheet.ToSharedRef());

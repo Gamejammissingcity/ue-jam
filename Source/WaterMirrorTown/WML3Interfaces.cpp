@@ -4,10 +4,10 @@
 
 FString AWML3MazeDirector::ChooseArchiveRoute(FName Choice) {
  if(!Has("L3_Evidence_L1")||!Has("L3_Evidence_L2")||!Has("L3_MapRead"))
-  return TEXT("请先阅读旧桥资料、投递记录和旧地图；缺失证据可在档案室补读。");
- if(Choice!="ChoiceWest")return TEXT("与证据不符：应在旧桥西岸，沿水渠经过旧药铺。可重新选择。");
+  return TEXT("还缺一页往事。先读完旧桥手记、送药便笺和地图，再决定往哪里走。");
+ if(Choice!="ChoiceWest")return TEXT("这条路对不上便笺。送药人说的是“桥西”，门前还要有水渠。再看看另一条路吧。");
  Set("L3_MapPuzzleSolved");
- return TEXT("西岸水渠路符合证据。再以记忆冲击激活 WEST 锚点，开启 M9。");
+ return TEXT("两份记录终于接上了：桥西，临渠，旧药铺。用记忆冲击唤醒西侧的印记，让这条旧路重新出现。");
 }
 
 bool AWML3MazeDirector::UsesThirdPerson() const {

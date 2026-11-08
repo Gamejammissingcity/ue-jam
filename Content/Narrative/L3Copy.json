@@ -1,0 +1,436 @@
+{
+  "nodes": {
+    "FountainLever": {
+      "title_zh": "泉畔水闸",
+      "title_en": "Fountain Sluice",
+      "zh": "水声停了很久。拉动水闸，让喷泉重新蓄满，或许就能看见旧日的街道。",
+      "en": "The fountain has been quiet for a long time. Open the sluice and let its basin fill. Perhaps the old streets will return in the water.",
+      "original_texts": [
+        "喷泉拉杆：恢复水面。"
+      ]
+    },
+    "RouteIntel": {
+      "title_zh": "旧街指路牌",
+      "title_en": "Old Street Sign",
+      "zh": "雨水带走了桥，却没带走屋顶相连的模样。沿记忆里的屋顶走，到尽头借水镜回到现实。高处的露台，能看见水渠深处被遮住的光。",
+      "en": "The rain took the bridge, but its memory still joins the rooftops. Follow them to the mirror back to reality. From the high terrace, a hidden light can be seen by the canal.",
+      "original_texts": [
+        "现实的拱桥已断，记忆中的屋顶仍相连。橙色屋顶通向 M6；现实高露台可以看见水渠封印 N3。沿水渠寻找旧药铺，别被新门牌误导。"
+      ]
+    },
+    "TerraceGuide": {
+      "title_zh": "露台上的字迹",
+      "title_en": "Words on the Terrace",
+      "zh": "先别急着下楼。站在这片露台，朝水渠深处的封印发出记忆冲击；再沿台阶下去，寻找街面和高台上的另外两处。漏了哪一处，都能循台阶回来。",
+      "en": "Before heading down, send an Echo Pulse toward the seal visible from this terrace. Then take the steps to find the other two, at street level and on the raised platform. You can always return by these steps.",
+      "original_texts": [
+        "先从露台击中 N3。沿台阶下降到水渠，N1 在地面，N2 需跳上橙色高台；若漏掉 N3，可沿台阶返回。"
+      ]
+    },
+    "WrongWay": {
+      "title_zh": "歇业的集市",
+      "title_en": "The Quiet Market",
+      "zh": "摊位还在，穿过货场的路却已经封住了。沿巷子回到广场吧，抬头看看——旧屋顶也许还记得另一条路。",
+      "en": "The stalls remain, but the road through the loading yard is closed. Follow the alley back to the square and look up. The old rooftops may remember another way.",
+      "original_texts": [
+        "这里的旧集市路已封闭，但巷道可回到中央广场。记住桥的位置，继续寻找屋顶入口。"
+      ]
+    },
+    "EvidenceL1": {
+      "title_zh": "旧桥手记",
+      "title_en": "Notes from the Old Bridge",
+      "zh": "旧桥手记\n纸页被水晕开，仍能辨认出几行字：\n“过旧桥，往西岸去。沿水渠的小路一直通向镇中心。东岸是集市，货场尽头没有出口。”",
+      "en": "Notes from the Old Bridge\nWater has blurred the page, but a few lines remain:\n“Cross the old bridge to its west bank. The path beside the canal leads to the town center. The market is on the east bank; the loading yard has no way through.”",
+      "original_texts": [
+        "旧桥资料 / 旅店材料：镇中心旧街的入口位于旧桥西岸；旧集市在东岸，不能从集市直达旧街。桥西有沿水渠延伸的小路。"
+      ]
+    },
+    "EvidenceL2": {
+      "title_zh": "送药人的便笺",
+      "title_en": "The Courier’s Note",
+      "zh": "送药人的便笺\n“药送到桥西那家旧铺，门前就是水渠。沿渠再走，便是镇中心。别认新挂的门牌——东岸新店不是这一趟要去的地方。”",
+      "en": "The Courier’s Note\n“Deliver the medicine to the old shop west of the bridge, with the canal at its door. Follow the water farther to reach the town center. Do not follow the new street number—the new shop on the east bank is not our destination.”",
+      "original_texts": [
+        "阁楼投递记录：信件投递到桥西旧药铺。旧药铺临水渠，位于通往镇中心的小路上；新门牌对应的是东岸新店，并非信件目的地。"
+      ]
+    },
+    "ArchiveMap": {
+      "title_zh": "雨前的小镇地图",
+      "title_en": "The Town Before the Rain",
+      "zh": "雨前的小镇地图\n地图上还留着三条旧路。蓝线是水渠，横跨水面的线是旧桥。\n西岸：临渠旧药铺。东岸：新店与集市。集市近路：通往封闭货场。\n把手记和便笺放在一起想一想：送药人会走哪条路？选好后，用记忆冲击唤醒那条路的印记。",
+      "en": "The Town Before the Rain\nThree old routes remain on the map. The blue line is the canal; the line crossing it is the old bridge.\nWest bank: the old apothecary beside the canal. East bank: the new shop and market. Market shortcut: the closed loading yard.\nRead the bridge notes alongside the courier’s note. Which way would the courier go? Choose a route, then awaken its mark with an Echo Pulse.",
+      "original_texts": [
+        "旧地图：蓝线是南北水渠，横跨水面的灰线是旧桥。\nWEST：旧桥西岸 → 临渠旧药铺 → 镇中心。\nEAST：旧桥东岸 → 新药铺 → 集市。\nMARKET：跨桥 → 东岸集市 → 封闭货场。\n对照旧桥资料和投递记录，走到对应道路牌按 E 选择，再用 Q 激活那条路的紫色锚点。"
+      ]
+    },
+    "M5": {
+      "title_zh": "喷泉水镜",
+      "title_en": "Fountain Mirror",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M5Return": {
+      "title_zh": "返回泉畔",
+      "title_en": "Return to the Fountain",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M6": {
+      "title_zh": "露台水镜",
+      "title_en": "Terrace Mirror",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M7": {
+      "title_zh": "水渠水镜",
+      "title_en": "Canal Mirror",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M7Return": {
+      "title_zh": "返回水渠",
+      "title_en": "Return to the Canal",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CloudGate": {
+      "title_zh": "云阶入口",
+      "title_en": "Cloud Stair Entrance",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CloudReturn": {
+      "title_zh": "回到内街",
+      "title_en": "Return to the Inner Street",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M8": {
+      "title_zh": "高台水镜",
+      "title_en": "Upper Deck Mirror",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M8b": {
+      "title_zh": "重返云端",
+      "title_en": "Return to the Clouds",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M8c": {
+      "title_zh": "档案室水镜",
+      "title_en": "Archive Mirror",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "ArchiveReturn": {
+      "title_zh": "返回现实高台",
+      "title_en": "Return to the Upper Deck",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M9": {
+      "title_zh": "庭院水镜",
+      "title_en": "Courtyard Mirror",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "M10": {
+      "title_zh": "回到镇中心",
+      "title_en": "Return to the Town Center",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "Shortcut": {
+      "title_zh": "云间归路",
+      "title_en": "Cloud Shortcut",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "ShortcutBack": {
+      "title_zh": "返回云端高台",
+      "title_en": "Return to the Cloud Deck",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "TimedReturn": {
+      "title_zh": "渐隐的归路",
+      "title_en": "Fading Return Path",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "ChoiceWest": {
+      "title_zh": "沿西岸水渠",
+      "title_en": "Along the West Canal",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "ChoiceEast": {
+      "title_zh": "往东岸新店",
+      "title_en": "Toward the East Shop",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "ChoiceMarket": {
+      "title_zh": "穿过旧集市",
+      "title_en": "Through the Old Market",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "R5Exit": {
+      "title_zh": "离开小镇",
+      "title_en": "Leave the Town",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP1": {
+      "title_zh": "泉边歇脚处",
+      "title_en": "Fountain Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP2": {
+      "title_zh": "广场歇脚处",
+      "title_en": "Square Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP3": {
+      "title_zh": "屋顶歇脚处",
+      "title_en": "Rooftop Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP4": {
+      "title_zh": "水渠歇脚处",
+      "title_en": "Canal Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP5": {
+      "title_zh": "云阶歇脚处",
+      "title_en": "Cloud Stair Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP6": {
+      "title_zh": "云间歇脚处",
+      "title_en": "Cloud Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP7": {
+      "title_zh": "高处歇脚处",
+      "title_en": "High Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    },
+    "CP8": {
+      "title_zh": "档案室歇脚处",
+      "title_en": "Archive Rest",
+      "zh": "",
+      "en": "",
+      "original_texts": []
+    }
+  },
+  "messages": [
+    {
+      "old": "先拉动喷泉水闸。",
+      "zh": "水面还没有醒来。先拉动喷泉旁的水闸吧。",
+      "en": "The water is still asleep. Open the sluice beside the fountain first."
+    },
+    {
+      "old": "M7 仍被封印：击中 N1 地面、N2 高台、N3 露台视角。",
+      "zh": "三束光牵住了水面。用记忆冲击解开封印：一处在街面，一处需登上高台，最后一处要从露台看过去。",
+      "en": "Three beams bind the water. Break their seals with Echo Pulse: one from the street, one from the raised platform, and the last from the terrace."
+    },
+    {
+      "old": "需要 Anchor A 与 Anchor B，两条通路均已展开后才能离开云端。",
+      "zh": "归路还缺两枚记忆印记。让云阶带你去高处和对岸，把它们都唤醒。",
+      "en": "The way home needs both memory marks. Let the stairs carry you upward and across, and awaken them both."
+    },
+    {
+      "old": "Anchor B 尚未开启永久回救捷径。",
+      "zh": "对岸的记忆印记还未醒来。点亮它，这条归路就不会再消失。",
+      "en": "The far-side mark is still asleep. Awaken it, and this way back will remain."
+    },
+    {
+      "old": "先根据三份证据选路，再击中正确道路锚点。",
+      "zh": "先读完桌上的手记、便笺和地图。选出那条旧路，再用记忆冲击唤醒它的印记。",
+      "en": "Read the notes, letter, and map on the tables. Choose the old route, then awaken its mark with Echo Pulse."
+    },
+    {
+      "old": "楼梯 A：朝北 → 移动补给支路",
+      "zh": "齿轮转了，云阶朝向北侧。那里的青色光团，能让你在空中多停留一会儿。",
+      "en": "The gears turn; the stairs now lead north. The cyan lights there can keep you aloft a little longer."
+    },
+    {
+      "old": "楼梯 A：朝东 → 楼梯 B",
+      "zh": "云阶转向东侧，通往另一座会变换方向的楼梯。",
+      "en": "The cloud stairs turn east, toward another stairway that can change direction."
+    },
+    {
+      "old": "楼梯 B：横向 → Anchor B",
+      "zh": "楼梯铺向对岸。去唤醒那里的第二枚记忆印记。",
+      "en": "The stairs stretch across. Awaken the second memory mark on the far side."
+    },
+    {
+      "old": "楼梯 B：上升 → Anchor A",
+      "zh": "楼梯重新向上延伸。第一枚记忆印记，正在高处等你。",
+      "en": "The stairs rise again. The first memory mark waits above."
+    },
+    {
+      "old": "改变观察高度：N2 需高台，N3 需现实露台视角。",
+      "zh": "有些光，从低处看不真切。登上高台试试；更远的那一处，要回到现实露台才能触及。",
+      "en": "Some lights are hidden from below. Try the raised platform; the farther one can only be reached from the terrace in reality."
+    },
+    {
+      "old": "正确锚点已激活，M9 通向最后的庭院。",
+      "zh": "旧路的印记亮了，水面也有了回应。穿过去，就是最后的庭院。",
+      "en": "The old road’s mark glows, and the water answers. The final courtyard lies beyond."
+    },
+    {
+      "old": "先阅读证据并选择正确道路，再激活对应锚点。",
+      "zh": "这条路还没有被记起。先对照桌上的旧记录，选好方向，再唤醒印记。",
+      "en": "This route has not yet been remembered. Compare the old records, choose your way, then awaken its mark."
+    },
+    {
+      "old": "与证据不符，可重新选择。",
+      "zh": "这道印记没有回应。回头看看旧记录，仍可以重新选择。",
+      "en": "The mark gives no answer. Look back at the old records; you can choose again."
+    },
+    {
+      "old": "瞄准紫色晶体 [Q / 左键]；靠近或寻找合适高度。",
+      "zh": "让准星对准发光的记忆节点，按 Q 或鼠标左键。若没有回应，靠近些，或换个高度试试。",
+      "en": "Aim at a glowing memory node and press Q or left mouse. If it does not answer, move closer or try another height."
+    },
+    {
+      "old": "喷泉水闸已开启，水位恢复后水镜可用。",
+      "zh": "水又流起来了。等喷泉蓄满，旧街的倒影便会回来。",
+      "en": "The water flows again. Once the fountain fills, the old street will return in its reflection."
+    },
+    {
+      "old": "喷泉水位已恢复，M5 可双向通行。",
+      "zh": "水面重新映出了旧街。现在可以穿过倒影，也能沿它回来。",
+      "en": "The old street appears in the water again. You can cross through its reflection—and return the same way."
+    },
+    {
+      "old": "请先阅读旧桥资料、投递记录和旧地图；缺失证据可在档案室补读。",
+      "zh": "还缺一页往事。先读完旧桥手记、送药便笺和地图，再决定往哪里走。",
+      "en": "A piece of the past is still missing. Read the bridge notes, courier’s note, and map before choosing your way."
+    },
+    {
+      "old": "与证据不符：应在旧桥西岸，沿水渠经过旧药铺。可重新选择。",
+      "zh": "这条路对不上便笺。送药人说的是“桥西”，门前还要有水渠。再看看另一条路吧。",
+      "en": "This route does not match the note. The courier wrote “west of the bridge,” with the canal at the door. Look at another route."
+    },
+    {
+      "old": "西岸水渠路符合证据。再以记忆冲击激活 WEST 锚点，开启 M9。",
+      "zh": "两份记录终于接上了：桥西，临渠，旧药铺。用记忆冲击唤醒西侧的印记，让这条旧路重新出现。",
+      "en": "The two records meet: west of the bridge, beside the canal, the old apothecary. Awaken the western mark with Echo Pulse to bring the old road back."
+    },
+    {
+      "old": "L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5",
+      "zh": "旧街尽头传来微弱的水声。去喷泉旁拉动水闸，让水面重新记起这座小镇。",
+      "en": "A faint sound of water comes from the end of the street. Open the fountain sluice and let the water remember the town."
+    },
+    {
+      "old": "M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌",
+      "zh": "倒影里的街道还很完整。穿过巷子，读读旧路牌，寻找屋顶上的去路。",
+      "en": "The reflected streets are still whole. Explore the alleys and read the old signs to find a way over the rooftops."
+    },
+    {
+      "old": "沿橙色屋顶：二段跳 + 滑翔 + 冲刺，抵达 M6",
+      "zh": "沿相连的旧屋顶前进，借二段跳、滑翔和冲刺跨过空隙。尽头的水镜通往现实露台。",
+      "en": "Follow the old rooftops, using double jump, glide, and dash across the gaps. The mirror at the end leads to the terrace in reality."
+    },
+    {
+      "old": "M7 → 记忆内街 → 云阶入口，进入云端回廊",
+      "zh": "水渠的封印散了。穿过水镜，沿内街尽头的云阶继续往上走。",
+      "en": "The canal seals have faded. Cross the mirror and follow the cloud stairs at the end of the inner street."
+    },
+    {
+      "old": "M8 → 现实上层台；M8c → 记忆档案室。M8b 可回救云端",
+      "zh": "两枚印记照亮了归路。先借水镜回到现实高台，再进入档案室的倒影。",
+      "en": "Both marks light the way back. Take the mirror to the upper deck in reality, then enter the archive’s reflection."
+    },
+    {
+      "old": "档案室：阅读三份证据，判断桥的哪一岸、经过哪座地标；在三条道路中选择",
+      "zh": "旧桥手记、送药便笺和地图都在这里。把零散的地名连起来，找出通往镇中心的旧路。",
+      "en": "The bridge notes, courier’s note, and map are here. Join their scattered landmarks to find the old road to the town center."
+    },
+    {
+      "old": "已选中正确道路：Q 激活对应的 WEST 锚点，开启 M9",
+      "zh": "旧记录指向西岸。对西侧印记发出记忆冲击，让庭院水镜回应你。",
+      "en": "The old records point west. Send an Echo Pulse into the western mark to awaken the courtyard mirror."
+    },
+    {
+      "old": "M9 → 最终庭院 → M10 → 现实镇中心金色出口",
+      "zh": "路终于接上了。穿过最后的庭院，借水镜回到现实，沿镇中心的出口离开。",
+      "en": "The way is whole at last. Cross the final courtyard, return to reality through the mirror, and leave by the town-center exit."
+    },
+    {
+      "old": "喷泉正在注水 [%d%%]，水位到顶后开启 M5",
+      "zh": "水正在漫回泉池。等倒影清晰起来……（%d%%）",
+      "en": "Water is returning to the basin. Wait for the reflection to clear… (%d%%)"
+    },
+    {
+      "old": "现实水渠：Q 解除 N1 地面 / N2 高台 / N3 露台封印 [%d/3]",
+      "zh": "现实水渠被三束光牵住。分别从街面、高台和露台发出记忆冲击，解开封印。（%d/3）",
+      "en": "Three beams bind the canal in reality. Use Echo Pulse from the street, raised platform, and terrace to free it. (%d/3)"
+    },
+    {
+      "old": "Q 重构楼梯 A/B，分别激活 Anchor A [%s] 与 B [%s]；青色光团恢复能力",
+      "zh": "用记忆冲击改变云阶方向，寻找高处与对岸的两枚印记。青色光团能补充滑翔与冲刺。",
+      "en": "Change the cloud stairs with Echo Pulse to reach the two marks above and across. Cyan lights refill glide and dash."
+    },
+    {
+      "old": "水镜已抵达安全落点；进度保留",
+      "zh": "脚下又是稳固的路了。水记住了你走到的地方。",
+      "en": "Solid ground beneath your feet again. The water remembers how far you have come."
+    },
+    {
+      "old": "喷泉水位已恢复，M5 可通行。",
+      "zh": "泉水已经蓄满，倒影中的路正等着你。",
+      "en": "The basin is full. The reflected road is waiting for you."
+    },
+    {
+      "old": "喷泉正在注水，请等待水位恢复。",
+      "zh": "再等一会儿，泉池里的倒影就清晰了。",
+      "en": "Just a little longer, and the reflection will clear."
+    },
+    {
+      "old": "检查点 CP%d 已记录",
+      "zh": "在这里歇一歇吧。若跌落，会回到这处歇脚地。",
+      "en": "Rest here a moment. If you fall, you will return to this resting place."
+    }
+  ],
+  "style": "Warm traveler observations grounded in the existing fountain, timber signs, roofs, gear-supported cloud stairs, and archive. Keep route and puzzle answer unchanged."
+}

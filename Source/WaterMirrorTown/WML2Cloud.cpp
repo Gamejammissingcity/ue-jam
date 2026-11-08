@@ -74,7 +74,7 @@ void AWML2CloudDirector::RefreshPieces(){
 bool AWML2CloudDirector::Interact(AWMNode* N){
  if(N->Id=="CloudEntry"){
   if(Quest->World!=EWMWorld::Memory)return true;
-  if(Quest->SafeTeleport(N->SafePoint)){Quest->Player()->GetController()->SetControlRotation(FRotator(-10,0,0));Set("bL2CloudSectionEntered");ResetAbilities();Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=EWMWorld::Memory;Quest->bCheckpointThird=true;if(Quest->State())Quest->State()->RecordCheckpoint(FTransform(Quest->Player()->GetControlRotation(),Quest->Checkpoint),true,Quest->World==EWMWorld::Memory);Quest->Notify(TEXT("Space 二段跳 / 按住滑翔；Shift 空中冲刺；Q 记忆冲击"),7);}return true;
+  if(Quest->SafeTeleport(N->SafePoint)){Quest->Player()->GetController()->SetControlRotation(FRotator(-10,0,0));Set("bL2CloudSectionEntered");WMStoryBeat(*Quest,TEXT("bStoryL2Stairs"),{TEXT("S17")});ResetAbilities();Quest->Checkpoint=N->SafePoint;Quest->CheckpointWorld=EWMWorld::Memory;Quest->bCheckpointThird=true;if(Quest->State())Quest->State()->RecordCheckpoint(FTransform(Quest->Player()->GetControlRotation(),Quest->Checkpoint),true,Quest->World==EWMWorld::Memory);Quest->Notify(TEXT("Space 二段跳 / 按住滑翔；Shift 空中冲刺；Q 记忆冲击"),7);}return true;
  }
  if(N->Id=="RealitySeal"){
   if(Quest->World==EWMWorld::Reality&&Has("bL2ReturnedToRealityMidway")){Set("bL2RealitySeal");Quest->Dialogue=TEXT("井边碑文：月(2) → 花(1) → 水(3)，重复两遍。\n\n封印已解除。使用旁边蓝色水镜返回云端，从同样顺序击中三色晶体。");}return true;
@@ -234,8 +234,8 @@ void AWML2CloudDirector::TestTick(float Dt){
 }
 
 FString AWML2CloudDirector::DoctorDialogue() const {
- if(Has("bL2ClueCollected")&&Has("bL2Returned")&&Quest->World==EWMWorld::Reality)return TEXT("医生：原来信寄到的是桥西旧药铺，不是现在的门牌。谢谢你穿过记忆带回记录。确认后，沿旧街继续走吧。");
- return Has("bL2MirrorActive")?TEXT("医生：沿庭院南侧蓝色裂隙进入云海。Space 二段跳与滑翔，Shift 冲刺，Q 解除晶体束缚，前往阁楼查看记录。"):WMCopy(TEXT("D17"));
+ if(Has("bL2ClueCollected")&&Has("bL2Returned")&&Quest->World==EWMWorld::Reality)return WMCopy(TEXT("D24"))+TEXT("\n\n")+TEXT("医生：原来信寄到的是桥西旧药铺，不是现在的门牌。谢谢你穿过记忆带回记录。确认后，沿旧街继续走吧。");
+ return Has("bL2MirrorActive")?TEXT("医生：沿庭院南侧蓝色裂隙进入云海。Space 二段跳与滑翔，Shift 冲刺，Q 解除晶体束缚，前往阁楼查看记录。"):WMCopyGroup({TEXT("D15"),TEXT("D16"),TEXT("D17")});
 }
 
 bool AWML2CloudDirector::UsesThirdPerson() const {return Quest&&Quest->Player()&&Quest->World==EWMWorld::Memory&&(Quest->Player()->GetActorLocation().Z>900||Quest->Player()->GetActorLocation().X>2600);}

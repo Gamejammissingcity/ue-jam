@@ -3,9 +3,34 @@
   "surfaces": {
     "title": "INTRO condensed",
     "objective_and_sign": "S1/S2/S5/S6/S8/S12/S13/S15 adapted to current route",
-    "dialogue": "D2,D6,D7,D9,D10,D11,D17,D18,D19,D21,D22,D30,D31,D32,D39; one answer per selected question",
-    "ending": "D56",
-    "evidence": "Keep existing collected records and archive route evidence; workbook clocktower route conflicts with current west-bank solution and is omitted."
+    "dialogue": "Innkeeper opens with D2-D5, then one answer per question (D6,D7,D9,D10,D11). Doctor greets with D15-D17, asks D18,D19,D21,D22; on return opens with D24 and answers D30,D31,D32,D39,D42.",
+    "ending": "D56 + D57 on the ending sticky note",
+    "evidence": "Keep existing collected records and archive route evidence; workbook clocktower route conflicts with current west-bank solution and is omitted.",
+    "story_notices": {
+      "policy": "Queued HUD notices, shown once per save (bStory* flags)",
+      "L1": {
+        "first memory entry, boat still blocking": "S3,S4,S5",
+        "sluice lever GateL1": "S7",
+        "memory entry after boat left": "S8",
+        "far-bank record collected": "S9,S10,S11"
+      },
+      "L2": {
+        "well lever GateL2": "S15",
+        "first memory entry": "S16",
+        "cloud section entered": "S17",
+        "attic record collected": "S18,S19"
+      },
+      "L3": {
+        "CloudGate": "S36",
+        "M7 still sealed": "S37",
+        "first stair turn": "S38",
+        "M6 back to reality terrace": "S39",
+        "first seal broken": "S40",
+        "correct west anchor": "D50",
+        "M9 final courtyard": "D53,D54,D55"
+      }
+    },
+    "omitted": "S12,S13(objective already covers),S14,S20-S22 (no feather/clock/letter pickups),D8,D12-D14,D20,D25-D29,D33-D38,D40,D41,D43,D45-D49 (clock-tower back-alley route contradicts current west-bank solution),D51,D52"
   },
   "replacements": [
     {
@@ -94,41 +119,6 @@
       "en": "Break the binding crystals with Q and ride the green spring platforms upward."
     },
     {
-      "key": "L3 记忆迷径：沿旧街到喷泉拉闸，启动 M5",
-      "zh": "沿旧街寻找喷泉，拉动水闸，让过去重新浮现。",
-      "en": "Follow the old street to the fountain. Open its sluice to reveal the past."
-    },
-    {
-      "key": "M5 → 记忆 Hub：探索可返回的巷道，读取屋顶/水渠路牌",
-      "zh": "进入记忆小镇，探索巷道，留意屋顶与水渠的路牌。",
-      "en": "Enter the memory town, explore the alleys, and read the rooftop and canal signs."
-    },
-    {
-      "key": "沿橙色屋顶：二段跳 + 滑翔 + 冲刺，抵达 M6",
-      "zh": "沿屋顶组合使用二段跳、滑翔和冲刺，寻找返回现实的水镜。",
-      "en": "Use double jump, glide, and dash across the rooftops to reach the mirror back to reality."
-    },
-    {
-      "key": "M7 → 记忆内街 → 云阶入口，进入云端回廊",
-      "zh": "穿过水镜进入记忆内街，沿云阶走入云端回廊。",
-      "en": "Pass through the mirror into the memory inner street and follow the cloud stairs."
-    },
-    {
-      "key": "M8 → 现实上层台；M8c → 记忆档案室。M8b 可回救云端",
-      "zh": "先从水镜抵达现实高台，再从高台水镜进入记忆档案室。返回水镜可重回云端。",
-      "en": "Take the mirror to the upper deck in reality, then its mirror to the memory archive. The return mirror leads back to the clouds."
-    },
-    {
-      "key": "已选中正确道路：Q 激活对应的 WEST 锚点，开启 M9",
-      "zh": "道路已确认。用 Q 激活西侧锚点，打开前方水镜。",
-      "en": "The route is confirmed. Activate the west anchor with Q to open the next mirror."
-    },
-    {
-      "key": "M9 → 最终庭院 → M10 → 现实镇中心金色出口",
-      "zh": "穿过水镜到达最后的庭院，再返回现实，从镇中心离开。",
-      "en": "Pass through the mirror to the final courtyard, return to reality, and leave through the town center."
-    },
-    {
       "key": "现实桥面中央断裂。先进入记忆看看完整旧桥；现实的水闸可以恢复河流。",
       "zh": "一条河挡住了去路，水中却倒映着完整的旧桥。先从右岸水镜看看过去；若有小船挡路，回现实开启水闸。",
       "en": "A river blocks the road, yet the old bridge is whole in its reflection. Enter through the right-bank mirror. If a boat blocks the way, return to reality and open the sluice."
@@ -197,6 +187,12 @@
       "key": "Q_Rain",
       "zh": "小镇为什么变成这样？",
       "en": "What happened to the town?"
+    },
+    {
+      "key": "Q_Exit",
+      "zh": "出去的路在哪里？",
+      "en": "Where is the way out?"
     }
-  ]
+  ],
+  "L3": "See L3Copy.json for updated scene-specific guidance."
 }
