@@ -9,6 +9,9 @@
 #include "GameFramework/SpringArmComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "Components/CapsuleComponent.h"
+#include "Components/AudioComponent.h"
+#include "Sound/SoundClass.h"
+#include "Sound/SoundWave.h"
 #include "Components/StaticMeshComponent.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "Engine/SkeletalMesh.h"
@@ -220,6 +223,7 @@ void AWMDirector::BeginPlay(){
   UGameplayStatics::OpenLevel(this, TitleMap, true, TEXT("WMTitlePreview"));
  if(State()&&FParse::Param(FCommandLine::Get(),TEXT("WMSaveResumeRead"))&&!State()->bResumeCommandHandled){State()->bResumeCommandHandled=true;TestCheck(ContinueGame(),TEXT("B_RESUME_REQUEST_ACCEPTED"));}
  if(bTesting&&Chapter>1&&!bStandalonePreview&&!FParse::Param(FCommandLine::Get(),TEXT("WMTestL3Chain")))TestCheck(Has(FName(*FString::Printf(TEXT("bL%dCompleted"),Chapter-1)))&&!State()->Clues.IsEmpty(),TEXT("B chapter transition retains previous completion and evidence"));
+ if (!bMainMenu && !bNeedsRestore) StartLevelMusic();
  UE_LOG(LogTemp,Display,TEXT("WM_LEVEL_READY L%d nodes=%d"),Chapter,Nodes.Num());
 }
 namespace
@@ -268,8 +272,38 @@ void AWMDirector::RestoreTitleSkyNotifications()
  PreviousTitleSkyNotifications.Reset();
 }
 
+void AWMDirector::StartLevelMusic()
+{
+ if (LevelMusic || Chapter < 1 || Chapter > 3) return;
+ static const TCHAR* Tracks[] = {
+  TEXT("/Game/Audio/Music/SW_L1_CreekAndLeaves.SW_L1_CreekAndLeaves"),
+  TEXT("/Game/Audio/Music/SW_L2_WeightlessPlatforms.SW_L2_WeightlessPlatforms"),
+  TEXT("/Game/Audio/Music/SW_L3_MazeOfMemories.SW_L3_MazeOfMemories")
+ };
+ USoundWave* Track = LoadObject<USoundWave>(nullptr, Tracks[Chapter - 1]);
+ if (!Track) return;
+ if (USoundClass* MusicClass = Track->GetSoundClass())
+ {
+  float Volume = 1.f;
+  GConfig->GetFloat(TEXT("WaterMirror.UI"), TEXT("MusicVolume"), Volume, GGameUserSettingsIni);
+  MusicClass->Properties.Volume = FMath::Clamp(Volume, 0.f, 1.f);
+ }
+ LevelMusic = UGameplayStatics::CreateSound2D(this, Track, .55f, 1.f, 0.f, nullptr, false, false);
+ if (LevelMusic)
+ {
+  LevelMusic->FadeIn(.4f);
+  if (bTesting) UE_LOG(LogTemp, Display, TEXT("WM_LEVEL_MUSIC L%d %s"), Chapter, *Track->GetName());
+ }
+}
+
 void AWMDirector::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
+ if (LevelMusic)
+ {
+  LevelMusic->Stop();
+  LevelMusic->DestroyComponent();
+  LevelMusic = nullptr;
+ }
  RestoreTitleSkyNotifications();
  Super::EndPlay(EndPlayReason);
 }
@@ -292,6 +326,8 @@ void AWMDirector::StartGame()
  RestoreTitleSkyNotifications();
  if (GetWorld()->URL.HasOption(TEXT("WMTitlePreview")) && CurrentSceneMap() != LevelMap(1))
   UGameplayStatics::OpenLevel(this, LevelMap(1));
+ else
+  StartLevelMusic();
 }
 void AWMDirector::Restart(){const FName Target=ResolveRestartMap(Chapter,CurrentSceneMap());UGameplayStatics::SetGamePaused(this,false);if(State())State()->ResetRun();UGameplayStatics::OpenLevel(this,Target);}
 void AWMDirector::ReturnToTitle()

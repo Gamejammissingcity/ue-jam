@@ -137,6 +137,7 @@ bool AWMDirector::RestoreSavedScene() {
   TestCheck(Exact&&TransformsMatch&&S->InMemory==Save->InMemory&&P->GetActorLocation().Equals(Save->PlayerTransform.GetLocation(),1),TEXT("B_RESUME_WORLD_PLAYER_MECHANISMS"));
  }
  S->PendingRestore=nullptr;
+ StartLevelMusic();
  return true;
 }
 float AWMDirector::GetMechanismProgress() const {

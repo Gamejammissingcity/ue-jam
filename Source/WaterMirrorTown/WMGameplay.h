@@ -10,7 +10,7 @@
 #include "InputActionValue.h"
 #include "WMGameplay.generated.h"
 
-class UCameraComponent; class USpringArmComponent; class UStaticMeshComponent; class UInputAction; class UInputMappingContext; class AWMDirector;
+class UAudioComponent; class UCameraComponent; class USpringArmComponent; class UStaticMeshComponent; class UInputAction; class UInputMappingContext; class AWMDirector;
 UENUM(BlueprintType) enum class EWMWorld : uint8 { Reality, Memory };
 UENUM(BlueprintType) enum class EWMMirrorAvailability : uint8 { Locked, Available, Sealed };
 UENUM(BlueprintType) enum class EWMKind : uint8 { Mirror, Lever, NPC, Readable, Clue, Return, Checkpoint, JumpZone, Route, FinishJump, FarBank, Exit, Fall };
@@ -262,6 +262,8 @@ public:
  static FName ResolveRestartMap(int32 Level,FName CurrentMap);
  UPROPERTY() AWMNode* DialogueNode=nullptr;
  bool bPendingDoctorCompletion=false;
+ UPROPERTY(Transient) TObjectPtr<UAudioComponent> LevelMusic;
+ void StartLevelMusic();
  bool bNeedsRestore=false;
  bool bHasContinueSave=false;
  bool bRecoveryTestDone=false;
